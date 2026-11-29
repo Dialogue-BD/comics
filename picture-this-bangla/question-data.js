@@ -14299,5 +14299,1105 @@ window.PICTURE_THIS_QUESTION_DATA = {
    "continuing-a-first-conversation-q5-239684982411",
    "continuing-a-first-conversation-q6-3ffbc0865b4e"
   ]
+ },
+ "people-children-meet-at-school": {
+  "questions": [
+   "দপ্তরি কোন ছবিতে?",
+   "কে পড়ান আর কারা পড়ে?",
+   "তোমাদের স্কুলে সকালে কার সঙ্গে আগে দেখা হয়?",
+   "খাতা দেখাতে হলে কার কাছে যাবে?",
+   "ঘরের দরজা বন্ধ থাকলে কাকে ডাকবে?",
+   "নতুন ছাত্র বা ছাত্রী এলে তুমি কীভাবে তাকে স্কুল চিনিয়ে দেবে?"
+  ],
+  "endpoints": [
+   {
+    "x": 54.79,
+    "y": 13.29
+   },
+   {
+    "x": 69.09,
+    "y": 21.06
+   },
+   {
+    "x": 46.79,
+    "y": 32.63
+   },
+   {
+    "x": 86.06,
+    "y": 40.04
+   },
+   {
+    "x": 30.18,
+    "y": 51.61
+   },
+   {
+    "x": 62.91,
+    "y": 63.53
+   }
+  ],
+  "ids": [
+   "people-children-meet-at-school-q1-e25041354787",
+   "people-children-meet-at-school-q2-367b6e586172",
+   "people-children-meet-at-school-q3-371bae956e20",
+   "people-children-meet-at-school-q4-13f1ae99741d",
+   "people-children-meet-at-school-q5-02b35e337bd8",
+   "people-children-meet-at-school-q6-1498821e4a01"
+  ]
+ },
+ "childrens-pencil-and-paper-things": {
+  "questions": [
+   "রবারটা কোথায়?",
+   "কোনটা দিয়ে লিখি আর কোনটা দিয়ে মুছি?",
+   "তোমার খাতায় ফাঁকা পাতা আছে?",
+   "সোজা দাগ টানতে কী নেবে?",
+   "এই অক্ষরটা দিয়ে কোন শব্দ শুরু হয়?",
+   "পেনসিলের মাথা ভেঙে গেলে আর লিখতে কী করবে?"
+  ],
+  "endpoints": [
+   {
+    "x": 48.73,
+    "y": 13.22
+   },
+   {
+    "x": 24.61,
+    "y": 25.37
+   },
+   {
+    "x": 84.24,
+    "y": 32.31
+   },
+   {
+    "x": 71.88,
+    "y": 39.53
+   },
+   {
+    "x": 92.85,
+    "y": 47.02
+   },
+   {
+    "x": 51.03,
+    "y": 58.67
+   }
+  ],
+  "ids": [
+   "childrens-pencil-and-paper-things-q1-86c8abf5c461",
+   "childrens-pencil-and-paper-things-q2-b6347e8a43da",
+   "childrens-pencil-and-paper-things-q3-38b917753c9a",
+   "childrens-pencil-and-paper-things-q4-cddb0eb5dd02",
+   "childrens-pencil-and-paper-things-q5-641ec5b72e21",
+   "childrens-pencil-and-paper-things-q6-3810357a666f"
+  ]
+ },
+ "short-classroom-directions-for-kids": {
+  "questions": [
+   "কে হাত তুলেছে?",
+   "এক ছবিতে সবাই শোনে, অন্য ছবিতে একজন পড়ে। কোন দুটো ছবি?",
+   "তোমাদের শিক্ষক কখন হাত তুলতে বলেন?",
+   "কাউকে নিজের চেয়ারে বসতে কী বলবে?",
+   "পাশের বন্ধুর চেয়ারে বসতে হলে কী বলবে?",
+   "সবাই একসঙ্গে বললে শুনতে কেমন হয়, আর কেন?"
+  ],
+  "endpoints": [
+   {
+    "x": 47.15,
+    "y": 14.0
+   },
+   {
+    "x": 77.58,
+    "y": 25.37
+   },
+   {
+    "x": 28.61,
+    "y": 36.9
+   },
+   {
+    "x": 28.12,
+    "y": 48.59
+   },
+   {
+    "x": 28.12,
+    "y": 60.27
+   },
+   {
+    "x": 45.33,
+    "y": 72.16
+   }
+  ],
+  "ids": [
+   "short-classroom-directions-for-kids-q1-cd834e29288e",
+   "short-classroom-directions-for-kids-q2-78a56b534d1a",
+   "short-classroom-directions-for-kids-q3-3f1bb0d57749",
+   "short-classroom-directions-for-kids-q4-35464b0b9946",
+   "short-classroom-directions-for-kids-q5-dc06e4d124c2",
+   "short-classroom-directions-for-kids-q6-de54aeedecf8"
+  ]
+ },
+ "landmarks-of-a-school-day": {
+  "questions": [
+   "ছুটির ঘণ্টাটা কোন ছবিতে?",
+   "সারিতে দাঁড়ানো আর বিরতিতে বসার মধ্যে কী তফাত?",
+   "তুমি স্কুলে কখন দুপুরের খাবার খাও?",
+   "স্কুলে পৌঁছে তুমি আগে কোথায় যাও?",
+   "ছুটি হলে তোমাকে নিতে কে আসেন?",
+   "পড়া শুরু হওয়ার আগে পৌঁছানো কেন কাজে লাগে?"
+  ],
+  "endpoints": [
+   {
+    "x": 70.18,
+    "y": 13.73
+   },
+   {
+    "x": 48.0,
+    "y": 24.82
+   },
+   {
+    "x": 88.97,
+    "y": 32.78
+   },
+   {
+    "x": 88.73,
+    "y": 40.0
+   },
+   {
+    "x": 88.36,
+    "y": 47.53
+   },
+   {
+    "x": 40.12,
+    "y": 58.98
+   }
+  ],
+  "ids": [
+   "landmarks-of-a-school-day-q1-10a571e3cd7c",
+   "landmarks-of-a-school-day-q2-8164f37956d7",
+   "landmarks-of-a-school-day-q3-c8e3b19a65b6",
+   "landmarks-of-a-school-day-q4-b390d3ec77f4",
+   "landmarks-of-a-school-day-q5-50a4c1bc5aa3",
+   "landmarks-of-a-school-day-q6-694af6fc3c8d"
+  ]
+ },
+ "joining-a-game-with-friends": {
+  "questions": [
+   "কে নিজের পালার জন্য দাঁড়িয়ে আছে?",
+   "আমিও খেলতে পারি আর আমাদের দলে আসো, কখন কোনটা বলবে?",
+   "বন্ধুদের সঙ্গে তুমি কী খেলতে চাও?",
+   "কারও পালা এলে তাকে কী বলবে?",
+   "খেলা শেষ হলে আরেকবার খেলতে কী বলবে?",
+   "সবাই যেন খেলতে পারে, তার জন্য পালা করে খেলা কেন ভালো?"
+  ],
+  "endpoints": [
+   {
+    "x": 92.97,
+    "y": 13.33
+   },
+   {
+    "x": 83.64,
+    "y": 25.06
+   },
+   {
+    "x": 84.36,
+    "y": 32.78
+   },
+   {
+    "x": 84.48,
+    "y": 39.61
+   },
+   {
+    "x": 28.12,
+    "y": 51.65
+   },
+   {
+    "x": 74.42,
+    "y": 63.37
+   }
+  ],
+  "ids": [
+   "joining-a-game-with-friends-q1-f626eb16b7bc",
+   "joining-a-game-with-friends-q2-b6f82ef5c2e2",
+   "joining-a-game-with-friends-q3-ce6e0450d2e4",
+   "joining-a-game-with-friends-q4-02c373662f2e",
+   "joining-a-game-with-friends-q5-b8c522f8549b",
+   "joining-a-game-with-friends-q6-945a8c0dbc09"
+  ]
+ },
+ "sharing-and-borrowing-with-friends": {
+  "questions": [
+   "কে পিঠা ভাগ করছে?",
+   "ধার চাওয়া আর ফেরত দেওয়ার মধ্যে কী তফাত?",
+   "তুমি বন্ধুর কাছ থেকে কী ধার নিয়েছ?",
+   "সবার জন্য একটা করে থাকলে বন্ধুদের কী বলবে?",
+   "তুমি লেখার সময় কেউ পেনসিল চাইলে কী বলবে?",
+   "ধার নেওয়া জিনিস সময়মতো ফেরত দেওয়া কেন ভালো?"
+  ],
+  "endpoints": [
+   {
+    "x": 57.09,
+    "y": 13.25
+   },
+   {
+    "x": 36.85,
+    "y": 24.78
+   },
+   {
+    "x": 90.42,
+    "y": 32.78
+   },
+   {
+    "x": 51.39,
+    "y": 44.47
+   },
+   {
+    "x": 49.58,
+    "y": 55.57
+   },
+   {
+    "x": 53.82,
+    "y": 67.69
+   }
+  ],
+  "ids": [
+   "sharing-and-borrowing-with-friends-q1-c606feb89848",
+   "sharing-and-borrowing-with-friends-q2-73b8e046f332",
+   "sharing-and-borrowing-with-friends-q3-bc26058156f0",
+   "sharing-and-borrowing-with-friends-q4-c8cd81e85594",
+   "sharing-and-borrowing-with-friends-q5-fa4c399cd670",
+   "sharing-and-borrowing-with-friends-q6-312beb1ee8e1"
+  ]
+ },
+ "settling-a-small-disagreement": {
+  "questions": [
+   "কে মাফ চাইছে?",
+   "ভুল করে কিছু করা আর ইচ্ছে করে করার মধ্যে কী তফাত?",
+   "তোমার বন্ধুর সঙ্গে ঝগড়া হলে পরে তুমি কী বলো?",
+   "কেউ তোমার ছবি টানলে তাকে কী বলবে?",
+   "কারও খেলনা ভেঙে দিলে কী করে সাহায্য করতে পারো?",
+   "মাফ চাওয়ার পর কেন কাজটা ঠিক করে দেওয়া ভালো?"
+  ],
+  "endpoints": [
+   {
+    "x": 46.06,
+    "y": 13.25
+   },
+   {
+    "x": 61.09,
+    "y": 24.86
+   },
+   {
+    "x": 43.88,
+    "y": 36.98
+   },
+   {
+    "x": 28.12,
+    "y": 48.59
+   },
+   {
+    "x": 57.21,
+    "y": 60.31
+   },
+   {
+    "x": 53.33,
+    "y": 72.0
+   }
+  ],
+  "ids": [
+   "settling-a-small-disagreement-q1-d67a6c32a0e5",
+   "settling-a-small-disagreement-q2-8d989e30ecb4",
+   "settling-a-small-disagreement-q3-66ec43d3e687",
+   "settling-a-small-disagreement-q4-cba9700720ac",
+   "settling-a-small-disagreement-q5-cc4c1a9908f7",
+   "settling-a-small-disagreement-q6-918e9213396b"
+  ]
+ },
+ "telling-a-grown-up-about-a-playground-injury": {
+  "questions": [
+   "কার হাঁটুতে লেগেছে?",
+   "হাঁটুতে লাগা আর কনুই ছড়ে যাওয়া, কোথায় কী হয়েছে?",
+   "খেলতে গিয়ে কখনো পড়ে গেছ?",
+   "উঠতে কষ্ট হলে বড় কাউকে কী বলবে?",
+   "আম্মুকে ডাকতে হলে পাশে যে আছেন তাঁকে কী বলবে?",
+   "খেলতে গিয়ে কোথাও লাগলে বড় কাউকে সঙ্গে সঙ্গে বলা কেন ভালো?"
+  ],
+  "endpoints": [
+   {
+    "x": 56.0,
+    "y": 13.65
+   },
+   {
+    "x": 52.61,
+    "y": 24.9
+   },
+   {
+    "x": 78.06,
+    "y": 32.39
+   },
+   {
+    "x": 91.76,
+    "y": 39.73
+   },
+   {
+    "x": 47.39,
+    "y": 51.22
+   },
+   {
+    "x": 87.15,
+    "y": 63.02
+   }
+  ],
+  "ids": [
+   "telling-a-grown-up-about-a-playground-injury-q1-f55c2344b41b",
+   "telling-a-grown-up-about-a-playground-injury-q2-5ace70bd80e8",
+   "telling-a-grown-up-about-a-playground-injury-q3-f37b1b409fe3",
+   "telling-a-grown-up-about-a-playground-injury-q4-6a42d6566995",
+   "telling-a-grown-up-about-a-playground-injury-q5-8cf4badee38b",
+   "telling-a-grown-up-about-a-playground-injury-q6-1e447f13d22d"
+  ]
+ },
+ "asking-a-teacher-for-permission": {
+  "questions": [
+   "কে পানি খেতে চাইছে?",
+   "বাইরে যেতে আর ঘরে ঢুকতে হলে কোথায় দাঁড়িয়ে কথা বলবে?",
+   "তুমি কখন শিক্ষকের কাছে অনুমতি চাও?",
+   "কাঁচিটা হাতে নেওয়ার আগে কী বলবে?",
+   "হাত ময়লা হলে শিক্ষককে কী বলবে?",
+   "ক্লাসের মধ্যে টয়লেটে যেতে হলে কী বলবে, আর কাকে বলবে?"
+  ],
+  "endpoints": [
+   {
+    "x": 59.15,
+    "y": 13.25
+   },
+   {
+    "x": 72.0,
+    "y": 25.02
+   },
+   {
+    "x": 24.36,
+    "y": 36.86
+   },
+   {
+    "x": 28.12,
+    "y": 48.59
+   },
+   {
+    "x": 89.58,
+    "y": 55.61
+   },
+   {
+    "x": 66.18,
+    "y": 67.84
+   }
+  ],
+  "ids": [
+   "asking-a-teacher-for-permission-q1-9b436352fd8b",
+   "asking-a-teacher-for-permission-q2-abcd304b060c",
+   "asking-a-teacher-for-permission-q3-d405706b5282",
+   "asking-a-teacher-for-permission-q4-71b394e279f5",
+   "asking-a-teacher-for-permission-q5-2e0366f9d4b1",
+   "asking-a-teacher-for-permission-q6-aa6e28bc0fda"
+  ]
+ },
+ "things-children-learn-at-school": {
+  "questions": [
+   "কোন ছবিতে অঙ্ক করছে?",
+   "বাংলা পড়া আর ছবি আঁকার সময় হাতে কী থাকে?",
+   "তোমার কোন পড়াটা বেশি ভালো লাগে?",
+   "গাছ কীভাবে বড় হয় দেখতে কী করবে?",
+   "গান শেখার সময় সবাই কী করে?",
+   "স্কুলে ছবি আঁকার সময়ের মতো আরও কী কী কাজ রাখতে চাও, আর কেন?"
+  ],
+  "endpoints": [
+   {
+    "x": 65.21,
+    "y": 13.25
+   },
+   {
+    "x": 45.33,
+    "y": 24.82
+   },
+   {
+    "x": 27.15,
+    "y": 36.86
+   },
+   {
+    "x": 92.73,
+    "y": 44.04
+   },
+   {
+    "x": 81.45,
+    "y": 51.29
+   },
+   {
+    "x": 87.88,
+    "y": 63.14
+   }
+  ],
+  "ids": [
+   "things-children-learn-at-school-q1-2ffe6c1499dd",
+   "things-children-learn-at-school-q2-da4f26597a96",
+   "things-children-learn-at-school-q3-ea6a15a47763",
+   "things-children-learn-at-school-q4-a4d8716d7f02",
+   "things-children-learn-at-school-q5-a8a6b22f772c",
+   "things-children-learn-at-school-q6-786c506345d4"
+  ]
+ },
+ "getting-through-homework": {
+  "questions": [
+   "কে খাতাটা দেখাচ্ছে?",
+   "অঙ্ক বুঝি নাই বলা আর উদাহরণ চাওয়ার মধ্যে কী তফাত?",
+   "বাড়ির পড়ার কোন কাজটা তুমি আগে করো?",
+   "নতুন অঙ্ক না বুঝলে কী বলবে?",
+   "পড়া শেষ হলে খাতা কাকে দেখাতে চাও?",
+   "একটা উদাহরণ দেখে নিজের অঙ্ক করা কেন সহজ হয়?"
+  ],
+  "endpoints": [
+   {
+    "x": 56.48,
+    "y": 13.25
+   },
+   {
+    "x": 65.21,
+    "y": 24.86
+   },
+   {
+    "x": 26.42,
+    "y": 36.94
+   },
+   {
+    "x": 79.03,
+    "y": 44.43
+   },
+   {
+    "x": 24.36,
+    "y": 55.92
+   },
+   {
+    "x": 55.39,
+    "y": 67.69
+   }
+  ],
+  "ids": [
+   "getting-through-homework-q1-d82ee64e0d5f",
+   "getting-through-homework-q2-93d867984a67",
+   "getting-through-homework-q3-282737f23726",
+   "getting-through-homework-q4-045206919c4b",
+   "getting-through-homework-q5-acb9d14d353d",
+   "getting-through-homework-q6-0e5902badd64"
+  ]
+ },
+ "listening-to-a-childrens-story": {
+  "questions": [
+   "শেষে ঘুড়িটা কোথায়?",
+   "প্রথমে ঘুড়িটা কোথায় ছিল, আর পরে কোথায় গেল?",
+   "তুমি কার কাছ থেকে গল্প শুনতে ভালোবাসো?",
+   "গল্পটা বলতে শুরু করলে আগে কী বলবে?",
+   "ছেলেটা ঘুড়ির সুতা বেঁধে তারপর কী করল?",
+   "তুমি গল্পের শেষটা বদলালে কী হতো?"
+  ],
+  "endpoints": [
+   {
+    "x": 58.42,
+    "y": 13.73
+   },
+   {
+    "x": 42.55,
+    "y": 25.25
+   },
+   {
+    "x": 40.48,
+    "y": 36.86
+   },
+   {
+    "x": 28.12,
+    "y": 48.59
+   },
+   {
+    "x": 27.52,
+    "y": 60.35
+   },
+   {
+    "x": 90.42,
+    "y": 67.73
+   }
+  ],
+  "ids": [
+   "listening-to-a-childrens-story-q1-fc033899e927",
+   "listening-to-a-childrens-story-q2-212ce6f80a26",
+   "listening-to-a-childrens-story-q3-e66e5950a78e",
+   "listening-to-a-childrens-story-q4-f28e245844a3",
+   "listening-to-a-childrens-story-q5-62ae8de9f61b",
+   "listening-to-a-childrens-story-q6-40b367cbe52b"
+  ]
+ },
+ "checking-classwork-instructions": {
+  "questions": [
+   "কে দুইটা কাজের কথা জিজ্ঞেস করছে?",
+   "কোথা থেকে শুরু আর কতটা বাকি, কখন কোনটা জিজ্ঞেস করবে?",
+   "স্কুলে কাজ করতে গিয়ে তুমি বেশি কী জিজ্ঞেস করো?",
+   "পাতা না পেলে কী বলবে?",
+   "কাজের অর্ধেক করলে শিক্ষককে কী দেখাবে?",
+   "দুইটা কাজের মধ্যে একটা ভুলে গেলে কী করে বুঝতে পারবে?"
+  ],
+  "endpoints": [
+   {
+    "x": 91.15,
+    "y": 13.69
+   },
+   {
+    "x": 74.42,
+    "y": 24.9
+   },
+   {
+    "x": 43.76,
+    "y": 36.59
+   },
+   {
+    "x": 66.18,
+    "y": 43.84
+   },
+   {
+    "x": 30.67,
+    "y": 55.92
+   },
+   {
+    "x": 60.24,
+    "y": 67.8
+   }
+  ],
+  "ids": [
+   "checking-classwork-instructions-q1-d3a2f66417d7",
+   "checking-classwork-instructions-q2-4e95512736cf",
+   "checking-classwork-instructions-q3-8110621d69bf",
+   "checking-classwork-instructions-q4-106edbd76590",
+   "checking-classwork-instructions-q5-c5b68b2ba132",
+   "checking-classwork-instructions-q6-77b53c88790a"
+  ]
+ },
+ "getting-ready-for-school-at-home": {
+  "questions": [
+   "কে ব্যাগে বই ঢোকাচ্ছে?",
+   "কোন কাজটা জুতার, আর কোনটা জামার?",
+   "তুমি স্কুলে সঙ্গে কী কী নাও?",
+   "জুতার ফিতা খোলা থাকলে কাউকে কী বলবে?",
+   "সব কিছু নেওয়া হলে বাড়ি থেকে বের হতে কী বলবে?",
+   "সকালে দেরি কমাতে কোন কাজটা আগের রাতেই করা যায়?"
+  ],
+  "endpoints": [
+   {
+    "x": 61.58,
+    "y": 13.25
+   },
+   {
+    "x": 30.42,
+    "y": 25.25
+   },
+   {
+    "x": 70.67,
+    "y": 32.75
+   },
+   {
+    "x": 35.15,
+    "y": 43.84
+   },
+   {
+    "x": 44.73,
+    "y": 55.57
+   },
+   {
+    "x": 64.73,
+    "y": 67.33
+   }
+  ],
+  "ids": [
+   "getting-ready-for-school-at-home-q1-318c0f1f4967",
+   "getting-ready-for-school-at-home-q2-ace0ab74d45a",
+   "getting-ready-for-school-at-home-q3-c060f574d37c",
+   "getting-ready-for-school-at-home-q4-73473a19ea8a",
+   "getting-ready-for-school-at-home-q5-b823f56a8d0c",
+   "getting-ready-for-school-at-home-q6-a337975da440"
+  ]
+ },
+ "waiting-for-a-trusted-school-pickup": {
+  "questions": [
+   "কে বাড়িতে ফোন দিতে বলছে?",
+   "বেঞ্চে অপেক্ষা করা আর একা বের হওয়া কীভাবে আলাদা?",
+   "তোমাকে স্কুল থেকে নিতে কে আসেন?",
+   "নিতে আসতে দেরি হলে শিক্ষককে কী বলবে?",
+   "চেনা বড় কাউকে ফটক পর্যন্ত সঙ্গে চাইলে কী বলবে?",
+   "তোমাকে নিতে কেউ না এলে কোন চেনা বড়ের কাছে থাকবে, আর কেন?"
+  ],
+  "endpoints": [
+   {
+    "x": 75.76,
+    "y": 13.33
+   },
+   {
+    "x": 62.91,
+    "y": 24.86
+   },
+   {
+    "x": 90.55,
+    "y": 32.78
+   },
+   {
+    "x": 28.12,
+    "y": 44.27
+   },
+   {
+    "x": 49.58,
+    "y": 55.57
+   },
+   {
+    "x": 88.73,
+    "y": 67.84
+   }
+  ],
+  "ids": [
+   "waiting-for-a-trusted-school-pickup-q1-a48c3cf91b23",
+   "waiting-for-a-trusted-school-pickup-q2-51befba5d8e0",
+   "waiting-for-a-trusted-school-pickup-q3-8842c9754f5b",
+   "waiting-for-a-trusted-school-pickup-q4-7cbd24414369",
+   "waiting-for-a-trusted-school-pickup-q5-218b76f9bed7",
+   "waiting-for-a-trusted-school-pickup-q6-40045a6ce29e"
+  ]
+ },
+ "children-tidying-up-at-home": {
+  "questions": [
+   "কে খেলনা গুছাচ্ছে?",
+   "ভেজা আর শুকনা জামা কোথায় রাখবে?",
+   "তোমার বইগুলো তুমি কোথায় রাখো?",
+   "টেবিলে পানি পড়লে কী দিয়ে মুছবে?",
+   "খেলা শেষ হলে ছোট ভাই বা বোনকে কী বলবে?",
+   "ঘর গুছিয়ে রাখলে হারানো জিনিস খুঁজতে কীভাবে সুবিধা হয়?"
+  ],
+  "endpoints": [
+   {
+    "x": 54.91,
+    "y": 13.61
+   },
+   {
+    "x": 29.21,
+    "y": 25.25
+   },
+   {
+    "x": 89.82,
+    "y": 32.71
+   },
+   {
+    "x": 88.0,
+    "y": 40.08
+   },
+   {
+    "x": 35.15,
+    "y": 51.22
+   },
+   {
+    "x": 69.21,
+    "y": 63.49
+   }
+  ],
+  "ids": [
+   "children-tidying-up-at-home-q1-6458e47c7fa8",
+   "children-tidying-up-at-home-q2-0c1ffb722f73",
+   "children-tidying-up-at-home-q3-54e73edb6e05",
+   "children-tidying-up-at-home-q4-03670cc95fb6",
+   "children-tidying-up-at-home-q5-df36c02d0860",
+   "children-tidying-up-at-home-q6-47105d11ea08"
+  ]
+ },
+ "making-plans-with-a-friend": {
+  "questions": [
+   "কে বাড়ির দিকে দেখিয়ে বন্ধুকে ডাকছে?",
+   "আগে আসতে বলা আর অন্য দিন খেলতে বলার মধ্যে কী তফাত?",
+   "তুমি বন্ধুকে কখন খেলতে ডাকো?",
+   "কয়টার সময় যেতে হবে জানতে কী বলবে?",
+   "পড়া থাকলে আজ আসতে পারবে না, সেটা কীভাবে বলবে?",
+   "বন্ধুর সঙ্গে দেখা করার দিন মনে রাখতে কী করবে, আর কেন?"
+  ],
+  "endpoints": [
+   {
+    "x": 30.42,
+    "y": 17.92
+   },
+   {
+    "x": 77.33,
+    "y": 29.18
+   },
+   {
+    "x": 81.58,
+    "y": 37.14
+   },
+   {
+    "x": 28.12,
+    "y": 48.59
+   },
+   {
+    "x": 56.48,
+    "y": 59.84
+   },
+   {
+    "x": 72.85,
+    "y": 71.76
+   }
+  ],
+  "ids": [
+   "making-plans-with-a-friend-q1-3ee4bf9e8fe8",
+   "making-plans-with-a-friend-q2-d585af4194c2",
+   "making-plans-with-a-friend-q3-f1cb948208b0",
+   "making-plans-with-a-friend-q4-10ea2ac70705",
+   "making-plans-with-a-friend-q5-4bb894dcb38f",
+   "making-plans-with-a-friend-q6-b9212a2d6769"
+  ]
+ },
+ "childrens-ball-play-directions": {
+  "questions": [
+   "কে পা দিয়ে বল মারছে?",
+   "বল ছোড়া আর গড়ানোর মধ্যে কী তফাত?",
+   "তুমি কাদের সঙ্গে বল খেলো?",
+   "খুব জোরে বল এলে বন্ধুকে কী বলবে?",
+   "বলটা দূরে চলে গেলে বন্ধুকে কী বলবে?",
+   "ঘরের ভেতরে বল খেলতে হলে কোন কাজটা বেছে নেবে, আর কেন?"
+  ],
+  "endpoints": [
+   {
+    "x": 62.3,
+    "y": 13.25
+   },
+   {
+    "x": 29.82,
+    "y": 25.18
+   },
+   {
+    "x": 72.73,
+    "y": 32.71
+   },
+   {
+    "x": 90.91,
+    "y": 40.16
+   },
+   {
+    "x": 28.12,
+    "y": 51.65
+   },
+   {
+    "x": 75.76,
+    "y": 63.18
+   }
+  ],
+  "ids": [
+   "childrens-ball-play-directions-q1-4abac9cff161",
+   "childrens-ball-play-directions-q2-82a439bf452c",
+   "childrens-ball-play-directions-q3-edfaa43d3a06",
+   "childrens-ball-play-directions-q4-5c8a52b711fc",
+   "childrens-ball-play-directions-q5-daa2f83b0854",
+   "childrens-ball-play-directions-q6-45117701b863"
+  ]
+ },
+ "cutting-folding-and-coloring-paper": {
+  "questions": [
+   "কে রং করছে?",
+   "কাগজ কাটা আর ভাঁজ করা দেখতে কীভাবে আলাদা?",
+   "তুমি কাগজ দিয়ে কী বানিয়েছ?",
+   "দুইটা টুকরা জোড়া দেওয়ার আগে কী লাগাবে?",
+   "রং করার সময় দাগ দেখা গেলে বন্ধুকে কী বলবে?",
+   "কাগজ সরে গেলে সুন্দর করে কাজ করতে কী করবে, আর কেন?"
+  ],
+  "endpoints": [
+   {
+    "x": 42.06,
+    "y": 13.65
+   },
+   {
+    "x": 50.42,
+    "y": 24.78
+   },
+   {
+    "x": 77.09,
+    "y": 32.67
+   },
+   {
+    "x": 31.76,
+    "y": 44.24
+   },
+   {
+    "x": 35.15,
+    "y": 55.53
+   },
+   {
+    "x": 71.52,
+    "y": 67.45
+   }
+  ],
+  "ids": [
+   "cutting-folding-and-coloring-paper-q1-53edc004c3dd",
+   "cutting-folding-and-coloring-paper-q2-f1abefa1bdad",
+   "cutting-folding-and-coloring-paper-q3-f7d97bedac47",
+   "cutting-folding-and-coloring-paper-q4-8059b59e4f59",
+   "cutting-folding-and-coloring-paper-q5-bd90660ef042",
+   "cutting-folding-and-coloring-paper-q6-11cffe5c4cd9"
+  ]
+ },
+ "expressing-comfort-and-rest-needs": {
+  "questions": [
+   "কে কানে হাত দিয়েছে?",
+   "একা থাকতে চাওয়া আর পাশে কাউকে চাইতে কী তফাত?",
+   "তোমার কখন একটু বিশ্রাম লাগে?",
+   "অন্ধকারে ভয় লাগলে পরিচিত বড়কে কী বলবে?",
+   "বন্ধুকে পাশে বসতে চাইলে কী বলবে?",
+   "ক্লান্ত বন্ধুর কথা শুনলে কীভাবে তাকে একটু আরাম করতে দেবে?"
+  ],
+  "endpoints": [
+   {
+    "x": 59.03,
+    "y": 13.25
+   },
+   {
+    "x": 67.03,
+    "y": 24.82
+   },
+   {
+    "x": 83.03,
+    "y": 32.71
+   },
+   {
+    "x": 35.15,
+    "y": 43.84
+   },
+   {
+    "x": 89.21,
+    "y": 51.84
+   },
+   {
+    "x": 67.64,
+    "y": 63.45
+   }
+  ],
+  "ids": [
+   "expressing-comfort-and-rest-needs-q1-261b7f359e95",
+   "expressing-comfort-and-rest-needs-q2-8ec3c2907ba1",
+   "expressing-comfort-and-rest-needs-q3-e4920c6d4aeb",
+   "expressing-comfort-and-rest-needs-q4-9ae0c2118219",
+   "expressing-comfort-and-rest-needs-q5-54b31bb76dde",
+   "expressing-comfort-and-rest-needs-q6-84bb1ca73496"
+  ]
+ },
+ "finding-lost-things-at-school": {
+  "questions": [
+   "কে ব্যাগটা পেয়ে গেছে?",
+   "খুঁজে দেখো আর পেয়ে গেছি, কোনটা আগে বলো?",
+   "তুমি স্কুলে কখনো কী হারিয়েছ?",
+   "ব্যাগটা না পেলে শিক্ষকের কাছে কী বলবে?",
+   "তুমি একটা খাতা পেলে সেটা কার কাছে জমা দেবে?",
+   "তোমার স্কুলের জিনিসে নাম লিখে রাখলে কী সুবিধা হয়?"
+  ],
+  "endpoints": [
+   {
+    "x": 60.12,
+    "y": 13.25
+   },
+   {
+    "x": 39.76,
+    "y": 25.18
+   },
+   {
+    "x": 77.09,
+    "y": 32.75
+   },
+   {
+    "x": 28.12,
+    "y": 44.27
+   },
+   {
+    "x": 48.12,
+    "y": 56.04
+   },
+   {
+    "x": 59.64,
+    "y": 67.76
+   }
+  ],
+  "ids": [
+   "finding-lost-things-at-school-q1-af996e4ee985",
+   "finding-lost-things-at-school-q2-4c584586b3ee",
+   "finding-lost-things-at-school-q3-3941cf82c727",
+   "finding-lost-things-at-school-q4-e9ea92b77564",
+   "finding-lost-things-at-school-q5-0df46bce7a6d",
+   "finding-lost-things-at-school-q6-2a0847fe38d8"
+  ]
+ },
+ "words-sentences-and-answers-for-kids": {
+  "questions": [
+   "কে প্রশ্ন করছে?",
+   "একটা শব্দ আর একটা পুরো বাক্য দেখতে কীভাবে আলাদা?",
+   "কোন শব্দটা তুমি লিখতে পারো?",
+   "কোনো শব্দের বানান জানতে কী বলবে?",
+   "বন্ধু আস্তে পড়তে বললে তুমি কী করবে?",
+   "ক্লাসে প্রশ্ন করলে সবার কীভাবে সুবিধা হতে পারে?"
+  ],
+  "endpoints": [
+   {
+    "x": 43.64,
+    "y": 13.61
+   },
+   {
+    "x": 65.33,
+    "y": 24.78
+   },
+   {
+    "x": 80.48,
+    "y": 32.71
+   },
+   {
+    "x": 28.12,
+    "y": 44.27
+   },
+   {
+    "x": 27.88,
+    "y": 56.04
+   },
+   {
+    "x": 50.55,
+    "y": 67.8
+   }
+  ],
+  "ids": [
+   "words-sentences-and-answers-for-kids-q1-6fcf1929c713",
+   "words-sentences-and-answers-for-kids-q2-c6785484fca2",
+   "words-sentences-and-answers-for-kids-q3-6d022f3b88a9",
+   "words-sentences-and-answers-for-kids-q4-cf3b8bc545ff",
+   "words-sentences-and-answers-for-kids-q5-b7dd3db4cf5a",
+   "words-sentences-and-answers-for-kids-q6-e88e9aa7af1c"
+  ]
+ },
+ "steps-for-children-to-wash-hands": {
+  "questions": [
+   "কোন ছবিতে হাত মুছছে?",
+   "হাত ভেজানো আর সাবান ধুয়ে ফেলা কোন দুটো ছবি?",
+   "তুমি কখন হাত ধোও?",
+   "আঙুলের ফাঁকে সাবান লাগাতে কী করবে?",
+   "ছোট কাউকে হাত মুছতে কী বলবে?",
+   "খেলাধুলার পর খাওয়ার আগে হাত ধোয়া কেন কাজে লাগে?"
+  ],
+  "endpoints": [
+   {
+    "x": 64.12,
+    "y": 13.69
+   },
+   {
+    "x": 47.03,
+    "y": 25.37
+   },
+   {
+    "x": 58.79,
+    "y": 32.71
+   },
+   {
+    "x": 27.88,
+    "y": 44.35
+   },
+   {
+    "x": 85.21,
+    "y": 51.76
+   },
+   {
+    "x": 63.27,
+    "y": 63.37
+   }
+  ],
+  "ids": [
+   "steps-for-children-to-wash-hands-q1-07ce96116fdf",
+   "steps-for-children-to-wash-hands-q2-b23f98f1f1e1",
+   "steps-for-children-to-wash-hands-q3-fce03a15c51d",
+   "steps-for-children-to-wash-hands-q4-326657bb3c3c",
+   "steps-for-children-to-wash-hands-q5-7ae10ef8b42f",
+   "steps-for-children-to-wash-hands-q6-1600dd9f55d6"
+  ]
+ },
+ "standing-and-stepping-in-a-game": {
+  "questions": [
+   "কে এক পা সামনে দিচ্ছে?",
+   "সামনে আর পেছনে নেওয়া পা কেমন আলাদা?",
+   "তুমি কোন খেলায় দাগ টেনে দাঁড়াও?",
+   "পাশের খালি জায়গাটা দেখিয়ে বন্ধুকে কী বলবে?",
+   "নিজের জায়গা থেকে সরে গেলে কী শুনে ফিরে যাবে?",
+   "নতুন দুজন খেলতে এলে দাগের কোন দিকে দাঁড়াতে বলবে, আর কেন?"
+  ],
+  "endpoints": [
+   {
+    "x": 65.94,
+    "y": 13.25
+   },
+   {
+    "x": 33.33,
+    "y": 25.18
+   },
+   {
+    "x": 88.24,
+    "y": 32.71
+   },
+   {
+    "x": 35.15,
+    "y": 43.84
+   },
+   {
+    "x": 48.48,
+    "y": 55.65
+   },
+   {
+    "x": 79.27,
+    "y": 67.49
+   }
+  ],
+  "ids": [
+   "standing-and-stepping-in-a-game-q1-fee7897e297f",
+   "standing-and-stepping-in-a-game-q2-a1080e8f6612",
+   "standing-and-stepping-in-a-game-q3-2e483c3964e6",
+   "standing-and-stepping-in-a-game-q4-c6e0877c587a",
+   "standing-and-stepping-in-a-game-q5-bb1812a7b89f",
+   "standing-and-stepping-in-a-game-q6-14ce6d11110a"
+  ]
+ },
+ "how-old-children-are": {
+  "questions": [
+   "কে বলছে তার আট বছর?",
+   "একই বয়সী আর আমার চেয়ে বড়, কথাগুলোর তফাত কী?",
+   "তোমার বয়স এখন কত?",
+   "নতুন বন্ধুর বয়স জানতে কী বলবে?",
+   "পরের জন্মদিনে কার কত বছর হবে?",
+   "দুইজনের উচ্চতা এক হলেও বয়স কি আলাদা হতে পারে, আর কীভাবে বুঝবে?"
+  ],
+  "endpoints": [
+   {
+    "x": 67.27,
+    "y": 13.25
+   },
+   {
+    "x": 61.94,
+    "y": 24.86
+   },
+   {
+    "x": 64.48,
+    "y": 32.63
+   },
+   {
+    "x": 87.03,
+    "y": 40.16
+   },
+   {
+    "x": 86.79,
+    "y": 47.06
+   },
+   {
+    "x": 28.24,
+    "y": 63.88
+   }
+  ],
+  "ids": [
+   "how-old-children-are-q1-7d98b3fc05cc",
+   "how-old-children-are-q2-ff81a67fe7e1",
+   "how-old-children-are-q3-afe9c96d5209",
+   "how-old-children-are-q4-f8a1df38864c",
+   "how-old-children-are-q5-5d84d62728a1",
+   "how-old-children-are-q6-211d4cd02537"
+  ]
  }
 };

@@ -2164,6 +2164,664 @@ window.PTB_DECK = {
    ]
   },
   {
+   "id": "people-children-meet-at-school",
+   "number": 326,
+   "title": "স্কুলে কাকে দেখি",
+   "front": "pages/326-front.jpg",
+   "back": "pages/326-back.jpg",
+   "items": [
+    {
+     "id": "male-classroom-teacher",
+     "label": "শিক্ষক",
+     "gloss": "male teacher teaching in a school classroom"
+    },
+    {
+     "id": "female-classroom-teacher",
+     "label": "শিক্ষিকা",
+     "gloss": "female teacher teaching in a school classroom"
+    },
+    {
+     "id": "male-pupil-at-school",
+     "label": "ছাত্র",
+     "gloss": "schoolboy taking part in class"
+    },
+    {
+     "id": "female-pupil-at-school",
+     "label": "ছাত্রী",
+     "gloss": "schoolgirl taking part in class"
+    },
+    {
+     "id": "head-teacher-at-school",
+     "label": "প্রধান শিক্ষক",
+     "gloss": "head teacher in a school office"
+    },
+    {
+     "id": "school-caretaker",
+     "label": "দপ্তরি",
+     "gloss": "caretaker responsible for opening a school classroom"
+    }
+   ],
+   "questions": [
+    "দপ্তরি কোন ছবিতে?",
+    "কে পড়ান আর কারা পড়ে?",
+    "তোমাদের স্কুলে সকালে কার সঙ্গে আগে দেখা হয়?",
+    "খাতা দেখাতে হলে কার কাছে যাবে?",
+    "ঘরের দরজা বন্ধ থাকলে কাকে ডাকবে?",
+    "নতুন ছাত্র বা ছাত্রী এলে তুমি কীভাবে তাকে স্কুল চিনিয়ে দেবে?"
+   ]
+  },
+  {
+   "id": "short-classroom-directions-for-kids",
+   "number": 328,
+   "title": "পড়ার ঘরে যা শুনি",
+   "front": "pages/328-front.jpg",
+   "back": "pages/328-back.jpg",
+   "items": [
+    {
+     "id": "class-raise-your-hand",
+     "label": "হাত তোলো",
+     "gloss": "teacher tells pupils to raise one hand before speaking"
+    },
+    {
+     "id": "class-take-your-seat",
+     "label": "বসে পড়ো",
+     "gloss": "teacher tells a standing pupil to take a seat"
+    },
+    {
+     "id": "class-change-seats",
+     "label": "জায়গা বদলাও",
+     "gloss": "tell two children to swap chairs in class"
+    },
+    {
+     "id": "class-listen-quietly",
+     "label": "চুপচাপ শোনো",
+     "gloss": "tell pupils to listen quietly"
+    },
+    {
+     "id": "class-read-loudly",
+     "label": "জোরে পড়ো",
+     "gloss": "tell a pupil to read out loud"
+    },
+    {
+     "id": "class-one-at-a-time",
+     "label": "একবারে একজন",
+     "gloss": "ask children to speak one at a time"
+    }
+   ],
+   "questions": [
+    "কে হাত তুলেছে?",
+    "এক ছবিতে সবাই শোনে, অন্য ছবিতে একজন পড়ে। কোন দুটো ছবি?",
+    "তোমাদের শিক্ষক কখন হাত তুলতে বলেন?",
+    "কাউকে নিজের চেয়ারে বসতে কী বলবে?",
+    "পাশের বন্ধুর চেয়ারে বসতে হলে কী বলবে?",
+    "সবাই একসঙ্গে বললে শুনতে কেমন হয়, আর কেন?"
+   ]
+  },
+  {
+   "id": "joining-a-game-with-friends",
+   "number": 330,
+   "title": "বন্ধুদের খেলায় যোগ দিই",
+   "front": "pages/330-front.jpg",
+   "back": "pages/330-back.jpg",
+   "items": [
+    {
+     "id": "play-may-i-join",
+     "label": "আমিও খেলতে পারি?",
+     "gloss": "ask other children if you can join the game"
+    },
+    {
+     "id": "play-join-our-team",
+     "label": "আমাদের দলে আসো",
+     "gloss": "invite another child onto your own team"
+    },
+    {
+     "id": "play-its-your-turn",
+     "label": "তোমার পালা",
+     "gloss": "tell a friend they can take the next turn"
+    },
+    {
+     "id": "play-when-my-turn",
+     "label": "আমি কখন খেলব?",
+     "gloss": "ask when you will get a turn in a game"
+    },
+    {
+     "id": "play-together",
+     "label": "একসঙ্গে খেলি",
+     "gloss": "invite children to play together with one shared game"
+    },
+    {
+     "id": "play-one-more-game",
+     "label": "আবার খেলি",
+     "gloss": "suggest playing another round after a game has ended"
+    }
+   ],
+   "questions": [
+    "কে নিজের পালার জন্য দাঁড়িয়ে আছে?",
+    "আমিও খেলতে পারি আর আমাদের দলে আসো, কখন কোনটা বলবে?",
+    "বন্ধুদের সঙ্গে তুমি কী খেলতে চাও?",
+    "কারও পালা এলে তাকে কী বলবে?",
+    "খেলা শেষ হলে আরেকবার খেলতে কী বলবে?",
+    "সবাই যেন খেলতে পারে, তার জন্য পালা করে খেলা কেন ভালো?"
+   ]
+  },
+  {
+   "id": "sharing-and-borrowing-with-friends",
+   "number": 331,
+   "title": "বন্ধুর সঙ্গে ভাগ করে নিই",
+   "front": "pages/331-front.jpg",
+   "back": "pages/331-back.jpg",
+   "items": [
+    {
+     "id": "child-borrow-one-pencil",
+     "label": "একটু ধার দেবে?",
+     "gloss": "ask a friend to lend a small school item"
+    },
+    {
+     "id": "child-use-and-return",
+     "label": "ফিরিয়ে দেব",
+     "gloss": "promise to give a borrowed object back"
+    },
+    {
+     "id": "child-share-lunch-snack",
+     "label": "ভাগ করে খাই",
+     "gloss": "share one snack by splitting it"
+    },
+    {
+     "id": "child-one-each-colors",
+     "label": "একটা করে নাও",
+     "gloss": "tell several children to take one item each"
+    },
+    {
+     "id": "child-using-it-now",
+     "label": "এখন ব্যবহার করছি",
+     "gloss": "tell a friend you are using the object now"
+    },
+    {
+     "id": "child-wait-then-take",
+     "label": "একটু পরে নিও",
+     "gloss": "ask a friend to wait a little before taking an item"
+    }
+   ],
+   "questions": [
+    "কে পিঠা ভাগ করছে?",
+    "ধার চাওয়া আর ফেরত দেওয়ার মধ্যে কী তফাত?",
+    "তুমি বন্ধুর কাছ থেকে কী ধার নিয়েছ?",
+    "সবার জন্য একটা করে থাকলে বন্ধুদের কী বলবে?",
+    "তুমি লেখার সময় কেউ পেনসিল চাইলে কী বলবে?",
+    "ধার নেওয়া জিনিস সময়মতো ফেরত দেওয়া কেন ভালো?"
+   ]
+  },
+  {
+   "id": "settling-a-small-disagreement",
+   "number": 332,
+   "title": "ঝগড়া হলে যা বলি",
+   "front": "pages/332-front.jpg",
+   "back": "pages/332-back.jpg",
+   "items": [
+    {
+     "id": "child-say-please-stop",
+     "label": "এটা কোরো না",
+     "gloss": "tell another child to stop a specific unwanted action"
+    },
+    {
+     "id": "child-say-hurts-me",
+     "label": "আমার লাগছে",
+     "gloss": "say an unwanted action is hurting you"
+    },
+    {
+     "id": "child-accidental-mistake",
+     "label": "ইচ্ছে করে করি নাই",
+     "gloss": "say you did something by accident"
+    },
+    {
+     "id": "child-ask-forgiveness",
+     "label": "আমাকে মাফ করো",
+     "gloss": "apologize sincerely to a friend"
+    },
+    {
+     "id": "child-make-it-right",
+     "label": "আমি ঠিক করে দিই",
+     "gloss": "offer to fix a small problem you caused"
+    },
+    {
+     "id": "child-play-after-making-up",
+     "label": "আবার বন্ধু হই",
+     "gloss": "make peace and become friends again"
+    }
+   ],
+   "questions": [
+    "কে মাফ চাইছে?",
+    "ভুল করে কিছু করা আর ইচ্ছে করে করার মধ্যে কী তফাত?",
+    "তোমার বন্ধুর সঙ্গে ঝগড়া হলে পরে তুমি কী বলো?",
+    "কেউ তোমার ছবি টানলে তাকে কী বলবে?",
+    "কারও খেলনা ভেঙে দিলে কী করে সাহায্য করতে পারো?",
+    "মাফ চাওয়ার পর কেন কাজটা ঠিক করে দেওয়া ভালো?"
+   ]
+  },
+  {
+   "id": "telling-a-grown-up-about-a-playground-injury",
+   "number": 333,
+   "title": "খেলতে গিয়ে লেগেছে",
+   "front": "pages/333-front.jpg",
+   "back": "pages/333-back.jpg",
+   "items": [
+    {
+     "id": "playground-i-fell-down",
+     "label": "আমি পড়ে গেছি",
+     "gloss": "report having fallen while playing"
+    },
+    {
+     "id": "playground-knee-bump",
+     "label": "হাঁটুতে লেগেছে",
+     "gloss": "show that you hurt a knee"
+    },
+    {
+     "id": "playground-scrape",
+     "label": "ছড়ে গেছে",
+     "gloss": "report a small scraped patch of skin"
+    },
+    {
+     "id": "playground-cannot-stand-yet",
+     "label": "উঠতে পারছি না",
+     "gloss": "tell someone you are not able to get up yet"
+    },
+    {
+     "id": "playground-please-hold-hand",
+     "label": "একটু হাত ধরেন",
+     "gloss": "ask a trusted adult to hold your hand"
+    },
+    {
+     "id": "playground-call-my-mom",
+     "label": "আম্মুকে ডাকেন",
+     "gloss": "ask an adult to get your mother"
+    }
+   ],
+   "questions": [
+    "কার হাঁটুতে লেগেছে?",
+    "হাঁটুতে লাগা আর কনুই ছড়ে যাওয়া, কোথায় কী হয়েছে?",
+    "খেলতে গিয়ে কখনো পড়ে গেছ?",
+    "উঠতে কষ্ট হলে বড় কাউকে কী বলবে?",
+    "আম্মুকে ডাকতে হলে পাশে যে আছেন তাঁকে কী বলবে?",
+    "খেলতে গিয়ে কোথাও লাগলে বড় কাউকে সঙ্গে সঙ্গে বলা কেন ভালো?"
+   ]
+  },
+  {
+   "id": "asking-a-teacher-for-permission",
+   "number": 334,
+   "title": "স্কুলে অনুমতি চাই",
+   "front": "pages/334-front.jpg",
+   "back": "pages/334-back.jpg",
+   "items": [
+    {
+     "id": "child-can-leave-room",
+     "label": "বাইরে যেতে পারি?",
+     "gloss": "ask permission to step out of a classroom"
+    },
+    {
+     "id": "child-may-drink-water",
+     "label": "পানি খেতে পারি?",
+     "gloss": "ask teacher permission to drink from your bottle"
+    },
+    {
+     "id": "child-go-wash-hands",
+     "label": "হাত ধুতে যাব",
+     "gloss": "tell teacher you are going to wash your hands"
+    },
+    {
+     "id": "child-ask-enter-class",
+     "label": "ঘরে ঢুকতে পারি?",
+     "gloss": "ask permission to enter class from the hallway"
+    },
+    {
+     "id": "child-use-school-scissors",
+     "label": "কাঁচিটা নিতে পারি?",
+     "gloss": "ask a teacher before taking classroom scissors"
+    },
+    {
+     "id": "child-ask-to-use-toilet",
+     "label": "টয়লেটে যেতে পারি?",
+     "gloss": "ask a teacher if you can use the toilet"
+    }
+   ],
+   "questions": [
+    "কে পানি খেতে চাইছে?",
+    "বাইরে যেতে আর ঘরে ঢুকতে হলে কোথায় দাঁড়িয়ে কথা বলবে?",
+    "তুমি কখন শিক্ষকের কাছে অনুমতি চাও?",
+    "কাঁচিটা হাতে নেওয়ার আগে কী বলবে?",
+    "হাত ময়লা হলে শিক্ষককে কী বলবে?",
+    "ক্লাসের মধ্যে টয়লেটে যেতে হলে কী বলবে, আর কাকে বলবে?"
+   ]
+  },
+  {
+   "id": "getting-ready-for-school-at-home",
+   "number": 339,
+   "title": "স্কুলে যাওয়ার আগে তৈরি হই",
+   "front": "pages/339-front.jpg",
+   "back": "pages/339-back.jpg",
+   "items": [
+    {
+     "id": "ready-put-school-clothes-on",
+     "label": "জামা পরে নাও",
+     "gloss": "tell a child to put on their school shirt"
+    },
+    {
+     "id": "ready-tie-shoe-laces",
+     "label": "জুতার ফিতা বাঁধো",
+     "gloss": "tell a child to tie their shoelaces before school"
+    },
+    {
+     "id": "ready-put-book-in-bag",
+     "label": "ব্যাগে বই ঢোকাও",
+     "gloss": "tell a child to put a schoolbook inside their bag"
+    },
+    {
+     "id": "ready-take-your-lunch",
+     "label": "খাবারটা সঙ্গে নাও",
+     "gloss": "remind a child to take food along to school"
+    },
+    {
+     "id": "ready-already-running-late",
+     "label": "স্কুলে দেরি হচ্ছে",
+     "gloss": "tell a child they are running late for school"
+    },
+    {
+     "id": "ready-leave-now-together",
+     "label": "চলো, বের হই",
+     "gloss": "invite a child to leave home with you now"
+    }
+   ],
+   "questions": [
+    "কে ব্যাগে বই ঢোকাচ্ছে?",
+    "কোন কাজটা জুতার, আর কোনটা জামার?",
+    "তুমি স্কুলে সঙ্গে কী কী নাও?",
+    "জুতার ফিতা খোলা থাকলে কাউকে কী বলবে?",
+    "সব কিছু নেওয়া হলে বাড়ি থেকে বের হতে কী বলবে?",
+    "সকালে দেরি কমাতে কোন কাজটা আগের রাতেই করা যায়?"
+   ]
+  },
+  {
+   "id": "waiting-for-a-trusted-school-pickup",
+   "number": 340,
+   "title": "ছুটির পর নিতে আসবেন",
+   "front": "pages/340-front.jpg",
+   "back": "pages/340-back.jpg",
+   "items": [
+    {
+     "id": "pickup-dad-will-come",
+     "label": "আমার আব্বু আসবেন",
+     "gloss": "say your father will come to collect you"
+    },
+    {
+     "id": "pickup-i-will-wait-here",
+     "label": "আমি এখানে অপেক্ষা করব",
+     "gloss": "say you will wait in a known place after school"
+    },
+    {
+     "id": "pickup-cant-go-alone",
+     "label": "আমি একা যাব না",
+     "gloss": "tell an adult you will not leave on your own"
+    },
+    {
+     "id": "pickup-no-one-here-yet",
+     "label": "আমাকে নিতে কেউ আসে নাই",
+     "gloss": "tell school staff nobody has collected you yet"
+    },
+    {
+     "id": "pickup-call-my-home",
+     "label": "বাড়িতে ফোন দেন",
+     "gloss": "ask a trusted adult to call home"
+    },
+    {
+     "id": "pickup-come-walk-with-me",
+     "label": "আমার সঙ্গে আসবেন?",
+     "gloss": "ask a known adult to accompany you"
+    }
+   ],
+   "questions": [
+    "কে বাড়িতে ফোন দিতে বলছে?",
+    "বেঞ্চে অপেক্ষা করা আর একা বের হওয়া কীভাবে আলাদা?",
+    "তোমাকে স্কুল থেকে নিতে কে আসেন?",
+    "নিতে আসতে দেরি হলে শিক্ষককে কী বলবে?",
+    "চেনা বড় কাউকে ফটক পর্যন্ত সঙ্গে চাইলে কী বলবে?",
+    "তোমাকে নিতে কেউ না এলে কোন চেনা বড়ের কাছে থাকবে, আর কেন?"
+   ]
+  },
+  {
+   "id": "childrens-ball-play-directions",
+   "number": 343,
+   "title": "বল নিয়ে খেলি",
+   "front": "pages/343-front.jpg",
+   "back": "pages/343-back.jpg",
+   "items": [
+    {
+     "id": "kids-ball-catch",
+     "label": "বলটা ধরো",
+     "gloss": "tell a child to catch a soft playground ball"
+    },
+    {
+     "id": "kids-ball-throw-towards-me",
+     "label": "আমার দিকে ছুড়ো",
+     "gloss": "ask another child to throw a ball toward you"
+    },
+    {
+     "id": "kids-ball-pass-gently",
+     "label": "আস্তে দাও",
+     "gloss": "ask someone to pass the ball slowly and gently"
+    },
+    {
+     "id": "kids-ball-kick-forward",
+     "label": "পা দিয়ে মারো",
+     "gloss": "tell a child to kick a ball with their foot"
+    },
+    {
+     "id": "kids-ball-roll-this-way",
+     "label": "বলটা গড়িয়ে দাও",
+     "gloss": "ask a child to roll a ball along the ground"
+    },
+    {
+     "id": "kids-ball-go-bring-it",
+     "label": "বলটা নিয়ে এসো",
+     "gloss": "tell a child to bring a ball back to you"
+    }
+   ],
+   "questions": [
+    "কে পা দিয়ে বল মারছে?",
+    "বল ছোড়া আর গড়ানোর মধ্যে কী তফাত?",
+    "তুমি কাদের সঙ্গে বল খেলো?",
+    "খুব জোরে বল এলে বন্ধুকে কী বলবে?",
+    "বলটা দূরে চলে গেলে বন্ধুকে কী বলবে?",
+    "ঘরের ভেতরে বল খেলতে হলে কোন কাজটা বেছে নেবে, আর কেন?"
+   ]
+  },
+  {
+   "id": "expressing-comfort-and-rest-needs",
+   "number": 345,
+   "title": "এখন একটু শান্তি চাই",
+   "front": "pages/345-front.jpg",
+   "back": "pages/345-back.jpg",
+   "items": [
+    {
+     "id": "kid-too-much-noise",
+     "label": "এত আওয়াজে পারছি না",
+     "gloss": "tell someone there is too much noise"
+    },
+    {
+     "id": "kid-dark-makes-scared",
+     "label": "অন্ধকারে ভয় লাগছে",
+     "gloss": "say that the dark is making you scared"
+    },
+    {
+     "id": "kid-want-to-be-alone-bit",
+     "label": "একটু একা থাকব",
+     "gloss": "tell a friend you want a little time alone"
+    },
+    {
+     "id": "kid-please-sit-by-me",
+     "label": "পাশে বসবে?",
+     "gloss": "ask a friend to sit next to you"
+    },
+    {
+     "id": "kid-need-rest",
+     "label": "একটু বিশ্রাম চাই",
+     "gloss": "tell someone you need a break and rest"
+    },
+    {
+     "id": "kid-want-to-head-home",
+     "label": "আমি বাড়ি যেতে চাই",
+     "gloss": "tell a familiar adult you want to go home"
+    }
+   ],
+   "questions": [
+    "কে কানে হাত দিয়েছে?",
+    "একা থাকতে চাওয়া আর পাশে কাউকে চাইতে কী তফাত?",
+    "তোমার কখন একটু বিশ্রাম লাগে?",
+    "অন্ধকারে ভয় লাগলে পরিচিত বড়কে কী বলবে?",
+    "বন্ধুকে পাশে বসতে চাইলে কী বলবে?",
+    "ক্লান্ত বন্ধুর কথা শুনলে কীভাবে তাকে একটু আরাম করতে দেবে?"
+   ]
+  },
+  {
+   "id": "finding-lost-things-at-school",
+   "number": 346,
+   "title": "স্কুলে হারানো জিনিস খুঁজি",
+   "front": "pages/346-front.jpg",
+   "back": "pages/346-back.jpg",
+   "items": [
+    {
+     "id": "schoolbag-went-missing",
+     "label": "ব্যাগটা হারিয়ে গেছে",
+     "gloss": "tell a teacher a school bag is missing"
+    },
+    {
+     "id": "school-where-last-kept",
+     "label": "শেষ কোথায় রেখেছিলে?",
+     "gloss": "ask where a lost item was last put"
+    },
+    {
+     "id": "school-look-here-first",
+     "label": "এখানে খুঁজে দেখো",
+     "gloss": "ask a child to check for something in this place"
+    },
+    {
+     "id": "school-i-found-it",
+     "label": "পেয়ে গেছি",
+     "gloss": "announce that you have found your missing item"
+    },
+    {
+     "id": "school-my-name-is-written",
+     "label": "আমার নাম লেখা আছে",
+     "gloss": "say a name written on an object identifies you as its owner"
+    },
+    {
+     "id": "school-turn-it-in",
+     "label": "জমা দিয়ে দাও",
+     "gloss": "ask someone to turn a found item in to a school adult"
+    }
+   ],
+   "questions": [
+    "কে ব্যাগটা পেয়ে গেছে?",
+    "খুঁজে দেখো আর পেয়ে গেছি, কোনটা আগে বলো?",
+    "তুমি স্কুলে কখনো কী হারিয়েছ?",
+    "ব্যাগটা না পেলে শিক্ষকের কাছে কী বলবে?",
+    "তুমি একটা খাতা পেলে সেটা কার কাছে জমা দেবে?",
+    "তোমার স্কুলের জিনিসে নাম লিখে রাখলে কী সুবিধা হয়?"
+   ]
+  },
+  {
+   "id": "steps-for-children-to-wash-hands",
+   "number": 348,
+   "title": "খাওয়ার আগে হাত ধুই",
+   "front": "pages/348-front.jpg",
+   "back": "pages/348-back.jpg",
+   "items": [
+    {
+     "id": "kids-turn-water-tap-on",
+     "label": "কলটা খোলো",
+     "gloss": "tell a child to turn on the water tap"
+    },
+    {
+     "id": "kids-wet-your-hands",
+     "label": "হাত ভেজাও",
+     "gloss": "tell a child to wet their hands under water"
+    },
+    {
+     "id": "kids-put-soap-on-hands",
+     "label": "সাবান মাখো",
+     "gloss": "tell a child to rub soap on their hands"
+    },
+    {
+     "id": "kids-rub-between-fingers",
+     "label": "আঙুলের ফাঁকে ঘষো",
+     "gloss": "tell a child to rub in the gaps between fingers"
+    },
+    {
+     "id": "kids-rinse-the-soap-away",
+     "label": "সাবানটা ধুয়ে ফেলো",
+     "gloss": "tell a child to rinse suds off under running water"
+    },
+    {
+     "id": "kids-dry-your-hands",
+     "label": "হাতটা মুছে নাও",
+     "gloss": "tell a child to dry their hands with a towel"
+    }
+   ],
+   "questions": [
+    "কোন ছবিতে হাত মুছছে?",
+    "হাত ভেজানো আর সাবান ধুয়ে ফেলা কোন দুটো ছবি?",
+    "তুমি কখন হাত ধোও?",
+    "আঙুলের ফাঁকে সাবান লাগাতে কী করবে?",
+    "ছোট কাউকে হাত মুছতে কী বলবে?",
+    "খেলাধুলার পর খাওয়ার আগে হাত ধোয়া কেন কাজে লাগে?"
+   ]
+  },
+  {
+   "id": "standing-and-stepping-in-a-game",
+   "number": 349,
+   "title": "দাগ দেখে দাঁড়াই",
+   "front": "pages/349-front.jpg",
+   "back": "pages/349-back.jpg",
+   "items": [
+    {
+     "id": "game-stand-beside-me",
+     "label": "আমার পাশে দাঁড়াও",
+     "gloss": "tell a friend to stand beside you"
+    },
+    {
+     "id": "game-return-to-your-spot",
+     "label": "নিজের জায়গায় যাও",
+     "gloss": "tell a child to return to their own spot in a game"
+    },
+    {
+     "id": "game-step-forward-once",
+     "label": "এক পা সামনে",
+     "gloss": "give the direction to take one step forward"
+    },
+    {
+     "id": "game-step-back-once",
+     "label": "এক পা পেছনে",
+     "gloss": "give the direction to take one step backwards"
+    },
+    {
+     "id": "game-stand-this-side",
+     "label": "দাগের এপাশে দাঁড়াও",
+     "gloss": "stand on the same side of a line as the speaker"
+    },
+    {
+     "id": "game-stand-other-side",
+     "label": "দাগের ওপাশে দাঁড়াও",
+     "gloss": "stand across a line on the side opposite the speaker"
+    }
+   ],
+   "questions": [
+    "কে এক পা সামনে দিচ্ছে?",
+    "সামনে আর পেছনে নেওয়া পা কেমন আলাদা?",
+    "তুমি কোন খেলায় দাগ টেনে দাঁড়াও?",
+    "পাশের খালি জায়গাটা দেখিয়ে বন্ধুকে কী বলবে?",
+    "নিজের জায়গা থেকে সরে গেলে কী শুনে ফিরে যাবে?",
+    "নতুন দুজন খেলতে এলে দাগের কোন দিকে দাঁড়াতে বলবে, আর কেন?"
+   ]
+  },
+  {
    "id": "where-things-are",
    "number": 13,
    "title": "জিনিস কোথায়",
@@ -4605,6 +5263,523 @@ window.PTB_DECK = {
     "মেশিন থেকে টাকা না এলে কাউকে কী বলে জানাবেন?",
     "কার্ড মেশিনে আটকে গেলে কী বলবেন?",
     "রসিদটা রেখে দিলে কখন কাজে লাগতে পারে?"
+   ]
+  },
+  {
+   "id": "childrens-pencil-and-paper-things",
+   "number": 327,
+   "title": "লেখার আগে যা নিই",
+   "front": "pages/327-front.jpg",
+   "back": "pages/327-back.jpg",
+   "items": [
+    {
+     "id": "school-graphite-pencil",
+     "label": "পেনসিল",
+     "gloss": "wooden graphite pencil for schoolwork"
+    },
+    {
+     "id": "school-pencil-eraser",
+     "label": "রবার",
+     "gloss": "school eraser for pencil marks"
+    },
+    {
+     "id": "school-hand-pencil-sharpener",
+     "label": "পেনসিল কাটার কল",
+     "gloss": "small hand pencil sharpener"
+    },
+    {
+     "id": "school-straight-ruler",
+     "label": "দাগ টানার স্কেল",
+     "gloss": "straight school ruler used to draw a line"
+    },
+    {
+     "id": "school-blank-page",
+     "label": "ফাঁকা পাতা",
+     "gloss": "unused blank side of a school notebook"
+    },
+    {
+     "id": "school-written-letter",
+     "label": "অক্ষর",
+     "gloss": "single written Bengali letter"
+    }
+   ],
+   "questions": [
+    "রবারটা কোথায়?",
+    "কোনটা দিয়ে লিখি আর কোনটা দিয়ে মুছি?",
+    "তোমার খাতায় ফাঁকা পাতা আছে?",
+    "সোজা দাগ টানতে কী নেবে?",
+    "এই অক্ষরটা দিয়ে কোন শব্দ শুরু হয়?",
+    "পেনসিলের মাথা ভেঙে গেলে আর লিখতে কী করবে?"
+   ]
+  },
+  {
+   "id": "landmarks-of-a-school-day",
+   "number": 329,
+   "title": "স্কুলের দিনের শুরু আর শেষ",
+   "front": "pages/329-front.jpg",
+   "back": "pages/329-back.jpg",
+   "items": [
+    {
+     "id": "school-front-gate",
+     "label": "স্কুলের ফটক",
+     "gloss": "front gate through which pupils enter school"
+    },
+    {
+     "id": "school-morning-assembly",
+     "label": "সকালের সারি",
+     "gloss": "rows of pupils standing together at morning school assembly"
+    },
+    {
+     "id": "school-lesson-starts",
+     "label": "পড়া শুরু",
+     "gloss": "teacher starts a classroom lesson"
+    },
+    {
+     "id": "school-midday-break",
+     "label": "দুপুরের বিরতি",
+     "gloss": "school break at midday"
+    },
+    {
+     "id": "school-dismissal-bell",
+     "label": "ছুটির ঘণ্টা",
+     "gloss": "school bell announcing dismissal"
+    },
+    {
+     "id": "school-homeward-pickup",
+     "label": "বাড়ি ফেরার সময়",
+     "gloss": "the time to go home after school"
+    }
+   ],
+   "questions": [
+    "ছুটির ঘণ্টাটা কোন ছবিতে?",
+    "সারিতে দাঁড়ানো আর বিরতিতে বসার মধ্যে কী তফাত?",
+    "তুমি স্কুলে কখন দুপুরের খাবার খাও?",
+    "স্কুলে পৌঁছে তুমি আগে কোথায় যাও?",
+    "ছুটি হলে তোমাকে নিতে কে আসেন?",
+    "পড়া শুরু হওয়ার আগে পৌঁছানো কেন কাজে লাগে?"
+   ]
+  },
+  {
+   "id": "things-children-learn-at-school",
+   "number": 335,
+   "title": "স্কুলে কী শিখি",
+   "front": "pages/335-front.jpg",
+   "back": "pages/335-back.jpg",
+   "items": [
+    {
+     "id": "child-school-maths",
+     "label": "অঙ্ক",
+     "gloss": "primary school mathematics"
+    },
+    {
+     "id": "child-reading-bangla",
+     "label": "বাংলা পড়া",
+     "gloss": "Bangla reading lesson in class"
+    },
+    {
+     "id": "child-class-science",
+     "label": "বিজ্ঞান",
+     "gloss": "an elementary science lesson"
+    },
+    {
+     "id": "child-class-art",
+     "label": "ছবি আঁকার সময়",
+     "gloss": "school lesson for drawing pictures"
+    },
+    {
+     "id": "child-school-singing",
+     "label": "গান শেখা",
+     "gloss": "lesson where children learn to sing"
+    },
+    {
+     "id": "child-school-exercise",
+     "label": "শরীরচর্চা",
+     "gloss": "group exercise at school"
+    }
+   ],
+   "questions": [
+    "কোন ছবিতে অঙ্ক করছে?",
+    "বাংলা পড়া আর ছবি আঁকার সময় হাতে কী থাকে?",
+    "তোমার কোন পড়াটা বেশি ভালো লাগে?",
+    "গাছ কীভাবে বড় হয় দেখতে কী করবে?",
+    "গান শেখার সময় সবাই কী করে?",
+    "স্কুলে ছবি আঁকার সময়ের মতো আরও কী কী কাজ রাখতে চাও, আর কেন?"
+   ]
+  },
+  {
+   "id": "getting-through-homework",
+   "number": 336,
+   "title": "বাড়ির পড়া করতে বসি",
+   "front": "pages/336-front.jpg",
+   "back": "pages/336-back.jpg",
+   "items": [
+    {
+     "id": "homework-have-some",
+     "label": "বাড়ির পড়া আছে",
+     "gloss": "say there is homework to do at home"
+    },
+    {
+     "id": "homework-which-first",
+     "label": "আগে কোনটা করব?",
+     "gloss": "ask which of two assignments to do first"
+    },
+    {
+     "id": "homework-dont-get-maths",
+     "label": "অঙ্কটা বুঝি নাই",
+     "gloss": "tell a caregiver you do not understand the problem"
+    },
+    {
+     "id": "homework-show-an-example",
+     "label": "একটা উদাহরণ দেখান",
+     "gloss": "ask for a worked example before attempting an exercise"
+    },
+    {
+     "id": "homework-have-finished",
+     "label": "শেষ করেছি",
+     "gloss": "say you have finished the assigned work"
+    },
+    {
+     "id": "homework-look-at-notebook",
+     "label": "খাতাটা দেখেন",
+     "gloss": "ask a caregiver to look over your completed notebook"
+    }
+   ],
+   "questions": [
+    "কে খাতাটা দেখাচ্ছে?",
+    "অঙ্ক বুঝি নাই বলা আর উদাহরণ চাওয়ার মধ্যে কী তফাত?",
+    "বাড়ির পড়ার কোন কাজটা তুমি আগে করো?",
+    "নতুন অঙ্ক না বুঝলে কী বলবে?",
+    "পড়া শেষ হলে খাতা কাকে দেখাতে চাও?",
+    "একটা উদাহরণ দেখে নিজের অঙ্ক করা কেন সহজ হয়?"
+   ]
+  },
+  {
+   "id": "listening-to-a-childrens-story",
+   "number": 337,
+   "title": "গল্প শুনে বুঝি",
+   "front": "pages/337-front.jpg",
+   "back": "pages/337-back.jpg",
+   "items": [
+    {
+     "id": "kids-story-being-told",
+     "label": "গল্প",
+     "gloss": "story being told in Bangla to a child"
+    },
+    {
+     "id": "kids-story-people",
+     "label": "গল্পের মানুষ",
+     "gloss": "people who appear in a children's story"
+    },
+    {
+     "id": "kids-story-place",
+     "label": "গল্পের জায়গা",
+     "gloss": "the setting in which a story happens"
+    },
+    {
+     "id": "kids-story-first-event",
+     "label": "আগে কী হলো?",
+     "gloss": "ask about the first event in a story"
+    },
+    {
+     "id": "kids-story-next-event",
+     "label": "তারপর কী হলো?",
+     "gloss": "ask what happened next in a story"
+    },
+    {
+     "id": "kids-story-ending",
+     "label": "শেষে কী হলো?",
+     "gloss": "ask how a story ended"
+    }
+   ],
+   "questions": [
+    "শেষে ঘুড়িটা কোথায়?",
+    "প্রথমে ঘুড়িটা কোথায় ছিল, আর পরে কোথায় গেল?",
+    "তুমি কার কাছ থেকে গল্প শুনতে ভালোবাসো?",
+    "গল্পটা বলতে শুরু করলে আগে কী বলবে?",
+    "ছেলেটা ঘুড়ির সুতা বেঁধে তারপর কী করল?",
+    "তুমি গল্পের শেষটা বদলালে কী হতো?"
+   ]
+  },
+  {
+   "id": "checking-classwork-instructions",
+   "number": 338,
+   "title": "কাজটা কীভাবে করব",
+   "front": "pages/338-front.jpg",
+   "back": "pages/338-back.jpg",
+   "items": [
+    {
+     "id": "classwork-what-page",
+     "label": "কোন পাতায়?",
+     "gloss": "ask which page to open in a school book"
+    },
+    {
+     "id": "classwork-how-many-lines",
+     "label": "কত লাইন লিখব?",
+     "gloss": "ask how many lines to write"
+    },
+    {
+     "id": "classwork-start-here",
+     "label": "এখান থেকে শুরু করি?",
+     "gloss": "ask if this is the place to start an exercise"
+    },
+    {
+     "id": "classwork-do-both",
+     "label": "দুটোই করতে হবে?",
+     "gloss": "ask whether to complete both tasks"
+    },
+    {
+     "id": "classwork-done-this-much",
+     "label": "এতটুকু করেছি",
+     "gloss": "show that you have completed this part of a task"
+    },
+    {
+     "id": "classwork-how-much-left",
+     "label": "আর কতটা বাকি?",
+     "gloss": "ask how much of a task remains"
+    }
+   ],
+   "questions": [
+    "কে দুইটা কাজের কথা জিজ্ঞেস করছে?",
+    "কোথা থেকে শুরু আর কতটা বাকি, কখন কোনটা জিজ্ঞেস করবে?",
+    "স্কুলে কাজ করতে গিয়ে তুমি বেশি কী জিজ্ঞেস করো?",
+    "পাতা না পেলে কী বলবে?",
+    "কাজের অর্ধেক করলে শিক্ষককে কী দেখাবে?",
+    "দুইটা কাজের মধ্যে একটা ভুলে গেলে কী করে বুঝতে পারবে?"
+   ]
+  },
+  {
+   "id": "children-tidying-up-at-home",
+   "number": 341,
+   "title": "নিজের জিনিস নিজে গুছাই",
+   "front": "pages/341-front.jpg",
+   "back": "pages/341-back.jpg",
+   "items": [
+    {
+     "id": "kid-tidy-away-toys",
+     "label": "খেলনা গুছাও",
+     "gloss": "tell a child to put their playthings away"
+    },
+    {
+     "id": "kid-place-books-on-shelf",
+     "label": "বইগুলো তাকে রাখো",
+     "gloss": "ask a child to put books back on a shelf"
+    },
+    {
+     "id": "kid-pick-up-litter",
+     "label": "ময়লাটা তুলে ফেলো",
+     "gloss": "ask a child to pick up a bit of rubbish from the floor"
+    },
+    {
+     "id": "kid-wipe-small-spill",
+     "label": "পানিটা মুছে দাও",
+     "gloss": "ask a child to wipe a small water spill"
+    },
+    {
+     "id": "kid-hang-up-wet-uniform",
+     "label": "ভেজা জামা ঝুলিয়ে দাও",
+     "gloss": "tell a child to hang a damp shirt to dry"
+    },
+    {
+     "id": "kid-fold-their-clothes",
+     "label": "শুকনা জামা ভাঁজ করো",
+     "gloss": "tell a child to fold a dry shirt to put away"
+    }
+   ],
+   "questions": [
+    "কে খেলনা গুছাচ্ছে?",
+    "ভেজা আর শুকনা জামা কোথায় রাখবে?",
+    "তোমার বইগুলো তুমি কোথায় রাখো?",
+    "টেবিলে পানি পড়লে কী দিয়ে মুছবে?",
+    "খেলা শেষ হলে ছোট ভাই বা বোনকে কী বলবে?",
+    "ঘর গুছিয়ে রাখলে হারানো জিনিস খুঁজতে কীভাবে সুবিধা হয়?"
+   ]
+  },
+  {
+   "id": "making-plans-with-a-friend",
+   "number": 342,
+   "title": "বন্ধুকে বাড়িতে ডাকি",
+   "front": "pages/342-front.jpg",
+   "back": "pages/342-back.jpg",
+   "items": [
+    {
+     "id": "kids-invite-this-afternoon",
+     "label": "বিকেলে আসবে?",
+     "gloss": "invite a friend to come in the afternoon"
+    },
+    {
+     "id": "kids-ask-what-time-to-come",
+     "label": "খেলতে কয়টায় আসব?",
+     "gloss": "ask what time to come over to play"
+    },
+    {
+     "id": "kids-come-a-little-early",
+     "label": "একটু আগে এসো",
+     "gloss": "ask a friend to come slightly earlier"
+    },
+    {
+     "id": "kids-sorry-cant-come-today",
+     "label": "আজ আসতে পারব না",
+     "gloss": "tell a friend you cannot come to visit today"
+    },
+    {
+     "id": "kids-try-another-day",
+     "label": "অন্য দিন খেলি",
+     "gloss": "suggest a different day for a game"
+    },
+    {
+     "id": "kids-see-you-friday",
+     "label": "শুক্রবার দেখা হবে",
+     "gloss": "agree to meet a friend on Friday"
+    }
+   ],
+   "questions": [
+    "কে বাড়ির দিকে দেখিয়ে বন্ধুকে ডাকছে?",
+    "আগে আসতে বলা আর অন্য দিন খেলতে বলার মধ্যে কী তফাত?",
+    "তুমি বন্ধুকে কখন খেলতে ডাকো?",
+    "কয়টার সময় যেতে হবে জানতে কী বলবে?",
+    "পড়া থাকলে আজ আসতে পারবে না, সেটা কীভাবে বলবে?",
+    "বন্ধুর সঙ্গে দেখা করার দিন মনে রাখতে কী করবে, আর কেন?"
+   ]
+  },
+  {
+   "id": "cutting-folding-and-coloring-paper",
+   "number": 344,
+   "title": "কাগজ দিয়ে ছবি বানাই",
+   "front": "pages/344-front.jpg",
+   "back": "pages/344-back.jpg",
+   "items": [
+    {
+     "id": "craft-press-paper-flat",
+     "label": "কাগজ চেপে ধরো",
+     "gloss": "tell a child to hold a sheet from slipping"
+    },
+    {
+     "id": "craft-cut-along-line",
+     "label": "দাগ ধরে কাটো",
+     "gloss": "tell a child to cut along a marked line"
+    },
+    {
+     "id": "craft-fold-it-in-middle",
+     "label": "মাঝখানে ভাঁজ করো",
+     "gloss": "tell a child to fold a sheet at its midpoint"
+    },
+    {
+     "id": "craft-put-on-some-glue",
+     "label": "আঠা লাগাও",
+     "gloss": "tell a child to spread glue onto paper"
+    },
+    {
+     "id": "craft-join-the-two-pieces",
+     "label": "দুইটা জোড়া দাও",
+     "gloss": "tell a child to join two bits of paper"
+    },
+    {
+     "id": "craft-color-inside-lines",
+     "label": "ভেতরে রং করো",
+     "gloss": "tell a child to color inside a drawn outline"
+    }
+   ],
+   "questions": [
+    "কে রং করছে?",
+    "কাগজ কাটা আর ভাঁজ করা দেখতে কীভাবে আলাদা?",
+    "তুমি কাগজ দিয়ে কী বানিয়েছ?",
+    "দুইটা টুকরা জোড়া দেওয়ার আগে কী লাগাবে?",
+    "রং করার সময় দাগ দেখা গেলে বন্ধুকে কী বলবে?",
+    "কাগজ সরে গেলে সুন্দর করে কাজ করতে কী করবে, আর কেন?"
+   ]
+  },
+  {
+   "id": "words-sentences-and-answers-for-kids",
+   "number": 347,
+   "title": "শব্দ থেকে বাক্য বলি",
+   "front": "pages/347-front.jpg",
+   "back": "pages/347-back.jpg",
+   "items": [
+    {
+     "id": "kids-standalone-word",
+     "label": "একটা শব্দ",
+     "gloss": "one meaningful written Bengali word"
+    },
+    {
+     "id": "kids-say-whole-sentence",
+     "label": "পুরো বাক্য",
+     "gloss": "a complete short spoken or written Bengali sentence"
+    },
+    {
+     "id": "kids-spell-it-out",
+     "label": "বানানটা বলো",
+     "gloss": "ask a learner to spell a word out loud"
+    },
+    {
+     "id": "kids-read-a-bit-slower",
+     "label": "আস্তে করে পড়ো",
+     "gloss": "tell a child to read slowly rather than rush"
+    },
+    {
+     "id": "kids-ask-the-question",
+     "label": "প্রশ্ন করো",
+     "gloss": "invite a child to ask a question"
+    },
+    {
+     "id": "kids-give-an-answer",
+     "label": "জবাব দাও",
+     "gloss": "ask a child to answer a question"
+    }
+   ],
+   "questions": [
+    "কে প্রশ্ন করছে?",
+    "একটা শব্দ আর একটা পুরো বাক্য দেখতে কীভাবে আলাদা?",
+    "কোন শব্দটা তুমি লিখতে পারো?",
+    "কোনো শব্দের বানান জানতে কী বলবে?",
+    "বন্ধু আস্তে পড়তে বললে তুমি কী করবে?",
+    "ক্লাসে প্রশ্ন করলে সবার কীভাবে সুবিধা হতে পারে?"
+   ]
+  },
+  {
+   "id": "how-old-children-are",
+   "number": 350,
+   "title": "বয়স নিয়ে কথা বলি",
+   "front": "pages/350-front.jpg",
+   "back": "pages/350-back.jpg",
+   "items": [
+    {
+     "id": "kids-ask-someone-age",
+     "label": "তোমার বয়স কত?",
+     "gloss": "ask another child how old they are"
+    },
+    {
+     "id": "kids-answer-eight-years",
+     "label": "আমার আট বছর",
+     "gloss": "say you are eight years old"
+    },
+    {
+     "id": "kids-about-to-turn-nine",
+     "label": "এবার নয় হবে",
+     "gloss": "say you will turn nine on your next birthday"
+    },
+    {
+     "id": "kids-we-are-same-age",
+     "label": "আমরা একই বয়সী",
+     "gloss": "say two children are the same age"
+    },
+    {
+     "id": "kids-older-than-me",
+     "label": "আমার চেয়ে বড়",
+     "gloss": "say someone is older than you"
+    },
+    {
+     "id": "kids-younger-than-me",
+     "label": "আমার চেয়ে ছোট",
+     "gloss": "say someone is younger than you"
+    }
+   ],
+   "questions": [
+    "কে বলছে তার আট বছর?",
+    "একই বয়সী আর আমার চেয়ে বড়, কথাগুলোর তফাত কী?",
+    "তোমার বয়স এখন কত?",
+    "নতুন বন্ধুর বয়স জানতে কী বলবে?",
+    "পরের জন্মদিনে কার কত বছর হবে?",
+    "দুইজনের উচ্চতা এক হলেও বয়স কি আলাদা হতে পারে, আর কীভাবে বুঝবে?"
    ]
   },
   {
@@ -15278,4 +16453,4 @@ window.PTB_DECK = {
   }
  ]
 };
-window.PICTURE_THIS_GAME_DATA = {"home-things": ["খাট", "বালিশ", "মোড়া", "আলমারি", "পাখা", "বাতি"], "study-things": ["বই", "খাতা", "কলম", "কাঁচি", "আঠা", "খাম"], "tableware": ["থালা", "বাটি", "চামচ", "কাঁটাচামচ", "পিরিচ", "পেয়ালা"], "market-vegetables": ["আলু", "পেঁয়াজ", "বেগুন", "ফুলকপি", "শসা", "শাক"], "market-fruit": ["আম", "কলা", "পেঁপে", "আনারস", "কাঁঠাল", "আঙুর"], "lunch": ["ভাত", "রুটি", "ডাল", "ডিম", "মাছ", "মাংস"], "tea-things": ["পানি", "চা", "দুধ", "লেবু", "মধু", "গুড়"], "cooking-things": ["হাঁড়ি", "ঢাকনা", "ছুরি", "কাটার তক্তা", "কড়াই", "খুন্তি"], "pantry": ["লবণ", "চিনি", "সরিষা", "জিরা", "তেল", "ঘি"], "clothing": ["ওড়না", "শাড়ি", "লুঙ্গি", "পাঞ্জাবি", "সালোয়ার", "কামিজ"], "washing-things": ["বালতি", "বদনা", "গামছা", "সাবান", "চিরুনি", "আয়না"], "home-parts": ["দরজা", "জানালা", "সিঁড়ি", "ছাদ", "বারান্দা", "দেয়াল"], "where-things-are": ["ওপরে", "নিচে", "ভেতরে", "বাইরে", "মাঝে", "পেছনে"], "colours": ["লাল", "নীল", "সবুজ", "হলুদ", "কালো", "সাদা"], "weather": ["রোদ", "ছায়া", "বৃষ্টি", "ঝড়", "মেঘ", "কুয়াশা"], "daily-actions": ["খাওয়া", "পানি খাওয়া", "বসা", "দাঁড়ানো", "ঘুমানো", "ঘুম থেকে ওঠা"], "with-your-hands": ["খোলা", "বন্ধ করা", "ধোয়া", "মোছা", "পড়া", "লেখা"], "family": ["আব্বা", "আম্মা", "ভাইয়া", "আপু", "নানা", "নানি"], "getting-around": ["রাস্তা", "গলি", "মোড়", "পুল", "ঘাট", "নৌকা"], "feeling-unwell": ["জ্বর", "কাশি", "হাঁচি", "দাঁতে ব্যথা", "পেটে ব্যথা", "চুলকানি"], "body": ["চোখ", "কান", "নাক", "মুখ", "হাত", "পা"], "care-things": ["ওষুধ", "মলম", "তুলা", "পট্টি", "বরফ", "গরম পানির থলি"], "shopping-things": ["টাকা", "খুচরা", "দাঁড়িপাল্লা", "রসিদ", "থলে", "ঝুড়ি"], "familiar-animals": ["গরু", "ছাগল", "মুরগি", "হাঁস", "বিড়াল", "কুকুর"], "small-repairs": ["হাতুড়ি", "পেরেক", "করাত", "কাঠ", "তালা", "চাবি"], "body-movement": ["হাঁটা", "দৌড়ানো", "লাফানো", "বেয়ে ওঠা", "ঝোঁকা", "হামাগুড়ি দেওয়া"], "objects-in-motion": ["দেওয়া", "নেওয়া", "ধরা", "ছোড়া", "ঠেলা", "টানা"], "putting-things-away": ["ভাঁজ করা", "ঝোলানো", "বাঁধা", "মোড়ানো", "রাখা", "তোলা"], "cooking-actions": ["কাটা", "খোসা ছাড়ানো", "নাড়া", "ঢালা", "মাখা", "বেলা"], "snack-foods": ["মুড়ি", "চিড়া", "সিঙ্গারা", "সমুচা", "ভাপা পিঠা", "জিলাপি"], "prayer-time": ["মসজিদ", "জায়নামাজ", "নামাজ পড়া", "অজু করা", "টুপি", "তসবিহ"], "size-and-width": ["বড়", "ছোট", "লম্বা", "খাটো", "চওড়া", "সরু"], "basic-shapes": ["সমান চারকোনা", "লম্বা চারকোনা", "গোল", "ডিমের মতো", "তারার মতো", "পাঁচকোনা"], "everyday-qualities": ["পরিষ্কার", "নোংরা", "গরম", "ঠান্ডা", "ভারী", "হালকা"], "familiar-bugs": ["মশা", "পিঁপড়া", "মাছি", "তেলাপোকা", "শুঁয়োপোকা", "প্রজাপতি"], "land-and-water": ["নদী", "খাল", "পুকুর", "বিল", "পাহাড়", "বন"], "play-things": ["ঘুড়ি", "লাটিম", "তাস", "দাবার গুটি", "দোলনা", "লাফের দড়ি"], "going-out-gear": ["জুতা", "মোজা", "চশমা", "চশমার খাপ", "ছাতা", "বর্ষাতি"], "everyday-materials": ["কাগজ", "কাপড়", "কাচ", "লোহা", "মাটি", "পাথর"], "neighborhood-places": ["দোকান", "বাজার", "থানা", "স্বাস্থ্যকেন্দ্র", "ডাকঘর", "পাঠাগার"], "people-at-work": ["দোকানি", "খদ্দের", "দর্জি", "তাঁতি", "রাজমিস্ত্রি", "কাঠমিস্ত্রি"], "times-of-day": ["ভোর", "সকাল", "দুপুর", "বিকেল", "সন্ধ্যা", "রাত"], "dry-groceries": ["চাল", "আটা", "ছোলা", "শুকনা মটর", "চিনাবাদাম", "ভুট্টা"], "fire-and-fuel": ["চুলা", "কয়লা", "দিয়াশলাই", "আগুন", "ধোঁয়া", "ছাই"], "sewing-repairs": ["সুঁই", "সুতা", "বোতাম", "মাপের ফিতা", "সেলাই", "ছেঁড়া"], "jewelry-and-adornment": ["কানের দুল", "নাকফুল", "চুড়ি", "আংটি", "হার", "চুলের কাঁটা"], "household-trouble": ["চুইয়ে পড়া", "আটকে যাওয়া", "দাগ", "ছাতা পড়া", "ফাটল", "দেবে যাওয়া"], "orientation": ["উত্তর", "দক্ষিণ", "পূর্ব", "পশ্চিম", "ডানে", "বামে"], "talk-and-gesture": ["বলা", "শোনা", "হাসা", "কাঁদা", "ডাকা", "ইশারা করা"], "counting-one-to-six": ["এক", "দুই", "তিন", "চার", "পাঁচ", "ছয়"], "coming-and-going": ["আসা", "যাওয়া", "ঢোকা", "বের হওয়া", "পার হওয়া", "থামা"], "buying-and-selling": ["কেনা", "বেচা", "দাম মেটানো", "বদলে নেওয়া", "ওজন করা", "বেছে নেওয়া"], "finding-and-showing": ["খোঁজা", "খুঁজে পাওয়া", "লুকানো", "বের করা", "দেখা", "দেখানো"], "feelings-and-reactions": ["খুশি", "মন খারাপ", "ভয় পাওয়া", "অবাক হওয়া", "রাগ", "ক্লান্ত"], "amounts-and-parts": ["বেশি", "কম", "অর্ধেক", "দুই গুণ", "সব", "একটাও নেই"], "surface-and-feel": ["মসৃণ", "খসখসে", "নরম", "শক্ত", "ধারালো", "ভোঁতা"], "cleaning-tools": ["ঝাড়ু", "ময়লার বেলচা", "ময়লার পাত্র", "ছোবড়া", "ন্যাকড়া", "পাপোশ"], "building-materials": ["ইট", "বালু", "কাঁকর", "বাঁশ", "মই", "খুঁটি"], "parts-of-plants": ["ফুল", "কুঁড়ি", "বীজ", "শিকড়", "পাতা", "ডালপালা"], "roots-and-vines": ["গাজর", "মুলা", "কুমড়া", "লাউ", "বরবটি", "শিম"], "vehicles": ["গাড়ি", "বিমান", "জাহাজ", "ভেলা", "ঠেলাগাড়ি", "গরুর গাড়ি"], "rooms-and-courtyard": ["রান্নাঘর", "শোবার ঘর", "বসার ঘর", "খাবার ঘর", "গোসলখানা", "উঠান"], "useful-papers": ["চিঠি", "চিরকুট", "পরিচয়পত্র", "ছবি", "সই", "ছাপ"], "getting-water": ["কল", "নল", "নলকূপ", "কুয়া", "কলসি", "ছাঁকনি"], "winter-warmth": ["চাদর", "কাঁথা", "কম্বল", "গরম জামা", "হাতমোজা", "পশমি টুপি"], "features-of-paths": ["কাছে", "দূরে", "সোজা", "বাঁকা", "খাড়া", "ঢালু"], "dairy-foods": ["দই", "পায়েস", "মাখন", "দুধের সর", "পনির", "ছানা"], "personal-care-objects": ["রুমাল", "মিসওয়াক", "সুরমা", "মেহেদি", "নখ কাটার যন্ত্র", "ক্ষুর"], "wedding-and-invitation": ["বর", "কনে", "অতিথি", "দাওয়াত", "ফুলের তোড়া", "ফুলের মালা"], "common-birds": ["কাক", "কবুতর", "চড়ুই", "শালিক", "বক", "পেঁচা"], "laying-out-the-home": ["মশারি", "পর্দা", "চাটাই", "তোশক", "তাক", "আলনা"], "music-and-rhythm": ["বাঁশি", "একতারা", "ঢোল", "তবলা", "ঘণ্টা", "করতাল"], "seasons-in-bangladesh": ["গরমকাল", "বর্ষাকাল", "শরৎকাল", "হেমন্তকাল", "শীতকাল", "বসন্তকাল"], "drawing-materials": ["তুলি", "কালি", "খড়ি", "মোমরং", "রং মেশানোর থালা", "রঙের বাক্স"], "farm-and-field": ["ধান", "খেত", "খড়", "গোবর", "কাস্তে", "লাঙল"], "arranging-objects": ["সামনে", "পাশে", "চারপাশে", "সারিতে", "আড়াআড়ি", "লম্বালম্বি"], "doing-housework": ["ঝাড়ু দেওয়া", "ময়লা ফেলা", "বাসন মাজা", "কাপড় কাচা", "কাপড় শুকানো", "বিছানা পাতা"], "food-tastes": ["মিষ্টি", "টক", "ঝাল", "তেতো", "নোনতা", "পানসে"], "more-local-fruit": ["পেয়ারা", "জাম", "লিচু", "আমড়া", "বরই", "তরমুজ"], "aromatic-spices": ["দারুচিনি", "লবঙ্গ", "এলাচ", "গোলমরিচ", "তেজপাতা", "কাঁচা হলুদ"], "ways-of-heating-food": ["ভাজা", "সেদ্ধ করা", "ভাপ দেওয়া", "পানি ফুটানো", "সেঁকা", "দম দেওয়া"], "local-market-fish": ["ইলিশ", "রুই", "শিং মাছ", "কই", "চিংড়ি", "পুঁটি"], "grooming-actions": ["দাঁত মাজা", "দাড়ি কামানো", "চুল আঁচড়ানো", "চুল কাটা", "গোসল করা", "নখ কাটা"], "joints-and-neck": ["ঘাড়", "কাঁধ", "কনুই", "কবজি", "হাঁটু", "গোড়ালি"], "face-details": ["ঠোঁট", "দাঁত", "জিব", "গাল", "থুতনি", "কপাল"], "minor-injuries": ["কেটে যাওয়া", "পুড়ে যাওয়া", "মচকে যাওয়া", "ফুলে যাওয়া", "কালশিটে", "মাথা ঘোরা"], "storage-containers": ["বয়াম", "কৌটা", "মটকা", "পানির পিপা", "ফুলদানি", "শিশি"], "object-states": ["ভেজা", "শুকনা", "ভাঙা", "ফুটো", "উল্টানো", "চ্যাপ্টা"], "parts-and-cuts-of-food": ["টুকরা", "ফালি", "কোয়া", "আঁটি", "খোসা", "ডাঁটা"], "local-open-and-work-sites": ["খেলার মাঠ", "ফলের বাগান", "কবরস্থান", "ঈদগাহ", "ইটভাটা", "কারখানা"], "ages-of-people": ["নতুন বাচ্চা", "ছোট বাচ্চা", "কিশোর", "তরুণী", "মাঝবয়সি", "বয়স্ক"], "ramadan-and-eid": ["ইফতার", "সেহরি", "খেজুর", "ঈদের চাঁদ", "ঈদের জামা", "ঈদি"], "food-for-guests": ["বিরিয়ানি", "ভুনা খিচুড়ি", "কোরমা", "কাবাব", "জর্দা", "ফিরনি"], "features-of-streets": ["যাত্রীছাউনি", "রাস্তার বাতি", "রাস্তা পারাপারের দাগ", "পায়ে চলার পথ", "গাড়ি রাখার জায়গা", "রাস্তার নালা"], "packing-and-carrying": ["গুছানো", "ভরা", "খালি করা", "বোঝাই করা", "কাঁধে নেওয়া", "নামানো"], "mouth-and-nose-actions": ["শোঁকা", "চেখে দেখা", "কামড়ানো", "চিবানো", "গেলা", "ফুঁ দেওয়া"], "making-sounds": ["হাততালি দেওয়া", "টোকা দেওয়া", "গুনগুন করা", "বাঁশি বাজানো", "চেঁচানো", "ফিসফিস করা"], "familiar-bangladesh-trees": ["নারকেলগাছ", "সুপারিগাছ", "কলাগাছ", "তালগাছ", "বটগাছ", "বাঁশঝাড়"], "small-local-animals": ["টিকটিকি", "ব্যাঙ", "সাপ", "কচ্ছপ", "ইঁদুর", "বাদুড়"], "appearance-contrasts": ["চকচকে", "মলিন", "গাঢ়", "ফিকে", "স্বচ্ছ", "ঘোলা"], "hands-on-learning-actions": ["আঁকা", "মুছে ফেলা", "গোনা", "মাপা", "মেলানো", "আলাদা করা"], "torso-and-nails": ["বুক", "পিঠ", "কোমর", "পেট", "নাভি", "নখ"], "traditional-yard-games": ["এক্কাদোক্কা", "কানামাছি", "লুকোচুরি", "কাবাডি", "দড়ি টানাটানি", "পাঞ্জা লড়া"], "posture-and-turning": ["হেলান দেওয়া", "শোয়া", "গড়ানো", "ঘুরে দাঁড়ানো", "হাঁটু গেড়ে বসা", "উবু হয়ে বসা"], "local-trades": ["চাষি", "জেলে", "মাঝি", "মুচি", "কামার", "কুমার"], "telling-time-and-dates": ["দেয়ালঘড়ি", "হাতঘড়ি", "বালুঘড়ি", "তারিখ", "সপ্তাহ", "মাস"], "electricity-and-light": ["বিদ্যুতের তার", "বিদ্যুতের খুঁটি", "কুপি", "মোমবাতি", "বাতির বোতাম", "হাতবাতি"], "house-edges-and-fittings": ["মেঝে", "কোণা", "দোরগোড়া", "ছিটকিনি", "ফটক", "বেড়া"], "metals-and-natural-materials": ["সোনা", "রুপা", "তামা", "পিতল", "পাট", "চামড়া"], "familiar-bangladesh-flowers": ["শাপলা", "পদ্ম", "জবা", "গাঁদা", "শিউলি", "গন্ধরাজ"], "more-cooking-vegetables": ["ঢেঁড়স", "পটল", "কচু", "মিষ্টি আলু", "বাঁধাকপি", "ঝিঙে"], "people-out-on-the-street": ["যাত্রী", "চালক", "পথচারী", "পাহারাদার", "ফেরিওয়ালা", "মুটে"], "wild-bangladesh-animals": ["হাতি", "বানর", "ভালুক", "হরিণ", "বাঘ", "শিয়াল"], "preparing-food-to-serve": ["খাবার বেড়ে দেওয়া", "ভাগ করা", "ছিটানো", "চিপে রস বের করা", "ছেঁকে নেওয়া", "গুঁড়া করা"], "types-of-homes": ["কুঁড়েঘর", "মাটির ঘর", "বাঁশের ঘর", "একতলা বাড়ি", "দোতলা বাড়ি", "উঁচু দালান"], "on-the-way-actions": ["অপেক্ষা করা", "রওনা হওয়া", "পিছু নেওয়া", "পথ ছেড়ে দেওয়া", "পথ বদলানো", "পথ হারানো"], "actions-for-care": ["জ্বর মাপা", "নাড়ি দেখা", "শ্বাস নেওয়া", "ক্ষত ধোয়া", "পট্টি বাঁধা", "মলম লাগানো"], "local-cold-drinks": ["ডাবের পানি", "আখের রস", "বেলের শরবত", "লেবুপানি", "ঘোল", "বোরহানি"], "food-ripeness-and-condition": ["কাঁচা", "পাকা", "টাটকা", "বাসি", "জমাট বাঁধা", "গলে যাওয়া"], "river-work-gear": ["জাল", "পলো", "বড়শি", "ছিপ", "খালুই", "বৈঠা"], "clothing-patterns": ["ডোরাকাটা", "ঘরকাটা", "ফোঁটাওয়ালা", "ফুলের ছাপ", "সুতার নকশা", "একরঙা"], "small-facial-actions": ["চোখ টেপা", "পলক ফেলা", "হাই তোলা", "মুখ বাঁকানো", "ভুরু কুঁচকানো", "মাথা ঝাঁকানো"], "counting-seven-to-twelve": ["সাত", "আট", "নয়", "দশ", "এগারো", "বারো"], "pace-and-turn-taking": ["তাড়াতাড়ি", "ধীরে", "একসঙ্গে", "পালা করে", "একবার", "বারবার"], "river-and-coast-landforms": ["চর", "দ্বীপ", "বাঁধ", "ঝরনা", "মোহনা", "সমুদ্র"], "talking-prices-and-money": ["দরদাম করা", "টাকা গোনা", "টাকা জমানো", "দাম কমানো", "বাকি লেখা", "ভাঙতি করা"], "greeting-and-helping": ["সালাম দেওয়া", "হাত মেলানো", "জড়িয়ে ধরা", "বিদায় নেওয়া", "স্বাগত জানানো", "সাহায্য করা"], "ties-and-fasteners": ["দড়ি", "শিকল", "চুলের ফিতা", "আংটা", "চুম্বক", "কাপড়ের চিমটি"], "finger-and-palm-actions": ["খোঁচানো", "বোতাম টেপা", "চিমটি কাটা", "খামচানো", "ঘষা", "চাপ দেওয়া"], "garden-planting-actions": ["মাটি খোঁড়া", "বীজ বোনা", "পানি দেওয়া", "চারা লাগানো", "আগাছা তোলা", "সবজি পাড়া"], "repair-and-garden-tools": ["পেঁচকস", "সাঁড়াশি", "ছেনি", "শিরীষ কাগজ", "কোদাল", "খুরপি"], "traditional-household-objects": ["পিঁড়ি", "হাতপাখা", "কুলা", "চালুনি", "ডালা", "পানের বাটা"], "fabric-care-actions": ["ইস্ত্রি করা", "কুঁচি দেওয়া", "ভিজিয়ে রাখা", "নিংড়ানো", "দাগ তোলা", "রং করা"], "describing-common-symptoms": ["মাথা ব্যথা", "পিঠে ব্যথা", "গিলতে কষ্ট", "বমি", "নাক বন্ধ", "শ্বাসকষ্ট"], "local-kitchen-implements": ["চিমটা", "বঁটি", "শিলপাটা", "হামানদিস্তা", "ডেকচি", "চুলার জালি"], "more-domestic-animals": ["মহিষ", "ভেড়া", "ঘোড়া", "গাধা", "খরগোশ", "রাজহাঁস"], "more-market-fruit": ["কমলা", "জাম্বুরা", "ডালিম", "আতা", "সফেদা", "জলপাই"], "fresh-kitchen-aromatics": ["আদা", "রসুন", "কাঁচামরিচ", "পেঁয়াজপাতা", "ধনেপাতা", "পুদিনা"], "bangladesh-sweets": ["রসমালাই", "সন্দেশ", "চমচম", "লাড্ডু", "বরফি", "বাতাসা"], "people-we-know-daily": ["প্রতিবেশী", "খেলার সাথি", "সহপাঠী", "সহকর্মী", "বাড়িওয়ালা", "ভাড়াটে"], "price-age-and-depth": ["নতুন", "পুরোনো", "দামি", "সস্তা", "গভীর", "অগভীর"], "rice-from-field-to-pot": ["চারা", "ধান কাটা", "মাড়াই করা", "ধান শুকানো", "চাল ঝাড়া", "ভাত রান্না করা"], "parts-of-clothing": ["হাতা", "জামার গলা", "ঝালর", "আস্তর", "পাড়", "আঁচল"], "everyday-bodily-needs": ["খিদে লাগা", "পেট ভরা", "তেষ্টা পাওয়া", "ঘুম পাওয়া", "গরম লাগা", "শীত করা"], "things-in-the-sky": ["সূর্য", "পূর্ণিমার চাঁদ", "তারা", "রংধনু", "শিলাবৃষ্টি", "বিদ্যুৎ চমক"], "small-everyday-mishaps": ["হোঁচট খাওয়া", "পিছলে যাওয়া", "ধাক্কা খাওয়া", "ছিটকে পড়া", "বেঁকে যাওয়া", "লেগে থাকা"], "renting-and-moving-home": ["বাসা দেখতে আসা", "খালি বাসা", "ভাড়ার টাকা দেওয়া", "জামানত", "ভাড়ার চুক্তি", "বাসা বদলানো"], "extended-family-on-both-sides": ["দাদা", "দাদি", "চাচা", "চাচি", "মামা", "মামি"], "neighborhood-shop-types": ["চায়ের দোকান", "ভাতের দোকান", "ওষুধের দোকান", "নাপিতের দোকান", "মুদিদোকান", "মিষ্টির দোকান"], "marks-and-things-on-the-ground": ["কাদা", "ধুলো", "পায়ের ছাপ", "চাকার দাগ", "গর্ত", "কেঁচো"], "vegetables-for-curry-and-bhaji": ["করলা", "চিচিঙ্গা", "কাঁচা পেঁপে", "চালকুমড়া", "কাঁচকলা", "সজনে ডাঁটা"], "leafy-greens-at-market": ["পালংশাক", "লালশাক", "পুঁইশাক", "কলমিশাক", "ডাঁটাশাক", "লাউশাক"], "more-fish-from-the-market": ["রূপচাঁদা", "কাতলা", "বোয়াল", "পাবদা", "মলা", "টেংরা"], "market-stall-snacks": ["ফুচকা", "চটপটি", "ঝালমুড়ি", "পেঁয়াজু", "বেগুনি", "ডালপুরি"], "bangladesh-flour-snacks": ["পরোটা", "লুচি", "বাখরখানি", "নিমকি", "মোগলাই পরোটা", "পাউরুটি"], "working-ingredients-while-cooking": ["বাটা", "নারকেল কোরা", "ডিম ফেটানো", "আলু চটকানো", "মাড় ঝরানো", "রস জ্বাল দেওয়া"], "texture-of-food": ["মচমচে", "আঠালো", "রসালো", "ঝুরঝুরে", "থকথকে", "ফাঁপা"], "flatbread-and-serving-tools": ["তাওয়া", "বেলন", "রুটি বেলার পিঁড়ি", "নারকেল কোরানি", "রান্নার হাতা", "ঝাঁঝরি"], "door-and-window-fittings": ["জানালার শিক", "দরজার হাতল", "কবজা", "দোরের কড়া", "চৌকাঠ", "তালার ছিদ্র"], "hands-on-small-repairs": ["পেরেক ঠোকা", "করাত দিয়ে চেরা", "প্যাঁচ কষা", "ফুটো করা", "চুনকাম করা", "জোড়া লাগানো"], "more-clothes-to-wear": ["ফতুয়া", "পায়জামা", "হাতা কাটা জামা", "শাল", "পাগড়ি", "বোরকা"], "footwear-and-its-parts": ["চটি", "খড়ম", "নাগরা", "জুতার ফিতা", "জুতার তলা", "নূপুর"], "hair-on-head-and-face": ["চুল", "দাড়ি", "গোঁফ", "জুলফি", "টাক", "সিঁথি"], "small-skin-marks": ["তিল", "আঁচিল", "পুরোনো কাটা দাগ", "বলিরেখা", "মেছতা", "ফুসকুড়ি"], "food-laundry-and-garden-workers": ["রাঁধুনি", "ধোপা", "মালি", "কসাই", "মাছওয়ালা", "দুধওয়ালা"], "things-that-move-or-change": ["দুলতে থাকা", "ঘুরতে থাকা", "ভেসে থাকা", "ডুবে যাওয়া", "ফেটে যাওয়া", "নিভে যাওয়া"], "full-empty-fit-and-thickness": ["ভরতি", "ফাঁকা", "আঁটসাঁট", "ঢিলেঢালা", "পুরু", "পাতলা"], "small-everyday-measures": ["এক আঁটি", "এক মুঠো", "এক চিমটি", "এক চুমুক", "এক লোকমা", "এক ফোঁটা"], "roadside-and-homestead-trees": ["আমগাছ", "কাঁঠালগাছ", "নিমগাছ", "তেঁতুলগাছ", "শিমুলগাছ", "কদমগাছ"], "tart-and-fragrant-local-fruits": ["বেল", "তেঁতুল", "কামরাঙা", "লটকন", "ডেউয়া", "আমলকী"], "more-familiar-local-birds": ["দোয়েল", "মাছরাঙা", "ফিঙে", "কোকিল", "বাবুই", "টিয়া"], "small-pests-and-pollinators": ["উইপোকা", "ছারপোকা", "উকুন", "মাকড়সা", "মৌমাছি", "বোলতা"], "caring-for-babies-and-elders": ["মাথায় হাত বুলানো", "কোলে নেওয়া", "খাইয়ে দেওয়া", "শুইয়ে দেওয়া", "গায়ে চাদর দেওয়া", "হাত ধরে হাঁটানো"], "places-for-work-learning-and-trade": ["গরুর হাট", "মাছের আড়ত", "ধানকল", "মাদরাসা", "সেলাইঘর", "দুধের খামার"], "common-wordless-notices": ["ঢোকা মানা", "জুতা খুলে ঢোকা", "হাত ধোয়ার জায়গা", "বসার জায়গা", "পথ বন্ধ", "ময়লা ফেলা মানা"], "lights-fans-and-power": ["বাতি জ্বালানো", "বাতি নেভানো", "পাখার গতি বাড়ানো", "বিদ্যুতের তার লাগানো", "বিদ্যুতের তার খুলে রাখা", "বিদ্যুৎ চলে যাওয়া"], "bags-and-cases-for-carrying": ["বস্তা", "ঠোঙা", "পুঁটলি", "বাক্স", "তোরঙ্গ", "ঝোলা"], "mending-clothes-by-hand": ["বোতাম লাগানো", "তালি লাগানো", "সুঁইয়ে সুতা পরানো", "সুতায় গিঁট দেওয়া", "সেলাই খুলে ফেলা", "হাতা ছোট করা"], "more-actions-at-the-stove": ["পুর ভরা", "বড়া বানানো", "তেলে ফোড়ন দেওয়া", "মসলা কষানো", "আঁচ কমানো", "মাছের আঁশ ছাড়ানো"], "small-seeds-for-cooking": ["পাঁচফোড়ন", "কালোজিরা", "মেথি", "মৌরি", "পোস্তদানা", "তিলের দানা"], "edible-stems-blossoms-and-seeds": ["কচুর লতি", "কচুর মুখি", "কলার মোচা", "শালগম", "কাঁঠালের বিচি", "কুমড়ার ফুল"], "mouth-and-ear-gestures": ["মুখ হাঁ করা", "ঠোঁটে আঙুল দেওয়া", "দাঁত বের করা", "জিব বের করা", "কান পাতা", "কানে হাত চাপা"], "putting-clothes-on-and-off": ["জামা পরা", "জামা খোলা", "হাতা গোটানো", "গলায় পেঁচানো", "মাথা ঢাকা", "কোমরে গোঁজা"], "foods-served-alongside-rice": ["ভাজা ডিম", "মাছের ঝোল", "ডিমের ঝোল", "সবজি ভাজি", "ভর্তা", "আচার"], "features-for-giving-directions": ["চৌরাস্তা", "তিন রাস্তার মোড়", "গোলচত্বর", "গলির মুখ", "রাস্তার শেষ", "উড়ালপুল"], "types-of-river-boats": ["পালতোলা নৌকা", "ডিঙি", "খেয়ানৌকা", "মাছ ধরার নৌকা", "মালবাহী নৌকা", "ছইওয়ালা নৌকা"], "small-parts-of-the-face": ["চোখের পাতা", "চোখের পাপড়ি", "চোখের মণি", "কানের লতি", "নাকের ফুটো", "গালের টোল"], "small-parts-of-hands-and-feet": ["তালু", "হাতের পিঠ", "আঙুল", "বুড়ো আঙুল", "পায়ের আঙুল", "পায়ের তলা"], "polite-responses-and-requests": ["মাফ চাওয়া", "ধন্যবাদ দেওয়া", "অনুমতি চাওয়া", "হ্যাঁ বলা", "না বলা", "জোরে বলতে বলা"], "more-people-at-local-jobs": ["নাপিত", "গৃহশিক্ষক", "খবরের কাগজওয়ালা", "রংমিস্ত্রি", "মোয়াজ্জিন", "রুটিওয়ালা"], "aunts-uncles-and-nephews": ["ফুফু", "ফুফা", "খালা", "খালু", "ভাতিজা", "ভাগ্নে"], "features-around-a-mosque": ["মিনার", "গম্বুজ", "মেহরাব", "মিম্বর", "অজুখানা", "জুতার তাক"], "riverbanks-and-water-movement": ["নদীর পাড়", "স্রোত", "ঢেউ", "জোয়ার", "ভাটা", "ঘূর্ণি"], "brightness-and-clear-vision": ["আলো", "অন্ধকার", "মিটমিটে", "তীব্র আলো", "ঝাপসা", "স্পষ্ট"], "getting-around-in-the-rain": ["ঝুম বৃষ্টি", "গুঁড়ি গুঁড়ি বৃষ্টি", "রাস্তায় পানি জমা", "ছাতা মেলা", "বৃষ্টিতে ভেজা", "কাদায় পা আটকে যাওয়া"], "ways-to-keep-food": ["মাছ রোদে শুকানো", "শুঁটকি", "বরফে মাছ রাখা", "খাবার ঢেকে রাখা", "লবণ মাখিয়ে রাখা", "তেলে ডুবিয়ে রাখা"], "small-wear-and-breakage": ["জং ধরা", "পলেস্তারা খসে পড়া", "হাতল ঢিলা হওয়া", "দড়ি ছিঁড়ে যাওয়া", "গিঁট খুলে যাওয়া", "পানি উপচে পড়া"], "simple-stretching-and-footwork": ["হাত ছড়ানো", "হাত তুলে ধরা", "পা মেলে বসা", "পা ভাঁজ করে বসা", "আঙুলে ভর দিয়ে দাঁড়ানো", "পা টিপে হাঁটা"], "tree-and-stem-details": ["গাছের গুঁড়ি", "বাকল", "ডগা", "কাণ্ড", "কচি পাতা", "কাঁটা"], "materials-from-plants-and-animals": ["বেত", "নারকেলের আঁশ", "পশম", "পালক", "ঝিনুকের খোল", "মোম"], "sweet-breakfast-and-pitha": ["সুজি", "সেমাই", "খই", "মুড়কি", "চিতই পিঠা", "পাটিসাপটা"], "parts-of-a-market-fish": ["আঁশ", "মাছের কাঁটা", "ফুলকা", "পাখনা", "মাছের মাথা", "মাছের লেজ"], "six-market-pulses": ["মসুর ডাল", "মুগ ডাল", "মাষকলাই ডাল", "মটর ডাল", "খেসারি ডাল", "ছোলার ডাল"], "sending-post-and-parcels": ["ডাকবাক্স", "ডাকের ছাপ", "কাগজে মোড়ানো জিনিস", "ডাকের থলে", "নিজের ঠিকানা", "পাঠানোর ঠিকানা"], "counting-thirteen-to-eighteen": ["তেরো", "চৌদ্দ", "পনেরো", "ষোলো", "সতেরো", "আঠারো"], "baby-play-and-feeding-things": ["ঝুনঝুনি", "পুতুল", "খেলনা গাড়ি", "কাঠের ঘোড়া", "দুধ খাওয়ানোর বোতল", "বাচ্চার বুকঢাকা কাপড়"], "tree-fruit-and-sap-treats": ["নারকেল", "ডাব", "তাল", "সুপারি", "তালের শাঁস", "খেজুরের রস"], "wetland-animals-around-bangladesh": ["কাঁকড়া", "শামুক", "ঝিনুক", "কুমির", "শুশুক", "জোঁক"], "undoing-and-gathering-actions": ["গিঁট খোলা", "ছিঁড়ে ফেলা", "ছড়িয়ে দেওয়া", "গুটিয়ে নেওয়া", "ঝাঁকিয়ে নেওয়া", "ঝেড়ে ফেলা"], "rice-varieties-at-the-market": ["আতপ চাল", "সেদ্ধ চাল", "পোলাওয়ের চাল", "লাল চাল", "খুদ", "চালের গুঁড়া"], "more-neighborhood-specialty-shops": ["বইয়ের দোকান", "কাপড়ের দোকান", "জুতার দোকান", "ফলের দোকান", "ফুলের দোকান", "মাছের দোকান"], "small-places-around-the-room": ["খাটের তলা", "আলমারির ওপর", "জানালার ধার", "দরজার আড়াল", "ছাদের কিনারা", "দেয়ালের কুলুঙ্গি"], "at-a-bangladeshi-fair": ["মেলা", "নাগরদোলা", "পুতুলনাচ", "ঘোড়ার গাড়ি", "খেলনার দোকান", "মাটির খেলনা"], "making-a-clay-pot": ["মাটি মাখা", "চাকে মাটি বসানো", "পাত্রের মুখ চওড়া করা", "ভেজা পাত্র তুলে নেওয়া", "মাটির পাত্র শুকানো", "মাটির পাত্র পোড়ানো"], "plants-by-ponds-and-fields": ["কচুরিপানা", "শেওলা", "কাশফুল", "নলখাগড়া", "দূর্বা ঘাস", "শোলাগাছ"], "preparing-and-ordering-tea": ["চায়ের পাত্র", "চা পাতা", "দুধ চা", "লাল চা", "আদা চা", "লেবু চা"], "local-fabric-and-cloth-types": ["সুতি কাপড়", "রেশমি কাপড়", "মসলিন", "জামদানি", "নকশিকাঁথা", "খাদি কাপড়"], "working-with-fresh-milk": ["দুধ দোয়ানো", "দুধ ছেঁকে নেওয়া", "দুধ জ্বাল দেওয়া", "দই পাতা", "মাখন তুলে নেওয়া", "ঘি জ্বাল দেওয়া"], "helping-plants-grow": ["ডাল ছাঁটা", "গাছে কলম করা", "চারাকে খুঁটিতে বাঁধা", "ফুল তোলা", "শুকনা পাতা সরানো", "চারার টব বদলানো"], "after-meal-dishwashing": ["হাঁড়ি ভিজিয়ে রাখা", "হাঁড়ির তলা ঘষা", "থালা ধুয়ে নেওয়া", "বাটির পানি ঝরানো", "জালিতে বাসন শুকানো", "থালা একটার ওপর আরেকটা রাখা"], "plants-and-seeds-for-oil": ["সরিষার ফুল", "তিলের গাছ", "সূর্যমুখী", "চিনাবাদামের গাছ", "তিসির দানা", "চালের কুঁড়া"], "colorful-local-garden-flowers": ["গোলাপ", "বেলি ফুল", "রজনীগন্ধা", "কৃষ্ণচূড়া", "নয়নতারা", "অপরাজিতা"], "common-clinic-and-care-tools": ["জ্বর মাপার যন্ত্র", "বুক শোনার যন্ত্র", "রক্তচাপ মাপার যন্ত্র", "চোখের ওষুধ", "বগলে ভর দেওয়ার লাঠি", "দাঁত দেখার আয়না"], "close-family-relationships": ["স্বামী", "বউ", "ছেলে", "মেয়ে", "নাতি", "নাতনি"], "working-parts-of-a-boat": ["নোঙর", "হাল", "পাল", "মাস্তুল", "নৌকার পাটাতন", "নৌকার গলুই"], "washroom-fixtures-and-tools": ["হাত ধোয়ার পাত্র", "গোসলের ঝরনা", "পায়খানা", "পায়খানার ঝাড়নি", "সাবান রাখার পাত্র", "মুখ মোছার কাপড়"], "familiar-parts-of-a-car": ["গাড়ির চাকা", "গাড়ি ঘোরানোর চাকা", "পাশের আয়না", "পেছনের বাতি", "চালকের আসন", "গাড়ির সামনের কাচ"], "parts-of-a-reading-book": ["বইয়ের মলাট", "বইয়ের পিঠ", "বইয়ের পাতা", "বইয়ের ছবি", "পাতা চেনার দাগ", "সূচিপত্র"], "everyday-groups-and-pairs": ["এক জোড়া", "এক গোছা", "এক গাদা", "এক বোঝা", "এক ঝাঁক", "এক দল"], "hair-care-at-home": ["চুল শুকানোর যন্ত্র", "চুলের ঝাড়নি", "চুল ধোয়ার সাবান", "চুলের তেল", "চুলের বাঁধনি", "চুলের চিমটি"], "reading-a-bangla-newspaper": ["খবরের কাগজের প্রথম পাতা", "খবরের বড় শিরোনাম", "ছবির নিচের লেখা", "আবহাওয়ার খবর", "ছোট বিজ্ঞাপন", "খেলার খবর"], "holding-food-for-an-outing": ["খাবার নেওয়ার পাত্র", "পানির বোতল", "খাবারের ঝুড়ি", "গরম রাখার বোতল", "ঠান্ডা রাখার বাক্স", "বরফ জমানোর ছাঁচ"], "getting-through-a-crowded-place": ["সারির শেষে দাঁড়ানো", "আগে ঢুকে পড়া", "পথ আটকে দাঁড়ানো", "ফাঁক দিয়ে যাওয়া", "কাছে এগিয়ে আসা", "এক পাশে সরে যাওয়া"], "welcoming-guests-at-home": ["দরজা ধরে রাখা", "মেহমানের জন্য পাটি পাতা", "বসার আসন এগিয়ে দেওয়া", "পানি এগিয়ে দেওয়া", "খাবারের ঢাকনা সরানো", "মেহমানকে চা ঢেলে দেওয়া"], "counting-nineteen-to-twenty-four": ["উনিশ", "বিশ", "একুশ", "বাইশ", "তেইশ", "চব্বিশ"], "everyday-medicine-shop-terms": ["বড়ি", "বড়ির বোতল", "ওষুধের বাক্স", "ওষুধ মাপার চামচ", "খাওয়ার তরল ওষুধ", "ওষুধের কাগজ"], "ground-and-crushed-kitchen-spices": ["শুকনা মরিচ", "হলুদের গুঁড়া", "মরিচের গুঁড়া", "ধনে গুঁড়া", "সরিষা বাটা", "আদা বাটা"], "sewing-room-tools": ["সেলাইকল", "সুতা পেঁচানোর নলি", "সেলাইয়ের আঙুলঢাকনি", "সুঁই রাখার গদি", "সেলাইয়ের বাক্স", "জামা কাটার ছাঁদ"], "equipment-at-the-playground": ["পিছলে নামার সিঁড়ি", "ওঠানামার দোলনা", "খেলার বল", "ছোড়ার চাকতি", "খেলার জাল", "খেলার বাঁশি"], "things-on-a-performance-stage": ["মঞ্চের পর্দা", "মঞ্চের আলো", "মুখোশ", "মুকুট", "আওয়াজ বড় করার যন্ত্র", "মঞ্চে ওঠার সিঁড়ি"], "things-to-take-on-a-trip": ["পিঠের থলে", "ঘাড়ের বালিশ", "চোখ ঢাকার কাপড়", "মালে নাম লেখার চিহ্ন", "মাল মাপার যন্ত্র", "কাঁধে ঝোলানো পানির পাত্র"], "bed-linens-and-nightwear": ["লেপ", "বিছানার চাদর", "বালিশের ওয়াড়", "কোলবালিশ", "ঘুমানোর পোশাক", "মশারির খুঁটি"], "taking-and-keeping-photos": ["ছবি তোলার যন্ত্র", "ছবি তোলার কাচ", "যন্ত্র রাখার তিনপায়া", "ঝলক দেওয়ার বাতি", "ছবি রাখার বই", "ছবি বাঁধানোর কাঠ"], "parts-of-common-containers": ["বোতলের মুখ", "বোতলের ছিপি", "পেয়ালার হাতল", "হাঁড়ির হাতল", "পাত্রের তলা", "থালার কিনারা"], "buying-fabric-cut-to-size": ["কাপড় মেলে ধরা", "কাপড়ের ভাঁজ খুলে দেখা", "কাপড়ের রং মিলিয়ে দেখা", "কাপড়ে দাগ দেওয়া", "গজে কাপড় মাপা", "থান থেকে কাপড় কাটা"], "wet-cleaning-supplies": ["মেঝে মোছার ঝাড়ু", "কাচ মোছার পাত", "বাসন ধোয়ার সাবান", "বাসন মোছার কাপড়", "পানি ছিটানোর বোতল", "পানি আটকানোর হাতমোজা"], "animals-and-shells-of-the-sea": ["হাঙর", "সামুদ্রিক ঘোড়া", "ছাতামাছ", "তারামাছ", "প্রবাল", "শঙ্খ"], "small-child-care-gear": ["বাচ্চার ঠেলাগাড়ি", "বাচ্চার উঁচু আসন", "চুষনি", "কাপড়ের নেংটি", "বাচ্চার গা মোড়ানোর কাপড়", "কোলে বাঁধার কাপড়"], "ways-of-carrying-things": ["এক হাতে নেওয়া", "দুই হাতে নেওয়া", "নিচ থেকে তুলে ধরা", "মাথায় নিয়ে যাওয়া", "পিঠে বওয়া", "দুজনে ধরে নেওয়া"], "bhorta-served-with-rice": ["আলু ভর্তা", "বেগুন ভর্তা", "শুঁটকি ভর্তা", "ডাল ভর্তা", "ধনেপাতা ভর্তা", "সরিষা ভর্তা"], "ways-of-handling-money": ["জমা দেওয়া", "টাকা তোলা", "টাকা পাঠানো", "টাকা ধার নেওয়া", "ধার শোধ করা", "হিসাব মেলানো"], "organizing-paper-at-a-desk": ["কাগজ আটকানোর যন্ত্র", "কাগজের খাপ", "কাগজ ফুটো করার যন্ত্র", "কাগজ ধরার চিমটি", "কাগজ কুচি করার যন্ত্র", "কাগজ রাখার তাক"], "parts-and-problems-of-teeth": ["মাড়ি", "সামনের দাঁত", "পেছনের দাঁত", "দাঁতের ফাঁক", "দাঁতে গর্ত", "বাঁধানো দাঁত"], "cuts-at-a-bangladeshi-meat-shop": ["মুরগির রান", "মুরগির ডানা", "মুরগির কলিজা", "গরুর পাঁজর", "গরুর কিমা", "মজ্জাওয়ালা হাড়"], "street-service-vehicles": ["ময়লা নেওয়ার গাড়ি", "দমকলের গাড়ি", "রোগী নেওয়ার গাড়ি", "থানার গাড়ি", "পানি ছিটানোর গাড়ি", "মালবাহী গাড়ি"], "fire-safety-tools-around-buildings": ["আগুন নেভানোর যন্ত্র", "দমকলের নল", "আগুনের ঘণ্টা", "আগুনের খবর দেওয়ার বোতাম", "দমকলের টুপি", "আগুন ঢাকার চাদর"], "parts-of-an-everyday-umbrella": ["ছাতার কাপড়", "ছাতার শিক", "ছাতার বাঁট", "ছাতার ডাঁট", "ছাতার মাথা", "ছাতা বাঁধার ফিতা"], "ways-of-resting-and-sleeping": ["চিত হয়ে শোয়া", "উপুড় হয়ে শোয়া", "কাত হয়ে শোয়া", "নাক ডাকা", "ঢুলে পড়া", "ঘুমের মধ্যে কথা বলা"], "familiar-home-and-personal-scents": ["আতর", "গোলাপজল", "আগরবাতি", "ধূপদানি", "কর্পূর", "সুগন্ধি"], "nuts-and-dried-fruit-at-the-market": ["কাঠবাদাম", "কাজুবাদাম", "পেস্তা", "আখরোট", "কিশমিশ", "আলুবোখারা"], "objects-for-everyday-exercise": ["হাতে তোলার ওজন", "হাতলওয়ালা ওজন", "হাঁটার যন্ত্র", "ব্যায়ামের পাটি", "পা চালানোর যন্ত্র", "ব্যায়ামের টানফিতা"], "parts-inside-common-fruits": ["ফলের শাঁস", "আমের আঁটি", "আঙুরের বিচি", "লেবুর কোয়া", "আপেলের মাঝখান", "তরমুজের সাদা অংশ"], "tools-for-serving-a-meal-out": ["খাবারের তালিকা", "খাবার আনার থালা", "মরিচ পেষার কল", "চাটনির বাটি", "ঝোল রাখার পাত্র", "গরম ধরার হাতমোজা"], "writing-and-correcting-on-paper": ["লেখা কেটে দেওয়া", "বানান ঠিক করা", "দেখে দেখে লেখা", "লেখার নিচে দাগ দেওয়া", "খালি ঘর ভরা", "পাতার পাশে লেখা"], "everyday-actions-at-the-front-door": ["দরজার ঘণ্টা বাজানো", "দরজার ফুটো দিয়ে দেখা", "চাবি দিয়ে তালা খোলা", "দরজা ভেজিয়ে রাখা", "দরজা ঠেস দিয়ে রাখা", "দরজায় পা মুছে নেওয়া"], "fittings-for-a-water-line": ["নল জোড়ার প্যাঁচ", "নলের বাঁক", "কলের মাথার জালি", "কলের চাকতি", "পানি বন্ধ করার চাবি", "নলের প্যাঁচের ফিতা"], "making-and-looking-at-loaf-bread": ["খামিরের দানা", "ফুলে ওঠা খামির", "পাউরুটির ছাঁচ", "চুল্লির তক্তা", "পাউরুটির শক্ত ধার", "পাউরুটির নরম ভেতর"], "signs-around-roads-and-buildings": ["ধূমপান মানা", "এই পানি খাওয়া যাবে না", "গাড়ি রাখা মানা", "সামনে রাস্তার কাজ চলছে", "নিচে নামার পথ", "পিছলে পড়ার ভয়"], "taking-a-ride-around-town": ["গাড়ি থামাতে হাত তোলা", "গাড়িতে পা রাখা", "হাতল ধরে দাঁড়ানো", "জানালা দিয়ে বাইরে দেখা", "বসার জায়গা ছেড়ে দেওয়া", "নামার জন্য ডাকা"], "care-and-fit-of-everyday-shoes": ["জুতা চকচকে করা", "জুতার কালি", "জুতা পরিষ্কারের ঝাড়নি", "জুতায় পা ঢোকানোর পাত", "জুতার ভেতরের তলা", "জুতার গোড়া"], "people-who-service-a-home": ["পানির মিস্ত্রি", "বিদ্যুতের মিস্ত্রি", "ময়লা নেওয়ার লোক", "পোকা মারার লোক", "বাসা পরিষ্কারের লোক", "বাসা বদলের লোক"], "eyeglass-parts-and-eye-shop-objects": ["চশমার কাচ", "চশমার ডাঁটি", "নাকে ঠেকার পাটি", "চশমা মোছার কাপড়", "রোদচশমা", "চোখ মাপার ছক"], "asking-for-help-during-bangla-practice": ["আরেকবার বলেন", "একটু আস্তে বলেন", "এটার মানে কী?", "এটাকে কী বলে?", "আমি ঠিক বলেছি?", "একটু লিখে দেন"], "heights-and-reach-relative-to-the-body": ["হাতের নাগালে", "হাতের নাগালের বাইরে", "চোখের সমান", "মাথার ওপর দিয়ে", "হাঁটুপানি", "কোমরপানি"], "street-repair-equipment": ["মাটি কাটার গাড়ি", "ঢালাই মেশানোর যন্ত্র", "কাজের শক্ত টুপি", "রাস্তার কমলা চিহ্ন", "কাজের উজ্জ্বল জামা", "রাস্তা চাপার গাড়ি"], "first-conversations-with-neighbors": ["ওয়ালাইকুম আসসালাম", "কেমন আছেন?", "ভালো আছি", "আপনার নাম কী?", "আমি এখানে নতুন", "বাংলা শিখছি"], "pointing-to-things-and-places": ["এটা", "ওটা", "এগুলো", "ওগুলো", "এখানে", "ওখানে"], "first-questions-and-requests-at-a-shop": ["কত করে?", "এটা আছে?", "শেষ হয়ে গেছে", "অল্প করে দেন", "আরেকটা দেন", "থলেতে দেন"], "ordering-simple-food-and-water": ["এখানে খাব", "সঙ্গে নেব", "ঝাল কম দেন", "মাংস ছাড়া দেন", "একটু পানি দেন", "আর লাগবে না"], "counting-twenty-five-to-thirty": ["পঁচিশ", "ছাব্বিশ", "সাতাশ", "আটাশ", "উনত্রিশ", "ত্রিশ"], "finding-a-home-by-its-address": ["বাসার ঠিকানা", "রাস্তার নাম", "মহল্লা", "নিচতলা", "তিনতলার বাসা", "পাশের বাসা"], "taking-a-neighborhood-rickshaw": ["রিকশা", "রিকশাওয়ালা", "যাবেন ভাই?", "ভাড়া কত?", "দুজন যাব", "ঠিক আছে, চলেন"], "directions-with-a-bridge-and-a-turn": ["পুলের আগে", "মোড়ের পরে", "এপারে", "ওপারে", "এই রাস্তা ধরে যান", "ওই গলি দিয়ে যান"], "setting-a-day-and-a-time": ["গতকাল", "আজ", "কাল আসব", "পরশু যাব", "এখনই", "একটু পরে"], "simple-replies-when-listening": ["বুঝতে পেরেছি", "বুঝতে পারি নাই", "জানি না", "মনে আছে", "মনে পড়ছে না", "দেখি তো"], "ordinary-meals-through-the-day": ["সকালের নাশতা", "দুপুরের খাবার", "বিকেলের নাশতা", "রাতের খাবার", "তরকারি", "একসঙ্গে খাওয়া"], "noticing-when-someone-is-free": ["ব্যস্ত", "সময় আছে", "কাজ শুরু করা", "কাজ চলছে", "কাজ শেষ", "একটু বিরতি"], "pointing-out-common-pains": ["গলা ব্যথা", "কান ব্যথা", "চোখ জ্বালা", "বুক ব্যথা", "হাতে ব্যথা", "পায়ে ব্যথা"], "short-requests-to-move-an-object": ["এটা নিয়ে আসেন", "ওটা নিয়ে যান", "এখানে রেখে যান", "ফিরিয়ে দেন", "একটু সরান", "একটু ধরে রাখেন"], "everyday-likes-and-needs": ["ভালো লাগে", "ভালো লাগে না", "দরকার আছে", "দরকার নাই", "এটাই চাই", "থাক, পরে দেখব"], "reading-common-prices-in-taka": ["পঞ্চাশ টাকা", "একশ টাকা", "দুইশ টাকা", "পাঁচশ টাকা", "এক হাজার টাকা", "দুই হাজার টাকা"], "reading-hours-and-minutes": ["একটা বাজে", "সাড়ে একটা", "সোয়া দুইটা", "পৌনে তিনটা", "চারটা দশ", "পাঁচটা বাজতে দশ"], "asking-when-and-how-long": ["আজ কী বার?", "আজ কত তারিখ?", "কয়টার সময়?", "কতক্ষণ লাগবে?", "দেরি হবে", "সময়মতো"], "asking-for-urgent-everyday-help": ["একটু সাহায্য করেন", "চিকিৎসা দরকার", "থানায় খবর দেন", "বাসায় খবর দেন", "একটু বসতে দেন", "আমার সঙ্গে থাকেন"], "finding-basic-facilities-in-a-new-place": ["টয়লেট কোথায়?", "খাওয়ার পানি কোথায়?", "হাত ধোয়ার জায়গা কোথায়?", "এখানে বসতে পারি?", "বের হব কোন দিক দিয়ে?", "জুতা কোথায় রাখব?"], "exchanging-simple-messages": ["খবর পাঠান", "ছবি পাঠান", "ঠিকানা পাঠান", "কথা শুনছেন?", "কথা কেটে গেল", "দেখে জানাব"], "reporting-first-week-home-problems": ["পানি আসছে না", "গরম পানি আছে?", "পাখা চলছে না", "চাবি ঘুরছে না", "মশা ঢুকছে", "চুলা জ্বলছে না"], "people-we-mean-when-we-speak": ["আমি", "আপনি", "উনি", "আমরা", "আপনারা", "ওনারা"], "short-reactions-and-conversation-replies": ["সমস্যা নাই", "ভুল হয়েছে", "সত্যি?", "একটু দাঁড়ান", "এখন যেতে হবে", "আবার দেখা হবে"], "checking-what-to-pay-and-what-comes-back": ["মোট কত হলো?", "কিছু কম হবে?", "বাকি কত?", "ফেরত টাকা", "কাকে টাকা দেব?", "পুরোটা দিয়েছি"], "taking-a-local-bus": ["বাস এসে গেছে", "এখানে বাস ধরব", "কোথায় টিকিট কাটব?", "টিকিটটা রেখে দেন", "জানালার পাশে বসব", "ভাড়াটা নেন"], "asking-where-a-bus-goes": ["এই বাস কোথায় যায়?", "বাসটা এখানে থামে?", "বাস বদলাতে হবে?", "কোনো সিট খালি আছে?", "পরের স্টপে নামব", "এখানেই নামিয়ে দেন"], "paying-a-shop-with-a-phone": ["বিকাশে দেব", "নম্বরটা বলেন", "কিউআর কোড স্ক্যান করেন", "টাকা যায় নাই", "টাকা পেয়েছেন?", "নগদ টাকা দেব"], "finding-your-way-at-a-clinic": ["আগে কোথায় নাম লিখাব?", "ডাক্তার দেখাতে এসেছি", "নার্সকে ডাকেন", "রোগী বসে আছেন", "আমার পালা কখন?", "এখানে অপেক্ষা করেন"], "public-washroom-essentials": ["টিস্যুটা দেন", "হাত ধোয়ার সাবান", "পানি ছাড়ার বোতাম", "নল দিয়ে ধুই", "ভেতরে লোক আছে", "এটা খালি আছে"], "buying-groceries-to-cook": ["আধা কেজি", "এক কেজি", "ছোট প্যাকেট", "খোলা ডাল আছে?", "মাছটা কেটে দেন", "মাথাটা আলাদা দেন"], "finding-your-way-into-an-apartment": ["লিফট", "একতলা ওপরে", "একতলা নিচে", "ফ্ল্যাট নম্বর", "আমি মেহমান", "ভেতরে আসব?"], "working-out-whose-things-they-are": ["এটা কার?", "এটা আমার", "এটা আপনার", "এটা ওনার", "এটা আমাদের", "এটা ওনাদের"], "asking-about-medicine-instructions": ["খাওয়ার আগে", "খাওয়ার পরে", "দিনে কয়বার?", "কত দিন খাব?", "পার্শ্বপ্রতিক্রিয়া আছে?", "আগের প্রেসক্রিপশন"], "taking-an-app-ride": ["গাড়ি বুক করেন", "লোকেশন পিন", "গাড়ির নম্বর প্লেট", "ড্রাইভারকে ফোন দেন", "কোথায় দাঁড়িয়ে আছেন?", "বড় গেটের সামনে আছি"], "checking-food-ingredients-before-ordering": ["এতে কী কী আছে?", "এতে বাদাম আছে?", "আমার অ্যালার্জি আছে", "আলাদা করে দেন", "চিনি ছাড়া দেন", "বরফ ছাড়া দেন"], "buying-and-refilling-drinking-water": ["সিল করা বোতল", "সিল খোলা", "পানির ডিসপেনসার", "বোতলটা ভরে দেন", "পানির জার", "খালি জারটা নিয়ে যান"], "crossing-a-busy-street": ["লাল বাতিতে থামি", "পুলিশ থামতে বলছেন", "ওপর দিয়ে পার হই", "রাস্তা দুই ভাগে", "গাড়ি আটকে আছে", "শুধু একদিকে যায়"], "making-and-returning-phone-calls": ["নম্বর ডায়াল করেন", "ফোনটা ধরেন", "লাইন ব্যস্ত", "ফোন বন্ধ", "মিসড কল", "পরে ফোন দেব"], "checking-what-rent-includes": ["মাসে কত ভাড়া?", "গ্যাস বিল", "কারেন্ট বিল", "সার্ভিস চার্জ", "পানির বিল কি ভাড়ার মধ্যে?", "গেট কয়টায় বন্ধ হয়?"], "checking-a-route-on-foot": ["সোজা যেতে থাকেন", "সামনের মোড়ে ঘুরেন", "এই রাস্তা না", "উল্টো দিকে যাচ্ছেন", "হেঁটে যাওয়া যাবে?", "আর কত দূর?"], "reporting-repairs-to-a-landlord": ["কল থেকে পানি পড়ছে", "পানি নামছে না", "জানালা বন্ধ হয় না", "দেয়াল ভিজে গেছে", "আজই দেখতে আসবেন?", "কখন ঠিক করে দেবেন?"], "describing-what-is-wrong-at-a-clinic": ["চোখে পানি পড়ছে", "নাক দিয়ে পানি পড়ছে", "কথা বললেই হাঁপাচ্ছি", "শরীর কাঁপছে", "সকাল থেকে", "গত রাত থেকে"], "receiving-a-delivery-at-home": ["ডেলিভারির লোক", "পার্সেল এসেছে", "দরজার সামনে রাখেন", "আমি নিচে আসছি", "প্যাকেটটা ছেঁড়া", "এটা আমার পার্সেল না"], "trying-on-clothes-at-a-shop": ["এটা কী সাইজ?", "আরেকটু বড় সাইজ দেন", "পরে দেখতে পারি?", "ট্রায়াল রুম", "মাপ ঠিক আছে", "অন্য রং দেখান"], "knowing-common-city-transport": ["ট্রেন ছেড়ে যাচ্ছে", "ওপর দিয়ে চলে", "সিএনজি", "অটো", "পা দিয়ে চালাই", "হোন্ডা"], "talking-at-a-meal-as-a-guest": ["বসে খেয়ে যান", "হাত ধুয়ে আসি", "আরেকটু ভাত নেবেন?", "নিজে নিয়ে নেন", "আর খেতে পারব না", "খুব মজা হয়েছে"], "giving-your-details-on-a-form": ["পুরো নাম", "জন্মতারিখ", "ফোন নম্বর", "ইমেইল ঠিকানা", "বর্তমান ঠিকানা", "স্থায়ী ঠিকানা"], "recognizing-atm-and-card-payment-terms": ["এখানে টাকা তুলি", "কার্ডটা সঙ্গে এনেছি", "নম্বর ঢেকে টিপেন", "রসিদটা সঙ্গে নেন", "টাকা বের হয় নাই", "কার্ড আটকে গেছে"], "continuing-a-first-conversation": ["কোথায় থাকেন?", "এই পাশেই থাকি", "কোথা থেকে এসেছেন?", "ঢাকা থেকে এসেছি", "কাছেই কাজ করি", "এখানে পড়াশোনা করি"]};
+window.PICTURE_THIS_GAME_DATA = {"home-things": ["খাট", "বালিশ", "মোড়া", "আলমারি", "পাখা", "বাতি"], "study-things": ["বই", "খাতা", "কলম", "কাঁচি", "আঠা", "খাম"], "tableware": ["থালা", "বাটি", "চামচ", "কাঁটাচামচ", "পিরিচ", "পেয়ালা"], "market-vegetables": ["আলু", "পেঁয়াজ", "বেগুন", "ফুলকপি", "শসা", "শাক"], "market-fruit": ["আম", "কলা", "পেঁপে", "আনারস", "কাঁঠাল", "আঙুর"], "lunch": ["ভাত", "রুটি", "ডাল", "ডিম", "মাছ", "মাংস"], "tea-things": ["পানি", "চা", "দুধ", "লেবু", "মধু", "গুড়"], "cooking-things": ["হাঁড়ি", "ঢাকনা", "ছুরি", "কাটার তক্তা", "কড়াই", "খুন্তি"], "pantry": ["লবণ", "চিনি", "সরিষা", "জিরা", "তেল", "ঘি"], "clothing": ["ওড়না", "শাড়ি", "লুঙ্গি", "পাঞ্জাবি", "সালোয়ার", "কামিজ"], "washing-things": ["বালতি", "বদনা", "গামছা", "সাবান", "চিরুনি", "আয়না"], "home-parts": ["দরজা", "জানালা", "সিঁড়ি", "ছাদ", "বারান্দা", "দেয়াল"], "where-things-are": ["ওপরে", "নিচে", "ভেতরে", "বাইরে", "মাঝে", "পেছনে"], "colours": ["লাল", "নীল", "সবুজ", "হলুদ", "কালো", "সাদা"], "weather": ["রোদ", "ছায়া", "বৃষ্টি", "ঝড়", "মেঘ", "কুয়াশা"], "daily-actions": ["খাওয়া", "পানি খাওয়া", "বসা", "দাঁড়ানো", "ঘুমানো", "ঘুম থেকে ওঠা"], "with-your-hands": ["খোলা", "বন্ধ করা", "ধোয়া", "মোছা", "পড়া", "লেখা"], "family": ["আব্বা", "আম্মা", "ভাইয়া", "আপু", "নানা", "নানি"], "getting-around": ["রাস্তা", "গলি", "মোড়", "পুল", "ঘাট", "নৌকা"], "feeling-unwell": ["জ্বর", "কাশি", "হাঁচি", "দাঁতে ব্যথা", "পেটে ব্যথা", "চুলকানি"], "body": ["চোখ", "কান", "নাক", "মুখ", "হাত", "পা"], "care-things": ["ওষুধ", "মলম", "তুলা", "পট্টি", "বরফ", "গরম পানির থলি"], "shopping-things": ["টাকা", "খুচরা", "দাঁড়িপাল্লা", "রসিদ", "থলে", "ঝুড়ি"], "familiar-animals": ["গরু", "ছাগল", "মুরগি", "হাঁস", "বিড়াল", "কুকুর"], "small-repairs": ["হাতুড়ি", "পেরেক", "করাত", "কাঠ", "তালা", "চাবি"], "body-movement": ["হাঁটা", "দৌড়ানো", "লাফানো", "বেয়ে ওঠা", "ঝোঁকা", "হামাগুড়ি দেওয়া"], "objects-in-motion": ["দেওয়া", "নেওয়া", "ধরা", "ছোড়া", "ঠেলা", "টানা"], "putting-things-away": ["ভাঁজ করা", "ঝোলানো", "বাঁধা", "মোড়ানো", "রাখা", "তোলা"], "cooking-actions": ["কাটা", "খোসা ছাড়ানো", "নাড়া", "ঢালা", "মাখা", "বেলা"], "snack-foods": ["মুড়ি", "চিড়া", "সিঙ্গারা", "সমুচা", "ভাপা পিঠা", "জিলাপি"], "prayer-time": ["মসজিদ", "জায়নামাজ", "নামাজ পড়া", "অজু করা", "টুপি", "তসবিহ"], "size-and-width": ["বড়", "ছোট", "লম্বা", "খাটো", "চওড়া", "সরু"], "basic-shapes": ["সমান চারকোনা", "লম্বা চারকোনা", "গোল", "ডিমের মতো", "তারার মতো", "পাঁচকোনা"], "everyday-qualities": ["পরিষ্কার", "নোংরা", "গরম", "ঠান্ডা", "ভারী", "হালকা"], "familiar-bugs": ["মশা", "পিঁপড়া", "মাছি", "তেলাপোকা", "শুঁয়োপোকা", "প্রজাপতি"], "land-and-water": ["নদী", "খাল", "পুকুর", "বিল", "পাহাড়", "বন"], "play-things": ["ঘুড়ি", "লাটিম", "তাস", "দাবার গুটি", "দোলনা", "লাফের দড়ি"], "going-out-gear": ["জুতা", "মোজা", "চশমা", "চশমার খাপ", "ছাতা", "বর্ষাতি"], "everyday-materials": ["কাগজ", "কাপড়", "কাচ", "লোহা", "মাটি", "পাথর"], "neighborhood-places": ["দোকান", "বাজার", "থানা", "স্বাস্থ্যকেন্দ্র", "ডাকঘর", "পাঠাগার"], "people-at-work": ["দোকানি", "খদ্দের", "দর্জি", "তাঁতি", "রাজমিস্ত্রি", "কাঠমিস্ত্রি"], "times-of-day": ["ভোর", "সকাল", "দুপুর", "বিকেল", "সন্ধ্যা", "রাত"], "dry-groceries": ["চাল", "আটা", "ছোলা", "শুকনা মটর", "চিনাবাদাম", "ভুট্টা"], "fire-and-fuel": ["চুলা", "কয়লা", "দিয়াশলাই", "আগুন", "ধোঁয়া", "ছাই"], "sewing-repairs": ["সুঁই", "সুতা", "বোতাম", "মাপের ফিতা", "সেলাই", "ছেঁড়া"], "jewelry-and-adornment": ["কানের দুল", "নাকফুল", "চুড়ি", "আংটি", "হার", "চুলের কাঁটা"], "household-trouble": ["চুইয়ে পড়া", "আটকে যাওয়া", "দাগ", "ছাতা পড়া", "ফাটল", "দেবে যাওয়া"], "orientation": ["উত্তর", "দক্ষিণ", "পূর্ব", "পশ্চিম", "ডানে", "বামে"], "talk-and-gesture": ["বলা", "শোনা", "হাসা", "কাঁদা", "ডাকা", "ইশারা করা"], "counting-one-to-six": ["এক", "দুই", "তিন", "চার", "পাঁচ", "ছয়"], "coming-and-going": ["আসা", "যাওয়া", "ঢোকা", "বের হওয়া", "পার হওয়া", "থামা"], "buying-and-selling": ["কেনা", "বেচা", "দাম মেটানো", "বদলে নেওয়া", "ওজন করা", "বেছে নেওয়া"], "finding-and-showing": ["খোঁজা", "খুঁজে পাওয়া", "লুকানো", "বের করা", "দেখা", "দেখানো"], "feelings-and-reactions": ["খুশি", "মন খারাপ", "ভয় পাওয়া", "অবাক হওয়া", "রাগ", "ক্লান্ত"], "amounts-and-parts": ["বেশি", "কম", "অর্ধেক", "দুই গুণ", "সব", "একটাও নেই"], "surface-and-feel": ["মসৃণ", "খসখসে", "নরম", "শক্ত", "ধারালো", "ভোঁতা"], "cleaning-tools": ["ঝাড়ু", "ময়লার বেলচা", "ময়লার পাত্র", "ছোবড়া", "ন্যাকড়া", "পাপোশ"], "building-materials": ["ইট", "বালু", "কাঁকর", "বাঁশ", "মই", "খুঁটি"], "parts-of-plants": ["ফুল", "কুঁড়ি", "বীজ", "শিকড়", "পাতা", "ডালপালা"], "roots-and-vines": ["গাজর", "মুলা", "কুমড়া", "লাউ", "বরবটি", "শিম"], "vehicles": ["গাড়ি", "বিমান", "জাহাজ", "ভেলা", "ঠেলাগাড়ি", "গরুর গাড়ি"], "rooms-and-courtyard": ["রান্নাঘর", "শোবার ঘর", "বসার ঘর", "খাবার ঘর", "গোসলখানা", "উঠান"], "useful-papers": ["চিঠি", "চিরকুট", "পরিচয়পত্র", "ছবি", "সই", "ছাপ"], "getting-water": ["কল", "নল", "নলকূপ", "কুয়া", "কলসি", "ছাঁকনি"], "winter-warmth": ["চাদর", "কাঁথা", "কম্বল", "গরম জামা", "হাতমোজা", "পশমি টুপি"], "features-of-paths": ["কাছে", "দূরে", "সোজা", "বাঁকা", "খাড়া", "ঢালু"], "dairy-foods": ["দই", "পায়েস", "মাখন", "দুধের সর", "পনির", "ছানা"], "personal-care-objects": ["রুমাল", "মিসওয়াক", "সুরমা", "মেহেদি", "নখ কাটার যন্ত্র", "ক্ষুর"], "wedding-and-invitation": ["বর", "কনে", "অতিথি", "দাওয়াত", "ফুলের তোড়া", "ফুলের মালা"], "common-birds": ["কাক", "কবুতর", "চড়ুই", "শালিক", "বক", "পেঁচা"], "laying-out-the-home": ["মশারি", "পর্দা", "চাটাই", "তোশক", "তাক", "আলনা"], "music-and-rhythm": ["বাঁশি", "একতারা", "ঢোল", "তবলা", "ঘণ্টা", "করতাল"], "seasons-in-bangladesh": ["গরমকাল", "বর্ষাকাল", "শরৎকাল", "হেমন্তকাল", "শীতকাল", "বসন্তকাল"], "drawing-materials": ["তুলি", "কালি", "খড়ি", "মোমরং", "রং মেশানোর থালা", "রঙের বাক্স"], "farm-and-field": ["ধান", "খেত", "খড়", "গোবর", "কাস্তে", "লাঙল"], "arranging-objects": ["সামনে", "পাশে", "চারপাশে", "সারিতে", "আড়াআড়ি", "লম্বালম্বি"], "doing-housework": ["ঝাড়ু দেওয়া", "ময়লা ফেলা", "বাসন মাজা", "কাপড় কাচা", "কাপড় শুকানো", "বিছানা পাতা"], "food-tastes": ["মিষ্টি", "টক", "ঝাল", "তেতো", "নোনতা", "পানসে"], "more-local-fruit": ["পেয়ারা", "জাম", "লিচু", "আমড়া", "বরই", "তরমুজ"], "aromatic-spices": ["দারুচিনি", "লবঙ্গ", "এলাচ", "গোলমরিচ", "তেজপাতা", "কাঁচা হলুদ"], "ways-of-heating-food": ["ভাজা", "সেদ্ধ করা", "ভাপ দেওয়া", "পানি ফুটানো", "সেঁকা", "দম দেওয়া"], "local-market-fish": ["ইলিশ", "রুই", "শিং মাছ", "কই", "চিংড়ি", "পুঁটি"], "grooming-actions": ["দাঁত মাজা", "দাড়ি কামানো", "চুল আঁচড়ানো", "চুল কাটা", "গোসল করা", "নখ কাটা"], "joints-and-neck": ["ঘাড়", "কাঁধ", "কনুই", "কবজি", "হাঁটু", "গোড়ালি"], "face-details": ["ঠোঁট", "দাঁত", "জিব", "গাল", "থুতনি", "কপাল"], "minor-injuries": ["কেটে যাওয়া", "পুড়ে যাওয়া", "মচকে যাওয়া", "ফুলে যাওয়া", "কালশিটে", "মাথা ঘোরা"], "storage-containers": ["বয়াম", "কৌটা", "মটকা", "পানির পিপা", "ফুলদানি", "শিশি"], "object-states": ["ভেজা", "শুকনা", "ভাঙা", "ফুটো", "উল্টানো", "চ্যাপ্টা"], "parts-and-cuts-of-food": ["টুকরা", "ফালি", "কোয়া", "আঁটি", "খোসা", "ডাঁটা"], "local-open-and-work-sites": ["খেলার মাঠ", "ফলের বাগান", "কবরস্থান", "ঈদগাহ", "ইটভাটা", "কারখানা"], "ages-of-people": ["নতুন বাচ্চা", "ছোট বাচ্চা", "কিশোর", "তরুণী", "মাঝবয়সি", "বয়স্ক"], "ramadan-and-eid": ["ইফতার", "সেহরি", "খেজুর", "ঈদের চাঁদ", "ঈদের জামা", "ঈদি"], "food-for-guests": ["বিরিয়ানি", "ভুনা খিচুড়ি", "কোরমা", "কাবাব", "জর্দা", "ফিরনি"], "features-of-streets": ["যাত্রীছাউনি", "রাস্তার বাতি", "রাস্তা পারাপারের দাগ", "পায়ে চলার পথ", "গাড়ি রাখার জায়গা", "রাস্তার নালা"], "packing-and-carrying": ["গুছানো", "ভরা", "খালি করা", "বোঝাই করা", "কাঁধে নেওয়া", "নামানো"], "mouth-and-nose-actions": ["শোঁকা", "চেখে দেখা", "কামড়ানো", "চিবানো", "গেলা", "ফুঁ দেওয়া"], "making-sounds": ["হাততালি দেওয়া", "টোকা দেওয়া", "গুনগুন করা", "বাঁশি বাজানো", "চেঁচানো", "ফিসফিস করা"], "familiar-bangladesh-trees": ["নারকেলগাছ", "সুপারিগাছ", "কলাগাছ", "তালগাছ", "বটগাছ", "বাঁশঝাড়"], "small-local-animals": ["টিকটিকি", "ব্যাঙ", "সাপ", "কচ্ছপ", "ইঁদুর", "বাদুড়"], "appearance-contrasts": ["চকচকে", "মলিন", "গাঢ়", "ফিকে", "স্বচ্ছ", "ঘোলা"], "hands-on-learning-actions": ["আঁকা", "মুছে ফেলা", "গোনা", "মাপা", "মেলানো", "আলাদা করা"], "torso-and-nails": ["বুক", "পিঠ", "কোমর", "পেট", "নাভি", "নখ"], "traditional-yard-games": ["এক্কাদোক্কা", "কানামাছি", "লুকোচুরি", "কাবাডি", "দড়ি টানাটানি", "পাঞ্জা লড়া"], "posture-and-turning": ["হেলান দেওয়া", "শোয়া", "গড়ানো", "ঘুরে দাঁড়ানো", "হাঁটু গেড়ে বসা", "উবু হয়ে বসা"], "local-trades": ["চাষি", "জেলে", "মাঝি", "মুচি", "কামার", "কুমার"], "telling-time-and-dates": ["দেয়ালঘড়ি", "হাতঘড়ি", "বালুঘড়ি", "তারিখ", "সপ্তাহ", "মাস"], "electricity-and-light": ["বিদ্যুতের তার", "বিদ্যুতের খুঁটি", "কুপি", "মোমবাতি", "বাতির বোতাম", "হাতবাতি"], "house-edges-and-fittings": ["মেঝে", "কোণা", "দোরগোড়া", "ছিটকিনি", "ফটক", "বেড়া"], "metals-and-natural-materials": ["সোনা", "রুপা", "তামা", "পিতল", "পাট", "চামড়া"], "familiar-bangladesh-flowers": ["শাপলা", "পদ্ম", "জবা", "গাঁদা", "শিউলি", "গন্ধরাজ"], "more-cooking-vegetables": ["ঢেঁড়স", "পটল", "কচু", "মিষ্টি আলু", "বাঁধাকপি", "ঝিঙে"], "people-out-on-the-street": ["যাত্রী", "চালক", "পথচারী", "পাহারাদার", "ফেরিওয়ালা", "মুটে"], "wild-bangladesh-animals": ["হাতি", "বানর", "ভালুক", "হরিণ", "বাঘ", "শিয়াল"], "preparing-food-to-serve": ["খাবার বেড়ে দেওয়া", "ভাগ করা", "ছিটানো", "চিপে রস বের করা", "ছেঁকে নেওয়া", "গুঁড়া করা"], "types-of-homes": ["কুঁড়েঘর", "মাটির ঘর", "বাঁশের ঘর", "একতলা বাড়ি", "দোতলা বাড়ি", "উঁচু দালান"], "on-the-way-actions": ["অপেক্ষা করা", "রওনা হওয়া", "পিছু নেওয়া", "পথ ছেড়ে দেওয়া", "পথ বদলানো", "পথ হারানো"], "actions-for-care": ["জ্বর মাপা", "নাড়ি দেখা", "শ্বাস নেওয়া", "ক্ষত ধোয়া", "পট্টি বাঁধা", "মলম লাগানো"], "local-cold-drinks": ["ডাবের পানি", "আখের রস", "বেলের শরবত", "লেবুপানি", "ঘোল", "বোরহানি"], "food-ripeness-and-condition": ["কাঁচা", "পাকা", "টাটকা", "বাসি", "জমাট বাঁধা", "গলে যাওয়া"], "river-work-gear": ["জাল", "পলো", "বড়শি", "ছিপ", "খালুই", "বৈঠা"], "clothing-patterns": ["ডোরাকাটা", "ঘরকাটা", "ফোঁটাওয়ালা", "ফুলের ছাপ", "সুতার নকশা", "একরঙা"], "small-facial-actions": ["চোখ টেপা", "পলক ফেলা", "হাই তোলা", "মুখ বাঁকানো", "ভুরু কুঁচকানো", "মাথা ঝাঁকানো"], "counting-seven-to-twelve": ["সাত", "আট", "নয়", "দশ", "এগারো", "বারো"], "pace-and-turn-taking": ["তাড়াতাড়ি", "ধীরে", "একসঙ্গে", "পালা করে", "একবার", "বারবার"], "river-and-coast-landforms": ["চর", "দ্বীপ", "বাঁধ", "ঝরনা", "মোহনা", "সমুদ্র"], "talking-prices-and-money": ["দরদাম করা", "টাকা গোনা", "টাকা জমানো", "দাম কমানো", "বাকি লেখা", "ভাঙতি করা"], "greeting-and-helping": ["সালাম দেওয়া", "হাত মেলানো", "জড়িয়ে ধরা", "বিদায় নেওয়া", "স্বাগত জানানো", "সাহায্য করা"], "ties-and-fasteners": ["দড়ি", "শিকল", "চুলের ফিতা", "আংটা", "চুম্বক", "কাপড়ের চিমটি"], "finger-and-palm-actions": ["খোঁচানো", "বোতাম টেপা", "চিমটি কাটা", "খামচানো", "ঘষা", "চাপ দেওয়া"], "garden-planting-actions": ["মাটি খোঁড়া", "বীজ বোনা", "পানি দেওয়া", "চারা লাগানো", "আগাছা তোলা", "সবজি পাড়া"], "repair-and-garden-tools": ["পেঁচকস", "সাঁড়াশি", "ছেনি", "শিরীষ কাগজ", "কোদাল", "খুরপি"], "traditional-household-objects": ["পিঁড়ি", "হাতপাখা", "কুলা", "চালুনি", "ডালা", "পানের বাটা"], "fabric-care-actions": ["ইস্ত্রি করা", "কুঁচি দেওয়া", "ভিজিয়ে রাখা", "নিংড়ানো", "দাগ তোলা", "রং করা"], "describing-common-symptoms": ["মাথা ব্যথা", "পিঠে ব্যথা", "গিলতে কষ্ট", "বমি", "নাক বন্ধ", "শ্বাসকষ্ট"], "local-kitchen-implements": ["চিমটা", "বঁটি", "শিলপাটা", "হামানদিস্তা", "ডেকচি", "চুলার জালি"], "more-domestic-animals": ["মহিষ", "ভেড়া", "ঘোড়া", "গাধা", "খরগোশ", "রাজহাঁস"], "more-market-fruit": ["কমলা", "জাম্বুরা", "ডালিম", "আতা", "সফেদা", "জলপাই"], "fresh-kitchen-aromatics": ["আদা", "রসুন", "কাঁচামরিচ", "পেঁয়াজপাতা", "ধনেপাতা", "পুদিনা"], "bangladesh-sweets": ["রসমালাই", "সন্দেশ", "চমচম", "লাড্ডু", "বরফি", "বাতাসা"], "people-we-know-daily": ["প্রতিবেশী", "খেলার সাথি", "সহপাঠী", "সহকর্মী", "বাড়িওয়ালা", "ভাড়াটে"], "price-age-and-depth": ["নতুন", "পুরোনো", "দামি", "সস্তা", "গভীর", "অগভীর"], "rice-from-field-to-pot": ["চারা", "ধান কাটা", "মাড়াই করা", "ধান শুকানো", "চাল ঝাড়া", "ভাত রান্না করা"], "parts-of-clothing": ["হাতা", "জামার গলা", "ঝালর", "আস্তর", "পাড়", "আঁচল"], "everyday-bodily-needs": ["খিদে লাগা", "পেট ভরা", "তেষ্টা পাওয়া", "ঘুম পাওয়া", "গরম লাগা", "শীত করা"], "things-in-the-sky": ["সূর্য", "পূর্ণিমার চাঁদ", "তারা", "রংধনু", "শিলাবৃষ্টি", "বিদ্যুৎ চমক"], "small-everyday-mishaps": ["হোঁচট খাওয়া", "পিছলে যাওয়া", "ধাক্কা খাওয়া", "ছিটকে পড়া", "বেঁকে যাওয়া", "লেগে থাকা"], "renting-and-moving-home": ["বাসা দেখতে আসা", "খালি বাসা", "ভাড়ার টাকা দেওয়া", "জামানত", "ভাড়ার চুক্তি", "বাসা বদলানো"], "extended-family-on-both-sides": ["দাদা", "দাদি", "চাচা", "চাচি", "মামা", "মামি"], "neighborhood-shop-types": ["চায়ের দোকান", "ভাতের দোকান", "ওষুধের দোকান", "নাপিতের দোকান", "মুদিদোকান", "মিষ্টির দোকান"], "marks-and-things-on-the-ground": ["কাদা", "ধুলো", "পায়ের ছাপ", "চাকার দাগ", "গর্ত", "কেঁচো"], "vegetables-for-curry-and-bhaji": ["করলা", "চিচিঙ্গা", "কাঁচা পেঁপে", "চালকুমড়া", "কাঁচকলা", "সজনে ডাঁটা"], "leafy-greens-at-market": ["পালংশাক", "লালশাক", "পুঁইশাক", "কলমিশাক", "ডাঁটাশাক", "লাউশাক"], "more-fish-from-the-market": ["রূপচাঁদা", "কাতলা", "বোয়াল", "পাবদা", "মলা", "টেংরা"], "market-stall-snacks": ["ফুচকা", "চটপটি", "ঝালমুড়ি", "পেঁয়াজু", "বেগুনি", "ডালপুরি"], "bangladesh-flour-snacks": ["পরোটা", "লুচি", "বাখরখানি", "নিমকি", "মোগলাই পরোটা", "পাউরুটি"], "working-ingredients-while-cooking": ["বাটা", "নারকেল কোরা", "ডিম ফেটানো", "আলু চটকানো", "মাড় ঝরানো", "রস জ্বাল দেওয়া"], "texture-of-food": ["মচমচে", "আঠালো", "রসালো", "ঝুরঝুরে", "থকথকে", "ফাঁপা"], "flatbread-and-serving-tools": ["তাওয়া", "বেলন", "রুটি বেলার পিঁড়ি", "নারকেল কোরানি", "রান্নার হাতা", "ঝাঁঝরি"], "door-and-window-fittings": ["জানালার শিক", "দরজার হাতল", "কবজা", "দোরের কড়া", "চৌকাঠ", "তালার ছিদ্র"], "hands-on-small-repairs": ["পেরেক ঠোকা", "করাত দিয়ে চেরা", "প্যাঁচ কষা", "ফুটো করা", "চুনকাম করা", "জোড়া লাগানো"], "more-clothes-to-wear": ["ফতুয়া", "পায়জামা", "হাতা কাটা জামা", "শাল", "পাগড়ি", "বোরকা"], "footwear-and-its-parts": ["চটি", "খড়ম", "নাগরা", "জুতার ফিতা", "জুতার তলা", "নূপুর"], "hair-on-head-and-face": ["চুল", "দাড়ি", "গোঁফ", "জুলফি", "টাক", "সিঁথি"], "small-skin-marks": ["তিল", "আঁচিল", "পুরোনো কাটা দাগ", "বলিরেখা", "মেছতা", "ফুসকুড়ি"], "food-laundry-and-garden-workers": ["রাঁধুনি", "ধোপা", "মালি", "কসাই", "মাছওয়ালা", "দুধওয়ালা"], "things-that-move-or-change": ["দুলতে থাকা", "ঘুরতে থাকা", "ভেসে থাকা", "ডুবে যাওয়া", "ফেটে যাওয়া", "নিভে যাওয়া"], "full-empty-fit-and-thickness": ["ভরতি", "ফাঁকা", "আঁটসাঁট", "ঢিলেঢালা", "পুরু", "পাতলা"], "small-everyday-measures": ["এক আঁটি", "এক মুঠো", "এক চিমটি", "এক চুমুক", "এক লোকমা", "এক ফোঁটা"], "roadside-and-homestead-trees": ["আমগাছ", "কাঁঠালগাছ", "নিমগাছ", "তেঁতুলগাছ", "শিমুলগাছ", "কদমগাছ"], "tart-and-fragrant-local-fruits": ["বেল", "তেঁতুল", "কামরাঙা", "লটকন", "ডেউয়া", "আমলকী"], "more-familiar-local-birds": ["দোয়েল", "মাছরাঙা", "ফিঙে", "কোকিল", "বাবুই", "টিয়া"], "small-pests-and-pollinators": ["উইপোকা", "ছারপোকা", "উকুন", "মাকড়সা", "মৌমাছি", "বোলতা"], "caring-for-babies-and-elders": ["মাথায় হাত বুলানো", "কোলে নেওয়া", "খাইয়ে দেওয়া", "শুইয়ে দেওয়া", "গায়ে চাদর দেওয়া", "হাত ধরে হাঁটানো"], "places-for-work-learning-and-trade": ["গরুর হাট", "মাছের আড়ত", "ধানকল", "মাদরাসা", "সেলাইঘর", "দুধের খামার"], "common-wordless-notices": ["ঢোকা মানা", "জুতা খুলে ঢোকা", "হাত ধোয়ার জায়গা", "বসার জায়গা", "পথ বন্ধ", "ময়লা ফেলা মানা"], "lights-fans-and-power": ["বাতি জ্বালানো", "বাতি নেভানো", "পাখার গতি বাড়ানো", "বিদ্যুতের তার লাগানো", "বিদ্যুতের তার খুলে রাখা", "বিদ্যুৎ চলে যাওয়া"], "bags-and-cases-for-carrying": ["বস্তা", "ঠোঙা", "পুঁটলি", "বাক্স", "তোরঙ্গ", "ঝোলা"], "mending-clothes-by-hand": ["বোতাম লাগানো", "তালি লাগানো", "সুঁইয়ে সুতা পরানো", "সুতায় গিঁট দেওয়া", "সেলাই খুলে ফেলা", "হাতা ছোট করা"], "more-actions-at-the-stove": ["পুর ভরা", "বড়া বানানো", "তেলে ফোড়ন দেওয়া", "মসলা কষানো", "আঁচ কমানো", "মাছের আঁশ ছাড়ানো"], "small-seeds-for-cooking": ["পাঁচফোড়ন", "কালোজিরা", "মেথি", "মৌরি", "পোস্তদানা", "তিলের দানা"], "edible-stems-blossoms-and-seeds": ["কচুর লতি", "কচুর মুখি", "কলার মোচা", "শালগম", "কাঁঠালের বিচি", "কুমড়ার ফুল"], "mouth-and-ear-gestures": ["মুখ হাঁ করা", "ঠোঁটে আঙুল দেওয়া", "দাঁত বের করা", "জিব বের করা", "কান পাতা", "কানে হাত চাপা"], "putting-clothes-on-and-off": ["জামা পরা", "জামা খোলা", "হাতা গোটানো", "গলায় পেঁচানো", "মাথা ঢাকা", "কোমরে গোঁজা"], "foods-served-alongside-rice": ["ভাজা ডিম", "মাছের ঝোল", "ডিমের ঝোল", "সবজি ভাজি", "ভর্তা", "আচার"], "features-for-giving-directions": ["চৌরাস্তা", "তিন রাস্তার মোড়", "গোলচত্বর", "গলির মুখ", "রাস্তার শেষ", "উড়ালপুল"], "types-of-river-boats": ["পালতোলা নৌকা", "ডিঙি", "খেয়ানৌকা", "মাছ ধরার নৌকা", "মালবাহী নৌকা", "ছইওয়ালা নৌকা"], "small-parts-of-the-face": ["চোখের পাতা", "চোখের পাপড়ি", "চোখের মণি", "কানের লতি", "নাকের ফুটো", "গালের টোল"], "small-parts-of-hands-and-feet": ["তালু", "হাতের পিঠ", "আঙুল", "বুড়ো আঙুল", "পায়ের আঙুল", "পায়ের তলা"], "polite-responses-and-requests": ["মাফ চাওয়া", "ধন্যবাদ দেওয়া", "অনুমতি চাওয়া", "হ্যাঁ বলা", "না বলা", "জোরে বলতে বলা"], "more-people-at-local-jobs": ["নাপিত", "গৃহশিক্ষক", "খবরের কাগজওয়ালা", "রংমিস্ত্রি", "মোয়াজ্জিন", "রুটিওয়ালা"], "aunts-uncles-and-nephews": ["ফুফু", "ফুফা", "খালা", "খালু", "ভাতিজা", "ভাগ্নে"], "features-around-a-mosque": ["মিনার", "গম্বুজ", "মেহরাব", "মিম্বর", "অজুখানা", "জুতার তাক"], "riverbanks-and-water-movement": ["নদীর পাড়", "স্রোত", "ঢেউ", "জোয়ার", "ভাটা", "ঘূর্ণি"], "brightness-and-clear-vision": ["আলো", "অন্ধকার", "মিটমিটে", "তীব্র আলো", "ঝাপসা", "স্পষ্ট"], "getting-around-in-the-rain": ["ঝুম বৃষ্টি", "গুঁড়ি গুঁড়ি বৃষ্টি", "রাস্তায় পানি জমা", "ছাতা মেলা", "বৃষ্টিতে ভেজা", "কাদায় পা আটকে যাওয়া"], "ways-to-keep-food": ["মাছ রোদে শুকানো", "শুঁটকি", "বরফে মাছ রাখা", "খাবার ঢেকে রাখা", "লবণ মাখিয়ে রাখা", "তেলে ডুবিয়ে রাখা"], "small-wear-and-breakage": ["জং ধরা", "পলেস্তারা খসে পড়া", "হাতল ঢিলা হওয়া", "দড়ি ছিঁড়ে যাওয়া", "গিঁট খুলে যাওয়া", "পানি উপচে পড়া"], "simple-stretching-and-footwork": ["হাত ছড়ানো", "হাত তুলে ধরা", "পা মেলে বসা", "পা ভাঁজ করে বসা", "আঙুলে ভর দিয়ে দাঁড়ানো", "পা টিপে হাঁটা"], "tree-and-stem-details": ["গাছের গুঁড়ি", "বাকল", "ডগা", "কাণ্ড", "কচি পাতা", "কাঁটা"], "materials-from-plants-and-animals": ["বেত", "নারকেলের আঁশ", "পশম", "পালক", "ঝিনুকের খোল", "মোম"], "sweet-breakfast-and-pitha": ["সুজি", "সেমাই", "খই", "মুড়কি", "চিতই পিঠা", "পাটিসাপটা"], "parts-of-a-market-fish": ["আঁশ", "মাছের কাঁটা", "ফুলকা", "পাখনা", "মাছের মাথা", "মাছের লেজ"], "six-market-pulses": ["মসুর ডাল", "মুগ ডাল", "মাষকলাই ডাল", "মটর ডাল", "খেসারি ডাল", "ছোলার ডাল"], "sending-post-and-parcels": ["ডাকবাক্স", "ডাকের ছাপ", "কাগজে মোড়ানো জিনিস", "ডাকের থলে", "নিজের ঠিকানা", "পাঠানোর ঠিকানা"], "counting-thirteen-to-eighteen": ["তেরো", "চৌদ্দ", "পনেরো", "ষোলো", "সতেরো", "আঠারো"], "baby-play-and-feeding-things": ["ঝুনঝুনি", "পুতুল", "খেলনা গাড়ি", "কাঠের ঘোড়া", "দুধ খাওয়ানোর বোতল", "বাচ্চার বুকঢাকা কাপড়"], "tree-fruit-and-sap-treats": ["নারকেল", "ডাব", "তাল", "সুপারি", "তালের শাঁস", "খেজুরের রস"], "wetland-animals-around-bangladesh": ["কাঁকড়া", "শামুক", "ঝিনুক", "কুমির", "শুশুক", "জোঁক"], "undoing-and-gathering-actions": ["গিঁট খোলা", "ছিঁড়ে ফেলা", "ছড়িয়ে দেওয়া", "গুটিয়ে নেওয়া", "ঝাঁকিয়ে নেওয়া", "ঝেড়ে ফেলা"], "rice-varieties-at-the-market": ["আতপ চাল", "সেদ্ধ চাল", "পোলাওয়ের চাল", "লাল চাল", "খুদ", "চালের গুঁড়া"], "more-neighborhood-specialty-shops": ["বইয়ের দোকান", "কাপড়ের দোকান", "জুতার দোকান", "ফলের দোকান", "ফুলের দোকান", "মাছের দোকান"], "small-places-around-the-room": ["খাটের তলা", "আলমারির ওপর", "জানালার ধার", "দরজার আড়াল", "ছাদের কিনারা", "দেয়ালের কুলুঙ্গি"], "at-a-bangladeshi-fair": ["মেলা", "নাগরদোলা", "পুতুলনাচ", "ঘোড়ার গাড়ি", "খেলনার দোকান", "মাটির খেলনা"], "making-a-clay-pot": ["মাটি মাখা", "চাকে মাটি বসানো", "পাত্রের মুখ চওড়া করা", "ভেজা পাত্র তুলে নেওয়া", "মাটির পাত্র শুকানো", "মাটির পাত্র পোড়ানো"], "plants-by-ponds-and-fields": ["কচুরিপানা", "শেওলা", "কাশফুল", "নলখাগড়া", "দূর্বা ঘাস", "শোলাগাছ"], "preparing-and-ordering-tea": ["চায়ের পাত্র", "চা পাতা", "দুধ চা", "লাল চা", "আদা চা", "লেবু চা"], "local-fabric-and-cloth-types": ["সুতি কাপড়", "রেশমি কাপড়", "মসলিন", "জামদানি", "নকশিকাঁথা", "খাদি কাপড়"], "working-with-fresh-milk": ["দুধ দোয়ানো", "দুধ ছেঁকে নেওয়া", "দুধ জ্বাল দেওয়া", "দই পাতা", "মাখন তুলে নেওয়া", "ঘি জ্বাল দেওয়া"], "helping-plants-grow": ["ডাল ছাঁটা", "গাছে কলম করা", "চারাকে খুঁটিতে বাঁধা", "ফুল তোলা", "শুকনা পাতা সরানো", "চারার টব বদলানো"], "after-meal-dishwashing": ["হাঁড়ি ভিজিয়ে রাখা", "হাঁড়ির তলা ঘষা", "থালা ধুয়ে নেওয়া", "বাটির পানি ঝরানো", "জালিতে বাসন শুকানো", "থালা একটার ওপর আরেকটা রাখা"], "plants-and-seeds-for-oil": ["সরিষার ফুল", "তিলের গাছ", "সূর্যমুখী", "চিনাবাদামের গাছ", "তিসির দানা", "চালের কুঁড়া"], "colorful-local-garden-flowers": ["গোলাপ", "বেলি ফুল", "রজনীগন্ধা", "কৃষ্ণচূড়া", "নয়নতারা", "অপরাজিতা"], "common-clinic-and-care-tools": ["জ্বর মাপার যন্ত্র", "বুক শোনার যন্ত্র", "রক্তচাপ মাপার যন্ত্র", "চোখের ওষুধ", "বগলে ভর দেওয়ার লাঠি", "দাঁত দেখার আয়না"], "close-family-relationships": ["স্বামী", "বউ", "ছেলে", "মেয়ে", "নাতি", "নাতনি"], "working-parts-of-a-boat": ["নোঙর", "হাল", "পাল", "মাস্তুল", "নৌকার পাটাতন", "নৌকার গলুই"], "washroom-fixtures-and-tools": ["হাত ধোয়ার পাত্র", "গোসলের ঝরনা", "পায়খানা", "পায়খানার ঝাড়নি", "সাবান রাখার পাত্র", "মুখ মোছার কাপড়"], "familiar-parts-of-a-car": ["গাড়ির চাকা", "গাড়ি ঘোরানোর চাকা", "পাশের আয়না", "পেছনের বাতি", "চালকের আসন", "গাড়ির সামনের কাচ"], "parts-of-a-reading-book": ["বইয়ের মলাট", "বইয়ের পিঠ", "বইয়ের পাতা", "বইয়ের ছবি", "পাতা চেনার দাগ", "সূচিপত্র"], "everyday-groups-and-pairs": ["এক জোড়া", "এক গোছা", "এক গাদা", "এক বোঝা", "এক ঝাঁক", "এক দল"], "hair-care-at-home": ["চুল শুকানোর যন্ত্র", "চুলের ঝাড়নি", "চুল ধোয়ার সাবান", "চুলের তেল", "চুলের বাঁধনি", "চুলের চিমটি"], "reading-a-bangla-newspaper": ["খবরের কাগজের প্রথম পাতা", "খবরের বড় শিরোনাম", "ছবির নিচের লেখা", "আবহাওয়ার খবর", "ছোট বিজ্ঞাপন", "খেলার খবর"], "holding-food-for-an-outing": ["খাবার নেওয়ার পাত্র", "পানির বোতল", "খাবারের ঝুড়ি", "গরম রাখার বোতল", "ঠান্ডা রাখার বাক্স", "বরফ জমানোর ছাঁচ"], "getting-through-a-crowded-place": ["সারির শেষে দাঁড়ানো", "আগে ঢুকে পড়া", "পথ আটকে দাঁড়ানো", "ফাঁক দিয়ে যাওয়া", "কাছে এগিয়ে আসা", "এক পাশে সরে যাওয়া"], "welcoming-guests-at-home": ["দরজা ধরে রাখা", "মেহমানের জন্য পাটি পাতা", "বসার আসন এগিয়ে দেওয়া", "পানি এগিয়ে দেওয়া", "খাবারের ঢাকনা সরানো", "মেহমানকে চা ঢেলে দেওয়া"], "counting-nineteen-to-twenty-four": ["উনিশ", "বিশ", "একুশ", "বাইশ", "তেইশ", "চব্বিশ"], "everyday-medicine-shop-terms": ["বড়ি", "বড়ির বোতল", "ওষুধের বাক্স", "ওষুধ মাপার চামচ", "খাওয়ার তরল ওষুধ", "ওষুধের কাগজ"], "ground-and-crushed-kitchen-spices": ["শুকনা মরিচ", "হলুদের গুঁড়া", "মরিচের গুঁড়া", "ধনে গুঁড়া", "সরিষা বাটা", "আদা বাটা"], "sewing-room-tools": ["সেলাইকল", "সুতা পেঁচানোর নলি", "সেলাইয়ের আঙুলঢাকনি", "সুঁই রাখার গদি", "সেলাইয়ের বাক্স", "জামা কাটার ছাঁদ"], "equipment-at-the-playground": ["পিছলে নামার সিঁড়ি", "ওঠানামার দোলনা", "খেলার বল", "ছোড়ার চাকতি", "খেলার জাল", "খেলার বাঁশি"], "things-on-a-performance-stage": ["মঞ্চের পর্দা", "মঞ্চের আলো", "মুখোশ", "মুকুট", "আওয়াজ বড় করার যন্ত্র", "মঞ্চে ওঠার সিঁড়ি"], "things-to-take-on-a-trip": ["পিঠের থলে", "ঘাড়ের বালিশ", "চোখ ঢাকার কাপড়", "মালে নাম লেখার চিহ্ন", "মাল মাপার যন্ত্র", "কাঁধে ঝোলানো পানির পাত্র"], "bed-linens-and-nightwear": ["লেপ", "বিছানার চাদর", "বালিশের ওয়াড়", "কোলবালিশ", "ঘুমানোর পোশাক", "মশারির খুঁটি"], "taking-and-keeping-photos": ["ছবি তোলার যন্ত্র", "ছবি তোলার কাচ", "যন্ত্র রাখার তিনপায়া", "ঝলক দেওয়ার বাতি", "ছবি রাখার বই", "ছবি বাঁধানোর কাঠ"], "parts-of-common-containers": ["বোতলের মুখ", "বোতলের ছিপি", "পেয়ালার হাতল", "হাঁড়ির হাতল", "পাত্রের তলা", "থালার কিনারা"], "buying-fabric-cut-to-size": ["কাপড় মেলে ধরা", "কাপড়ের ভাঁজ খুলে দেখা", "কাপড়ের রং মিলিয়ে দেখা", "কাপড়ে দাগ দেওয়া", "গজে কাপড় মাপা", "থান থেকে কাপড় কাটা"], "wet-cleaning-supplies": ["মেঝে মোছার ঝাড়ু", "কাচ মোছার পাত", "বাসন ধোয়ার সাবান", "বাসন মোছার কাপড়", "পানি ছিটানোর বোতল", "পানি আটকানোর হাতমোজা"], "animals-and-shells-of-the-sea": ["হাঙর", "সামুদ্রিক ঘোড়া", "ছাতামাছ", "তারামাছ", "প্রবাল", "শঙ্খ"], "small-child-care-gear": ["বাচ্চার ঠেলাগাড়ি", "বাচ্চার উঁচু আসন", "চুষনি", "কাপড়ের নেংটি", "বাচ্চার গা মোড়ানোর কাপড়", "কোলে বাঁধার কাপড়"], "ways-of-carrying-things": ["এক হাতে নেওয়া", "দুই হাতে নেওয়া", "নিচ থেকে তুলে ধরা", "মাথায় নিয়ে যাওয়া", "পিঠে বওয়া", "দুজনে ধরে নেওয়া"], "bhorta-served-with-rice": ["আলু ভর্তা", "বেগুন ভর্তা", "শুঁটকি ভর্তা", "ডাল ভর্তা", "ধনেপাতা ভর্তা", "সরিষা ভর্তা"], "ways-of-handling-money": ["জমা দেওয়া", "টাকা তোলা", "টাকা পাঠানো", "টাকা ধার নেওয়া", "ধার শোধ করা", "হিসাব মেলানো"], "organizing-paper-at-a-desk": ["কাগজ আটকানোর যন্ত্র", "কাগজের খাপ", "কাগজ ফুটো করার যন্ত্র", "কাগজ ধরার চিমটি", "কাগজ কুচি করার যন্ত্র", "কাগজ রাখার তাক"], "parts-and-problems-of-teeth": ["মাড়ি", "সামনের দাঁত", "পেছনের দাঁত", "দাঁতের ফাঁক", "দাঁতে গর্ত", "বাঁধানো দাঁত"], "cuts-at-a-bangladeshi-meat-shop": ["মুরগির রান", "মুরগির ডানা", "মুরগির কলিজা", "গরুর পাঁজর", "গরুর কিমা", "মজ্জাওয়ালা হাড়"], "street-service-vehicles": ["ময়লা নেওয়ার গাড়ি", "দমকলের গাড়ি", "রোগী নেওয়ার গাড়ি", "থানার গাড়ি", "পানি ছিটানোর গাড়ি", "মালবাহী গাড়ি"], "fire-safety-tools-around-buildings": ["আগুন নেভানোর যন্ত্র", "দমকলের নল", "আগুনের ঘণ্টা", "আগুনের খবর দেওয়ার বোতাম", "দমকলের টুপি", "আগুন ঢাকার চাদর"], "parts-of-an-everyday-umbrella": ["ছাতার কাপড়", "ছাতার শিক", "ছাতার বাঁট", "ছাতার ডাঁট", "ছাতার মাথা", "ছাতা বাঁধার ফিতা"], "ways-of-resting-and-sleeping": ["চিত হয়ে শোয়া", "উপুড় হয়ে শোয়া", "কাত হয়ে শোয়া", "নাক ডাকা", "ঢুলে পড়া", "ঘুমের মধ্যে কথা বলা"], "familiar-home-and-personal-scents": ["আতর", "গোলাপজল", "আগরবাতি", "ধূপদানি", "কর্পূর", "সুগন্ধি"], "nuts-and-dried-fruit-at-the-market": ["কাঠবাদাম", "কাজুবাদাম", "পেস্তা", "আখরোট", "কিশমিশ", "আলুবোখারা"], "objects-for-everyday-exercise": ["হাতে তোলার ওজন", "হাতলওয়ালা ওজন", "হাঁটার যন্ত্র", "ব্যায়ামের পাটি", "পা চালানোর যন্ত্র", "ব্যায়ামের টানফিতা"], "parts-inside-common-fruits": ["ফলের শাঁস", "আমের আঁটি", "আঙুরের বিচি", "লেবুর কোয়া", "আপেলের মাঝখান", "তরমুজের সাদা অংশ"], "tools-for-serving-a-meal-out": ["খাবারের তালিকা", "খাবার আনার থালা", "মরিচ পেষার কল", "চাটনির বাটি", "ঝোল রাখার পাত্র", "গরম ধরার হাতমোজা"], "writing-and-correcting-on-paper": ["লেখা কেটে দেওয়া", "বানান ঠিক করা", "দেখে দেখে লেখা", "লেখার নিচে দাগ দেওয়া", "খালি ঘর ভরা", "পাতার পাশে লেখা"], "everyday-actions-at-the-front-door": ["দরজার ঘণ্টা বাজানো", "দরজার ফুটো দিয়ে দেখা", "চাবি দিয়ে তালা খোলা", "দরজা ভেজিয়ে রাখা", "দরজা ঠেস দিয়ে রাখা", "দরজায় পা মুছে নেওয়া"], "fittings-for-a-water-line": ["নল জোড়ার প্যাঁচ", "নলের বাঁক", "কলের মাথার জালি", "কলের চাকতি", "পানি বন্ধ করার চাবি", "নলের প্যাঁচের ফিতা"], "making-and-looking-at-loaf-bread": ["খামিরের দানা", "ফুলে ওঠা খামির", "পাউরুটির ছাঁচ", "চুল্লির তক্তা", "পাউরুটির শক্ত ধার", "পাউরুটির নরম ভেতর"], "signs-around-roads-and-buildings": ["ধূমপান মানা", "এই পানি খাওয়া যাবে না", "গাড়ি রাখা মানা", "সামনে রাস্তার কাজ চলছে", "নিচে নামার পথ", "পিছলে পড়ার ভয়"], "taking-a-ride-around-town": ["গাড়ি থামাতে হাত তোলা", "গাড়িতে পা রাখা", "হাতল ধরে দাঁড়ানো", "জানালা দিয়ে বাইরে দেখা", "বসার জায়গা ছেড়ে দেওয়া", "নামার জন্য ডাকা"], "care-and-fit-of-everyday-shoes": ["জুতা চকচকে করা", "জুতার কালি", "জুতা পরিষ্কারের ঝাড়নি", "জুতায় পা ঢোকানোর পাত", "জুতার ভেতরের তলা", "জুতার গোড়া"], "people-who-service-a-home": ["পানির মিস্ত্রি", "বিদ্যুতের মিস্ত্রি", "ময়লা নেওয়ার লোক", "পোকা মারার লোক", "বাসা পরিষ্কারের লোক", "বাসা বদলের লোক"], "eyeglass-parts-and-eye-shop-objects": ["চশমার কাচ", "চশমার ডাঁটি", "নাকে ঠেকার পাটি", "চশমা মোছার কাপড়", "রোদচশমা", "চোখ মাপার ছক"], "asking-for-help-during-bangla-practice": ["আরেকবার বলেন", "একটু আস্তে বলেন", "এটার মানে কী?", "এটাকে কী বলে?", "আমি ঠিক বলেছি?", "একটু লিখে দেন"], "heights-and-reach-relative-to-the-body": ["হাতের নাগালে", "হাতের নাগালের বাইরে", "চোখের সমান", "মাথার ওপর দিয়ে", "হাঁটুপানি", "কোমরপানি"], "street-repair-equipment": ["মাটি কাটার গাড়ি", "ঢালাই মেশানোর যন্ত্র", "কাজের শক্ত টুপি", "রাস্তার কমলা চিহ্ন", "কাজের উজ্জ্বল জামা", "রাস্তা চাপার গাড়ি"], "first-conversations-with-neighbors": ["ওয়ালাইকুম আসসালাম", "কেমন আছেন?", "ভালো আছি", "আপনার নাম কী?", "আমি এখানে নতুন", "বাংলা শিখছি"], "pointing-to-things-and-places": ["এটা", "ওটা", "এগুলো", "ওগুলো", "এখানে", "ওখানে"], "first-questions-and-requests-at-a-shop": ["কত করে?", "এটা আছে?", "শেষ হয়ে গেছে", "অল্প করে দেন", "আরেকটা দেন", "থলেতে দেন"], "ordering-simple-food-and-water": ["এখানে খাব", "সঙ্গে নেব", "ঝাল কম দেন", "মাংস ছাড়া দেন", "একটু পানি দেন", "আর লাগবে না"], "counting-twenty-five-to-thirty": ["পঁচিশ", "ছাব্বিশ", "সাতাশ", "আটাশ", "উনত্রিশ", "ত্রিশ"], "finding-a-home-by-its-address": ["বাসার ঠিকানা", "রাস্তার নাম", "মহল্লা", "নিচতলা", "তিনতলার বাসা", "পাশের বাসা"], "taking-a-neighborhood-rickshaw": ["রিকশা", "রিকশাওয়ালা", "যাবেন ভাই?", "ভাড়া কত?", "দুজন যাব", "ঠিক আছে, চলেন"], "directions-with-a-bridge-and-a-turn": ["পুলের আগে", "মোড়ের পরে", "এপারে", "ওপারে", "এই রাস্তা ধরে যান", "ওই গলি দিয়ে যান"], "setting-a-day-and-a-time": ["গতকাল", "আজ", "কাল আসব", "পরশু যাব", "এখনই", "একটু পরে"], "simple-replies-when-listening": ["বুঝতে পেরেছি", "বুঝতে পারি নাই", "জানি না", "মনে আছে", "মনে পড়ছে না", "দেখি তো"], "ordinary-meals-through-the-day": ["সকালের নাশতা", "দুপুরের খাবার", "বিকেলের নাশতা", "রাতের খাবার", "তরকারি", "একসঙ্গে খাওয়া"], "noticing-when-someone-is-free": ["ব্যস্ত", "সময় আছে", "কাজ শুরু করা", "কাজ চলছে", "কাজ শেষ", "একটু বিরতি"], "pointing-out-common-pains": ["গলা ব্যথা", "কান ব্যথা", "চোখ জ্বালা", "বুক ব্যথা", "হাতে ব্যথা", "পায়ে ব্যথা"], "short-requests-to-move-an-object": ["এটা নিয়ে আসেন", "ওটা নিয়ে যান", "এখানে রেখে যান", "ফিরিয়ে দেন", "একটু সরান", "একটু ধরে রাখেন"], "everyday-likes-and-needs": ["ভালো লাগে", "ভালো লাগে না", "দরকার আছে", "দরকার নাই", "এটাই চাই", "থাক, পরে দেখব"], "reading-common-prices-in-taka": ["পঞ্চাশ টাকা", "একশ টাকা", "দুইশ টাকা", "পাঁচশ টাকা", "এক হাজার টাকা", "দুই হাজার টাকা"], "reading-hours-and-minutes": ["একটা বাজে", "সাড়ে একটা", "সোয়া দুইটা", "পৌনে তিনটা", "চারটা দশ", "পাঁচটা বাজতে দশ"], "asking-when-and-how-long": ["আজ কী বার?", "আজ কত তারিখ?", "কয়টার সময়?", "কতক্ষণ লাগবে?", "দেরি হবে", "সময়মতো"], "asking-for-urgent-everyday-help": ["একটু সাহায্য করেন", "চিকিৎসা দরকার", "থানায় খবর দেন", "বাসায় খবর দেন", "একটু বসতে দেন", "আমার সঙ্গে থাকেন"], "finding-basic-facilities-in-a-new-place": ["টয়লেট কোথায়?", "খাওয়ার পানি কোথায়?", "হাত ধোয়ার জায়গা কোথায়?", "এখানে বসতে পারি?", "বের হব কোন দিক দিয়ে?", "জুতা কোথায় রাখব?"], "exchanging-simple-messages": ["খবর পাঠান", "ছবি পাঠান", "ঠিকানা পাঠান", "কথা শুনছেন?", "কথা কেটে গেল", "দেখে জানাব"], "reporting-first-week-home-problems": ["পানি আসছে না", "গরম পানি আছে?", "পাখা চলছে না", "চাবি ঘুরছে না", "মশা ঢুকছে", "চুলা জ্বলছে না"], "people-we-mean-when-we-speak": ["আমি", "আপনি", "উনি", "আমরা", "আপনারা", "ওনারা"], "short-reactions-and-conversation-replies": ["সমস্যা নাই", "ভুল হয়েছে", "সত্যি?", "একটু দাঁড়ান", "এখন যেতে হবে", "আবার দেখা হবে"], "checking-what-to-pay-and-what-comes-back": ["মোট কত হলো?", "কিছু কম হবে?", "বাকি কত?", "ফেরত টাকা", "কাকে টাকা দেব?", "পুরোটা দিয়েছি"], "taking-a-local-bus": ["বাস এসে গেছে", "এখানে বাস ধরব", "কোথায় টিকিট কাটব?", "টিকিটটা রেখে দেন", "জানালার পাশে বসব", "ভাড়াটা নেন"], "asking-where-a-bus-goes": ["এই বাস কোথায় যায়?", "বাসটা এখানে থামে?", "বাস বদলাতে হবে?", "কোনো সিট খালি আছে?", "পরের স্টপে নামব", "এখানেই নামিয়ে দেন"], "paying-a-shop-with-a-phone": ["বিকাশে দেব", "নম্বরটা বলেন", "কিউআর কোড স্ক্যান করেন", "টাকা যায় নাই", "টাকা পেয়েছেন?", "নগদ টাকা দেব"], "finding-your-way-at-a-clinic": ["আগে কোথায় নাম লিখাব?", "ডাক্তার দেখাতে এসেছি", "নার্সকে ডাকেন", "রোগী বসে আছেন", "আমার পালা কখন?", "এখানে অপেক্ষা করেন"], "public-washroom-essentials": ["টিস্যুটা দেন", "হাত ধোয়ার সাবান", "পানি ছাড়ার বোতাম", "নল দিয়ে ধুই", "ভেতরে লোক আছে", "এটা খালি আছে"], "buying-groceries-to-cook": ["আধা কেজি", "এক কেজি", "ছোট প্যাকেট", "খোলা ডাল আছে?", "মাছটা কেটে দেন", "মাথাটা আলাদা দেন"], "finding-your-way-into-an-apartment": ["লিফট", "একতলা ওপরে", "একতলা নিচে", "ফ্ল্যাট নম্বর", "আমি মেহমান", "ভেতরে আসব?"], "working-out-whose-things-they-are": ["এটা কার?", "এটা আমার", "এটা আপনার", "এটা ওনার", "এটা আমাদের", "এটা ওনাদের"], "asking-about-medicine-instructions": ["খাওয়ার আগে", "খাওয়ার পরে", "দিনে কয়বার?", "কত দিন খাব?", "পার্শ্বপ্রতিক্রিয়া আছে?", "আগের প্রেসক্রিপশন"], "taking-an-app-ride": ["গাড়ি বুক করেন", "লোকেশন পিন", "গাড়ির নম্বর প্লেট", "ড্রাইভারকে ফোন দেন", "কোথায় দাঁড়িয়ে আছেন?", "বড় গেটের সামনে আছি"], "checking-food-ingredients-before-ordering": ["এতে কী কী আছে?", "এতে বাদাম আছে?", "আমার অ্যালার্জি আছে", "আলাদা করে দেন", "চিনি ছাড়া দেন", "বরফ ছাড়া দেন"], "buying-and-refilling-drinking-water": ["সিল করা বোতল", "সিল খোলা", "পানির ডিসপেনসার", "বোতলটা ভরে দেন", "পানির জার", "খালি জারটা নিয়ে যান"], "crossing-a-busy-street": ["লাল বাতিতে থামি", "পুলিশ থামতে বলছেন", "ওপর দিয়ে পার হই", "রাস্তা দুই ভাগে", "গাড়ি আটকে আছে", "শুধু একদিকে যায়"], "making-and-returning-phone-calls": ["নম্বর ডায়াল করেন", "ফোনটা ধরেন", "লাইন ব্যস্ত", "ফোন বন্ধ", "মিসড কল", "পরে ফোন দেব"], "checking-what-rent-includes": ["মাসে কত ভাড়া?", "গ্যাস বিল", "কারেন্ট বিল", "সার্ভিস চার্জ", "পানির বিল কি ভাড়ার মধ্যে?", "গেট কয়টায় বন্ধ হয়?"], "checking-a-route-on-foot": ["সোজা যেতে থাকেন", "সামনের মোড়ে ঘুরেন", "এই রাস্তা না", "উল্টো দিকে যাচ্ছেন", "হেঁটে যাওয়া যাবে?", "আর কত দূর?"], "reporting-repairs-to-a-landlord": ["কল থেকে পানি পড়ছে", "পানি নামছে না", "জানালা বন্ধ হয় না", "দেয়াল ভিজে গেছে", "আজই দেখতে আসবেন?", "কখন ঠিক করে দেবেন?"], "describing-what-is-wrong-at-a-clinic": ["চোখে পানি পড়ছে", "নাক দিয়ে পানি পড়ছে", "কথা বললেই হাঁপাচ্ছি", "শরীর কাঁপছে", "সকাল থেকে", "গত রাত থেকে"], "receiving-a-delivery-at-home": ["ডেলিভারির লোক", "পার্সেল এসেছে", "দরজার সামনে রাখেন", "আমি নিচে আসছি", "প্যাকেটটা ছেঁড়া", "এটা আমার পার্সেল না"], "trying-on-clothes-at-a-shop": ["এটা কী সাইজ?", "আরেকটু বড় সাইজ দেন", "পরে দেখতে পারি?", "ট্রায়াল রুম", "মাপ ঠিক আছে", "অন্য রং দেখান"], "knowing-common-city-transport": ["ট্রেন ছেড়ে যাচ্ছে", "ওপর দিয়ে চলে", "সিএনজি", "অটো", "পা দিয়ে চালাই", "হোন্ডা"], "talking-at-a-meal-as-a-guest": ["বসে খেয়ে যান", "হাত ধুয়ে আসি", "আরেকটু ভাত নেবেন?", "নিজে নিয়ে নেন", "আর খেতে পারব না", "খুব মজা হয়েছে"], "giving-your-details-on-a-form": ["পুরো নাম", "জন্মতারিখ", "ফোন নম্বর", "ইমেইল ঠিকানা", "বর্তমান ঠিকানা", "স্থায়ী ঠিকানা"], "recognizing-atm-and-card-payment-terms": ["এখানে টাকা তুলি", "কার্ডটা সঙ্গে এনেছি", "নম্বর ঢেকে টিপেন", "রসিদটা সঙ্গে নেন", "টাকা বের হয় নাই", "কার্ড আটকে গেছে"], "continuing-a-first-conversation": ["কোথায় থাকেন?", "এই পাশেই থাকি", "কোথা থেকে এসেছেন?", "ঢাকা থেকে এসেছি", "কাছেই কাজ করি", "এখানে পড়াশোনা করি"], "people-children-meet-at-school": ["শিক্ষক", "শিক্ষিকা", "ছাত্র", "ছাত্রী", "প্রধান শিক্ষক", "দপ্তরি"], "childrens-pencil-and-paper-things": ["পেনসিল", "রবার", "পেনসিল কাটার কল", "দাগ টানার স্কেল", "ফাঁকা পাতা", "অক্ষর"], "short-classroom-directions-for-kids": ["হাত তোলো", "বসে পড়ো", "জায়গা বদলাও", "চুপচাপ শোনো", "জোরে পড়ো", "একবারে একজন"], "landmarks-of-a-school-day": ["স্কুলের ফটক", "সকালের সারি", "পড়া শুরু", "দুপুরের বিরতি", "ছুটির ঘণ্টা", "বাড়ি ফেরার সময়"], "joining-a-game-with-friends": ["আমিও খেলতে পারি?", "আমাদের দলে আসো", "তোমার পালা", "আমি কখন খেলব?", "একসঙ্গে খেলি", "আবার খেলি"], "sharing-and-borrowing-with-friends": ["একটু ধার দেবে?", "ফিরিয়ে দেব", "ভাগ করে খাই", "একটা করে নাও", "এখন ব্যবহার করছি", "একটু পরে নিও"], "settling-a-small-disagreement": ["এটা কোরো না", "আমার লাগছে", "ইচ্ছে করে করি নাই", "আমাকে মাফ করো", "আমি ঠিক করে দিই", "আবার বন্ধু হই"], "telling-a-grown-up-about-a-playground-injury": ["আমি পড়ে গেছি", "হাঁটুতে লেগেছে", "ছড়ে গেছে", "উঠতে পারছি না", "একটু হাত ধরেন", "আম্মুকে ডাকেন"], "asking-a-teacher-for-permission": ["বাইরে যেতে পারি?", "পানি খেতে পারি?", "হাত ধুতে যাব", "ঘরে ঢুকতে পারি?", "কাঁচিটা নিতে পারি?", "টয়লেটে যেতে পারি?"], "things-children-learn-at-school": ["অঙ্ক", "বাংলা পড়া", "বিজ্ঞান", "ছবি আঁকার সময়", "গান শেখা", "শরীরচর্চা"], "getting-through-homework": ["বাড়ির পড়া আছে", "আগে কোনটা করব?", "অঙ্কটা বুঝি নাই", "একটা উদাহরণ দেখান", "শেষ করেছি", "খাতাটা দেখেন"], "listening-to-a-childrens-story": ["গল্প", "গল্পের মানুষ", "গল্পের জায়গা", "আগে কী হলো?", "তারপর কী হলো?", "শেষে কী হলো?"], "checking-classwork-instructions": ["কোন পাতায়?", "কত লাইন লিখব?", "এখান থেকে শুরু করি?", "দুটোই করতে হবে?", "এতটুকু করেছি", "আর কতটা বাকি?"], "getting-ready-for-school-at-home": ["জামা পরে নাও", "জুতার ফিতা বাঁধো", "ব্যাগে বই ঢোকাও", "খাবারটা সঙ্গে নাও", "স্কুলে দেরি হচ্ছে", "চলো, বের হই"], "waiting-for-a-trusted-school-pickup": ["আমার আব্বু আসবেন", "আমি এখানে অপেক্ষা করব", "আমি একা যাব না", "আমাকে নিতে কেউ আসে নাই", "বাড়িতে ফোন দেন", "আমার সঙ্গে আসবেন?"], "children-tidying-up-at-home": ["খেলনা গুছাও", "বইগুলো তাকে রাখো", "ময়লাটা তুলে ফেলো", "পানিটা মুছে দাও", "ভেজা জামা ঝুলিয়ে দাও", "শুকনা জামা ভাঁজ করো"], "making-plans-with-a-friend": ["বিকেলে আসবে?", "খেলতে কয়টায় আসব?", "একটু আগে এসো", "আজ আসতে পারব না", "অন্য দিন খেলি", "শুক্রবার দেখা হবে"], "childrens-ball-play-directions": ["বলটা ধরো", "আমার দিকে ছুড়ো", "আস্তে দাও", "পা দিয়ে মারো", "বলটা গড়িয়ে দাও", "বলটা নিয়ে এসো"], "cutting-folding-and-coloring-paper": ["কাগজ চেপে ধরো", "দাগ ধরে কাটো", "মাঝখানে ভাঁজ করো", "আঠা লাগাও", "দুইটা জোড়া দাও", "ভেতরে রং করো"], "expressing-comfort-and-rest-needs": ["এত আওয়াজে পারছি না", "অন্ধকারে ভয় লাগছে", "একটু একা থাকব", "পাশে বসবে?", "একটু বিশ্রাম চাই", "আমি বাড়ি যেতে চাই"], "finding-lost-things-at-school": ["ব্যাগটা হারিয়ে গেছে", "শেষ কোথায় রেখেছিলে?", "এখানে খুঁজে দেখো", "পেয়ে গেছি", "আমার নাম লেখা আছে", "জমা দিয়ে দাও"], "words-sentences-and-answers-for-kids": ["একটা শব্দ", "পুরো বাক্য", "বানানটা বলো", "আস্তে করে পড়ো", "প্রশ্ন করো", "জবাব দাও"], "steps-for-children-to-wash-hands": ["কলটা খোলো", "হাত ভেজাও", "সাবান মাখো", "আঙুলের ফাঁকে ঘষো", "সাবানটা ধুয়ে ফেলো", "হাতটা মুছে নাও"], "standing-and-stepping-in-a-game": ["আমার পাশে দাঁড়াও", "নিজের জায়গায় যাও", "এক পা সামনে", "এক পা পেছনে", "দাগের এপাশে দাঁড়াও", "দাগের ওপাশে দাঁড়াও"], "how-old-children-are": ["তোমার বয়স কত?", "আমার আট বছর", "এবার নয় হবে", "আমরা একই বয়সী", "আমার চেয়ে বড়", "আমার চেয়ে ছোট"]};

@@ -1206,6 +1206,101 @@
   "talking-at-a-meal-as-a-guest": [
    "food",
    "talk"
+  ],
+  "people-children-meet-at-school": [
+   "people",
+   "talk"
+  ],
+  "childrens-pencil-and-paper-things": [
+   "talk",
+   "home"
+  ],
+  "short-classroom-directions-for-kids": [
+   "talk"
+  ],
+  "landmarks-of-a-school-day": [
+   "getting-around",
+   "numbers"
+  ],
+  "joining-a-game-with-friends": [
+   "people",
+   "talk"
+  ],
+  "sharing-and-borrowing-with-friends": [
+   "people",
+   "talk"
+  ],
+  "settling-a-small-disagreement": [
+   "people",
+   "talk"
+  ],
+  "telling-a-grown-up-about-a-playground-injury": [
+   "body",
+   "talk"
+  ],
+  "asking-a-teacher-for-permission": [
+   "talk"
+  ],
+  "things-children-learn-at-school": [
+   "talk"
+  ],
+  "getting-through-homework": [
+   "home",
+   "talk"
+  ],
+  "listening-to-a-childrens-story": [
+   "talk",
+   "people"
+  ],
+  "checking-classwork-instructions": [
+   "talk"
+  ],
+  "getting-ready-for-school-at-home": [
+   "home",
+   "talk"
+  ],
+  "waiting-for-a-trusted-school-pickup": [
+   "people",
+   "talk"
+  ],
+  "children-tidying-up-at-home": [
+   "home",
+   "talk"
+  ],
+  "making-plans-with-a-friend": [
+   "people",
+   "numbers"
+  ],
+  "childrens-ball-play-directions": [
+   "people",
+   "talk"
+  ],
+  "cutting-folding-and-coloring-paper": [
+   "home",
+   "talk"
+  ],
+  "expressing-comfort-and-rest-needs": [
+   "people",
+   "talk"
+  ],
+  "finding-lost-things-at-school": [
+   "home",
+   "talk"
+  ],
+  "words-sentences-and-answers-for-kids": [
+   "talk"
+  ],
+  "steps-for-children-to-wash-hands": [
+   "body",
+   "home"
+  ],
+  "standing-and-stepping-in-a-game": [
+   "people",
+   "talk"
+  ],
+  "how-old-children-are": [
+   "people",
+   "numbers"
   ]
  }
 }

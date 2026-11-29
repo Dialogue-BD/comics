@@ -121646,6 +121646,9350 @@ window.PTB_NURTURER = {
      }
     ]
    }
+  },
+  "people-children-meet-at-school": {
+   "male-classroom-teacher": {
+    "word": {
+     "id": "people-children-meet-at-school--male-classroom-teacher--word--b599745767d5537a",
+     "text": "শিক্ষক",
+     "fallback": [
+      {
+       "word": "male-classroom-teacher"
+      }
+     ]
+    },
+    "ask": {
+     "id": "people-children-meet-at-school--male-classroom-teacher--ask--d6a0461c992710c4",
+     "text": "শিক্ষক। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "male-classroom-teacher"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “male teacher teaching in a school classroom”? Show me."
+    },
+    "yes": {
+     "id": "people-children-meet-at-school--male-classroom-teacher--yes--8cd4c734064d5bb6",
+     "text": "একদম ঠিক। শিক্ষক।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "male-classroom-teacher"
+      }
+     ],
+     "english": "Exactly right! This is “male teacher teaching in a school classroom”."
+    },
+    "recast": {
+     "id": "people-children-meet-at-school--male-classroom-teacher--recast--b585eb3eb1989998",
+     "text": "এই ছবিটা দেখুন। শিক্ষক।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "male-classroom-teacher"
+      }
+     ],
+     "english": "Look at this picture. This is “male teacher teaching in a school classroom”."
+    },
+    "examples": [
+     {
+      "id": "people-children-meet-at-school--male-classroom-teacher--example-1--b872fa558bb29907",
+      "text": "আমাদের শিক্ষক বোর্ডে লিখছেন",
+      "fallback": [
+       {
+        "clip": "b872fa558bb299079a9b"
+       }
+      ]
+     }
+    ]
+   },
+   "female-classroom-teacher": {
+    "word": {
+     "id": "people-children-meet-at-school--female-classroom-teacher--word--1baba624ee80334a",
+     "text": "শিক্ষিকা",
+     "fallback": [
+      {
+       "word": "female-classroom-teacher"
+      }
+     ]
+    },
+    "ask": {
+     "id": "people-children-meet-at-school--female-classroom-teacher--ask--eef65facb6703a20",
+     "text": "শিক্ষিকা। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "female-classroom-teacher"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “female teacher teaching in a school classroom”? Show me."
+    },
+    "yes": {
+     "id": "people-children-meet-at-school--female-classroom-teacher--yes--11c534b7325c17a3",
+     "text": "বাহ্। শিক্ষিকা।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "female-classroom-teacher"
+      }
+     ],
+     "english": "Wow! This is “female teacher teaching in a school classroom”."
+    },
+    "recast": {
+     "id": "people-children-meet-at-school--female-classroom-teacher--recast--f3d99ce71b15e6d1",
+     "text": "এই ছবিটা দেখুন। শিক্ষিকা।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "female-classroom-teacher"
+      }
+     ],
+     "english": "Look at this picture. This is “female teacher teaching in a school classroom”."
+    },
+    "examples": [
+     {
+      "id": "people-children-meet-at-school--female-classroom-teacher--example-1--83798525c419b2d4",
+      "text": "শিক্ষিকা আমার খাতা দেখছেন",
+      "fallback": [
+       {
+        "clip": "83798525c419b2d4c252"
+       }
+      ]
+     }
+    ]
+   },
+   "male-pupil-at-school": {
+    "word": {
+     "id": "people-children-meet-at-school--male-pupil-at-school--word--37473b9c96278601",
+     "text": "ছাত্র",
+     "fallback": [
+      {
+       "word": "male-pupil-at-school"
+      }
+     ]
+    },
+    "ask": {
+     "id": "people-children-meet-at-school--male-pupil-at-school--ask--af65950bd6f0c93c",
+     "text": "মন দিয়ে শুনুন। ছাত্র। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "male-pupil-at-school"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “schoolboy taking part in class”."
+    },
+    "yes": {
+     "id": "people-children-meet-at-school--male-pupil-at-school--yes--08450b3a28b6c504",
+     "text": "একদম ঠিক। ছাত্র।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "male-pupil-at-school"
+      }
+     ],
+     "english": "Exactly right! This is “schoolboy taking part in class”."
+    },
+    "recast": {
+     "id": "people-children-meet-at-school--male-pupil-at-school--recast--e9b97e26d83e5d02",
+     "text": "এই ছবিটা দেখুন। ছাত্র।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "male-pupil-at-school"
+      }
+     ],
+     "english": "Look at this picture. This is “schoolboy taking part in class”."
+    },
+    "examples": [
+     {
+      "id": "people-children-meet-at-school--male-pupil-at-school--example-1--087b58514f95997d",
+      "text": "ছাত্রটা নতুন পড়া পড়ছে",
+      "fallback": [
+       {
+        "clip": "087b58514f95997d3e14"
+       }
+      ]
+     }
+    ]
+   },
+   "female-pupil-at-school": {
+    "word": {
+     "id": "people-children-meet-at-school--female-pupil-at-school--word--2194678fb102e46b",
+     "text": "ছাত্রী",
+     "fallback": [
+      {
+       "word": "female-pupil-at-school"
+      }
+     ]
+    },
+    "ask": {
+     "id": "people-children-meet-at-school--female-pupil-at-school--ask--fa14804988ab4adf",
+     "text": "ছাত্রী। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "female-pupil-at-school"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “schoolgirl taking part in class”? Show me."
+    },
+    "yes": {
+     "id": "people-children-meet-at-school--female-pupil-at-school--yes--1a5a53e4e4f2982a",
+     "text": "শাবাশ। ছাত্রী।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "female-pupil-at-school"
+      }
+     ],
+     "english": "Well done! This is “schoolgirl taking part in class”."
+    },
+    "recast": {
+     "id": "people-children-meet-at-school--female-pupil-at-school--recast--de9b73a9535bf234",
+     "text": "এই ছবিটা দেখুন। ছাত্রী।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "female-pupil-at-school"
+      }
+     ],
+     "english": "Look at this picture. This is “schoolgirl taking part in class”."
+    },
+    "examples": [
+     {
+      "id": "people-children-meet-at-school--female-pupil-at-school--example-1--dbc0c60f2bb88214",
+      "text": "ছাত্রীটা খাতায় লিখছে",
+      "fallback": [
+       {
+        "clip": "dbc0c60f2bb8821427ce"
+       }
+      ]
+     }
+    ]
+   },
+   "head-teacher-at-school": {
+    "word": {
+     "id": "people-children-meet-at-school--head-teacher-at-school--word--c4d3acb95864cbd2",
+     "text": "প্রধান শিক্ষক",
+     "fallback": [
+      {
+       "word": "head-teacher-at-school"
+      }
+     ]
+    },
+    "ask": {
+     "id": "people-children-meet-at-school--head-teacher-at-school--ask--e21dbf42101ef61e",
+     "text": "মন দিয়ে শুনুন। প্রধান শিক্ষক। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "head-teacher-at-school"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “head teacher in a school office”."
+    },
+    "yes": {
+     "id": "people-children-meet-at-school--head-teacher-at-school--yes--62dc69ab8ee14f03",
+     "text": "বাহ্। প্রধান শিক্ষক।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "head-teacher-at-school"
+      }
+     ],
+     "english": "Wow! This is “head teacher in a school office”."
+    },
+    "recast": {
+     "id": "people-children-meet-at-school--head-teacher-at-school--recast--e468101b5e97efee",
+     "text": "এই ছবিটা দেখুন। প্রধান শিক্ষক।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "head-teacher-at-school"
+      }
+     ],
+     "english": "Look at this picture. This is “head teacher in a school office”."
+    },
+    "examples": [
+     {
+      "id": "people-children-meet-at-school--head-teacher-at-school--example-1--516043a10abce4a8",
+      "text": "আজ প্রধান শিক্ষক আমাদের সঙ্গে কথা বলবেন",
+      "fallback": [
+       {
+        "clip": "516043a10abce4a8e472"
+       }
+      ]
+     }
+    ]
+   },
+   "school-caretaker": {
+    "word": {
+     "id": "people-children-meet-at-school--school-caretaker--word--d26ad0b1c60fee8d",
+     "text": "দপ্তরি",
+     "fallback": [
+      {
+       "word": "school-caretaker"
+      }
+     ]
+    },
+    "ask": {
+     "id": "people-children-meet-at-school--school-caretaker--ask--5e255f8ce1d88539",
+     "text": "মন দিয়ে শুনুন। দপ্তরি। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "school-caretaker"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “caretaker responsible for opening a school classroom”."
+    },
+    "yes": {
+     "id": "people-children-meet-at-school--school-caretaker--yes--0ad3715be69706a2",
+     "text": "খুব ভালো। দপ্তরি।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "school-caretaker"
+      }
+     ],
+     "english": "Very good! This is “caretaker responsible for opening a school classroom”."
+    },
+    "recast": {
+     "id": "people-children-meet-at-school--school-caretaker--recast--4190d77ebfd010b0",
+     "text": "এই ছবিটা দেখুন। দপ্তরি।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "school-caretaker"
+      }
+     ],
+     "english": "Look at this picture. This is “caretaker responsible for opening a school classroom”."
+    },
+    "examples": [
+     {
+      "id": "people-children-meet-at-school--school-caretaker--example-1--f609c61b168e0245",
+      "text": "দপ্তরি দরজা খুলে দিয়েছেন",
+      "fallback": [
+       {
+        "clip": "f609c61b168e024512d2"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "childrens-pencil-and-paper-things": {
+   "school-graphite-pencil": {
+    "word": {
+     "id": "childrens-pencil-and-paper-things--school-graphite-pencil--word--b321e6f8828333e0",
+     "text": "পেনসিল",
+     "fallback": [
+      {
+       "word": "school-graphite-pencil"
+      }
+     ]
+    },
+    "ask": {
+     "id": "childrens-pencil-and-paper-things--school-graphite-pencil--ask--d61eb97926755e81",
+     "text": "খুঁজে দেখুন। পেনসিল।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "school-graphite-pencil"
+      }
+     ],
+     "english": "Find “wooden graphite pencil for schoolwork”."
+    },
+    "yes": {
+     "id": "childrens-pencil-and-paper-things--school-graphite-pencil--yes--ab2b18972ae7bac0",
+     "text": "বাহ্। পেনসিল।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "school-graphite-pencil"
+      }
+     ],
+     "english": "Wow! This is “wooden graphite pencil for schoolwork”."
+    },
+    "recast": {
+     "id": "childrens-pencil-and-paper-things--school-graphite-pencil--recast--1bc65e19d935490e",
+     "text": "এই ছবিটা দেখুন। পেনসিল।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "school-graphite-pencil"
+      }
+     ],
+     "english": "Look at this picture. This is “wooden graphite pencil for schoolwork”."
+    },
+    "examples": [
+     {
+      "id": "childrens-pencil-and-paper-things--school-graphite-pencil--example-1--94907d6f92bb3af5",
+      "text": "পেনসিলটা একটু দাও",
+      "fallback": [
+       {
+        "clip": "94907d6f92bb3af59537"
+       }
+      ]
+     }
+    ]
+   },
+   "school-pencil-eraser": {
+    "word": {
+     "id": "childrens-pencil-and-paper-things--school-pencil-eraser--word--77ec014455a49f0d",
+     "text": "রবার",
+     "fallback": [
+      {
+       "word": "school-pencil-eraser"
+      }
+     ]
+    },
+    "ask": {
+     "id": "childrens-pencil-and-paper-things--school-pencil-eraser--ask--d345ae303c508a1e",
+     "text": "খুঁজে দেখুন। রবার।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "school-pencil-eraser"
+      }
+     ],
+     "english": "Find “school eraser for pencil marks”."
+    },
+    "yes": {
+     "id": "childrens-pencil-and-paper-things--school-pencil-eraser--yes--585e825418694ec2",
+     "text": "খুব ভালো। রবার।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "school-pencil-eraser"
+      }
+     ],
+     "english": "Very good! This is “school eraser for pencil marks”."
+    },
+    "recast": {
+     "id": "childrens-pencil-and-paper-things--school-pencil-eraser--recast--5668236fe3d7976e",
+     "text": "এই ছবিটা দেখুন। রবার।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "school-pencil-eraser"
+      }
+     ],
+     "english": "Look at this picture. This is “school eraser for pencil marks”."
+    },
+    "examples": [
+     {
+      "id": "childrens-pencil-and-paper-things--school-pencil-eraser--example-1--7bc5a53169fa4771",
+      "text": "রবার দিয়ে দাগটা মোছো",
+      "fallback": [
+       {
+        "clip": "7bc5a53169fa4771b9de"
+       }
+      ]
+     }
+    ]
+   },
+   "school-hand-pencil-sharpener": {
+    "word": {
+     "id": "childrens-pencil-and-paper-things--school-hand-pencil-sharpener--word--0add6721aa58dc9f",
+     "text": "পেনসিল কাটার কল",
+     "fallback": [
+      {
+       "word": "school-hand-pencil-sharpener"
+      }
+     ]
+    },
+    "ask": {
+     "id": "childrens-pencil-and-paper-things--school-hand-pencil-sharpener--ask--c0c9c381f828a604",
+     "text": "পেনসিল কাটার কল। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "school-hand-pencil-sharpener"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “small hand pencil sharpener”? Show me."
+    },
+    "yes": {
+     "id": "childrens-pencil-and-paper-things--school-hand-pencil-sharpener--yes--b93677e764a2cb99",
+     "text": "বাহ্। পেনসিল কাটার কল।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "school-hand-pencil-sharpener"
+      }
+     ],
+     "english": "Wow! This is “small hand pencil sharpener”."
+    },
+    "recast": {
+     "id": "childrens-pencil-and-paper-things--school-hand-pencil-sharpener--recast--45640385032f8b3e",
+     "text": "এই ছবিটা দেখুন। পেনসিল কাটার কল।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "school-hand-pencil-sharpener"
+      }
+     ],
+     "english": "Look at this picture. This is “small hand pencil sharpener”."
+    },
+    "examples": [
+     {
+      "id": "childrens-pencil-and-paper-things--school-hand-pencil-sharpener--example-1--9088bdd28e488d5e",
+      "text": "পেনসিল কাটার কলটা কোথায়?",
+      "fallback": [
+       {
+        "clip": "9088bdd28e488d5ef3d7"
+       }
+      ]
+     }
+    ]
+   },
+   "school-straight-ruler": {
+    "word": {
+     "id": "childrens-pencil-and-paper-things--school-straight-ruler--word--7aacb0f9b7cb775d",
+     "text": "দাগ টানার স্কেল",
+     "fallback": [
+      {
+       "word": "school-straight-ruler"
+      }
+     ]
+    },
+    "ask": {
+     "id": "childrens-pencil-and-paper-things--school-straight-ruler--ask--76cece030669860b",
+     "text": "মন দিয়ে শুনুন। দাগ টানার স্কেল। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "school-straight-ruler"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “straight school ruler used to draw a line”."
+    },
+    "yes": {
+     "id": "childrens-pencil-and-paper-things--school-straight-ruler--yes--208f68d93de736fc",
+     "text": "একদম ঠিক। দাগ টানার স্কেল।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "school-straight-ruler"
+      }
+     ],
+     "english": "Exactly right! This is “straight school ruler used to draw a line”."
+    },
+    "recast": {
+     "id": "childrens-pencil-and-paper-things--school-straight-ruler--recast--eb907def198b425e",
+     "text": "এই ছবিটা দেখুন। দাগ টানার স্কেল।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "school-straight-ruler"
+      }
+     ],
+     "english": "Look at this picture. This is “straight school ruler used to draw a line”."
+    },
+    "examples": [
+     {
+      "id": "childrens-pencil-and-paper-things--school-straight-ruler--example-1--526ebba5f6b2d7aa",
+      "text": "স্কেলটা ধরে সোজা দাগ টানো",
+      "fallback": [
+       {
+        "clip": "526ebba5f6b2d7aab599"
+       }
+      ]
+     }
+    ]
+   },
+   "school-blank-page": {
+    "word": {
+     "id": "childrens-pencil-and-paper-things--school-blank-page--word--9a00cca75b81e932",
+     "text": "ফাঁকা পাতা",
+     "fallback": [
+      {
+       "word": "school-blank-page"
+      }
+     ]
+    },
+    "ask": {
+     "id": "childrens-pencil-and-paper-things--school-blank-page--ask--66542fb85029356e",
+     "text": "ফাঁকা পাতা। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "school-blank-page"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “unused blank side of a school notebook”? Show me."
+    },
+    "yes": {
+     "id": "childrens-pencil-and-paper-things--school-blank-page--yes--1af82793bfd3329d",
+     "text": "খুব ভালো। ফাঁকা পাতা।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "school-blank-page"
+      }
+     ],
+     "english": "Very good! This is “unused blank side of a school notebook”."
+    },
+    "recast": {
+     "id": "childrens-pencil-and-paper-things--school-blank-page--recast--0f71d9a6db5f6ef8",
+     "text": "এই ছবিটা দেখুন। ফাঁকা পাতা।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "school-blank-page"
+      }
+     ],
+     "english": "Look at this picture. This is “unused blank side of a school notebook”."
+    },
+    "examples": [
+     {
+      "id": "childrens-pencil-and-paper-things--school-blank-page--example-1--60f3145f626054df",
+      "text": "ফাঁকা পাতায় তোমার নাম লেখো",
+      "fallback": [
+       {
+        "clip": "60f3145f626054df2c2b"
+       }
+      ]
+     }
+    ]
+   },
+   "school-written-letter": {
+    "word": {
+     "id": "childrens-pencil-and-paper-things--school-written-letter--word--374200dd63adfdaf",
+     "text": "অক্ষর",
+     "fallback": [
+      {
+       "word": "school-written-letter"
+      }
+     ]
+    },
+    "ask": {
+     "id": "childrens-pencil-and-paper-things--school-written-letter--ask--68c2b97611c13373",
+     "text": "অক্ষর। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "school-written-letter"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “single written Bengali letter”? Show me."
+    },
+    "yes": {
+     "id": "childrens-pencil-and-paper-things--school-written-letter--yes--a33c95e8f1ac7039",
+     "text": "দারুণ। অক্ষর।",
+     "fallback": [
+      {
+       "clip": "2550f4c8d44680437ed0"
+      },
+      {
+       "word": "school-written-letter"
+      }
+     ],
+     "english": "Great! This is “single written Bengali letter”."
+    },
+    "recast": {
+     "id": "childrens-pencil-and-paper-things--school-written-letter--recast--937094fd2e613ef2",
+     "text": "এই ছবিটা দেখুন। অক্ষর।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "school-written-letter"
+      }
+     ],
+     "english": "Look at this picture. This is “single written Bengali letter”."
+    },
+    "examples": [
+     {
+      "id": "childrens-pencil-and-paper-things--school-written-letter--example-1--3100639f5e59f00a",
+      "text": "এই অক্ষরটা চিনতে পারো?",
+      "fallback": [
+       {
+        "clip": "3100639f5e59f00aa1ab"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "short-classroom-directions-for-kids": {
+   "class-raise-your-hand": {
+    "word": {
+     "id": "short-classroom-directions-for-kids--class-raise-your-hand--word--e30a3f78c6c6d6ba",
+     "text": "হাত তোলো",
+     "fallback": [
+      {
+       "word": "class-raise-your-hand"
+      }
+     ]
+    },
+    "ask": {
+     "id": "short-classroom-directions-for-kids--class-raise-your-hand--ask--f0b163399789f434",
+     "text": "হাত তোলো। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "class-raise-your-hand"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “teacher tells pupils to raise one hand before speaking”? Show me."
+    },
+    "yes": {
+     "id": "short-classroom-directions-for-kids--class-raise-your-hand--yes--8a28a1534168d22e",
+     "text": "হ্যাঁ, ঠিক হয়েছে। হাত তোলো।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "class-raise-your-hand"
+      }
+     ],
+     "english": "Yes! This is “teacher tells pupils to raise one hand before speaking”."
+    },
+    "recast": {
+     "id": "short-classroom-directions-for-kids--class-raise-your-hand--recast--d54514597f14b4d9",
+     "text": "এই ছবিটা দেখুন। হাত তোলো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "class-raise-your-hand"
+      }
+     ],
+     "english": "Look at this picture. This is “teacher tells pupils to raise one hand before speaking”."
+    },
+    "examples": [
+     {
+      "id": "short-classroom-directions-for-kids--class-raise-your-hand--example-1--e696cc5e1709994a",
+      "text": "কথা বলার আগে হাত তোলো",
+      "fallback": [
+       {
+        "clip": "e696cc5e1709994a9b08"
+       }
+      ]
+     }
+    ]
+   },
+   "class-take-your-seat": {
+    "word": {
+     "id": "short-classroom-directions-for-kids--class-take-your-seat--word--6f1531ade37cb8e0",
+     "text": "বসে পড়ো",
+     "fallback": [
+      {
+       "word": "class-take-your-seat"
+      }
+     ]
+    },
+    "ask": {
+     "id": "short-classroom-directions-for-kids--class-take-your-seat--ask--04b0f38edece5ef0",
+     "text": "বসে পড়ো। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "class-take-your-seat"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “teacher tells a standing pupil to take a seat”? Show me."
+    },
+    "yes": {
+     "id": "short-classroom-directions-for-kids--class-take-your-seat--yes--3771dbb74a2738ae",
+     "text": "খুব ভালো। বসে পড়ো।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "class-take-your-seat"
+      }
+     ],
+     "english": "Very good! This is “teacher tells a standing pupil to take a seat”."
+    },
+    "recast": {
+     "id": "short-classroom-directions-for-kids--class-take-your-seat--recast--9972e4aea11c3082",
+     "text": "এই ছবিটা দেখুন। বসে পড়ো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "class-take-your-seat"
+      }
+     ],
+     "english": "Look at this picture. This is “teacher tells a standing pupil to take a seat”."
+    },
+    "examples": [
+     {
+      "id": "short-classroom-directions-for-kids--class-take-your-seat--example-1--4f06130c19ce0c86",
+      "text": "নিজের চেয়ারে বসে পড়ো",
+      "fallback": [
+       {
+        "clip": "4f06130c19ce0c8622ff"
+       }
+      ]
+     }
+    ]
+   },
+   "class-change-seats": {
+    "word": {
+     "id": "short-classroom-directions-for-kids--class-change-seats--word--16bb9aeb3b0018f0",
+     "text": "জায়গা বদলাও",
+     "fallback": [
+      {
+       "word": "class-change-seats"
+      }
+     ]
+    },
+    "ask": {
+     "id": "short-classroom-directions-for-kids--class-change-seats--ask--63fd57ba0adc5b4d",
+     "text": "মন দিয়ে শুনুন। জায়গা বদলাও। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "class-change-seats"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “tell two children to swap chairs in class”."
+    },
+    "yes": {
+     "id": "short-classroom-directions-for-kids--class-change-seats--yes--5698d0b40120062f",
+     "text": "খুব ভালো। জায়গা বদলাও।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "class-change-seats"
+      }
+     ],
+     "english": "Very good! This is “tell two children to swap chairs in class”."
+    },
+    "recast": {
+     "id": "short-classroom-directions-for-kids--class-change-seats--recast--bd202ca9366f7663",
+     "text": "এই ছবিটা দেখুন। জায়গা বদলাও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "class-change-seats"
+      }
+     ],
+     "english": "Look at this picture. This is “tell two children to swap chairs in class”."
+    },
+    "examples": [
+     {
+      "id": "short-classroom-directions-for-kids--class-change-seats--example-1--ee382e29e01b8114",
+      "text": "এবার তোমরা দুজন জায়গা বদলাও",
+      "fallback": [
+       {
+        "clip": "ee382e29e01b8114a1d6"
+       }
+      ]
+     }
+    ]
+   },
+   "class-listen-quietly": {
+    "word": {
+     "id": "short-classroom-directions-for-kids--class-listen-quietly--word--8f34e8d9a8caeafe",
+     "text": "চুপচাপ শোনো",
+     "fallback": [
+      {
+       "word": "class-listen-quietly"
+      }
+     ]
+    },
+    "ask": {
+     "id": "short-classroom-directions-for-kids--class-listen-quietly--ask--e4c303087a9f9285",
+     "text": "চুপচাপ শোনো। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "class-listen-quietly"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “tell pupils to listen quietly”? Show me."
+    },
+    "yes": {
+     "id": "short-classroom-directions-for-kids--class-listen-quietly--yes--8a0ae4a2f7065e58",
+     "text": "হ্যাঁ, ঠিক হয়েছে। চুপচাপ শোনো।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "class-listen-quietly"
+      }
+     ],
+     "english": "Yes! This is “tell pupils to listen quietly”."
+    },
+    "recast": {
+     "id": "short-classroom-directions-for-kids--class-listen-quietly--recast--c13da63ef0bd563b",
+     "text": "এই ছবিটা দেখুন। চুপচাপ শোনো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "class-listen-quietly"
+      }
+     ],
+     "english": "Look at this picture. This is “tell pupils to listen quietly”."
+    },
+    "examples": [
+     {
+      "id": "short-classroom-directions-for-kids--class-listen-quietly--example-1--a32489c9b0cf3a54",
+      "text": "গল্পটা চুপচাপ শোনো",
+      "fallback": [
+       {
+        "clip": "a32489c9b0cf3a54f300"
+       }
+      ]
+     }
+    ]
+   },
+   "class-read-loudly": {
+    "word": {
+     "id": "short-classroom-directions-for-kids--class-read-loudly--word--aa85916cf9a5a6a5",
+     "text": "জোরে পড়ো",
+     "fallback": [
+      {
+       "word": "class-read-loudly"
+      }
+     ]
+    },
+    "ask": {
+     "id": "short-classroom-directions-for-kids--class-read-loudly--ask--0ed481e6707dc919",
+     "text": "মন দিয়ে শুনুন। জোরে পড়ো। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "class-read-loudly"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “tell a pupil to read out loud”."
+    },
+    "yes": {
+     "id": "short-classroom-directions-for-kids--class-read-loudly--yes--114f304daab2c0a2",
+     "text": "শাবাশ। জোরে পড়ো।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "class-read-loudly"
+      }
+     ],
+     "english": "Well done! This is “tell a pupil to read out loud”."
+    },
+    "recast": {
+     "id": "short-classroom-directions-for-kids--class-read-loudly--recast--ed9a2508e5680fc3",
+     "text": "এই ছবিটা দেখুন। জোরে পড়ো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "class-read-loudly"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a pupil to read out loud”."
+    },
+    "examples": [
+     {
+      "id": "short-classroom-directions-for-kids--class-read-loudly--example-1--26f3360720aa3d30",
+      "text": "শেষ কথাটা জোরে পড়ো",
+      "fallback": [
+       {
+        "clip": "26f3360720aa3d30798a"
+       }
+      ]
+     }
+    ]
+   },
+   "class-one-at-a-time": {
+    "word": {
+     "id": "short-classroom-directions-for-kids--class-one-at-a-time--word--11e3e6888247a906",
+     "text": "একবারে একজন",
+     "fallback": [
+      {
+       "word": "class-one-at-a-time"
+      }
+     ]
+    },
+    "ask": {
+     "id": "short-classroom-directions-for-kids--class-one-at-a-time--ask--fc1278357a67b511",
+     "text": "একবারে একজন। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "class-one-at-a-time"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “ask children to speak one at a time”? Show me."
+    },
+    "yes": {
+     "id": "short-classroom-directions-for-kids--class-one-at-a-time--yes--33789c5ea3f5ec81",
+     "text": "খুব ভালো। একবারে একজন।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "class-one-at-a-time"
+      }
+     ],
+     "english": "Very good! This is “ask children to speak one at a time”."
+    },
+    "recast": {
+     "id": "short-classroom-directions-for-kids--class-one-at-a-time--recast--30bc0eff0c1cf64b",
+     "text": "এই ছবিটা দেখুন। একবারে একজন।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "class-one-at-a-time"
+      }
+     ],
+     "english": "Look at this picture. This is “ask children to speak one at a time”."
+    },
+    "examples": [
+     {
+      "id": "short-classroom-directions-for-kids--class-one-at-a-time--example-1--71265bf30de90968",
+      "text": "একবারে একজন করে বলো",
+      "fallback": [
+       {
+        "clip": "71265bf30de909682ddc"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "landmarks-of-a-school-day": {
+   "school-front-gate": {
+    "word": {
+     "id": "landmarks-of-a-school-day--school-front-gate--word--6d10672ff13d9f58",
+     "text": "স্কুলের ফটক",
+     "fallback": [
+      {
+       "word": "school-front-gate"
+      }
+     ]
+    },
+    "ask": {
+     "id": "landmarks-of-a-school-day--school-front-gate--ask--b878f3109363f65a",
+     "text": "খুঁজে দেখুন। স্কুলের ফটক।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "school-front-gate"
+      }
+     ],
+     "english": "Find “front gate through which pupils enter school”."
+    },
+    "yes": {
+     "id": "landmarks-of-a-school-day--school-front-gate--yes--c0e1e531f1f98932",
+     "text": "একদম ঠিক। স্কুলের ফটক।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "school-front-gate"
+      }
+     ],
+     "english": "Exactly right! This is “front gate through which pupils enter school”."
+    },
+    "recast": {
+     "id": "landmarks-of-a-school-day--school-front-gate--recast--81a56a8c78fa11e3",
+     "text": "এই ছবিটা দেখুন। স্কুলের ফটক।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "school-front-gate"
+      }
+     ],
+     "english": "Look at this picture. This is “front gate through which pupils enter school”."
+    },
+    "examples": [
+     {
+      "id": "landmarks-of-a-school-day--school-front-gate--example-1--1ac75bc8c3d827eb",
+      "text": "আমি স্কুলের ফটকে আছি",
+      "fallback": [
+       {
+        "clip": "1ac75bc8c3d827eb8862"
+       }
+      ]
+     }
+    ]
+   },
+   "school-morning-assembly": {
+    "word": {
+     "id": "landmarks-of-a-school-day--school-morning-assembly--word--101c9eeddd9f018f",
+     "text": "সকালের সারি",
+     "fallback": [
+      {
+       "word": "school-morning-assembly"
+      }
+     ]
+    },
+    "ask": {
+     "id": "landmarks-of-a-school-day--school-morning-assembly--ask--b97993b42d53a022",
+     "text": "মন দিয়ে শুনুন। সকালের সারি। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "school-morning-assembly"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “rows of pupils standing together at morning school assembly”."
+    },
+    "yes": {
+     "id": "landmarks-of-a-school-day--school-morning-assembly--yes--fbdb7e0d63b69092",
+     "text": "চমৎকার। সকালের সারি।",
+     "fallback": [
+      {
+       "clip": "222f1b867ceaed1f878d"
+      },
+      {
+       "word": "school-morning-assembly"
+      }
+     ],
+     "english": "Excellent! This is “rows of pupils standing together at morning school assembly”."
+    },
+    "recast": {
+     "id": "landmarks-of-a-school-day--school-morning-assembly--recast--f2f1bfac734c84e0",
+     "text": "এই ছবিটা দেখুন। সকালের সারি।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "school-morning-assembly"
+      }
+     ],
+     "english": "Look at this picture. This is “rows of pupils standing together at morning school assembly”."
+    },
+    "examples": [
+     {
+      "id": "landmarks-of-a-school-day--school-morning-assembly--example-1--6e70d13a04e31268",
+      "text": "সকালে আমরা সারিতে দাঁড়াই",
+      "fallback": [
+       {
+        "clip": "6e70d13a04e31268c371"
+       }
+      ]
+     }
+    ]
+   },
+   "school-lesson-starts": {
+    "word": {
+     "id": "landmarks-of-a-school-day--school-lesson-starts--word--471ebad6b8442cf6",
+     "text": "পড়া শুরু",
+     "fallback": [
+      {
+       "word": "school-lesson-starts"
+      }
+     ]
+    },
+    "ask": {
+     "id": "landmarks-of-a-school-day--school-lesson-starts--ask--cf89e72fea95b366",
+     "text": "মন দিয়ে শুনুন। পড়া শুরু। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "school-lesson-starts"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “teacher starts a classroom lesson”."
+    },
+    "yes": {
+     "id": "landmarks-of-a-school-day--school-lesson-starts--yes--a0dbe895ed013491",
+     "text": "একদম ঠিক। পড়া শুরু।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "school-lesson-starts"
+      }
+     ],
+     "english": "Exactly right! This is “teacher starts a classroom lesson”."
+    },
+    "recast": {
+     "id": "landmarks-of-a-school-day--school-lesson-starts--recast--e71346509bcb1f13",
+     "text": "এই ছবিটা দেখুন। পড়া শুরু।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "school-lesson-starts"
+      }
+     ],
+     "english": "Look at this picture. This is “teacher starts a classroom lesson”."
+    },
+    "examples": [
+     {
+      "id": "landmarks-of-a-school-day--school-lesson-starts--example-1--e0053fcece658104",
+      "text": "এবার পড়া শুরু হবে",
+      "fallback": [
+       {
+        "clip": "e0053fcece658104fa05"
+       }
+      ]
+     }
+    ]
+   },
+   "school-midday-break": {
+    "word": {
+     "id": "landmarks-of-a-school-day--school-midday-break--word--be1fd360586f24bd",
+     "text": "দুপুরের বিরতি",
+     "fallback": [
+      {
+       "word": "school-midday-break"
+      }
+     ]
+    },
+    "ask": {
+     "id": "landmarks-of-a-school-day--school-midday-break--ask--c6642b819df936f8",
+     "text": "মন দিয়ে শুনুন। দুপুরের বিরতি। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "school-midday-break"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “school break at midday”."
+    },
+    "yes": {
+     "id": "landmarks-of-a-school-day--school-midday-break--yes--3f5bb408eba610a2",
+     "text": "খুব ভালো। দুপুরের বিরতি।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "school-midday-break"
+      }
+     ],
+     "english": "Very good! This is “school break at midday”."
+    },
+    "recast": {
+     "id": "landmarks-of-a-school-day--school-midday-break--recast--c384ffddafc674a2",
+     "text": "এই ছবিটা দেখুন। দুপুরের বিরতি।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "school-midday-break"
+      }
+     ],
+     "english": "Look at this picture. This is “school break at midday”."
+    },
+    "examples": [
+     {
+      "id": "landmarks-of-a-school-day--school-midday-break--example-1--ecea3e11caa41b1a",
+      "text": "দুপুরের বিরতিতে খাবার খাব",
+      "fallback": [
+       {
+        "clip": "ecea3e11caa41b1a004c"
+       }
+      ]
+     }
+    ]
+   },
+   "school-dismissal-bell": {
+    "word": {
+     "id": "landmarks-of-a-school-day--school-dismissal-bell--word--85a0777a4d7a1e9d",
+     "text": "ছুটির ঘণ্টা",
+     "fallback": [
+      {
+       "word": "school-dismissal-bell"
+      }
+     ]
+    },
+    "ask": {
+     "id": "landmarks-of-a-school-day--school-dismissal-bell--ask--76f6f26c14fe7836",
+     "text": "খুঁজে দেখুন। ছুটির ঘণ্টা।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "school-dismissal-bell"
+      }
+     ],
+     "english": "Find “school bell announcing dismissal”."
+    },
+    "yes": {
+     "id": "landmarks-of-a-school-day--school-dismissal-bell--yes--bb4c1948473c433f",
+     "text": "হ্যাঁ, ঠিক হয়েছে। ছুটির ঘণ্টা।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "school-dismissal-bell"
+      }
+     ],
+     "english": "Yes! This is “school bell announcing dismissal”."
+    },
+    "recast": {
+     "id": "landmarks-of-a-school-day--school-dismissal-bell--recast--015fe2ae55ef572a",
+     "text": "এই ছবিটা দেখুন। ছুটির ঘণ্টা।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "school-dismissal-bell"
+      }
+     ],
+     "english": "Look at this picture. This is “school bell announcing dismissal”."
+    },
+    "examples": [
+     {
+      "id": "landmarks-of-a-school-day--school-dismissal-bell--example-1--879ea05d31acb871",
+      "text": "ছুটির ঘণ্টা বেজেছে",
+      "fallback": [
+       {
+        "clip": "879ea05d31acb87192c5"
+       }
+      ]
+     }
+    ]
+   },
+   "school-homeward-pickup": {
+    "word": {
+     "id": "landmarks-of-a-school-day--school-homeward-pickup--word--e7f50ffb16be2097",
+     "text": "বাড়ি ফেরার সময়",
+     "fallback": [
+      {
+       "word": "school-homeward-pickup"
+      }
+     ]
+    },
+    "ask": {
+     "id": "landmarks-of-a-school-day--school-homeward-pickup--ask--088e0f0128486aee",
+     "text": "মন দিয়ে শুনুন। বাড়ি ফেরার সময়। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "school-homeward-pickup"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “the time to go home after school”."
+    },
+    "yes": {
+     "id": "landmarks-of-a-school-day--school-homeward-pickup--yes--76063c7b9d1c0c1b",
+     "text": "চমৎকার। বাড়ি ফেরার সময়।",
+     "fallback": [
+      {
+       "clip": "222f1b867ceaed1f878d"
+      },
+      {
+       "word": "school-homeward-pickup"
+      }
+     ],
+     "english": "Excellent! This is “the time to go home after school”."
+    },
+    "recast": {
+     "id": "landmarks-of-a-school-day--school-homeward-pickup--recast--10f71471e4fb5509",
+     "text": "এই ছবিটা দেখুন। বাড়ি ফেরার সময়।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "school-homeward-pickup"
+      }
+     ],
+     "english": "Look at this picture. This is “the time to go home after school”."
+    },
+    "examples": [
+     {
+      "id": "landmarks-of-a-school-day--school-homeward-pickup--example-1--f9776d9c84987ad0",
+      "text": "এবার বাড়ি ফেরার সময়",
+      "fallback": [
+       {
+        "clip": "f9776d9c84987ad0ad03"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "joining-a-game-with-friends": {
+   "play-may-i-join": {
+    "word": {
+     "id": "joining-a-game-with-friends--play-may-i-join--word--b5deccd997a5fa35",
+     "text": "আমিও খেলতে পারি?",
+     "fallback": [
+      {
+       "word": "play-may-i-join"
+      }
+     ]
+    },
+    "ask": {
+     "id": "joining-a-game-with-friends--play-may-i-join--ask--1ec5913edd948338",
+     "text": "মন দিয়ে শুনুন। আমিও খেলতে পারি?। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "play-may-i-join"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “ask other children if you can join the game”."
+    },
+    "yes": {
+     "id": "joining-a-game-with-friends--play-may-i-join--yes--5c7976aa63998cd8",
+     "text": "খুব ভালো। আমিও খেলতে পারি?।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "play-may-i-join"
+      }
+     ],
+     "english": "Very good! This is “ask other children if you can join the game”."
+    },
+    "recast": {
+     "id": "joining-a-game-with-friends--play-may-i-join--recast--7f847b103969979a",
+     "text": "এই ছবিটা দেখুন। আমিও খেলতে পারি?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "play-may-i-join"
+      }
+     ],
+     "english": "Look at this picture. This is “ask other children if you can join the game”."
+    },
+    "examples": [
+     {
+      "id": "joining-a-game-with-friends--play-may-i-join--example-1--b10c5d4bc94e2739",
+      "text": "আমি কি তোমাদের সঙ্গে খেলতে পারি?",
+      "fallback": [
+       {
+        "clip": "b10c5d4bc94e27399b87"
+       }
+      ]
+     }
+    ]
+   },
+   "play-join-our-team": {
+    "word": {
+     "id": "joining-a-game-with-friends--play-join-our-team--word--14dd9f664332d14a",
+     "text": "আমাদের দলে আসো",
+     "fallback": [
+      {
+       "word": "play-join-our-team"
+      }
+     ]
+    },
+    "ask": {
+     "id": "joining-a-game-with-friends--play-join-our-team--ask--1a84d44c9b21d73f",
+     "text": "খুঁজে দেখুন। আমাদের দলে আসো।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "play-join-our-team"
+      }
+     ],
+     "english": "Find “invite another child onto your own team”."
+    },
+    "yes": {
+     "id": "joining-a-game-with-friends--play-join-our-team--yes--8508ee07ff90ae58",
+     "text": "বাহ্। আমাদের দলে আসো।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "play-join-our-team"
+      }
+     ],
+     "english": "Wow! This is “invite another child onto your own team”."
+    },
+    "recast": {
+     "id": "joining-a-game-with-friends--play-join-our-team--recast--021eef82602fab81",
+     "text": "এই ছবিটা দেখুন। আমাদের দলে আসো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "play-join-our-team"
+      }
+     ],
+     "english": "Look at this picture. This is “invite another child onto your own team”."
+    },
+    "examples": [
+     {
+      "id": "joining-a-game-with-friends--play-join-our-team--example-1--d508d3080d14ad11",
+      "text": "এসো, আমাদের দলে খেলো",
+      "fallback": [
+       {
+        "clip": "d508d3080d14ad11f196"
+       }
+      ]
+     }
+    ]
+   },
+   "play-its-your-turn": {
+    "word": {
+     "id": "joining-a-game-with-friends--play-its-your-turn--word--b83e9de861407d3b",
+     "text": "তোমার পালা",
+     "fallback": [
+      {
+       "word": "play-its-your-turn"
+      }
+     ]
+    },
+    "ask": {
+     "id": "joining-a-game-with-friends--play-its-your-turn--ask--b5f8aec0c3d19b3b",
+     "text": "তোমার পালা। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "play-its-your-turn"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “tell a friend they can take the next turn”? Show me."
+    },
+    "yes": {
+     "id": "joining-a-game-with-friends--play-its-your-turn--yes--f6c72ea2dc0523be",
+     "text": "শাবাশ। তোমার পালা।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "play-its-your-turn"
+      }
+     ],
+     "english": "Well done! This is “tell a friend they can take the next turn”."
+    },
+    "recast": {
+     "id": "joining-a-game-with-friends--play-its-your-turn--recast--63dfcb39af433beb",
+     "text": "এই ছবিটা দেখুন। তোমার পালা।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "play-its-your-turn"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a friend they can take the next turn”."
+    },
+    "examples": [
+     {
+      "id": "joining-a-game-with-friends--play-its-your-turn--example-1--ce42920e7bac9d47",
+      "text": "এবার তোমার পালা",
+      "fallback": [
+       {
+        "clip": "ce42920e7bac9d471862"
+       }
+      ]
+     }
+    ]
+   },
+   "play-when-my-turn": {
+    "word": {
+     "id": "joining-a-game-with-friends--play-when-my-turn--word--6d80e45c67509df6",
+     "text": "আমি কখন খেলব?",
+     "fallback": [
+      {
+       "word": "play-when-my-turn"
+      }
+     ]
+    },
+    "ask": {
+     "id": "joining-a-game-with-friends--play-when-my-turn--ask--015cf745d236aac5",
+     "text": "মন দিয়ে শুনুন। আমি কখন খেলব?। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "play-when-my-turn"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “ask when you will get a turn in a game”."
+    },
+    "yes": {
+     "id": "joining-a-game-with-friends--play-when-my-turn--yes--962067387f933777",
+     "text": "একদম ঠিক। আমি কখন খেলব?।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "play-when-my-turn"
+      }
+     ],
+     "english": "Exactly right! This is “ask when you will get a turn in a game”."
+    },
+    "recast": {
+     "id": "joining-a-game-with-friends--play-when-my-turn--recast--3c25888a6a7bc46b",
+     "text": "এই ছবিটা দেখুন। আমি কখন খেলব?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "play-when-my-turn"
+      }
+     ],
+     "english": "Look at this picture. This is “ask when you will get a turn in a game”."
+    },
+    "examples": [
+     {
+      "id": "joining-a-game-with-friends--play-when-my-turn--example-1--cab03ebea4abc6a8",
+      "text": "আমার পালা কখন আসবে?",
+      "fallback": [
+       {
+        "clip": "cab03ebea4abc6a874c2"
+       }
+      ]
+     }
+    ]
+   },
+   "play-together": {
+    "word": {
+     "id": "joining-a-game-with-friends--play-together--word--638a13f7b0e6eb66",
+     "text": "একসঙ্গে খেলি",
+     "fallback": [
+      {
+       "word": "play-together"
+      }
+     ]
+    },
+    "ask": {
+     "id": "joining-a-game-with-friends--play-together--ask--8aec7dfafdd42266",
+     "text": "মন দিয়ে শুনুন। একসঙ্গে খেলি। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "play-together"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “invite children to play together with one shared game”."
+    },
+    "yes": {
+     "id": "joining-a-game-with-friends--play-together--yes--2c83c81b792a8caa",
+     "text": "চমৎকার। একসঙ্গে খেলি।",
+     "fallback": [
+      {
+       "clip": "222f1b867ceaed1f878d"
+      },
+      {
+       "word": "play-together"
+      }
+     ],
+     "english": "Excellent! This is “invite children to play together with one shared game”."
+    },
+    "recast": {
+     "id": "joining-a-game-with-friends--play-together--recast--911ee90e239c8870",
+     "text": "এই ছবিটা দেখুন। একসঙ্গে খেলি।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "play-together"
+      }
+     ],
+     "english": "Look at this picture. This is “invite children to play together with one shared game”."
+    },
+    "examples": [
+     {
+      "id": "joining-a-game-with-friends--play-together--example-1--c2ffc7c96bb3dfe5",
+      "text": "চলো, আমরা একসঙ্গে খেলি",
+      "fallback": [
+       {
+        "clip": "c2ffc7c96bb3dfe5dd5d"
+       }
+      ]
+     }
+    ]
+   },
+   "play-one-more-game": {
+    "word": {
+     "id": "joining-a-game-with-friends--play-one-more-game--word--74e0788762612539",
+     "text": "আবার খেলি",
+     "fallback": [
+      {
+       "word": "play-one-more-game"
+      }
+     ]
+    },
+    "ask": {
+     "id": "joining-a-game-with-friends--play-one-more-game--ask--4f046f315b0d4b23",
+     "text": "খুঁজে দেখুন। আবার খেলি।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "play-one-more-game"
+      }
+     ],
+     "english": "Find “suggest playing another round after a game has ended”."
+    },
+    "yes": {
+     "id": "joining-a-game-with-friends--play-one-more-game--yes--1a09774026ebf364",
+     "text": "হ্যাঁ, ঠিক হয়েছে। আবার খেলি।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "play-one-more-game"
+      }
+     ],
+     "english": "Yes! This is “suggest playing another round after a game has ended”."
+    },
+    "recast": {
+     "id": "joining-a-game-with-friends--play-one-more-game--recast--bddb1ceeea406714",
+     "text": "এই ছবিটা দেখুন। আবার খেলি।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "play-one-more-game"
+      }
+     ],
+     "english": "Look at this picture. This is “suggest playing another round after a game has ended”."
+    },
+    "examples": [
+     {
+      "id": "joining-a-game-with-friends--play-one-more-game--example-1--5feb1f84ff786c42",
+      "text": "এই খেলাটা আবার খেলি",
+      "fallback": [
+       {
+        "clip": "5feb1f84ff786c422b3f"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "sharing-and-borrowing-with-friends": {
+   "child-borrow-one-pencil": {
+    "word": {
+     "id": "sharing-and-borrowing-with-friends--child-borrow-one-pencil--word--77f14ad9a334ef43",
+     "text": "একটু ধার দেবে?",
+     "fallback": [
+      {
+       "word": "child-borrow-one-pencil"
+      }
+     ]
+    },
+    "ask": {
+     "id": "sharing-and-borrowing-with-friends--child-borrow-one-pencil--ask--d722419733bf99a9",
+     "text": "একটু ধার দেবে?। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "child-borrow-one-pencil"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “ask a friend to lend a small school item”? Show me."
+    },
+    "yes": {
+     "id": "sharing-and-borrowing-with-friends--child-borrow-one-pencil--yes--969f370b93bd3308",
+     "text": "দারুণ। একটু ধার দেবে?।",
+     "fallback": [
+      {
+       "clip": "2550f4c8d44680437ed0"
+      },
+      {
+       "word": "child-borrow-one-pencil"
+      }
+     ],
+     "english": "Great! This is “ask a friend to lend a small school item”."
+    },
+    "recast": {
+     "id": "sharing-and-borrowing-with-friends--child-borrow-one-pencil--recast--96f9e8a6fea7ffd4",
+     "text": "এই ছবিটা দেখুন। একটু ধার দেবে?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-borrow-one-pencil"
+      }
+     ],
+     "english": "Look at this picture. This is “ask a friend to lend a small school item”."
+    },
+    "examples": [
+     {
+      "id": "sharing-and-borrowing-with-friends--child-borrow-one-pencil--example-1--5de77e001555d59c",
+      "text": "তোমার পেনসিলটা একটু ধার দেবে?",
+      "fallback": [
+       {
+        "clip": "5de77e001555d59c95d7"
+       }
+      ]
+     }
+    ]
+   },
+   "child-use-and-return": {
+    "word": {
+     "id": "sharing-and-borrowing-with-friends--child-use-and-return--word--9a4806deca320836",
+     "text": "ফিরিয়ে দেব",
+     "fallback": [
+      {
+       "word": "child-use-and-return"
+      }
+     ]
+    },
+    "ask": {
+     "id": "sharing-and-borrowing-with-friends--child-use-and-return--ask--287e50c3555c2617",
+     "text": "মন দিয়ে শুনুন। ফিরিয়ে দেব। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "child-use-and-return"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “promise to give a borrowed object back”."
+    },
+    "yes": {
+     "id": "sharing-and-borrowing-with-friends--child-use-and-return--yes--06142b2a5f198a1e",
+     "text": "দারুণ। ফিরিয়ে দেব।",
+     "fallback": [
+      {
+       "clip": "2550f4c8d44680437ed0"
+      },
+      {
+       "word": "child-use-and-return"
+      }
+     ],
+     "english": "Great! This is “promise to give a borrowed object back”."
+    },
+    "recast": {
+     "id": "sharing-and-borrowing-with-friends--child-use-and-return--recast--e6f8907e4921cef2",
+     "text": "এই ছবিটা দেখুন। ফিরিয়ে দেব।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-use-and-return"
+      }
+     ],
+     "english": "Look at this picture. This is “promise to give a borrowed object back”."
+    },
+    "examples": [
+     {
+      "id": "sharing-and-borrowing-with-friends--child-use-and-return--example-1--1c83f1f06b670fda",
+      "text": "পড়া হলে বইটা ফিরিয়ে দেব",
+      "fallback": [
+       {
+        "clip": "1c83f1f06b670fda3fe7"
+       }
+      ]
+     }
+    ]
+   },
+   "child-share-lunch-snack": {
+    "word": {
+     "id": "sharing-and-borrowing-with-friends--child-share-lunch-snack--word--f4adb86bda4138af",
+     "text": "ভাগ করে খাই",
+     "fallback": [
+      {
+       "word": "child-share-lunch-snack"
+      }
+     ]
+    },
+    "ask": {
+     "id": "sharing-and-borrowing-with-friends--child-share-lunch-snack--ask--b90831976c0120c8",
+     "text": "মন দিয়ে শুনুন। ভাগ করে খাই। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "child-share-lunch-snack"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “share one snack by splitting it”."
+    },
+    "yes": {
+     "id": "sharing-and-borrowing-with-friends--child-share-lunch-snack--yes--9daf1074991db968",
+     "text": "হ্যাঁ, ঠিক হয়েছে। ভাগ করে খাই।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "child-share-lunch-snack"
+      }
+     ],
+     "english": "Yes! This is “share one snack by splitting it”."
+    },
+    "recast": {
+     "id": "sharing-and-borrowing-with-friends--child-share-lunch-snack--recast--134ffdad5a07dd28",
+     "text": "এই ছবিটা দেখুন। ভাগ করে খাই।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-share-lunch-snack"
+      }
+     ],
+     "english": "Look at this picture. This is “share one snack by splitting it”."
+    },
+    "examples": [
+     {
+      "id": "sharing-and-borrowing-with-friends--child-share-lunch-snack--example-1--6a2d6d3659d964d0",
+      "text": "এসো, পিঠাটা ভাগ করে খাই",
+      "fallback": [
+       {
+        "clip": "6a2d6d3659d964d0229b"
+       }
+      ]
+     }
+    ]
+   },
+   "child-one-each-colors": {
+    "word": {
+     "id": "sharing-and-borrowing-with-friends--child-one-each-colors--word--cab7c1f45db04eef",
+     "text": "একটা করে নাও",
+     "fallback": [
+      {
+       "word": "child-one-each-colors"
+      }
+     ]
+    },
+    "ask": {
+     "id": "sharing-and-borrowing-with-friends--child-one-each-colors--ask--7e4d8891c4e41862",
+     "text": "একটা করে নাও। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "child-one-each-colors"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “tell several children to take one item each”? Show me."
+    },
+    "yes": {
+     "id": "sharing-and-borrowing-with-friends--child-one-each-colors--yes--5391cbe941d7fb9d",
+     "text": "খুব ভালো। একটা করে নাও।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "child-one-each-colors"
+      }
+     ],
+     "english": "Very good! This is “tell several children to take one item each”."
+    },
+    "recast": {
+     "id": "sharing-and-borrowing-with-friends--child-one-each-colors--recast--7523ffee765bcf8b",
+     "text": "এই ছবিটা দেখুন। একটা করে নাও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-one-each-colors"
+      }
+     ],
+     "english": "Look at this picture. This is “tell several children to take one item each”."
+    },
+    "examples": [
+     {
+      "id": "sharing-and-borrowing-with-friends--child-one-each-colors--example-1--ed46f8e7ebbc12eb",
+      "text": "সবাই একটা করে নাও",
+      "fallback": [
+       {
+        "clip": "ed46f8e7ebbc12ebcdb2"
+       }
+      ]
+     }
+    ]
+   },
+   "child-using-it-now": {
+    "word": {
+     "id": "sharing-and-borrowing-with-friends--child-using-it-now--word--e6edf211e0b93264",
+     "text": "এখন ব্যবহার করছি",
+     "fallback": [
+      {
+       "word": "child-using-it-now"
+      }
+     ]
+    },
+    "ask": {
+     "id": "sharing-and-borrowing-with-friends--child-using-it-now--ask--9f725648725bbac3",
+     "text": "মন দিয়ে শুনুন। এখন ব্যবহার করছি। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "child-using-it-now"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “tell a friend you are using the object now”."
+    },
+    "yes": {
+     "id": "sharing-and-borrowing-with-friends--child-using-it-now--yes--baaa4dfe675b1151",
+     "text": "শাবাশ। এখন ব্যবহার করছি।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "child-using-it-now"
+      }
+     ],
+     "english": "Well done! This is “tell a friend you are using the object now”."
+    },
+    "recast": {
+     "id": "sharing-and-borrowing-with-friends--child-using-it-now--recast--8d4291ac6005461b",
+     "text": "এই ছবিটা দেখুন। এখন ব্যবহার করছি।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-using-it-now"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a friend you are using the object now”."
+    },
+    "examples": [
+     {
+      "id": "sharing-and-borrowing-with-friends--child-using-it-now--example-1--15d9a0a22bd9bb40",
+      "text": "পেনসিলটা এখন ব্যবহার করছি, একটু দাঁড়াও",
+      "fallback": [
+       {
+        "clip": "15d9a0a22bd9bb40faf9"
+       }
+      ]
+     }
+    ]
+   },
+   "child-wait-then-take": {
+    "word": {
+     "id": "sharing-and-borrowing-with-friends--child-wait-then-take--word--52224446585efc4d",
+     "text": "একটু পরে নিও",
+     "fallback": [
+      {
+       "word": "child-wait-then-take"
+      }
+     ]
+    },
+    "ask": {
+     "id": "sharing-and-borrowing-with-friends--child-wait-then-take--ask--b84e17dbc2758d69",
+     "text": "মন দিয়ে শুনুন। একটু পরে নিও। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "child-wait-then-take"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “ask a friend to wait a little before taking an item”."
+    },
+    "yes": {
+     "id": "sharing-and-borrowing-with-friends--child-wait-then-take--yes--486939a2262b404c",
+     "text": "হ্যাঁ, ঠিক হয়েছে। একটু পরে নিও।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "child-wait-then-take"
+      }
+     ],
+     "english": "Yes! This is “ask a friend to wait a little before taking an item”."
+    },
+    "recast": {
+     "id": "sharing-and-borrowing-with-friends--child-wait-then-take--recast--f3c9ab60938949ab",
+     "text": "এই ছবিটা দেখুন। একটু পরে নিও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-wait-then-take"
+      }
+     ],
+     "english": "Look at this picture. This is “ask a friend to wait a little before taking an item”."
+    },
+    "examples": [
+     {
+      "id": "sharing-and-borrowing-with-friends--child-wait-then-take--example-1--b3a80023a2246487",
+      "text": "আমি আঁকা শেষ করি, তুমি একটু পরে নিও",
+      "fallback": [
+       {
+        "clip": "b3a80023a224648709fc"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "settling-a-small-disagreement": {
+   "child-say-please-stop": {
+    "word": {
+     "id": "settling-a-small-disagreement--child-say-please-stop--word--9ce582b6988c4d1a",
+     "text": "এটা কোরো না",
+     "fallback": [
+      {
+       "word": "child-say-please-stop"
+      }
+     ]
+    },
+    "ask": {
+     "id": "settling-a-small-disagreement--child-say-please-stop--ask--e0caba4625b23be8",
+     "text": "এটা কোরো না। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "child-say-please-stop"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “tell another child to stop a specific unwanted action”? Show me."
+    },
+    "yes": {
+     "id": "settling-a-small-disagreement--child-say-please-stop--yes--57f244d19abf770e",
+     "text": "বাহ্। এটা কোরো না।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "child-say-please-stop"
+      }
+     ],
+     "english": "Wow! This is “tell another child to stop a specific unwanted action”."
+    },
+    "recast": {
+     "id": "settling-a-small-disagreement--child-say-please-stop--recast--adff7dead9933dfb",
+     "text": "এই ছবিটা দেখুন। এটা কোরো না।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-say-please-stop"
+      }
+     ],
+     "english": "Look at this picture. This is “tell another child to stop a specific unwanted action”."
+    },
+    "examples": [
+     {
+      "id": "settling-a-small-disagreement--child-say-please-stop--example-1--0116d3700463e949",
+      "text": "আমার ছবিটা টেনো না, এটা কোরো না",
+      "fallback": [
+       {
+        "clip": "0116d3700463e94972be"
+       }
+      ]
+     }
+    ]
+   },
+   "child-say-hurts-me": {
+    "word": {
+     "id": "settling-a-small-disagreement--child-say-hurts-me--word--44085c92b09ecdf3",
+     "text": "আমার লাগছে",
+     "fallback": [
+      {
+       "word": "child-say-hurts-me"
+      }
+     ]
+    },
+    "ask": {
+     "id": "settling-a-small-disagreement--child-say-hurts-me--ask--f3a0e8211e9e4d6f",
+     "text": "আমার লাগছে। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "child-say-hurts-me"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “say an unwanted action is hurting you”? Show me."
+    },
+    "yes": {
+     "id": "settling-a-small-disagreement--child-say-hurts-me--yes--451807b787772703",
+     "text": "শাবাশ। আমার লাগছে।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "child-say-hurts-me"
+      }
+     ],
+     "english": "Well done! This is “say an unwanted action is hurting you”."
+    },
+    "recast": {
+     "id": "settling-a-small-disagreement--child-say-hurts-me--recast--389a58f4fa48838d",
+     "text": "এই ছবিটা দেখুন। আমার লাগছে।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-say-hurts-me"
+      }
+     ],
+     "english": "Look at this picture. This is “say an unwanted action is hurting you”."
+    },
+    "examples": [
+     {
+      "id": "settling-a-small-disagreement--child-say-hurts-me--example-1--578d683042700812",
+      "text": "হাতটা ছেড়ে দাও, আমার লাগছে",
+      "fallback": [
+       {
+        "clip": "578d6830427008122975"
+       }
+      ]
+     }
+    ]
+   },
+   "child-accidental-mistake": {
+    "word": {
+     "id": "settling-a-small-disagreement--child-accidental-mistake--word--5e36872d99d98a47",
+     "text": "ইচ্ছে করে করি নাই",
+     "fallback": [
+      {
+       "word": "child-accidental-mistake"
+      }
+     ]
+    },
+    "ask": {
+     "id": "settling-a-small-disagreement--child-accidental-mistake--ask--c97675391f4c8ae7",
+     "text": "ইচ্ছে করে করি নাই। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "child-accidental-mistake"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “say you did something by accident”? Show me."
+    },
+    "yes": {
+     "id": "settling-a-small-disagreement--child-accidental-mistake--yes--112fa5ef9088109e",
+     "text": "শাবাশ। ইচ্ছে করে করি নাই।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "child-accidental-mistake"
+      }
+     ],
+     "english": "Well done! This is “say you did something by accident”."
+    },
+    "recast": {
+     "id": "settling-a-small-disagreement--child-accidental-mistake--recast--6c7f9e5daf6f5bf1",
+     "text": "এই ছবিটা দেখুন। ইচ্ছে করে করি নাই।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-accidental-mistake"
+      }
+     ],
+     "english": "Look at this picture. This is “say you did something by accident”."
+    },
+    "examples": [
+     {
+      "id": "settling-a-small-disagreement--child-accidental-mistake--example-1--e5e0e5888f7b42ae",
+      "text": "ইচ্ছে করে করি নাই, হাত লেগেছিল",
+      "fallback": [
+       {
+        "clip": "e5e0e5888f7b42aed131"
+       }
+      ]
+     }
+    ]
+   },
+   "child-ask-forgiveness": {
+    "word": {
+     "id": "settling-a-small-disagreement--child-ask-forgiveness--word--7cb0658409ed8a8b",
+     "text": "আমাকে মাফ করো",
+     "fallback": [
+      {
+       "word": "child-ask-forgiveness"
+      }
+     ]
+    },
+    "ask": {
+     "id": "settling-a-small-disagreement--child-ask-forgiveness--ask--519846a8a5aecccf",
+     "text": "খুঁজে দেখুন। আমাকে মাফ করো।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "child-ask-forgiveness"
+      }
+     ],
+     "english": "Find “apologize sincerely to a friend”."
+    },
+    "yes": {
+     "id": "settling-a-small-disagreement--child-ask-forgiveness--yes--e31b72aa1252fc9b",
+     "text": "একদম ঠিক। আমাকে মাফ করো।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "child-ask-forgiveness"
+      }
+     ],
+     "english": "Exactly right! This is “apologize sincerely to a friend”."
+    },
+    "recast": {
+     "id": "settling-a-small-disagreement--child-ask-forgiveness--recast--f965293fb568aad5",
+     "text": "এই ছবিটা দেখুন। আমাকে মাফ করো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-ask-forgiveness"
+      }
+     ],
+     "english": "Look at this picture. This is “apologize sincerely to a friend”."
+    },
+    "examples": [
+     {
+      "id": "settling-a-small-disagreement--child-ask-forgiveness--example-1--d6850d4ccc669024",
+      "text": "আমাকে মাফ করো, আমি ভুল করেছি",
+      "fallback": [
+       {
+        "clip": "d6850d4ccc669024f910"
+       }
+      ]
+     }
+    ]
+   },
+   "child-make-it-right": {
+    "word": {
+     "id": "settling-a-small-disagreement--child-make-it-right--word--29dfeb90265f9679",
+     "text": "আমি ঠিক করে দিই",
+     "fallback": [
+      {
+       "word": "child-make-it-right"
+      }
+     ]
+    },
+    "ask": {
+     "id": "settling-a-small-disagreement--child-make-it-right--ask--3a51e8d997adfc31",
+     "text": "খুঁজে দেখুন। আমি ঠিক করে দিই।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "child-make-it-right"
+      }
+     ],
+     "english": "Find “offer to fix a small problem you caused”."
+    },
+    "yes": {
+     "id": "settling-a-small-disagreement--child-make-it-right--yes--fd83856b3b5fa054",
+     "text": "বাহ্। আমি ঠিক করে দিই।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "child-make-it-right"
+      }
+     ],
+     "english": "Wow! This is “offer to fix a small problem you caused”."
+    },
+    "recast": {
+     "id": "settling-a-small-disagreement--child-make-it-right--recast--65d5eb9e1daf3c8b",
+     "text": "এই ছবিটা দেখুন। আমি ঠিক করে দিই।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-make-it-right"
+      }
+     ],
+     "english": "Look at this picture. This is “offer to fix a small problem you caused”."
+    },
+    "examples": [
+     {
+      "id": "settling-a-small-disagreement--child-make-it-right--example-1--ea04de7d4ef8a457",
+      "text": "দাঁড়াও, আমি ঠিক করে দিই",
+      "fallback": [
+       {
+        "clip": "ea04de7d4ef8a457d902"
+       }
+      ]
+     }
+    ]
+   },
+   "child-play-after-making-up": {
+    "word": {
+     "id": "settling-a-small-disagreement--child-play-after-making-up--word--415639e36aefd599",
+     "text": "আবার বন্ধু হই",
+     "fallback": [
+      {
+       "word": "child-play-after-making-up"
+      }
+     ]
+    },
+    "ask": {
+     "id": "settling-a-small-disagreement--child-play-after-making-up--ask--b9fb72040ce3ca15",
+     "text": "খুঁজে দেখুন। আবার বন্ধু হই।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "child-play-after-making-up"
+      }
+     ],
+     "english": "Find “make peace and become friends again”."
+    },
+    "yes": {
+     "id": "settling-a-small-disagreement--child-play-after-making-up--yes--761ef75b4e8bc8d5",
+     "text": "চমৎকার। আবার বন্ধু হই।",
+     "fallback": [
+      {
+       "clip": "222f1b867ceaed1f878d"
+      },
+      {
+       "word": "child-play-after-making-up"
+      }
+     ],
+     "english": "Excellent! This is “make peace and become friends again”."
+    },
+    "recast": {
+     "id": "settling-a-small-disagreement--child-play-after-making-up--recast--3ccc2fba403be39a",
+     "text": "এই ছবিটা দেখুন। আবার বন্ধু হই।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-play-after-making-up"
+      }
+     ],
+     "english": "Look at this picture. This is “make peace and become friends again”."
+    },
+    "examples": [
+     {
+      "id": "settling-a-small-disagreement--child-play-after-making-up--example-1--94ad0b06743b12b0",
+      "text": "চলো, আমরা আবার বন্ধু হই",
+      "fallback": [
+       {
+        "clip": "94ad0b06743b12b00ccb"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "telling-a-grown-up-about-a-playground-injury": {
+   "playground-i-fell-down": {
+    "word": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-i-fell-down--word--b1fb435a4b271df9",
+     "text": "আমি পড়ে গেছি",
+     "fallback": [
+      {
+       "word": "playground-i-fell-down"
+      }
+     ]
+    },
+    "ask": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-i-fell-down--ask--b160cd0244b032b5",
+     "text": "আমি পড়ে গেছি। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "playground-i-fell-down"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “report having fallen while playing”? Show me."
+    },
+    "yes": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-i-fell-down--yes--d8409aa71f2bb6b1",
+     "text": "হ্যাঁ, ঠিক হয়েছে। আমি পড়ে গেছি।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "playground-i-fell-down"
+      }
+     ],
+     "english": "Yes! This is “report having fallen while playing”."
+    },
+    "recast": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-i-fell-down--recast--dc6618f96a467469",
+     "text": "এই ছবিটা দেখুন। আমি পড়ে গেছি।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "playground-i-fell-down"
+      }
+     ],
+     "english": "Look at this picture. This is “report having fallen while playing”."
+    },
+    "examples": [
+     {
+      "id": "telling-a-grown-up-about-a-playground-injury--playground-i-fell-down--example-1--2b1aefdffe151de6",
+      "text": "আমি দৌড়াতে গিয়ে পড়ে গেছি",
+      "fallback": [
+       {
+        "clip": "2b1aefdffe151de6a25c"
+       }
+      ]
+     }
+    ]
+   },
+   "playground-knee-bump": {
+    "word": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-knee-bump--word--f1e16e1be2c2e4f4",
+     "text": "হাঁটুতে লেগেছে",
+     "fallback": [
+      {
+       "word": "playground-knee-bump"
+      }
+     ]
+    },
+    "ask": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-knee-bump--ask--7a8d56416afac072",
+     "text": "খুঁজে দেখুন। হাঁটুতে লেগেছে।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "playground-knee-bump"
+      }
+     ],
+     "english": "Find “show that you hurt a knee”."
+    },
+    "yes": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-knee-bump--yes--de108c1a066456e4",
+     "text": "বাহ্। হাঁটুতে লেগেছে।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "playground-knee-bump"
+      }
+     ],
+     "english": "Wow! This is “show that you hurt a knee”."
+    },
+    "recast": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-knee-bump--recast--585ea35d977621e6",
+     "text": "এই ছবিটা দেখুন। হাঁটুতে লেগেছে।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "playground-knee-bump"
+      }
+     ],
+     "english": "Look at this picture. This is “show that you hurt a knee”."
+    },
+    "examples": [
+     {
+      "id": "telling-a-grown-up-about-a-playground-injury--playground-knee-bump--example-1--a57d9c270f37d691",
+      "text": "আমার ডান হাঁটুতে লেগেছে",
+      "fallback": [
+       {
+        "clip": "a57d9c270f37d691b0a3"
+       }
+      ]
+     }
+    ]
+   },
+   "playground-scrape": {
+    "word": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-scrape--word--1dcfcc5053453a15",
+     "text": "ছড়ে গেছে",
+     "fallback": [
+      {
+       "word": "playground-scrape"
+      }
+     ]
+    },
+    "ask": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-scrape--ask--333238eac9e9395c",
+     "text": "মন দিয়ে শুনুন। ছড়ে গেছে। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "playground-scrape"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “report a small scraped patch of skin”."
+    },
+    "yes": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-scrape--yes--6cae8faba4d89c4e",
+     "text": "হ্যাঁ, ঠিক হয়েছে। ছড়ে গেছে।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "playground-scrape"
+      }
+     ],
+     "english": "Yes! This is “report a small scraped patch of skin”."
+    },
+    "recast": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-scrape--recast--4085ad2fce659410",
+     "text": "এই ছবিটা দেখুন। ছড়ে গেছে।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "playground-scrape"
+      }
+     ],
+     "english": "Look at this picture. This is “report a small scraped patch of skin”."
+    },
+    "examples": [
+     {
+      "id": "telling-a-grown-up-about-a-playground-injury--playground-scrape--example-1--fa0199d199ad82b3",
+      "text": "কনুইটা একটু ছড়ে গেছে",
+      "fallback": [
+       {
+        "clip": "fa0199d199ad82b3b14b"
+       }
+      ]
+     }
+    ]
+   },
+   "playground-cannot-stand-yet": {
+    "word": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-cannot-stand-yet--word--cb1bf9dcc190a9a6",
+     "text": "উঠতে পারছি না",
+     "fallback": [
+      {
+       "word": "playground-cannot-stand-yet"
+      }
+     ]
+    },
+    "ask": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-cannot-stand-yet--ask--be5b1f7af7585f33",
+     "text": "খুঁজে দেখুন। উঠতে পারছি না।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "playground-cannot-stand-yet"
+      }
+     ],
+     "english": "Find “tell someone you are not able to get up yet”."
+    },
+    "yes": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-cannot-stand-yet--yes--835de3dabf5e08af",
+     "text": "দারুণ। উঠতে পারছি না।",
+     "fallback": [
+      {
+       "clip": "2550f4c8d44680437ed0"
+      },
+      {
+       "word": "playground-cannot-stand-yet"
+      }
+     ],
+     "english": "Great! This is “tell someone you are not able to get up yet”."
+    },
+    "recast": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-cannot-stand-yet--recast--91e217273e3f950b",
+     "text": "এই ছবিটা দেখুন। উঠতে পারছি না।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "playground-cannot-stand-yet"
+      }
+     ],
+     "english": "Look at this picture. This is “tell someone you are not able to get up yet”."
+    },
+    "examples": [
+     {
+      "id": "telling-a-grown-up-about-a-playground-injury--playground-cannot-stand-yet--example-1--190a6b0b8c357d00",
+      "text": "আমি একা উঠতে পারছি না",
+      "fallback": [
+       {
+        "clip": "190a6b0b8c357d000887"
+       }
+      ]
+     }
+    ]
+   },
+   "playground-please-hold-hand": {
+    "word": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-please-hold-hand--word--45bdb14315e4ceb1",
+     "text": "একটু হাত ধরেন",
+     "fallback": [
+      {
+       "word": "playground-please-hold-hand"
+      }
+     ]
+    },
+    "ask": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-please-hold-hand--ask--f6fa770e8b16ebc7",
+     "text": "মন দিয়ে শুনুন। একটু হাত ধরেন। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "playground-please-hold-hand"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “ask a trusted adult to hold your hand”."
+    },
+    "yes": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-please-hold-hand--yes--ab2129f065b5206f",
+     "text": "হ্যাঁ, ঠিক হয়েছে। একটু হাত ধরেন।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "playground-please-hold-hand"
+      }
+     ],
+     "english": "Yes! This is “ask a trusted adult to hold your hand”."
+    },
+    "recast": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-please-hold-hand--recast--d912d1ed0088d084",
+     "text": "এই ছবিটা দেখুন। একটু হাত ধরেন।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "playground-please-hold-hand"
+      }
+     ],
+     "english": "Look at this picture. This is “ask a trusted adult to hold your hand”."
+    },
+    "examples": [
+     {
+      "id": "telling-a-grown-up-about-a-playground-injury--playground-please-hold-hand--example-1--ba4c3fdd336e8ad8",
+      "text": "উঠব, একটু হাত ধরেন",
+      "fallback": [
+       {
+        "clip": "ba4c3fdd336e8ad83b1c"
+       }
+      ]
+     }
+    ]
+   },
+   "playground-call-my-mom": {
+    "word": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-call-my-mom--word--49121627b0924aea",
+     "text": "আম্মুকে ডাকেন",
+     "fallback": [
+      {
+       "word": "playground-call-my-mom"
+      }
+     ]
+    },
+    "ask": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-call-my-mom--ask--4201862116484850",
+     "text": "খুঁজে দেখুন। আম্মুকে ডাকেন।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "playground-call-my-mom"
+      }
+     ],
+     "english": "Find “ask an adult to get your mother”."
+    },
+    "yes": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-call-my-mom--yes--414c394b052dcfa3",
+     "text": "চমৎকার। আম্মুকে ডাকেন।",
+     "fallback": [
+      {
+       "clip": "222f1b867ceaed1f878d"
+      },
+      {
+       "word": "playground-call-my-mom"
+      }
+     ],
+     "english": "Excellent! This is “ask an adult to get your mother”."
+    },
+    "recast": {
+     "id": "telling-a-grown-up-about-a-playground-injury--playground-call-my-mom--recast--e2e99f662dd88b6d",
+     "text": "এই ছবিটা দেখুন। আম্মুকে ডাকেন।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "playground-call-my-mom"
+      }
+     ],
+     "english": "Look at this picture. This is “ask an adult to get your mother”."
+    },
+    "examples": [
+     {
+      "id": "telling-a-grown-up-about-a-playground-injury--playground-call-my-mom--example-1--8a47b28d57ef6ea6",
+      "text": "আমার আম্মুকে একটু ডাকেন",
+      "fallback": [
+       {
+        "clip": "8a47b28d57ef6ea6a79c"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "asking-a-teacher-for-permission": {
+   "child-can-leave-room": {
+    "word": {
+     "id": "asking-a-teacher-for-permission--child-can-leave-room--word--c8e8e88f40ec4659",
+     "text": "বাইরে যেতে পারি?",
+     "fallback": [
+      {
+       "word": "child-can-leave-room"
+      }
+     ]
+    },
+    "ask": {
+     "id": "asking-a-teacher-for-permission--child-can-leave-room--ask--71eca65cf5fc5057",
+     "text": "বাইরে যেতে পারি?। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "child-can-leave-room"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “ask permission to step out of a classroom”? Show me."
+    },
+    "yes": {
+     "id": "asking-a-teacher-for-permission--child-can-leave-room--yes--f6a2f9864996abce",
+     "text": "বাহ্। বাইরে যেতে পারি?।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "child-can-leave-room"
+      }
+     ],
+     "english": "Wow! This is “ask permission to step out of a classroom”."
+    },
+    "recast": {
+     "id": "asking-a-teacher-for-permission--child-can-leave-room--recast--48893ad6f586967d",
+     "text": "এই ছবিটা দেখুন। বাইরে যেতে পারি?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-can-leave-room"
+      }
+     ],
+     "english": "Look at this picture. This is “ask permission to step out of a classroom”."
+    },
+    "examples": [
+     {
+      "id": "asking-a-teacher-for-permission--child-can-leave-room--example-1--e9481afa89f3a126",
+      "text": "একটু বাইরে যেতে পারি?",
+      "fallback": [
+       {
+        "clip": "e9481afa89f3a126975f"
+       }
+      ]
+     }
+    ]
+   },
+   "child-may-drink-water": {
+    "word": {
+     "id": "asking-a-teacher-for-permission--child-may-drink-water--word--a33b054fdeece4f0",
+     "text": "পানি খেতে পারি?",
+     "fallback": [
+      {
+       "word": "child-may-drink-water"
+      }
+     ]
+    },
+    "ask": {
+     "id": "asking-a-teacher-for-permission--child-may-drink-water--ask--da95555868d8bdaa",
+     "text": "খুঁজে দেখুন। পানি খেতে পারি?।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "child-may-drink-water"
+      }
+     ],
+     "english": "Find “ask teacher permission to drink from your bottle”."
+    },
+    "yes": {
+     "id": "asking-a-teacher-for-permission--child-may-drink-water--yes--02919299249da213",
+     "text": "চমৎকার। পানি খেতে পারি?।",
+     "fallback": [
+      {
+       "clip": "222f1b867ceaed1f878d"
+      },
+      {
+       "word": "child-may-drink-water"
+      }
+     ],
+     "english": "Excellent! This is “ask teacher permission to drink from your bottle”."
+    },
+    "recast": {
+     "id": "asking-a-teacher-for-permission--child-may-drink-water--recast--e86d4a936b4be713",
+     "text": "এই ছবিটা দেখুন। পানি খেতে পারি?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-may-drink-water"
+      }
+     ],
+     "english": "Look at this picture. This is “ask teacher permission to drink from your bottle”."
+    },
+    "examples": [
+     {
+      "id": "asking-a-teacher-for-permission--child-may-drink-water--example-1--3eba537e909e6ba1",
+      "text": "ম্যাডাম, এখন একটু পানি খেতে পারি?",
+      "fallback": [
+       {
+        "clip": "3eba537e909e6ba11860"
+       }
+      ]
+     }
+    ]
+   },
+   "child-go-wash-hands": {
+    "word": {
+     "id": "asking-a-teacher-for-permission--child-go-wash-hands--word--dcdfba08eb7fdc2b",
+     "text": "হাত ধুতে যাব",
+     "fallback": [
+      {
+       "word": "child-go-wash-hands"
+      }
+     ]
+    },
+    "ask": {
+     "id": "asking-a-teacher-for-permission--child-go-wash-hands--ask--0eb4edf0b97022b8",
+     "text": "হাত ধুতে যাব। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "child-go-wash-hands"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “tell teacher you are going to wash your hands”? Show me."
+    },
+    "yes": {
+     "id": "asking-a-teacher-for-permission--child-go-wash-hands--yes--0146b1d6381cf854",
+     "text": "শাবাশ। হাত ধুতে যাব।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "child-go-wash-hands"
+      }
+     ],
+     "english": "Well done! This is “tell teacher you are going to wash your hands”."
+    },
+    "recast": {
+     "id": "asking-a-teacher-for-permission--child-go-wash-hands--recast--f0bf608ff91fea6f",
+     "text": "এই ছবিটা দেখুন। হাত ধুতে যাব।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-go-wash-hands"
+      }
+     ],
+     "english": "Look at this picture. This is “tell teacher you are going to wash your hands”."
+    },
+    "examples": [
+     {
+      "id": "asking-a-teacher-for-permission--child-go-wash-hands--example-1--61693676cea038c2",
+      "text": "ম্যাডাম, আমি হাত ধুতে যাব",
+      "fallback": [
+       {
+        "clip": "61693676cea038c2b88d"
+       }
+      ]
+     }
+    ]
+   },
+   "child-ask-enter-class": {
+    "word": {
+     "id": "asking-a-teacher-for-permission--child-ask-enter-class--word--9b2f69142f0be38f",
+     "text": "ঘরে ঢুকতে পারি?",
+     "fallback": [
+      {
+       "word": "child-ask-enter-class"
+      }
+     ]
+    },
+    "ask": {
+     "id": "asking-a-teacher-for-permission--child-ask-enter-class--ask--cd574cb13eede473",
+     "text": "মন দিয়ে শুনুন। ঘরে ঢুকতে পারি?। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "child-ask-enter-class"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “ask permission to enter class from the hallway”."
+    },
+    "yes": {
+     "id": "asking-a-teacher-for-permission--child-ask-enter-class--yes--4eae4603303502ae",
+     "text": "শাবাশ। ঘরে ঢুকতে পারি?।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "child-ask-enter-class"
+      }
+     ],
+     "english": "Well done! This is “ask permission to enter class from the hallway”."
+    },
+    "recast": {
+     "id": "asking-a-teacher-for-permission--child-ask-enter-class--recast--cdce2d7aea705e6a",
+     "text": "এই ছবিটা দেখুন। ঘরে ঢুকতে পারি?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-ask-enter-class"
+      }
+     ],
+     "english": "Look at this picture. This is “ask permission to enter class from the hallway”."
+    },
+    "examples": [
+     {
+      "id": "asking-a-teacher-for-permission--child-ask-enter-class--example-1--caadc462ecd5527e",
+      "text": "ম্যাডাম, এখন ঘরে ঢুকতে পারি?",
+      "fallback": [
+       {
+        "clip": "caadc462ecd5527e6d5d"
+       }
+      ]
+     }
+    ]
+   },
+   "child-use-school-scissors": {
+    "word": {
+     "id": "asking-a-teacher-for-permission--child-use-school-scissors--word--dc64776d0f998442",
+     "text": "কাঁচিটা নিতে পারি?",
+     "fallback": [
+      {
+       "word": "child-use-school-scissors"
+      }
+     ]
+    },
+    "ask": {
+     "id": "asking-a-teacher-for-permission--child-use-school-scissors--ask--edf8a182fac4ca17",
+     "text": "কাঁচিটা নিতে পারি?। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "child-use-school-scissors"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “ask a teacher before taking classroom scissors”? Show me."
+    },
+    "yes": {
+     "id": "asking-a-teacher-for-permission--child-use-school-scissors--yes--9d5f8c8142494783",
+     "text": "খুব ভালো। কাঁচিটা নিতে পারি?।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "child-use-school-scissors"
+      }
+     ],
+     "english": "Very good! This is “ask a teacher before taking classroom scissors”."
+    },
+    "recast": {
+     "id": "asking-a-teacher-for-permission--child-use-school-scissors--recast--ce1e6266d67c4cfb",
+     "text": "এই ছবিটা দেখুন। কাঁচিটা নিতে পারি?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-use-school-scissors"
+      }
+     ],
+     "english": "Look at this picture. This is “ask a teacher before taking classroom scissors”."
+    },
+    "examples": [
+     {
+      "id": "asking-a-teacher-for-permission--child-use-school-scissors--example-1--6adfe405da91fddd",
+      "text": "এই কাঁচিটা নিতে পারি?",
+      "fallback": [
+       {
+        "clip": "6adfe405da91fddd52db"
+       }
+      ]
+     }
+    ]
+   },
+   "child-ask-to-use-toilet": {
+    "word": {
+     "id": "asking-a-teacher-for-permission--child-ask-to-use-toilet--word--725e1bb7a971cdde",
+     "text": "টয়লেটে যেতে পারি?",
+     "fallback": [
+      {
+       "word": "child-ask-to-use-toilet"
+      }
+     ]
+    },
+    "ask": {
+     "id": "asking-a-teacher-for-permission--child-ask-to-use-toilet--ask--ac3d83da3a91e28b",
+     "text": "টয়লেটে যেতে পারি?। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "child-ask-to-use-toilet"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “ask a teacher if you can use the toilet”? Show me."
+    },
+    "yes": {
+     "id": "asking-a-teacher-for-permission--child-ask-to-use-toilet--yes--5ed8bd0fe6c42062",
+     "text": "বাহ্। টয়লেটে যেতে পারি?।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "child-ask-to-use-toilet"
+      }
+     ],
+     "english": "Wow! This is “ask a teacher if you can use the toilet”."
+    },
+    "recast": {
+     "id": "asking-a-teacher-for-permission--child-ask-to-use-toilet--recast--6d2e175aba53f5a9",
+     "text": "এই ছবিটা দেখুন। টয়লেটে যেতে পারি?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-ask-to-use-toilet"
+      }
+     ],
+     "english": "Look at this picture. This is “ask a teacher if you can use the toilet”."
+    },
+    "examples": [
+     {
+      "id": "asking-a-teacher-for-permission--child-ask-to-use-toilet--example-1--61be08e5a74e1bb4",
+      "text": "ম্যাডাম, একটু টয়লেটে যেতে পারি?",
+      "fallback": [
+       {
+        "clip": "61be08e5a74e1bb4a78e"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "things-children-learn-at-school": {
+   "child-school-maths": {
+    "word": {
+     "id": "things-children-learn-at-school--child-school-maths--word--d0538740fc619eb4",
+     "text": "অঙ্ক",
+     "fallback": [
+      {
+       "word": "child-school-maths"
+      }
+     ]
+    },
+    "ask": {
+     "id": "things-children-learn-at-school--child-school-maths--ask--2ea916d7b35de517",
+     "text": "খুঁজে দেখুন। অঙ্ক।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "child-school-maths"
+      }
+     ],
+     "english": "Find “primary school mathematics”."
+    },
+    "yes": {
+     "id": "things-children-learn-at-school--child-school-maths--yes--7c88c9eeb10afb82",
+     "text": "একদম ঠিক। অঙ্ক।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "child-school-maths"
+      }
+     ],
+     "english": "Exactly right! This is “primary school mathematics”."
+    },
+    "recast": {
+     "id": "things-children-learn-at-school--child-school-maths--recast--125705684a88de06",
+     "text": "এই ছবিটা দেখুন। অঙ্ক।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-school-maths"
+      }
+     ],
+     "english": "Look at this picture. This is “primary school mathematics”."
+    },
+    "examples": [
+     {
+      "id": "things-children-learn-at-school--child-school-maths--example-1--1f4c074345254daa",
+      "text": "আজ অঙ্কে যোগ শিখেছি",
+      "fallback": [
+       {
+        "clip": "1f4c074345254daaff40"
+       }
+      ]
+     }
+    ]
+   },
+   "child-reading-bangla": {
+    "word": {
+     "id": "things-children-learn-at-school--child-reading-bangla--word--4ef4c14ac41e002f",
+     "text": "বাংলা পড়া",
+     "fallback": [
+      {
+       "word": "child-reading-bangla"
+      }
+     ]
+    },
+    "ask": {
+     "id": "things-children-learn-at-school--child-reading-bangla--ask--e6cdebb9ccbd2caa",
+     "text": "বাংলা পড়া। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "child-reading-bangla"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “Bangla reading lesson in class”? Show me."
+    },
+    "yes": {
+     "id": "things-children-learn-at-school--child-reading-bangla--yes--3afe8078af876809",
+     "text": "চমৎকার। বাংলা পড়া।",
+     "fallback": [
+      {
+       "clip": "222f1b867ceaed1f878d"
+      },
+      {
+       "word": "child-reading-bangla"
+      }
+     ],
+     "english": "Excellent! This is “Bangla reading lesson in class”."
+    },
+    "recast": {
+     "id": "things-children-learn-at-school--child-reading-bangla--recast--3207d00fc65bd4b3",
+     "text": "এই ছবিটা দেখুন। বাংলা পড়া।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-reading-bangla"
+      }
+     ],
+     "english": "Look at this picture. This is “Bangla reading lesson in class”."
+    },
+    "examples": [
+     {
+      "id": "things-children-learn-at-school--child-reading-bangla--example-1--630c3989112bc070",
+      "text": "বাংলা পড়া শেষ করো",
+      "fallback": [
+       {
+        "clip": "630c3989112bc070e95b"
+       }
+      ]
+     }
+    ]
+   },
+   "child-class-science": {
+    "word": {
+     "id": "things-children-learn-at-school--child-class-science--word--8031006093610bd2",
+     "text": "বিজ্ঞান",
+     "fallback": [
+      {
+       "word": "child-class-science"
+      }
+     ]
+    },
+    "ask": {
+     "id": "things-children-learn-at-school--child-class-science--ask--c03e22849384ce86",
+     "text": "বিজ্ঞান। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "child-class-science"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “an elementary science lesson”? Show me."
+    },
+    "yes": {
+     "id": "things-children-learn-at-school--child-class-science--yes--600e0e83f7a18bae",
+     "text": "চমৎকার। বিজ্ঞান।",
+     "fallback": [
+      {
+       "clip": "222f1b867ceaed1f878d"
+      },
+      {
+       "word": "child-class-science"
+      }
+     ],
+     "english": "Excellent! This is “an elementary science lesson”."
+    },
+    "recast": {
+     "id": "things-children-learn-at-school--child-class-science--recast--b10bb0c5b6a1689e",
+     "text": "এই ছবিটা দেখুন। বিজ্ঞান।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-class-science"
+      }
+     ],
+     "english": "Look at this picture. This is “an elementary science lesson”."
+    },
+    "examples": [
+     {
+      "id": "things-children-learn-at-school--child-class-science--example-1--f2972775e33a1e23",
+      "text": "বিজ্ঞানে গাছ কীভাবে বড় হয় দেখেছি",
+      "fallback": [
+       {
+        "clip": "f2972775e33a1e23e6b3"
+       }
+      ]
+     }
+    ]
+   },
+   "child-class-art": {
+    "word": {
+     "id": "things-children-learn-at-school--child-class-art--word--71477a1e516445ee",
+     "text": "ছবি আঁকার সময়",
+     "fallback": [
+      {
+       "word": "child-class-art"
+      }
+     ]
+    },
+    "ask": {
+     "id": "things-children-learn-at-school--child-class-art--ask--ef9abe89664968ba",
+     "text": "ছবি আঁকার সময়। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "child-class-art"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “school lesson for drawing pictures”? Show me."
+    },
+    "yes": {
+     "id": "things-children-learn-at-school--child-class-art--yes--5f8434df7fc36825",
+     "text": "দারুণ। ছবি আঁকার সময়।",
+     "fallback": [
+      {
+       "clip": "2550f4c8d44680437ed0"
+      },
+      {
+       "word": "child-class-art"
+      }
+     ],
+     "english": "Great! This is “school lesson for drawing pictures”."
+    },
+    "recast": {
+     "id": "things-children-learn-at-school--child-class-art--recast--2b33633fac89b8ec",
+     "text": "এই ছবিটা দেখুন। ছবি আঁকার সময়।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-class-art"
+      }
+     ],
+     "english": "Look at this picture. This is “school lesson for drawing pictures”."
+    },
+    "examples": [
+     {
+      "id": "things-children-learn-at-school--child-class-art--example-1--4545d96ce58c4b23",
+      "text": "ছবি আঁকার সময় সবাই রং নাও",
+      "fallback": [
+       {
+        "clip": "4545d96ce58c4b23cead"
+       }
+      ]
+     }
+    ]
+   },
+   "child-school-singing": {
+    "word": {
+     "id": "things-children-learn-at-school--child-school-singing--word--ea9bddbbac6c8ceb",
+     "text": "গান শেখা",
+     "fallback": [
+      {
+       "word": "child-school-singing"
+      }
+     ]
+    },
+    "ask": {
+     "id": "things-children-learn-at-school--child-school-singing--ask--9abc2cca9dd4a476",
+     "text": "খুঁজে দেখুন। গান শেখা।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "child-school-singing"
+      }
+     ],
+     "english": "Find “lesson where children learn to sing”."
+    },
+    "yes": {
+     "id": "things-children-learn-at-school--child-school-singing--yes--3920095b8a19796c",
+     "text": "দারুণ। গান শেখা।",
+     "fallback": [
+      {
+       "clip": "2550f4c8d44680437ed0"
+      },
+      {
+       "word": "child-school-singing"
+      }
+     ],
+     "english": "Great! This is “lesson where children learn to sing”."
+    },
+    "recast": {
+     "id": "things-children-learn-at-school--child-school-singing--recast--91be721778076240",
+     "text": "এই ছবিটা দেখুন। গান শেখা।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-school-singing"
+      }
+     ],
+     "english": "Look at this picture. This is “lesson where children learn to sing”."
+    },
+    "examples": [
+     {
+      "id": "things-children-learn-at-school--child-school-singing--example-1--6ef15fac866a3f0d",
+      "text": "আজ আমরা নতুন গান শিখব",
+      "fallback": [
+       {
+        "clip": "6ef15fac866a3f0d712b"
+       }
+      ]
+     }
+    ]
+   },
+   "child-school-exercise": {
+    "word": {
+     "id": "things-children-learn-at-school--child-school-exercise--word--0ebaf2b11e131dfd",
+     "text": "শরীরচর্চা",
+     "fallback": [
+      {
+       "word": "child-school-exercise"
+      }
+     ]
+    },
+    "ask": {
+     "id": "things-children-learn-at-school--child-school-exercise--ask--22f981ae14fcdffa",
+     "text": "খুঁজে দেখুন। শরীরচর্চা।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "child-school-exercise"
+      }
+     ],
+     "english": "Find “group exercise at school”."
+    },
+    "yes": {
+     "id": "things-children-learn-at-school--child-school-exercise--yes--bd6dc30402b00d48",
+     "text": "বাহ্। শরীরচর্চা।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "child-school-exercise"
+      }
+     ],
+     "english": "Wow! This is “group exercise at school”."
+    },
+    "recast": {
+     "id": "things-children-learn-at-school--child-school-exercise--recast--6dd476418b068cd7",
+     "text": "এই ছবিটা দেখুন। শরীরচর্চা।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "child-school-exercise"
+      }
+     ],
+     "english": "Look at this picture. This is “group exercise at school”."
+    },
+    "examples": [
+     {
+      "id": "things-children-learn-at-school--child-school-exercise--example-1--b76f15742ebedaac",
+      "text": "পড়ার আগে একটু শরীরচর্চা করি",
+      "fallback": [
+       {
+        "clip": "b76f15742ebedaac827a"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "getting-through-homework": {
+   "homework-have-some": {
+    "word": {
+     "id": "getting-through-homework--homework-have-some--word--393505fd18733fb1",
+     "text": "বাড়ির পড়া আছে",
+     "fallback": [
+      {
+       "word": "homework-have-some"
+      }
+     ]
+    },
+    "ask": {
+     "id": "getting-through-homework--homework-have-some--ask--24b215b5704883da",
+     "text": "মন দিয়ে শুনুন। বাড়ির পড়া আছে। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "homework-have-some"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “say there is homework to do at home”."
+    },
+    "yes": {
+     "id": "getting-through-homework--homework-have-some--yes--0f957631b0f059c9",
+     "text": "শাবাশ। বাড়ির পড়া আছে।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "homework-have-some"
+      }
+     ],
+     "english": "Well done! This is “say there is homework to do at home”."
+    },
+    "recast": {
+     "id": "getting-through-homework--homework-have-some--recast--ebc18af6442e2df1",
+     "text": "এই ছবিটা দেখুন। বাড়ির পড়া আছে।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "homework-have-some"
+      }
+     ],
+     "english": "Look at this picture. This is “say there is homework to do at home”."
+    },
+    "examples": [
+     {
+      "id": "getting-through-homework--homework-have-some--example-1--07b97ddf0c371b7f",
+      "text": "আজ আমার বাড়ির পড়া আছে",
+      "fallback": [
+       {
+        "clip": "07b97ddf0c371b7f9527"
+       }
+      ]
+     }
+    ]
+   },
+   "homework-which-first": {
+    "word": {
+     "id": "getting-through-homework--homework-which-first--word--97fad94b54df1944",
+     "text": "আগে কোনটা করব?",
+     "fallback": [
+      {
+       "word": "homework-which-first"
+      }
+     ]
+    },
+    "ask": {
+     "id": "getting-through-homework--homework-which-first--ask--984fc9e7ccf25bdc",
+     "text": "আগে কোনটা করব?। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "homework-which-first"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “ask which of two assignments to do first”? Show me."
+    },
+    "yes": {
+     "id": "getting-through-homework--homework-which-first--yes--3c27640541addf9e",
+     "text": "চমৎকার। আগে কোনটা করব?।",
+     "fallback": [
+      {
+       "clip": "222f1b867ceaed1f878d"
+      },
+      {
+       "word": "homework-which-first"
+      }
+     ],
+     "english": "Excellent! This is “ask which of two assignments to do first”."
+    },
+    "recast": {
+     "id": "getting-through-homework--homework-which-first--recast--0809b547d970598f",
+     "text": "এই ছবিটা দেখুন। আগে কোনটা করব?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "homework-which-first"
+      }
+     ],
+     "english": "Look at this picture. This is “ask which of two assignments to do first”."
+    },
+    "examples": [
+     {
+      "id": "getting-through-homework--homework-which-first--example-1--25b349a979a012bf",
+      "text": "আম্মু, আগে কোনটা করব?",
+      "fallback": [
+       {
+        "clip": "25b349a979a012bf3716"
+       }
+      ]
+     }
+    ]
+   },
+   "homework-dont-get-maths": {
+    "word": {
+     "id": "getting-through-homework--homework-dont-get-maths--word--297e73ea32c85290",
+     "text": "অঙ্কটা বুঝি নাই",
+     "fallback": [
+      {
+       "word": "homework-dont-get-maths"
+      }
+     ]
+    },
+    "ask": {
+     "id": "getting-through-homework--homework-dont-get-maths--ask--17e540f403a5ed38",
+     "text": "খুঁজে দেখুন। অঙ্কটা বুঝি নাই।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "homework-dont-get-maths"
+      }
+     ],
+     "english": "Find “tell a caregiver you do not understand the problem”."
+    },
+    "yes": {
+     "id": "getting-through-homework--homework-dont-get-maths--yes--f061ffb0db2b73c5",
+     "text": "বাহ্। অঙ্কটা বুঝি নাই।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "homework-dont-get-maths"
+      }
+     ],
+     "english": "Wow! This is “tell a caregiver you do not understand the problem”."
+    },
+    "recast": {
+     "id": "getting-through-homework--homework-dont-get-maths--recast--069ebe6e8b2c9603",
+     "text": "এই ছবিটা দেখুন। অঙ্কটা বুঝি নাই।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "homework-dont-get-maths"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a caregiver you do not understand the problem”."
+    },
+    "examples": [
+     {
+      "id": "getting-through-homework--homework-dont-get-maths--example-1--93d762288215cf20",
+      "text": "এই অঙ্কটা আমি বুঝি নাই",
+      "fallback": [
+       {
+        "clip": "93d762288215cf20f06e"
+       }
+      ]
+     }
+    ]
+   },
+   "homework-show-an-example": {
+    "word": {
+     "id": "getting-through-homework--homework-show-an-example--word--8f327a90ab42c0a1",
+     "text": "একটা উদাহরণ দেখান",
+     "fallback": [
+      {
+       "word": "homework-show-an-example"
+      }
+     ]
+    },
+    "ask": {
+     "id": "getting-through-homework--homework-show-an-example--ask--f2b9bdbad66f0497",
+     "text": "খুঁজে দেখুন। একটা উদাহরণ দেখান।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "homework-show-an-example"
+      }
+     ],
+     "english": "Find “ask for a worked example before attempting an exercise”."
+    },
+    "yes": {
+     "id": "getting-through-homework--homework-show-an-example--yes--cabc016ed8530900",
+     "text": "চমৎকার। একটা উদাহরণ দেখান।",
+     "fallback": [
+      {
+       "clip": "222f1b867ceaed1f878d"
+      },
+      {
+       "word": "homework-show-an-example"
+      }
+     ],
+     "english": "Excellent! This is “ask for a worked example before attempting an exercise”."
+    },
+    "recast": {
+     "id": "getting-through-homework--homework-show-an-example--recast--d7e5bb2969c3083d",
+     "text": "এই ছবিটা দেখুন। একটা উদাহরণ দেখান।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "homework-show-an-example"
+      }
+     ],
+     "english": "Look at this picture. This is “ask for a worked example before attempting an exercise”."
+    },
+    "examples": [
+     {
+      "id": "getting-through-homework--homework-show-an-example--example-1--360e7a94460a10e2",
+      "text": "একটা উদাহরণ করে দেখান",
+      "fallback": [
+       {
+        "clip": "360e7a94460a10e2ccd0"
+       }
+      ]
+     }
+    ]
+   },
+   "homework-have-finished": {
+    "word": {
+     "id": "getting-through-homework--homework-have-finished--word--30d8e01bc65e66cb",
+     "text": "শেষ করেছি",
+     "fallback": [
+      {
+       "word": "homework-have-finished"
+      }
+     ]
+    },
+    "ask": {
+     "id": "getting-through-homework--homework-have-finished--ask--77cd203411078668",
+     "text": "খুঁজে দেখুন। শেষ করেছি।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "homework-have-finished"
+      }
+     ],
+     "english": "Find “say you have finished the assigned work”."
+    },
+    "yes": {
+     "id": "getting-through-homework--homework-have-finished--yes--04e3309ffb7f002d",
+     "text": "বাহ্। শেষ করেছি।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "homework-have-finished"
+      }
+     ],
+     "english": "Wow! This is “say you have finished the assigned work”."
+    },
+    "recast": {
+     "id": "getting-through-homework--homework-have-finished--recast--66cc4d82435a2299",
+     "text": "এই ছবিটা দেখুন। শেষ করেছি।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "homework-have-finished"
+      }
+     ],
+     "english": "Look at this picture. This is “say you have finished the assigned work”."
+    },
+    "examples": [
+     {
+      "id": "getting-through-homework--homework-have-finished--example-1--1c82bc879c20d6bf",
+      "text": "আমার বাড়ির পড়া শেষ করেছি",
+      "fallback": [
+       {
+        "clip": "1c82bc879c20d6bfba97"
+       }
+      ]
+     }
+    ]
+   },
+   "homework-look-at-notebook": {
+    "word": {
+     "id": "getting-through-homework--homework-look-at-notebook--word--6e85534178825cec",
+     "text": "খাতাটা দেখেন",
+     "fallback": [
+      {
+       "word": "homework-look-at-notebook"
+      }
+     ]
+    },
+    "ask": {
+     "id": "getting-through-homework--homework-look-at-notebook--ask--f535b7d37b74ba69",
+     "text": "মন দিয়ে শুনুন। খাতাটা দেখেন। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "homework-look-at-notebook"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “ask a caregiver to look over your completed notebook”."
+    },
+    "yes": {
+     "id": "getting-through-homework--homework-look-at-notebook--yes--62c59651bc0495c6",
+     "text": "খুব ভালো। খাতাটা দেখেন।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "homework-look-at-notebook"
+      }
+     ],
+     "english": "Very good! This is “ask a caregiver to look over your completed notebook”."
+    },
+    "recast": {
+     "id": "getting-through-homework--homework-look-at-notebook--recast--df3306c0050a6a1e",
+     "text": "এই ছবিটা দেখুন। খাতাটা দেখেন।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "homework-look-at-notebook"
+      }
+     ],
+     "english": "Look at this picture. This is “ask a caregiver to look over your completed notebook”."
+    },
+    "examples": [
+     {
+      "id": "getting-through-homework--homework-look-at-notebook--example-1--8ce79384e8f15115",
+      "text": "দাদা, আমার খাতাটা একটু দেখেন",
+      "fallback": [
+       {
+        "clip": "8ce79384e8f15115fbe4"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "listening-to-a-childrens-story": {
+   "kids-story-being-told": {
+    "word": {
+     "id": "listening-to-a-childrens-story--kids-story-being-told--word--3a54bc6ed34fdd19",
+     "text": "গল্প",
+     "fallback": [
+      {
+       "word": "kids-story-being-told"
+      }
+     ]
+    },
+    "ask": {
+     "id": "listening-to-a-childrens-story--kids-story-being-told--ask--38a2bbe0d40be30f",
+     "text": "মন দিয়ে শুনুন। গল্প। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "kids-story-being-told"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “story being told in Bangla to a child”."
+    },
+    "yes": {
+     "id": "listening-to-a-childrens-story--kids-story-being-told--yes--220a8188be011ffa",
+     "text": "হ্যাঁ, ঠিক হয়েছে। গল্প।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "kids-story-being-told"
+      }
+     ],
+     "english": "Yes! This is “story being told in Bangla to a child”."
+    },
+    "recast": {
+     "id": "listening-to-a-childrens-story--kids-story-being-told--recast--6d84fa604c322f4f",
+     "text": "এই ছবিটা দেখুন। গল্প।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-story-being-told"
+      }
+     ],
+     "english": "Look at this picture. This is “story being told in Bangla to a child”."
+    },
+    "examples": [
+     {
+      "id": "listening-to-a-childrens-story--kids-story-being-told--example-1--6e18f673bc8db848",
+      "text": "দাদি, একটা গল্প বলেন",
+      "fallback": [
+       {
+        "clip": "6e18f673bc8db84895a1"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-story-people": {
+    "word": {
+     "id": "listening-to-a-childrens-story--kids-story-people--word--a03669cbbb77ea94",
+     "text": "গল্পের মানুষ",
+     "fallback": [
+      {
+       "word": "kids-story-people"
+      }
+     ]
+    },
+    "ask": {
+     "id": "listening-to-a-childrens-story--kids-story-people--ask--30ff2fd15527132c",
+     "text": "গল্পের মানুষ। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "kids-story-people"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “people who appear in a children's story”? Show me."
+    },
+    "yes": {
+     "id": "listening-to-a-childrens-story--kids-story-people--yes--9801755a370e62b3",
+     "text": "হ্যাঁ, ঠিক হয়েছে। গল্পের মানুষ।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "kids-story-people"
+      }
+     ],
+     "english": "Yes! This is “people who appear in a children's story”."
+    },
+    "recast": {
+     "id": "listening-to-a-childrens-story--kids-story-people--recast--11c7e6d72703ea7f",
+     "text": "এই ছবিটা দেখুন। গল্পের মানুষ।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-story-people"
+      }
+     ],
+     "english": "Look at this picture. This is “people who appear in a children's story”."
+    },
+    "examples": [
+     {
+      "id": "listening-to-a-childrens-story--kids-story-people--example-1--212d09ffd2c8bb2e",
+      "text": "গল্পের মানুষগুলোকে দেখাও",
+      "fallback": [
+       {
+        "clip": "212d09ffd2c8bb2ed16a"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-story-place": {
+    "word": {
+     "id": "listening-to-a-childrens-story--kids-story-place--word--21e6183e231e00ac",
+     "text": "গল্পের জায়গা",
+     "fallback": [
+      {
+       "word": "kids-story-place"
+      }
+     ]
+    },
+    "ask": {
+     "id": "listening-to-a-childrens-story--kids-story-place--ask--4940ceec74e4dacd",
+     "text": "খুঁজে দেখুন। গল্পের জায়গা।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "kids-story-place"
+      }
+     ],
+     "english": "Find “the setting in which a story happens”."
+    },
+    "yes": {
+     "id": "listening-to-a-childrens-story--kids-story-place--yes--14b1f822a657ff90",
+     "text": "হ্যাঁ, ঠিক হয়েছে। গল্পের জায়গা।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "kids-story-place"
+      }
+     ],
+     "english": "Yes! This is “the setting in which a story happens”."
+    },
+    "recast": {
+     "id": "listening-to-a-childrens-story--kids-story-place--recast--83420588610ba712",
+     "text": "এই ছবিটা দেখুন। গল্পের জায়গা।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-story-place"
+      }
+     ],
+     "english": "Look at this picture. This is “the setting in which a story happens”."
+    },
+    "examples": [
+     {
+      "id": "listening-to-a-childrens-story--kids-story-place--example-1--5d85c6152ec61101",
+      "text": "গল্পের জায়গাটা কোথায়?",
+      "fallback": [
+       {
+        "clip": "5d85c6152ec61101095c"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-story-first-event": {
+    "word": {
+     "id": "listening-to-a-childrens-story--kids-story-first-event--word--2afc37fdcc1593ca",
+     "text": "আগে কী হলো?",
+     "fallback": [
+      {
+       "word": "kids-story-first-event"
+      }
+     ]
+    },
+    "ask": {
+     "id": "listening-to-a-childrens-story--kids-story-first-event--ask--39ba51bb91237669",
+     "text": "মন দিয়ে শুনুন। আগে কী হলো?। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "kids-story-first-event"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “ask about the first event in a story”."
+    },
+    "yes": {
+     "id": "listening-to-a-childrens-story--kids-story-first-event--yes--d3521810f9dd3eaf",
+     "text": "খুব ভালো। আগে কী হলো?।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "kids-story-first-event"
+      }
+     ],
+     "english": "Very good! This is “ask about the first event in a story”."
+    },
+    "recast": {
+     "id": "listening-to-a-childrens-story--kids-story-first-event--recast--a73ea7e97519bc8f",
+     "text": "এই ছবিটা দেখুন। আগে কী হলো?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-story-first-event"
+      }
+     ],
+     "english": "Look at this picture. This is “ask about the first event in a story”."
+    },
+    "examples": [
+     {
+      "id": "listening-to-a-childrens-story--kids-story-first-event--example-1--1bd1ecb72464a53d",
+      "text": "গল্পে আগে কী হলো?",
+      "fallback": [
+       {
+        "clip": "1bd1ecb72464a53d7e40"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-story-next-event": {
+    "word": {
+     "id": "listening-to-a-childrens-story--kids-story-next-event--word--09f1f2a40509e6a1",
+     "text": "তারপর কী হলো?",
+     "fallback": [
+      {
+       "word": "kids-story-next-event"
+      }
+     ]
+    },
+    "ask": {
+     "id": "listening-to-a-childrens-story--kids-story-next-event--ask--074447892db71669",
+     "text": "খুঁজে দেখুন। তারপর কী হলো?।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "kids-story-next-event"
+      }
+     ],
+     "english": "Find “ask what happened next in a story”."
+    },
+    "yes": {
+     "id": "listening-to-a-childrens-story--kids-story-next-event--yes--501f630af4dcd261",
+     "text": "একদম ঠিক। তারপর কী হলো?।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "kids-story-next-event"
+      }
+     ],
+     "english": "Exactly right! This is “ask what happened next in a story”."
+    },
+    "recast": {
+     "id": "listening-to-a-childrens-story--kids-story-next-event--recast--c0f78c7826db9e72",
+     "text": "এই ছবিটা দেখুন। তারপর কী হলো?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-story-next-event"
+      }
+     ],
+     "english": "Look at this picture. This is “ask what happened next in a story”."
+    },
+    "examples": [
+     {
+      "id": "listening-to-a-childrens-story--kids-story-next-event--example-1--806c355f23a81974",
+      "text": "তারপর কী হলো বলো",
+      "fallback": [
+       {
+        "clip": "806c355f23a81974cbf0"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-story-ending": {
+    "word": {
+     "id": "listening-to-a-childrens-story--kids-story-ending--word--b20ec2ca3b620024",
+     "text": "শেষে কী হলো?",
+     "fallback": [
+      {
+       "word": "kids-story-ending"
+      }
+     ]
+    },
+    "ask": {
+     "id": "listening-to-a-childrens-story--kids-story-ending--ask--e8090d04e366a12d",
+     "text": "মন দিয়ে শুনুন। শেষে কী হলো?। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "kids-story-ending"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “ask how a story ended”."
+    },
+    "yes": {
+     "id": "listening-to-a-childrens-story--kids-story-ending--yes--64a9fa030a5da568",
+     "text": "হ্যাঁ, ঠিক হয়েছে। শেষে কী হলো?।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "kids-story-ending"
+      }
+     ],
+     "english": "Yes! This is “ask how a story ended”."
+    },
+    "recast": {
+     "id": "listening-to-a-childrens-story--kids-story-ending--recast--0b42674bd2f1fef4",
+     "text": "এই ছবিটা দেখুন। শেষে কী হলো?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-story-ending"
+      }
+     ],
+     "english": "Look at this picture. This is “ask how a story ended”."
+    },
+    "examples": [
+     {
+      "id": "listening-to-a-childrens-story--kids-story-ending--example-1--972bcfad4c9c916a",
+      "text": "গল্পের শেষে কী হলো?",
+      "fallback": [
+       {
+        "clip": "972bcfad4c9c916a53df"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "checking-classwork-instructions": {
+   "classwork-what-page": {
+    "word": {
+     "id": "checking-classwork-instructions--classwork-what-page--word--c956cf29fa23b465",
+     "text": "কোন পাতায়?",
+     "fallback": [
+      {
+       "word": "classwork-what-page"
+      }
+     ]
+    },
+    "ask": {
+     "id": "checking-classwork-instructions--classwork-what-page--ask--565206bcbda4ae26",
+     "text": "খুঁজে দেখুন। কোন পাতায়?।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "classwork-what-page"
+      }
+     ],
+     "english": "Find “ask which page to open in a school book”."
+    },
+    "yes": {
+     "id": "checking-classwork-instructions--classwork-what-page--yes--7c9a157d9c286dc9",
+     "text": "শাবাশ। কোন পাতায়?।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "classwork-what-page"
+      }
+     ],
+     "english": "Well done! This is “ask which page to open in a school book”."
+    },
+    "recast": {
+     "id": "checking-classwork-instructions--classwork-what-page--recast--81b00e42d3004549",
+     "text": "এই ছবিটা দেখুন। কোন পাতায়?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "classwork-what-page"
+      }
+     ],
+     "english": "Look at this picture. This is “ask which page to open in a school book”."
+    },
+    "examples": [
+     {
+      "id": "checking-classwork-instructions--classwork-what-page--example-1--f970514227c1f42b",
+      "text": "কোন পাতায় খুলব, আপা?",
+      "fallback": [
+       {
+        "clip": "f970514227c1f42b172d"
+       }
+      ]
+     }
+    ]
+   },
+   "classwork-how-many-lines": {
+    "word": {
+     "id": "checking-classwork-instructions--classwork-how-many-lines--word--8456bf68280d3412",
+     "text": "কত লাইন লিখব?",
+     "fallback": [
+      {
+       "word": "classwork-how-many-lines"
+      }
+     ]
+    },
+    "ask": {
+     "id": "checking-classwork-instructions--classwork-how-many-lines--ask--4b4dd3d32b0196a7",
+     "text": "মন দিয়ে শুনুন। কত লাইন লিখব?। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "classwork-how-many-lines"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “ask how many lines to write”."
+    },
+    "yes": {
+     "id": "checking-classwork-instructions--classwork-how-many-lines--yes--5245633db44e6e02",
+     "text": "খুব ভালো। কত লাইন লিখব?।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "classwork-how-many-lines"
+      }
+     ],
+     "english": "Very good! This is “ask how many lines to write”."
+    },
+    "recast": {
+     "id": "checking-classwork-instructions--classwork-how-many-lines--recast--083ee911a94eb840",
+     "text": "এই ছবিটা দেখুন। কত লাইন লিখব?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "classwork-how-many-lines"
+      }
+     ],
+     "english": "Look at this picture. This is “ask how many lines to write”."
+    },
+    "examples": [
+     {
+      "id": "checking-classwork-instructions--classwork-how-many-lines--example-1--583d377e574b4ac4",
+      "text": "স্যার, কত লাইন লিখব?",
+      "fallback": [
+       {
+        "clip": "583d377e574b4ac4ceed"
+       }
+      ]
+     }
+    ]
+   },
+   "classwork-start-here": {
+    "word": {
+     "id": "checking-classwork-instructions--classwork-start-here--word--165035e7cf364a5d",
+     "text": "এখান থেকে শুরু করি?",
+     "fallback": [
+      {
+       "word": "classwork-start-here"
+      }
+     ]
+    },
+    "ask": {
+     "id": "checking-classwork-instructions--classwork-start-here--ask--15f0739959ac8efb",
+     "text": "এখান থেকে শুরু করি?। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "classwork-start-here"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “ask if this is the place to start an exercise”? Show me."
+    },
+    "yes": {
+     "id": "checking-classwork-instructions--classwork-start-here--yes--a9d2d2eb5023030f",
+     "text": "দারুণ। এখান থেকে শুরু করি?।",
+     "fallback": [
+      {
+       "clip": "2550f4c8d44680437ed0"
+      },
+      {
+       "word": "classwork-start-here"
+      }
+     ],
+     "english": "Great! This is “ask if this is the place to start an exercise”."
+    },
+    "recast": {
+     "id": "checking-classwork-instructions--classwork-start-here--recast--70fa9b6fb9bc016b",
+     "text": "এই ছবিটা দেখুন। এখান থেকে শুরু করি?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "classwork-start-here"
+      }
+     ],
+     "english": "Look at this picture. This is “ask if this is the place to start an exercise”."
+    },
+    "examples": [
+     {
+      "id": "checking-classwork-instructions--classwork-start-here--example-1--a83f268aec6086b9",
+      "text": "এই দাগ থেকে শুরু করি?",
+      "fallback": [
+       {
+        "clip": "a83f268aec6086b97ad7"
+       }
+      ]
+     }
+    ]
+   },
+   "classwork-do-both": {
+    "word": {
+     "id": "checking-classwork-instructions--classwork-do-both--word--5704eb27fda43d25",
+     "text": "দুটোই করতে হবে?",
+     "fallback": [
+      {
+       "word": "classwork-do-both"
+      }
+     ]
+    },
+    "ask": {
+     "id": "checking-classwork-instructions--classwork-do-both--ask--86bac525d24be239",
+     "text": "খুঁজে দেখুন। দুটোই করতে হবে?।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "classwork-do-both"
+      }
+     ],
+     "english": "Find “ask whether to complete both tasks”."
+    },
+    "yes": {
+     "id": "checking-classwork-instructions--classwork-do-both--yes--a711f251a71ebe4e",
+     "text": "খুব ভালো। দুটোই করতে হবে?।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "classwork-do-both"
+      }
+     ],
+     "english": "Very good! This is “ask whether to complete both tasks”."
+    },
+    "recast": {
+     "id": "checking-classwork-instructions--classwork-do-both--recast--0c06d7cbd7d96a63",
+     "text": "এই ছবিটা দেখুন। দুটোই করতে হবে?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "classwork-do-both"
+      }
+     ],
+     "english": "Look at this picture. This is “ask whether to complete both tasks”."
+    },
+    "examples": [
+     {
+      "id": "checking-classwork-instructions--classwork-do-both--example-1--608b30688e149231",
+      "text": "এই দুইটা কাজই করতে হবে?",
+      "fallback": [
+       {
+        "clip": "608b30688e1492310d70"
+       }
+      ]
+     }
+    ]
+   },
+   "classwork-done-this-much": {
+    "word": {
+     "id": "checking-classwork-instructions--classwork-done-this-much--word--b591a5d412ff3ee5",
+     "text": "এতটুকু করেছি",
+     "fallback": [
+      {
+       "word": "classwork-done-this-much"
+      }
+     ]
+    },
+    "ask": {
+     "id": "checking-classwork-instructions--classwork-done-this-much--ask--83bb8c59a8693ccb",
+     "text": "এতটুকু করেছি। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "classwork-done-this-much"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “show that you have completed this part of a task”? Show me."
+    },
+    "yes": {
+     "id": "checking-classwork-instructions--classwork-done-this-much--yes--5045fa1f92cda7e7",
+     "text": "হ্যাঁ, ঠিক হয়েছে। এতটুকু করেছি।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "classwork-done-this-much"
+      }
+     ],
+     "english": "Yes! This is “show that you have completed this part of a task”."
+    },
+    "recast": {
+     "id": "checking-classwork-instructions--classwork-done-this-much--recast--e81aa8631ba6c0b1",
+     "text": "এই ছবিটা দেখুন। এতটুকু করেছি।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "classwork-done-this-much"
+      }
+     ],
+     "english": "Look at this picture. This is “show that you have completed this part of a task”."
+    },
+    "examples": [
+     {
+      "id": "checking-classwork-instructions--classwork-done-this-much--example-1--9f61998c807555fd",
+      "text": "দেখেন, আমি এতটুকু করেছি",
+      "fallback": [
+       {
+        "clip": "9f61998c807555fdbd74"
+       }
+      ]
+     }
+    ]
+   },
+   "classwork-how-much-left": {
+    "word": {
+     "id": "checking-classwork-instructions--classwork-how-much-left--word--70a5fc84db6a4c62",
+     "text": "আর কতটা বাকি?",
+     "fallback": [
+      {
+       "word": "classwork-how-much-left"
+      }
+     ]
+    },
+    "ask": {
+     "id": "checking-classwork-instructions--classwork-how-much-left--ask--c0dc2a5eae738154",
+     "text": "খুঁজে দেখুন। আর কতটা বাকি?।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "classwork-how-much-left"
+      }
+     ],
+     "english": "Find “ask how much of a task remains”."
+    },
+    "yes": {
+     "id": "checking-classwork-instructions--classwork-how-much-left--yes--7b61da7fb02b1c4b",
+     "text": "হ্যাঁ, ঠিক হয়েছে। আর কতটা বাকি?।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "classwork-how-much-left"
+      }
+     ],
+     "english": "Yes! This is “ask how much of a task remains”."
+    },
+    "recast": {
+     "id": "checking-classwork-instructions--classwork-how-much-left--recast--d8ef0c81f59d4d8b",
+     "text": "এই ছবিটা দেখুন। আর কতটা বাকি?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "classwork-how-much-left"
+      }
+     ],
+     "english": "Look at this picture. This is “ask how much of a task remains”."
+    },
+    "examples": [
+     {
+      "id": "checking-classwork-instructions--classwork-how-much-left--example-1--f15895e24e4e558d",
+      "text": "আমার কাজ আর কতটা বাকি?",
+      "fallback": [
+       {
+        "clip": "f15895e24e4e558d1d2d"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "getting-ready-for-school-at-home": {
+   "ready-put-school-clothes-on": {
+    "word": {
+     "id": "getting-ready-for-school-at-home--ready-put-school-clothes-on--word--7dd3b2512ea5a420",
+     "text": "জামা পরে নাও",
+     "fallback": [
+      {
+       "word": "ready-put-school-clothes-on"
+      }
+     ]
+    },
+    "ask": {
+     "id": "getting-ready-for-school-at-home--ready-put-school-clothes-on--ask--99ebdec1b99d3607",
+     "text": "মন দিয়ে শুনুন। জামা পরে নাও। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "ready-put-school-clothes-on"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “tell a child to put on their school shirt”."
+    },
+    "yes": {
+     "id": "getting-ready-for-school-at-home--ready-put-school-clothes-on--yes--018f03f7f28fb218",
+     "text": "একদম ঠিক। জামা পরে নাও।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "ready-put-school-clothes-on"
+      }
+     ],
+     "english": "Exactly right! This is “tell a child to put on their school shirt”."
+    },
+    "recast": {
+     "id": "getting-ready-for-school-at-home--ready-put-school-clothes-on--recast--9035afb7cd05d7fe",
+     "text": "এই ছবিটা দেখুন। জামা পরে নাও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "ready-put-school-clothes-on"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to put on their school shirt”."
+    },
+    "examples": [
+     {
+      "id": "getting-ready-for-school-at-home--ready-put-school-clothes-on--example-1--d1787635e4ac179c",
+      "text": "স্কুলের জামাটা পরে নাও",
+      "fallback": [
+       {
+        "clip": "d1787635e4ac179c5426"
+       }
+      ]
+     }
+    ]
+   },
+   "ready-tie-shoe-laces": {
+    "word": {
+     "id": "getting-ready-for-school-at-home--ready-tie-shoe-laces--word--d61fedfb6d1c84b2",
+     "text": "জুতার ফিতা বাঁধো",
+     "fallback": [
+      {
+       "word": "ready-tie-shoe-laces"
+      }
+     ]
+    },
+    "ask": {
+     "id": "getting-ready-for-school-at-home--ready-tie-shoe-laces--ask--abd8b8f93bdd9752",
+     "text": "জুতার ফিতা বাঁধো। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "ready-tie-shoe-laces"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “tell a child to tie their shoelaces before school”? Show me."
+    },
+    "yes": {
+     "id": "getting-ready-for-school-at-home--ready-tie-shoe-laces--yes--0ffa6ddaf7460ad3",
+     "text": "একদম ঠিক। জুতার ফিতা বাঁধো।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "ready-tie-shoe-laces"
+      }
+     ],
+     "english": "Exactly right! This is “tell a child to tie their shoelaces before school”."
+    },
+    "recast": {
+     "id": "getting-ready-for-school-at-home--ready-tie-shoe-laces--recast--4dd188273dfc0981",
+     "text": "এই ছবিটা দেখুন। জুতার ফিতা বাঁধো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "ready-tie-shoe-laces"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to tie their shoelaces before school”."
+    },
+    "examples": [
+     {
+      "id": "getting-ready-for-school-at-home--ready-tie-shoe-laces--example-1--87d5ab319ff38976",
+      "text": "বের হওয়ার আগে জুতার ফিতা বাঁধো",
+      "fallback": [
+       {
+        "clip": "87d5ab319ff38976d083"
+       }
+      ]
+     }
+    ]
+   },
+   "ready-put-book-in-bag": {
+    "word": {
+     "id": "getting-ready-for-school-at-home--ready-put-book-in-bag--word--77afb12e2b6477f1",
+     "text": "ব্যাগে বই ঢোকাও",
+     "fallback": [
+      {
+       "word": "ready-put-book-in-bag"
+      }
+     ]
+    },
+    "ask": {
+     "id": "getting-ready-for-school-at-home--ready-put-book-in-bag--ask--5b0af88e53d58a03",
+     "text": "খুঁজে দেখুন। ব্যাগে বই ঢোকাও।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "ready-put-book-in-bag"
+      }
+     ],
+     "english": "Find “tell a child to put a schoolbook inside their bag”."
+    },
+    "yes": {
+     "id": "getting-ready-for-school-at-home--ready-put-book-in-bag--yes--9b7fc10210102e9c",
+     "text": "শাবাশ। ব্যাগে বই ঢোকাও।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "ready-put-book-in-bag"
+      }
+     ],
+     "english": "Well done! This is “tell a child to put a schoolbook inside their bag”."
+    },
+    "recast": {
+     "id": "getting-ready-for-school-at-home--ready-put-book-in-bag--recast--36207a8a361b3529",
+     "text": "এই ছবিটা দেখুন। ব্যাগে বই ঢোকাও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "ready-put-book-in-bag"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to put a schoolbook inside their bag”."
+    },
+    "examples": [
+     {
+      "id": "getting-ready-for-school-at-home--ready-put-book-in-bag--example-1--b01ea5c8580faacb",
+      "text": "খাতার সঙ্গে বইটাও ব্যাগে ঢোকাও",
+      "fallback": [
+       {
+        "clip": "b01ea5c8580faacb87a1"
+       }
+      ]
+     }
+    ]
+   },
+   "ready-take-your-lunch": {
+    "word": {
+     "id": "getting-ready-for-school-at-home--ready-take-your-lunch--word--5c83f8707715c1cf",
+     "text": "খাবারটা সঙ্গে নাও",
+     "fallback": [
+      {
+       "word": "ready-take-your-lunch"
+      }
+     ]
+    },
+    "ask": {
+     "id": "getting-ready-for-school-at-home--ready-take-your-lunch--ask--58f3ed9cc2854caa",
+     "text": "খাবারটা সঙ্গে নাও। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "ready-take-your-lunch"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “remind a child to take food along to school”? Show me."
+    },
+    "yes": {
+     "id": "getting-ready-for-school-at-home--ready-take-your-lunch--yes--ba6b66d9222a02c2",
+     "text": "হ্যাঁ, ঠিক হয়েছে। খাবারটা সঙ্গে নাও।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "ready-take-your-lunch"
+      }
+     ],
+     "english": "Yes! This is “remind a child to take food along to school”."
+    },
+    "recast": {
+     "id": "getting-ready-for-school-at-home--ready-take-your-lunch--recast--c356be88ff6830c1",
+     "text": "এই ছবিটা দেখুন। খাবারটা সঙ্গে নাও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "ready-take-your-lunch"
+      }
+     ],
+     "english": "Look at this picture. This is “remind a child to take food along to school”."
+    },
+    "examples": [
+     {
+      "id": "getting-ready-for-school-at-home--ready-take-your-lunch--example-1--b0178b561ad452fe",
+      "text": "দুপুরের খাবারটা সঙ্গে নাও",
+      "fallback": [
+       {
+        "clip": "b0178b561ad452fe0b11"
+       }
+      ]
+     }
+    ]
+   },
+   "ready-already-running-late": {
+    "word": {
+     "id": "getting-ready-for-school-at-home--ready-already-running-late--word--0eb6b01d17ea02a6",
+     "text": "স্কুলে দেরি হচ্ছে",
+     "fallback": [
+      {
+       "word": "ready-already-running-late"
+      }
+     ]
+    },
+    "ask": {
+     "id": "getting-ready-for-school-at-home--ready-already-running-late--ask--194eb436158955fe",
+     "text": "খুঁজে দেখুন। স্কুলে দেরি হচ্ছে।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "ready-already-running-late"
+      }
+     ],
+     "english": "Find “tell a child they are running late for school”."
+    },
+    "yes": {
+     "id": "getting-ready-for-school-at-home--ready-already-running-late--yes--4f7ae2491b42eb49",
+     "text": "বাহ্। স্কুলে দেরি হচ্ছে।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "ready-already-running-late"
+      }
+     ],
+     "english": "Wow! This is “tell a child they are running late for school”."
+    },
+    "recast": {
+     "id": "getting-ready-for-school-at-home--ready-already-running-late--recast--8ffeb3d3d76e0096",
+     "text": "এই ছবিটা দেখুন। স্কুলে দেরি হচ্ছে।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "ready-already-running-late"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child they are running late for school”."
+    },
+    "examples": [
+     {
+      "id": "getting-ready-for-school-at-home--ready-already-running-late--example-1--6a62e8ee66df6348",
+      "text": "দেখো, স্কুলে দেরি হচ্ছে",
+      "fallback": [
+       {
+        "clip": "6a62e8ee66df63488293"
+       }
+      ]
+     }
+    ]
+   },
+   "ready-leave-now-together": {
+    "word": {
+     "id": "getting-ready-for-school-at-home--ready-leave-now-together--word--402f74bc6dd2e0fd",
+     "text": "চলো, বের হই",
+     "fallback": [
+      {
+       "word": "ready-leave-now-together"
+      }
+     ]
+    },
+    "ask": {
+     "id": "getting-ready-for-school-at-home--ready-leave-now-together--ask--2a06fe62097828cc",
+     "text": "চলো, বের হই। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "ready-leave-now-together"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “invite a child to leave home with you now”? Show me."
+    },
+    "yes": {
+     "id": "getting-ready-for-school-at-home--ready-leave-now-together--yes--e4237f948c52704c",
+     "text": "শাবাশ। চলো, বের হই।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "ready-leave-now-together"
+      }
+     ],
+     "english": "Well done! This is “invite a child to leave home with you now”."
+    },
+    "recast": {
+     "id": "getting-ready-for-school-at-home--ready-leave-now-together--recast--03004ce5b7e6bf62",
+     "text": "এই ছবিটা দেখুন। চলো, বের হই।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "ready-leave-now-together"
+      }
+     ],
+     "english": "Look at this picture. This is “invite a child to leave home with you now”."
+    },
+    "examples": [
+     {
+      "id": "getting-ready-for-school-at-home--ready-leave-now-together--example-1--0588726e9611188f",
+      "text": "সব নিয়েছ? চলো, বের হই",
+      "fallback": [
+       {
+        "clip": "0588726e9611188f5ced"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "waiting-for-a-trusted-school-pickup": {
+   "pickup-dad-will-come": {
+    "word": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-dad-will-come--word--87be9cbd7f342371",
+     "text": "আমার আব্বু আসবেন",
+     "fallback": [
+      {
+       "word": "pickup-dad-will-come"
+      }
+     ]
+    },
+    "ask": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-dad-will-come--ask--f3226faf792dd686",
+     "text": "মন দিয়ে শুনুন। আমার আব্বু আসবেন। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "pickup-dad-will-come"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “say your father will come to collect you”."
+    },
+    "yes": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-dad-will-come--yes--0a38eb6c521a8ad7",
+     "text": "একদম ঠিক। আমার আব্বু আসবেন।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "pickup-dad-will-come"
+      }
+     ],
+     "english": "Exactly right! This is “say your father will come to collect you”."
+    },
+    "recast": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-dad-will-come--recast--6dfa1df820b24d6e",
+     "text": "এই ছবিটা দেখুন। আমার আব্বু আসবেন।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "pickup-dad-will-come"
+      }
+     ],
+     "english": "Look at this picture. This is “say your father will come to collect you”."
+    },
+    "examples": [
+     {
+      "id": "waiting-for-a-trusted-school-pickup--pickup-dad-will-come--example-1--e877d66e6a0af7d9",
+      "text": "আজ আমাকে নিতে আব্বু আসবেন",
+      "fallback": [
+       {
+        "clip": "e877d66e6a0af7d93b79"
+       }
+      ]
+     }
+    ]
+   },
+   "pickup-i-will-wait-here": {
+    "word": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-i-will-wait-here--word--4812fc52042fad53",
+     "text": "আমি এখানে অপেক্ষা করব",
+     "fallback": [
+      {
+       "word": "pickup-i-will-wait-here"
+      }
+     ]
+    },
+    "ask": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-i-will-wait-here--ask--b2de1db37f24f5ef",
+     "text": "মন দিয়ে শুনুন। আমি এখানে অপেক্ষা করব। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "pickup-i-will-wait-here"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “say you will wait in a known place after school”."
+    },
+    "yes": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-i-will-wait-here--yes--987d5585f462bdc5",
+     "text": "বাহ্। আমি এখানে অপেক্ষা করব।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "pickup-i-will-wait-here"
+      }
+     ],
+     "english": "Wow! This is “say you will wait in a known place after school”."
+    },
+    "recast": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-i-will-wait-here--recast--c246e6abd4d383ee",
+     "text": "এই ছবিটা দেখুন। আমি এখানে অপেক্ষা করব।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "pickup-i-will-wait-here"
+      }
+     ],
+     "english": "Look at this picture. This is “say you will wait in a known place after school”."
+    },
+    "examples": [
+     {
+      "id": "waiting-for-a-trusted-school-pickup--pickup-i-will-wait-here--example-1--9fd70971dc13db16",
+      "text": "আমি এই বেঞ্চে অপেক্ষা করব",
+      "fallback": [
+       {
+        "clip": "9fd70971dc13db166370"
+       }
+      ]
+     }
+    ]
+   },
+   "pickup-cant-go-alone": {
+    "word": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-cant-go-alone--word--8c6206ac8c418918",
+     "text": "আমি একা যাব না",
+     "fallback": [
+      {
+       "word": "pickup-cant-go-alone"
+      }
+     ]
+    },
+    "ask": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-cant-go-alone--ask--ef23a89c852d36d9",
+     "text": "মন দিয়ে শুনুন। আমি একা যাব না। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "pickup-cant-go-alone"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “tell an adult you will not leave on your own”."
+    },
+    "yes": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-cant-go-alone--yes--84d4e60259bc56ee",
+     "text": "হ্যাঁ, ঠিক হয়েছে। আমি একা যাব না।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "pickup-cant-go-alone"
+      }
+     ],
+     "english": "Yes! This is “tell an adult you will not leave on your own”."
+    },
+    "recast": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-cant-go-alone--recast--a2fb889117a4f309",
+     "text": "এই ছবিটা দেখুন। আমি একা যাব না।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "pickup-cant-go-alone"
+      }
+     ],
+     "english": "Look at this picture. This is “tell an adult you will not leave on your own”."
+    },
+    "examples": [
+     {
+      "id": "waiting-for-a-trusted-school-pickup--pickup-cant-go-alone--example-1--307fdee96d1505bd",
+      "text": "আমার ভাইয়া না এলে আমি একা যাব না",
+      "fallback": [
+       {
+        "clip": "307fdee96d1505bdd003"
+       }
+      ]
+     }
+    ]
+   },
+   "pickup-no-one-here-yet": {
+    "word": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-no-one-here-yet--word--0cdf5a0b655c2f7c",
+     "text": "আমাকে নিতে কেউ আসে নাই",
+     "fallback": [
+      {
+       "word": "pickup-no-one-here-yet"
+      }
+     ]
+    },
+    "ask": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-no-one-here-yet--ask--64b90bee08d2571f",
+     "text": "আমাকে নিতে কেউ আসে নাই। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "pickup-no-one-here-yet"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “tell school staff nobody has collected you yet”? Show me."
+    },
+    "yes": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-no-one-here-yet--yes--82777f5f421a8784",
+     "text": "দারুণ। আমাকে নিতে কেউ আসে নাই।",
+     "fallback": [
+      {
+       "clip": "2550f4c8d44680437ed0"
+      },
+      {
+       "word": "pickup-no-one-here-yet"
+      }
+     ],
+     "english": "Great! This is “tell school staff nobody has collected you yet”."
+    },
+    "recast": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-no-one-here-yet--recast--f651a4181f917863",
+     "text": "এই ছবিটা দেখুন। আমাকে নিতে কেউ আসে নাই।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "pickup-no-one-here-yet"
+      }
+     ],
+     "english": "Look at this picture. This is “tell school staff nobody has collected you yet”."
+    },
+    "examples": [
+     {
+      "id": "waiting-for-a-trusted-school-pickup--pickup-no-one-here-yet--example-1--1a15de8a1c84e5bc",
+      "text": "এখনো আমাকে নিতে কেউ আসে নাই",
+      "fallback": [
+       {
+        "clip": "1a15de8a1c84e5bc846a"
+       }
+      ]
+     }
+    ]
+   },
+   "pickup-call-my-home": {
+    "word": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-call-my-home--word--0019e259da4c407e",
+     "text": "বাড়িতে ফোন দেন",
+     "fallback": [
+      {
+       "word": "pickup-call-my-home"
+      }
+     ]
+    },
+    "ask": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-call-my-home--ask--d353ab1bacd612d7",
+     "text": "বাড়িতে ফোন দেন। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "pickup-call-my-home"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “ask a trusted adult to call home”? Show me."
+    },
+    "yes": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-call-my-home--yes--f7c25b0e7007b297",
+     "text": "একদম ঠিক। বাড়িতে ফোন দেন।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "pickup-call-my-home"
+      }
+     ],
+     "english": "Exactly right! This is “ask a trusted adult to call home”."
+    },
+    "recast": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-call-my-home--recast--6df21639fc0478c5",
+     "text": "এই ছবিটা দেখুন। বাড়িতে ফোন দেন।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "pickup-call-my-home"
+      }
+     ],
+     "english": "Look at this picture. This is “ask a trusted adult to call home”."
+    },
+    "examples": [
+     {
+      "id": "waiting-for-a-trusted-school-pickup--pickup-call-my-home--example-1--60290fd7b5bf959e",
+      "text": "আমার বাড়িতে একবার ফোন দেন",
+      "fallback": [
+       {
+        "clip": "60290fd7b5bf959e76cd"
+       }
+      ]
+     }
+    ]
+   },
+   "pickup-come-walk-with-me": {
+    "word": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-come-walk-with-me--word--cce9391461773bdb",
+     "text": "আমার সঙ্গে আসবেন?",
+     "fallback": [
+      {
+       "word": "pickup-come-walk-with-me"
+      }
+     ]
+    },
+    "ask": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-come-walk-with-me--ask--c8a400c02afc68b2",
+     "text": "আমার সঙ্গে আসবেন?। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "pickup-come-walk-with-me"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “ask a known adult to accompany you”? Show me."
+    },
+    "yes": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-come-walk-with-me--yes--d44c013a8811363c",
+     "text": "দারুণ। আমার সঙ্গে আসবেন?।",
+     "fallback": [
+      {
+       "clip": "2550f4c8d44680437ed0"
+      },
+      {
+       "word": "pickup-come-walk-with-me"
+      }
+     ],
+     "english": "Great! This is “ask a known adult to accompany you”."
+    },
+    "recast": {
+     "id": "waiting-for-a-trusted-school-pickup--pickup-come-walk-with-me--recast--7103d14ef8f3261e",
+     "text": "এই ছবিটা দেখুন। আমার সঙ্গে আসবেন?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "pickup-come-walk-with-me"
+      }
+     ],
+     "english": "Look at this picture. This is “ask a known adult to accompany you”."
+    },
+    "examples": [
+     {
+      "id": "waiting-for-a-trusted-school-pickup--pickup-come-walk-with-me--example-1--cd9aa34e2393f772",
+      "text": "ম্যাডাম, ফটক পর্যন্ত আমার সঙ্গে আসবেন?",
+      "fallback": [
+       {
+        "clip": "cd9aa34e2393f7721d06"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "children-tidying-up-at-home": {
+   "kid-tidy-away-toys": {
+    "word": {
+     "id": "children-tidying-up-at-home--kid-tidy-away-toys--word--711a809681e766ad",
+     "text": "খেলনা গুছাও",
+     "fallback": [
+      {
+       "word": "kid-tidy-away-toys"
+      }
+     ]
+    },
+    "ask": {
+     "id": "children-tidying-up-at-home--kid-tidy-away-toys--ask--573bc4859e6768a1",
+     "text": "খেলনা গুছাও। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "kid-tidy-away-toys"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “tell a child to put their playthings away”? Show me."
+    },
+    "yes": {
+     "id": "children-tidying-up-at-home--kid-tidy-away-toys--yes--531205d2d58a9537",
+     "text": "চমৎকার। খেলনা গুছাও।",
+     "fallback": [
+      {
+       "clip": "222f1b867ceaed1f878d"
+      },
+      {
+       "word": "kid-tidy-away-toys"
+      }
+     ],
+     "english": "Excellent! This is “tell a child to put their playthings away”."
+    },
+    "recast": {
+     "id": "children-tidying-up-at-home--kid-tidy-away-toys--recast--b94f041598fd8b52",
+     "text": "এই ছবিটা দেখুন। খেলনা গুছাও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kid-tidy-away-toys"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to put their playthings away”."
+    },
+    "examples": [
+     {
+      "id": "children-tidying-up-at-home--kid-tidy-away-toys--example-1--d574be7db89c83b0",
+      "text": "খেলা শেষ, এবার খেলনা গুছাও",
+      "fallback": [
+       {
+        "clip": "d574be7db89c83b06626"
+       }
+      ]
+     }
+    ]
+   },
+   "kid-place-books-on-shelf": {
+    "word": {
+     "id": "children-tidying-up-at-home--kid-place-books-on-shelf--word--5afc2d75e9c07ed8",
+     "text": "বইগুলো তাকে রাখো",
+     "fallback": [
+      {
+       "word": "kid-place-books-on-shelf"
+      }
+     ]
+    },
+    "ask": {
+     "id": "children-tidying-up-at-home--kid-place-books-on-shelf--ask--b08aca36cc017c39",
+     "text": "খুঁজে দেখুন। বইগুলো তাকে রাখো।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "kid-place-books-on-shelf"
+      }
+     ],
+     "english": "Find “ask a child to put books back on a shelf”."
+    },
+    "yes": {
+     "id": "children-tidying-up-at-home--kid-place-books-on-shelf--yes--e3f91163696c9d86",
+     "text": "হ্যাঁ, ঠিক হয়েছে। বইগুলো তাকে রাখো।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "kid-place-books-on-shelf"
+      }
+     ],
+     "english": "Yes! This is “ask a child to put books back on a shelf”."
+    },
+    "recast": {
+     "id": "children-tidying-up-at-home--kid-place-books-on-shelf--recast--8ce4605e0da4f1e9",
+     "text": "এই ছবিটা দেখুন। বইগুলো তাকে রাখো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kid-place-books-on-shelf"
+      }
+     ],
+     "english": "Look at this picture. This is “ask a child to put books back on a shelf”."
+    },
+    "examples": [
+     {
+      "id": "children-tidying-up-at-home--kid-place-books-on-shelf--example-1--0a14cf88fdacb437",
+      "text": "বইগুলো ঠিক জায়গায় রাখো",
+      "fallback": [
+       {
+        "clip": "0a14cf88fdacb437823a"
+       }
+      ]
+     }
+    ]
+   },
+   "kid-pick-up-litter": {
+    "word": {
+     "id": "children-tidying-up-at-home--kid-pick-up-litter--word--1bd3f24ef325e5f1",
+     "text": "ময়লাটা তুলে ফেলো",
+     "fallback": [
+      {
+       "word": "kid-pick-up-litter"
+      }
+     ]
+    },
+    "ask": {
+     "id": "children-tidying-up-at-home--kid-pick-up-litter--ask--03e264e1ab8e0ae9",
+     "text": "ময়লাটা তুলে ফেলো। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "kid-pick-up-litter"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “ask a child to pick up a bit of rubbish from the floor”? Show me."
+    },
+    "yes": {
+     "id": "children-tidying-up-at-home--kid-pick-up-litter--yes--7352224a0bb0cbd5",
+     "text": "দারুণ। ময়লাটা তুলে ফেলো।",
+     "fallback": [
+      {
+       "clip": "2550f4c8d44680437ed0"
+      },
+      {
+       "word": "kid-pick-up-litter"
+      }
+     ],
+     "english": "Great! This is “ask a child to pick up a bit of rubbish from the floor”."
+    },
+    "recast": {
+     "id": "children-tidying-up-at-home--kid-pick-up-litter--recast--6090d2f7b1ee78e4",
+     "text": "এই ছবিটা দেখুন। ময়লাটা তুলে ফেলো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kid-pick-up-litter"
+      }
+     ],
+     "english": "Look at this picture. This is “ask a child to pick up a bit of rubbish from the floor”."
+    },
+    "examples": [
+     {
+      "id": "children-tidying-up-at-home--kid-pick-up-litter--example-1--89fc116cc0522de1",
+      "text": "কাগজের ময়লাটা তুলে ফেলো",
+      "fallback": [
+       {
+        "clip": "89fc116cc0522de115e0"
+       }
+      ]
+     }
+    ]
+   },
+   "kid-wipe-small-spill": {
+    "word": {
+     "id": "children-tidying-up-at-home--kid-wipe-small-spill--word--f392f3f7a96b1397",
+     "text": "পানিটা মুছে দাও",
+     "fallback": [
+      {
+       "word": "kid-wipe-small-spill"
+      }
+     ]
+    },
+    "ask": {
+     "id": "children-tidying-up-at-home--kid-wipe-small-spill--ask--abb906232139ea48",
+     "text": "পানিটা মুছে দাও। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "kid-wipe-small-spill"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “ask a child to wipe a small water spill”? Show me."
+    },
+    "yes": {
+     "id": "children-tidying-up-at-home--kid-wipe-small-spill--yes--35118e336fc02221",
+     "text": "চমৎকার। পানিটা মুছে দাও।",
+     "fallback": [
+      {
+       "clip": "222f1b867ceaed1f878d"
+      },
+      {
+       "word": "kid-wipe-small-spill"
+      }
+     ],
+     "english": "Excellent! This is “ask a child to wipe a small water spill”."
+    },
+    "recast": {
+     "id": "children-tidying-up-at-home--kid-wipe-small-spill--recast--93f8979e96c172a4",
+     "text": "এই ছবিটা দেখুন। পানিটা মুছে দাও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kid-wipe-small-spill"
+      }
+     ],
+     "english": "Look at this picture. This is “ask a child to wipe a small water spill”."
+    },
+    "examples": [
+     {
+      "id": "children-tidying-up-at-home--kid-wipe-small-spill--example-1--e9c70c074ee5b8b8",
+      "text": "টেবিলের পানিটা মুছে দাও",
+      "fallback": [
+       {
+        "clip": "e9c70c074ee5b8b894ad"
+       }
+      ]
+     }
+    ]
+   },
+   "kid-hang-up-wet-uniform": {
+    "word": {
+     "id": "children-tidying-up-at-home--kid-hang-up-wet-uniform--word--445add9dcd07b267",
+     "text": "ভেজা জামা ঝুলিয়ে দাও",
+     "fallback": [
+      {
+       "word": "kid-hang-up-wet-uniform"
+      }
+     ]
+    },
+    "ask": {
+     "id": "children-tidying-up-at-home--kid-hang-up-wet-uniform--ask--0c185c352c9992cb",
+     "text": "ভেজা জামা ঝুলিয়ে দাও। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "kid-hang-up-wet-uniform"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “tell a child to hang a damp shirt to dry”? Show me."
+    },
+    "yes": {
+     "id": "children-tidying-up-at-home--kid-hang-up-wet-uniform--yes--16d9f1bd50737bf3",
+     "text": "দারুণ। ভেজা জামা ঝুলিয়ে দাও।",
+     "fallback": [
+      {
+       "clip": "2550f4c8d44680437ed0"
+      },
+      {
+       "word": "kid-hang-up-wet-uniform"
+      }
+     ],
+     "english": "Great! This is “tell a child to hang a damp shirt to dry”."
+    },
+    "recast": {
+     "id": "children-tidying-up-at-home--kid-hang-up-wet-uniform--recast--c61201a7a130b649",
+     "text": "এই ছবিটা দেখুন। ভেজা জামা ঝুলিয়ে দাও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kid-hang-up-wet-uniform"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to hang a damp shirt to dry”."
+    },
+    "examples": [
+     {
+      "id": "children-tidying-up-at-home--kid-hang-up-wet-uniform--example-1--bcd52b8a3e3031ac",
+      "text": "ভেজা জামাটা বাইরে ঝুলিয়ে দাও",
+      "fallback": [
+       {
+        "clip": "bcd52b8a3e3031ac32ff"
+       }
+      ]
+     }
+    ]
+   },
+   "kid-fold-their-clothes": {
+    "word": {
+     "id": "children-tidying-up-at-home--kid-fold-their-clothes--word--69b40ccb56ca6e29",
+     "text": "শুকনা জামা ভাঁজ করো",
+     "fallback": [
+      {
+       "word": "kid-fold-their-clothes"
+      }
+     ]
+    },
+    "ask": {
+     "id": "children-tidying-up-at-home--kid-fold-their-clothes--ask--e093ad0548893285",
+     "text": "খুঁজে দেখুন। শুকনা জামা ভাঁজ করো।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "kid-fold-their-clothes"
+      }
+     ],
+     "english": "Find “tell a child to fold a dry shirt to put away”."
+    },
+    "yes": {
+     "id": "children-tidying-up-at-home--kid-fold-their-clothes--yes--24bfa6076e5cbc93",
+     "text": "একদম ঠিক। শুকনা জামা ভাঁজ করো।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "kid-fold-their-clothes"
+      }
+     ],
+     "english": "Exactly right! This is “tell a child to fold a dry shirt to put away”."
+    },
+    "recast": {
+     "id": "children-tidying-up-at-home--kid-fold-their-clothes--recast--8b569a41a5eadacc",
+     "text": "এই ছবিটা দেখুন। শুকনা জামা ভাঁজ করো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kid-fold-their-clothes"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to fold a dry shirt to put away”."
+    },
+    "examples": [
+     {
+      "id": "children-tidying-up-at-home--kid-fold-their-clothes--example-1--788536dc91a2c68c",
+      "text": "শুকনা জামাটা ভাঁজ করে রাখো",
+      "fallback": [
+       {
+        "clip": "788536dc91a2c68c1b7f"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "making-plans-with-a-friend": {
+   "kids-invite-this-afternoon": {
+    "word": {
+     "id": "making-plans-with-a-friend--kids-invite-this-afternoon--word--57d4fc897a3cd522",
+     "text": "বিকেলে আসবে?",
+     "fallback": [
+      {
+       "word": "kids-invite-this-afternoon"
+      }
+     ]
+    },
+    "ask": {
+     "id": "making-plans-with-a-friend--kids-invite-this-afternoon--ask--8e6d56a9dd756da2",
+     "text": "বিকেলে আসবে?। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "kids-invite-this-afternoon"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “invite a friend to come in the afternoon”? Show me."
+    },
+    "yes": {
+     "id": "making-plans-with-a-friend--kids-invite-this-afternoon--yes--5ebe30c1ce36d6b3",
+     "text": "চমৎকার। বিকেলে আসবে?।",
+     "fallback": [
+      {
+       "clip": "222f1b867ceaed1f878d"
+      },
+      {
+       "word": "kids-invite-this-afternoon"
+      }
+     ],
+     "english": "Excellent! This is “invite a friend to come in the afternoon”."
+    },
+    "recast": {
+     "id": "making-plans-with-a-friend--kids-invite-this-afternoon--recast--23554395d313f9fa",
+     "text": "এই ছবিটা দেখুন। বিকেলে আসবে?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-invite-this-afternoon"
+      }
+     ],
+     "english": "Look at this picture. This is “invite a friend to come in the afternoon”."
+    },
+    "examples": [
+     {
+      "id": "making-plans-with-a-friend--kids-invite-this-afternoon--example-1--41606cc04066cf7f",
+      "text": "আজ বিকেলে আমাদের বাসায় আসবে?",
+      "fallback": [
+       {
+        "clip": "41606cc04066cf7ffe36"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-ask-what-time-to-come": {
+    "word": {
+     "id": "making-plans-with-a-friend--kids-ask-what-time-to-come--word--ce741109febd72a6",
+     "text": "খেলতে কয়টায় আসব?",
+     "fallback": [
+      {
+       "word": "kids-ask-what-time-to-come"
+      }
+     ]
+    },
+    "ask": {
+     "id": "making-plans-with-a-friend--kids-ask-what-time-to-come--ask--adf8c4fced9e9c69",
+     "text": "খুঁজে দেখুন। খেলতে কয়টায় আসব?।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "kids-ask-what-time-to-come"
+      }
+     ],
+     "english": "Find “ask what time to come over to play”."
+    },
+    "yes": {
+     "id": "making-plans-with-a-friend--kids-ask-what-time-to-come--yes--24a64d1da66d26f3",
+     "text": "খুব ভালো। খেলতে কয়টায় আসব?।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "kids-ask-what-time-to-come"
+      }
+     ],
+     "english": "Very good! This is “ask what time to come over to play”."
+    },
+    "recast": {
+     "id": "making-plans-with-a-friend--kids-ask-what-time-to-come--recast--7012847f5fa8ebdb",
+     "text": "এই ছবিটা দেখুন। খেলতে কয়টায় আসব?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-ask-what-time-to-come"
+      }
+     ],
+     "english": "Look at this picture. This is “ask what time to come over to play”."
+    },
+    "examples": [
+     {
+      "id": "making-plans-with-a-friend--kids-ask-what-time-to-come--example-1--d0a8bc4528179395",
+      "text": "তোমাদের সঙ্গে খেলতে কয়টায় আসব?",
+      "fallback": [
+       {
+        "clip": "d0a8bc4528179395d769"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-come-a-little-early": {
+    "word": {
+     "id": "making-plans-with-a-friend--kids-come-a-little-early--word--ac88cf10f4dd082d",
+     "text": "একটু আগে এসো",
+     "fallback": [
+      {
+       "word": "kids-come-a-little-early"
+      }
+     ]
+    },
+    "ask": {
+     "id": "making-plans-with-a-friend--kids-come-a-little-early--ask--25ac1cf8c052a3c7",
+     "text": "খুঁজে দেখুন। একটু আগে এসো।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "kids-come-a-little-early"
+      }
+     ],
+     "english": "Find “ask a friend to come slightly earlier”."
+    },
+    "yes": {
+     "id": "making-plans-with-a-friend--kids-come-a-little-early--yes--6fbff8ba37601b89",
+     "text": "একদম ঠিক। একটু আগে এসো।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "kids-come-a-little-early"
+      }
+     ],
+     "english": "Exactly right! This is “ask a friend to come slightly earlier”."
+    },
+    "recast": {
+     "id": "making-plans-with-a-friend--kids-come-a-little-early--recast--cd2f71ebc16e41ba",
+     "text": "এই ছবিটা দেখুন। একটু আগে এসো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-come-a-little-early"
+      }
+     ],
+     "english": "Look at this picture. This is “ask a friend to come slightly earlier”."
+    },
+    "examples": [
+     {
+      "id": "making-plans-with-a-friend--kids-come-a-little-early--example-1--4ed0a85118218572",
+      "text": "আজ একটু আগে এসো",
+      "fallback": [
+       {
+        "clip": "4ed0a851182185727336"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-sorry-cant-come-today": {
+    "word": {
+     "id": "making-plans-with-a-friend--kids-sorry-cant-come-today--word--338ea06a7b00e3e2",
+     "text": "আজ আসতে পারব না",
+     "fallback": [
+      {
+       "word": "kids-sorry-cant-come-today"
+      }
+     ]
+    },
+    "ask": {
+     "id": "making-plans-with-a-friend--kids-sorry-cant-come-today--ask--ee8db750991d3c83",
+     "text": "মন দিয়ে শুনুন। আজ আসতে পারব না। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "kids-sorry-cant-come-today"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “tell a friend you cannot come to visit today”."
+    },
+    "yes": {
+     "id": "making-plans-with-a-friend--kids-sorry-cant-come-today--yes--06b8e4e6db78ea93",
+     "text": "খুব ভালো। আজ আসতে পারব না।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "kids-sorry-cant-come-today"
+      }
+     ],
+     "english": "Very good! This is “tell a friend you cannot come to visit today”."
+    },
+    "recast": {
+     "id": "making-plans-with-a-friend--kids-sorry-cant-come-today--recast--d8afb13d9cc8e1c3",
+     "text": "এই ছবিটা দেখুন। আজ আসতে পারব না।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-sorry-cant-come-today"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a friend you cannot come to visit today”."
+    },
+    "examples": [
+     {
+      "id": "making-plans-with-a-friend--kids-sorry-cant-come-today--example-1--1038ece5de352791",
+      "text": "আজ পড়া আছে, তাই আসতে পারব না",
+      "fallback": [
+       {
+        "clip": "1038ece5de352791c0b4"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-try-another-day": {
+    "word": {
+     "id": "making-plans-with-a-friend--kids-try-another-day--word--e4d0753d2d71db12",
+     "text": "অন্য দিন খেলি",
+     "fallback": [
+      {
+       "word": "kids-try-another-day"
+      }
+     ]
+    },
+    "ask": {
+     "id": "making-plans-with-a-friend--kids-try-another-day--ask--fcdb46c8c6be1db7",
+     "text": "মন দিয়ে শুনুন। অন্য দিন খেলি। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "kids-try-another-day"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “suggest a different day for a game”."
+    },
+    "yes": {
+     "id": "making-plans-with-a-friend--kids-try-another-day--yes--2a6962c0b7abb83e",
+     "text": "হ্যাঁ, ঠিক হয়েছে। অন্য দিন খেলি।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "kids-try-another-day"
+      }
+     ],
+     "english": "Yes! This is “suggest a different day for a game”."
+    },
+    "recast": {
+     "id": "making-plans-with-a-friend--kids-try-another-day--recast--1ea682a1f8f5ad9a",
+     "text": "এই ছবিটা দেখুন। অন্য দিন খেলি।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-try-another-day"
+      }
+     ],
+     "english": "Look at this picture. This is “suggest a different day for a game”."
+    },
+    "examples": [
+     {
+      "id": "making-plans-with-a-friend--kids-try-another-day--example-1--0feea3ebec81d1c3",
+      "text": "ঠিক আছে, চলো অন্য দিন খেলি",
+      "fallback": [
+       {
+        "clip": "0feea3ebec81d1c3b853"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-see-you-friday": {
+    "word": {
+     "id": "making-plans-with-a-friend--kids-see-you-friday--word--cffa0322bcbbc924",
+     "text": "শুক্রবার দেখা হবে",
+     "fallback": [
+      {
+       "word": "kids-see-you-friday"
+      }
+     ]
+    },
+    "ask": {
+     "id": "making-plans-with-a-friend--kids-see-you-friday--ask--1db36133b78c8972",
+     "text": "শুক্রবার দেখা হবে। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "kids-see-you-friday"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “agree to meet a friend on Friday”? Show me."
+    },
+    "yes": {
+     "id": "making-plans-with-a-friend--kids-see-you-friday--yes--4b01526881821533",
+     "text": "দারুণ। শুক্রবার দেখা হবে।",
+     "fallback": [
+      {
+       "clip": "2550f4c8d44680437ed0"
+      },
+      {
+       "word": "kids-see-you-friday"
+      }
+     ],
+     "english": "Great! This is “agree to meet a friend on Friday”."
+    },
+    "recast": {
+     "id": "making-plans-with-a-friend--kids-see-you-friday--recast--fb5605a79770f86e",
+     "text": "এই ছবিটা দেখুন। শুক্রবার দেখা হবে।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-see-you-friday"
+      }
+     ],
+     "english": "Look at this picture. This is “agree to meet a friend on Friday”."
+    },
+    "examples": [
+     {
+      "id": "making-plans-with-a-friend--kids-see-you-friday--example-1--f21fe5e085bc32e8",
+      "text": "শুক্রবার তোমার সঙ্গে দেখা হবে",
+      "fallback": [
+       {
+        "clip": "f21fe5e085bc32e8615d"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "childrens-ball-play-directions": {
+   "kids-ball-catch": {
+    "word": {
+     "id": "childrens-ball-play-directions--kids-ball-catch--word--41a9601c31afcad5",
+     "text": "বলটা ধরো",
+     "fallback": [
+      {
+       "word": "kids-ball-catch"
+      }
+     ]
+    },
+    "ask": {
+     "id": "childrens-ball-play-directions--kids-ball-catch--ask--972a6ccf7bd45d1f",
+     "text": "বলটা ধরো। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "kids-ball-catch"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “tell a child to catch a soft playground ball”? Show me."
+    },
+    "yes": {
+     "id": "childrens-ball-play-directions--kids-ball-catch--yes--158598dddb39f583",
+     "text": "বাহ্। বলটা ধরো।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "kids-ball-catch"
+      }
+     ],
+     "english": "Wow! This is “tell a child to catch a soft playground ball”."
+    },
+    "recast": {
+     "id": "childrens-ball-play-directions--kids-ball-catch--recast--1c4265e3742eb61e",
+     "text": "এই ছবিটা দেখুন। বলটা ধরো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-ball-catch"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to catch a soft playground ball”."
+    },
+    "examples": [
+     {
+      "id": "childrens-ball-play-directions--kids-ball-catch--example-1--f6ccccfd9b4bd357",
+      "text": "দুই হাত দিয়ে বলটা ধরো",
+      "fallback": [
+       {
+        "clip": "f6ccccfd9b4bd3571bbf"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-ball-throw-towards-me": {
+    "word": {
+     "id": "childrens-ball-play-directions--kids-ball-throw-towards-me--word--e665ad2921dd455a",
+     "text": "আমার দিকে ছুড়ো",
+     "fallback": [
+      {
+       "word": "kids-ball-throw-towards-me"
+      }
+     ]
+    },
+    "ask": {
+     "id": "childrens-ball-play-directions--kids-ball-throw-towards-me--ask--1a99951e2403324e",
+     "text": "খুঁজে দেখুন। আমার দিকে ছুড়ো।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "kids-ball-throw-towards-me"
+      }
+     ],
+     "english": "Find “ask another child to throw a ball toward you”."
+    },
+    "yes": {
+     "id": "childrens-ball-play-directions--kids-ball-throw-towards-me--yes--639875403c1c5105",
+     "text": "হ্যাঁ, ঠিক হয়েছে। আমার দিকে ছুড়ো।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "kids-ball-throw-towards-me"
+      }
+     ],
+     "english": "Yes! This is “ask another child to throw a ball toward you”."
+    },
+    "recast": {
+     "id": "childrens-ball-play-directions--kids-ball-throw-towards-me--recast--f5ab72e4b763b714",
+     "text": "এই ছবিটা দেখুন। আমার দিকে ছুড়ো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-ball-throw-towards-me"
+      }
+     ],
+     "english": "Look at this picture. This is “ask another child to throw a ball toward you”."
+    },
+    "examples": [
+     {
+      "id": "childrens-ball-play-directions--kids-ball-throw-towards-me--example-1--8c55a75c9675dee9",
+      "text": "বলটা আমার দিকে ছুড়ো",
+      "fallback": [
+       {
+        "clip": "8c55a75c9675dee9fd89"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-ball-pass-gently": {
+    "word": {
+     "id": "childrens-ball-play-directions--kids-ball-pass-gently--word--70e6a0b1cf7ce706",
+     "text": "আস্তে দাও",
+     "fallback": [
+      {
+       "word": "kids-ball-pass-gently"
+      }
+     ]
+    },
+    "ask": {
+     "id": "childrens-ball-play-directions--kids-ball-pass-gently--ask--5d2c09b889b627dc",
+     "text": "আস্তে দাও। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "kids-ball-pass-gently"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “ask someone to pass the ball slowly and gently”? Show me."
+    },
+    "yes": {
+     "id": "childrens-ball-play-directions--kids-ball-pass-gently--yes--4b207d48e993538a",
+     "text": "চমৎকার। আস্তে দাও।",
+     "fallback": [
+      {
+       "clip": "222f1b867ceaed1f878d"
+      },
+      {
+       "word": "kids-ball-pass-gently"
+      }
+     ],
+     "english": "Excellent! This is “ask someone to pass the ball slowly and gently”."
+    },
+    "recast": {
+     "id": "childrens-ball-play-directions--kids-ball-pass-gently--recast--fd895e2d33217398",
+     "text": "এই ছবিটা দেখুন। আস্তে দাও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-ball-pass-gently"
+      }
+     ],
+     "english": "Look at this picture. This is “ask someone to pass the ball slowly and gently”."
+    },
+    "examples": [
+     {
+      "id": "childrens-ball-play-directions--kids-ball-pass-gently--example-1--6ffc1652b1c8e889",
+      "text": "এত জোরে না, আস্তে দাও",
+      "fallback": [
+       {
+        "clip": "6ffc1652b1c8e8890fb1"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-ball-kick-forward": {
+    "word": {
+     "id": "childrens-ball-play-directions--kids-ball-kick-forward--word--2cb98ca693c903fe",
+     "text": "পা দিয়ে মারো",
+     "fallback": [
+      {
+       "word": "kids-ball-kick-forward"
+      }
+     ]
+    },
+    "ask": {
+     "id": "childrens-ball-play-directions--kids-ball-kick-forward--ask--3e9d764a9c1ea729",
+     "text": "পা দিয়ে মারো। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "kids-ball-kick-forward"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “tell a child to kick a ball with their foot”? Show me."
+    },
+    "yes": {
+     "id": "childrens-ball-play-directions--kids-ball-kick-forward--yes--f2ee123c9299e5b3",
+     "text": "চমৎকার। পা দিয়ে মারো।",
+     "fallback": [
+      {
+       "clip": "222f1b867ceaed1f878d"
+      },
+      {
+       "word": "kids-ball-kick-forward"
+      }
+     ],
+     "english": "Excellent! This is “tell a child to kick a ball with their foot”."
+    },
+    "recast": {
+     "id": "childrens-ball-play-directions--kids-ball-kick-forward--recast--d4c4d97aba70309d",
+     "text": "এই ছবিটা দেখুন। পা দিয়ে মারো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-ball-kick-forward"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to kick a ball with their foot”."
+    },
+    "examples": [
+     {
+      "id": "childrens-ball-play-directions--kids-ball-kick-forward--example-1--30bf1888ca89ea4d",
+      "text": "বলটা পা দিয়ে সামনে মারো",
+      "fallback": [
+       {
+        "clip": "30bf1888ca89ea4d3099"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-ball-roll-this-way": {
+    "word": {
+     "id": "childrens-ball-play-directions--kids-ball-roll-this-way--word--e110440cafa01e78",
+     "text": "বলটা গড়িয়ে দাও",
+     "fallback": [
+      {
+       "word": "kids-ball-roll-this-way"
+      }
+     ]
+    },
+    "ask": {
+     "id": "childrens-ball-play-directions--kids-ball-roll-this-way--ask--0b4fc0246acbd983",
+     "text": "মন দিয়ে শুনুন। বলটা গড়িয়ে দাও। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "kids-ball-roll-this-way"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “ask a child to roll a ball along the ground”."
+    },
+    "yes": {
+     "id": "childrens-ball-play-directions--kids-ball-roll-this-way--yes--388c5f50e398a5da",
+     "text": "শাবাশ। বলটা গড়িয়ে দাও।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "kids-ball-roll-this-way"
+      }
+     ],
+     "english": "Well done! This is “ask a child to roll a ball along the ground”."
+    },
+    "recast": {
+     "id": "childrens-ball-play-directions--kids-ball-roll-this-way--recast--ad2fc27cfe37e637",
+     "text": "এই ছবিটা দেখুন। বলটা গড়িয়ে দাও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-ball-roll-this-way"
+      }
+     ],
+     "english": "Look at this picture. This is “ask a child to roll a ball along the ground”."
+    },
+    "examples": [
+     {
+      "id": "childrens-ball-play-directions--kids-ball-roll-this-way--example-1--88a3d9675bca6493",
+      "text": "বলটা মাটির ওপর দিয়ে গড়িয়ে দাও",
+      "fallback": [
+       {
+        "clip": "88a3d9675bca64935a8e"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-ball-go-bring-it": {
+    "word": {
+     "id": "childrens-ball-play-directions--kids-ball-go-bring-it--word--53c80c6fc54dddc5",
+     "text": "বলটা নিয়ে এসো",
+     "fallback": [
+      {
+       "word": "kids-ball-go-bring-it"
+      }
+     ]
+    },
+    "ask": {
+     "id": "childrens-ball-play-directions--kids-ball-go-bring-it--ask--7dba2c34bce510f7",
+     "text": "মন দিয়ে শুনুন। বলটা নিয়ে এসো। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "kids-ball-go-bring-it"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “tell a child to bring a ball back to you”."
+    },
+    "yes": {
+     "id": "childrens-ball-play-directions--kids-ball-go-bring-it--yes--819e8f4fd8e7a5d5",
+     "text": "শাবাশ। বলটা নিয়ে এসো।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "kids-ball-go-bring-it"
+      }
+     ],
+     "english": "Well done! This is “tell a child to bring a ball back to you”."
+    },
+    "recast": {
+     "id": "childrens-ball-play-directions--kids-ball-go-bring-it--recast--38771f3927991967",
+     "text": "এই ছবিটা দেখুন। বলটা নিয়ে এসো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-ball-go-bring-it"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to bring a ball back to you”."
+    },
+    "examples": [
+     {
+      "id": "childrens-ball-play-directions--kids-ball-go-bring-it--example-1--15d41626f6f3b82c",
+      "text": "ওখান থেকে বলটা নিয়ে এসো",
+      "fallback": [
+       {
+        "clip": "15d41626f6f3b82c7b01"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "cutting-folding-and-coloring-paper": {
+   "craft-press-paper-flat": {
+    "word": {
+     "id": "cutting-folding-and-coloring-paper--craft-press-paper-flat--word--02225b64a21609cd",
+     "text": "কাগজ চেপে ধরো",
+     "fallback": [
+      {
+       "word": "craft-press-paper-flat"
+      }
+     ]
+    },
+    "ask": {
+     "id": "cutting-folding-and-coloring-paper--craft-press-paper-flat--ask--9ef252b0aa440390",
+     "text": "খুঁজে দেখুন। কাগজ চেপে ধরো।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "craft-press-paper-flat"
+      }
+     ],
+     "english": "Find “tell a child to hold a sheet from slipping”."
+    },
+    "yes": {
+     "id": "cutting-folding-and-coloring-paper--craft-press-paper-flat--yes--e3fc35cfd65de04d",
+     "text": "হ্যাঁ, ঠিক হয়েছে। কাগজ চেপে ধরো।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "craft-press-paper-flat"
+      }
+     ],
+     "english": "Yes! This is “tell a child to hold a sheet from slipping”."
+    },
+    "recast": {
+     "id": "cutting-folding-and-coloring-paper--craft-press-paper-flat--recast--3f80b917576b2c78",
+     "text": "এই ছবিটা দেখুন। কাগজ চেপে ধরো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "craft-press-paper-flat"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to hold a sheet from slipping”."
+    },
+    "examples": [
+     {
+      "id": "cutting-folding-and-coloring-paper--craft-press-paper-flat--example-1--41e7756c9b483ddb",
+      "text": "কাগজটা এক হাতে চেপে ধরো",
+      "fallback": [
+       {
+        "clip": "41e7756c9b483ddb094c"
+       }
+      ]
+     }
+    ]
+   },
+   "craft-cut-along-line": {
+    "word": {
+     "id": "cutting-folding-and-coloring-paper--craft-cut-along-line--word--a65579f426f90748",
+     "text": "দাগ ধরে কাটো",
+     "fallback": [
+      {
+       "word": "craft-cut-along-line"
+      }
+     ]
+    },
+    "ask": {
+     "id": "cutting-folding-and-coloring-paper--craft-cut-along-line--ask--caf8b3d0d682d49a",
+     "text": "মন দিয়ে শুনুন। দাগ ধরে কাটো। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "craft-cut-along-line"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “tell a child to cut along a marked line”."
+    },
+    "yes": {
+     "id": "cutting-folding-and-coloring-paper--craft-cut-along-line--yes--8fa7294c1c829802",
+     "text": "একদম ঠিক। দাগ ধরে কাটো।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "craft-cut-along-line"
+      }
+     ],
+     "english": "Exactly right! This is “tell a child to cut along a marked line”."
+    },
+    "recast": {
+     "id": "cutting-folding-and-coloring-paper--craft-cut-along-line--recast--0302ce4cc7a4977e",
+     "text": "এই ছবিটা দেখুন। দাগ ধরে কাটো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "craft-cut-along-line"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to cut along a marked line”."
+    },
+    "examples": [
+     {
+      "id": "cutting-folding-and-coloring-paper--craft-cut-along-line--example-1--11be88669f33d61a",
+      "text": "কালো দাগটা ধরে কাটো",
+      "fallback": [
+       {
+        "clip": "11be88669f33d61a84a4"
+       }
+      ]
+     }
+    ]
+   },
+   "craft-fold-it-in-middle": {
+    "word": {
+     "id": "cutting-folding-and-coloring-paper--craft-fold-it-in-middle--word--0818cffe80690f78",
+     "text": "মাঝখানে ভাঁজ করো",
+     "fallback": [
+      {
+       "word": "craft-fold-it-in-middle"
+      }
+     ]
+    },
+    "ask": {
+     "id": "cutting-folding-and-coloring-paper--craft-fold-it-in-middle--ask--07633407dea37d87",
+     "text": "খুঁজে দেখুন। মাঝখানে ভাঁজ করো।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "craft-fold-it-in-middle"
+      }
+     ],
+     "english": "Find “tell a child to fold a sheet at its midpoint”."
+    },
+    "yes": {
+     "id": "cutting-folding-and-coloring-paper--craft-fold-it-in-middle--yes--1c53fa1d617b2fe1",
+     "text": "একদম ঠিক। মাঝখানে ভাঁজ করো।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "craft-fold-it-in-middle"
+      }
+     ],
+     "english": "Exactly right! This is “tell a child to fold a sheet at its midpoint”."
+    },
+    "recast": {
+     "id": "cutting-folding-and-coloring-paper--craft-fold-it-in-middle--recast--74b120a610108501",
+     "text": "এই ছবিটা দেখুন। মাঝখানে ভাঁজ করো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "craft-fold-it-in-middle"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to fold a sheet at its midpoint”."
+    },
+    "examples": [
+     {
+      "id": "cutting-folding-and-coloring-paper--craft-fold-it-in-middle--example-1--7994807efc347535",
+      "text": "কাগজটা ঠিক মাঝখানে ভাঁজ করো",
+      "fallback": [
+       {
+        "clip": "7994807efc347535a7d0"
+       }
+      ]
+     }
+    ]
+   },
+   "craft-put-on-some-glue": {
+    "word": {
+     "id": "cutting-folding-and-coloring-paper--craft-put-on-some-glue--word--9dd851f3bd1d843b",
+     "text": "আঠা লাগাও",
+     "fallback": [
+      {
+       "word": "craft-put-on-some-glue"
+      }
+     ]
+    },
+    "ask": {
+     "id": "cutting-folding-and-coloring-paper--craft-put-on-some-glue--ask--d72b3bdebfb60932",
+     "text": "মন দিয়ে শুনুন। আঠা লাগাও। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "craft-put-on-some-glue"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “tell a child to spread glue onto paper”."
+    },
+    "yes": {
+     "id": "cutting-folding-and-coloring-paper--craft-put-on-some-glue--yes--426411e71bdc366d",
+     "text": "দারুণ। আঠা লাগাও।",
+     "fallback": [
+      {
+       "clip": "2550f4c8d44680437ed0"
+      },
+      {
+       "word": "craft-put-on-some-glue"
+      }
+     ],
+     "english": "Great! This is “tell a child to spread glue onto paper”."
+    },
+    "recast": {
+     "id": "cutting-folding-and-coloring-paper--craft-put-on-some-glue--recast--91693a7e449654a8",
+     "text": "এই ছবিটা দেখুন। আঠা লাগাও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "craft-put-on-some-glue"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to spread glue onto paper”."
+    },
+    "examples": [
+     {
+      "id": "cutting-folding-and-coloring-paper--craft-put-on-some-glue--example-1--26fdcfcff6ade6aa",
+      "text": "এই টুকরার পেছনে আঠা লাগাও",
+      "fallback": [
+       {
+        "clip": "26fdcfcff6ade6aae0dd"
+       }
+      ]
+     }
+    ]
+   },
+   "craft-join-the-two-pieces": {
+    "word": {
+     "id": "cutting-folding-and-coloring-paper--craft-join-the-two-pieces--word--ad4b085647611768",
+     "text": "দুইটা জোড়া দাও",
+     "fallback": [
+      {
+       "word": "craft-join-the-two-pieces"
+      }
+     ]
+    },
+    "ask": {
+     "id": "cutting-folding-and-coloring-paper--craft-join-the-two-pieces--ask--a1cd1d086f0284ca",
+     "text": "দুইটা জোড়া দাও। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "craft-join-the-two-pieces"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “tell a child to join two bits of paper”? Show me."
+    },
+    "yes": {
+     "id": "cutting-folding-and-coloring-paper--craft-join-the-two-pieces--yes--f83aab6bc989a1c6",
+     "text": "শাবাশ। দুইটা জোড়া দাও।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "craft-join-the-two-pieces"
+      }
+     ],
+     "english": "Well done! This is “tell a child to join two bits of paper”."
+    },
+    "recast": {
+     "id": "cutting-folding-and-coloring-paper--craft-join-the-two-pieces--recast--e6c306c463e8396a",
+     "text": "এই ছবিটা দেখুন। দুইটা জোড়া দাও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "craft-join-the-two-pieces"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to join two bits of paper”."
+    },
+    "examples": [
+     {
+      "id": "cutting-folding-and-coloring-paper--craft-join-the-two-pieces--example-1--5f25976dbfbca27c",
+      "text": "এই দুই টুকরা একসঙ্গে জোড়া দাও",
+      "fallback": [
+       {
+        "clip": "5f25976dbfbca27c76c8"
+       }
+      ]
+     }
+    ]
+   },
+   "craft-color-inside-lines": {
+    "word": {
+     "id": "cutting-folding-and-coloring-paper--craft-color-inside-lines--word--8201ab46a66e96df",
+     "text": "ভেতরে রং করো",
+     "fallback": [
+      {
+       "word": "craft-color-inside-lines"
+      }
+     ]
+    },
+    "ask": {
+     "id": "cutting-folding-and-coloring-paper--craft-color-inside-lines--ask--5557b027113d819e",
+     "text": "খুঁজে দেখুন। ভেতরে রং করো।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "craft-color-inside-lines"
+      }
+     ],
+     "english": "Find “tell a child to color inside a drawn outline”."
+    },
+    "yes": {
+     "id": "cutting-folding-and-coloring-paper--craft-color-inside-lines--yes--bf2966c9e44edc2f",
+     "text": "শাবাশ। ভেতরে রং করো।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "craft-color-inside-lines"
+      }
+     ],
+     "english": "Well done! This is “tell a child to color inside a drawn outline”."
+    },
+    "recast": {
+     "id": "cutting-folding-and-coloring-paper--craft-color-inside-lines--recast--f5d9666b42334ea7",
+     "text": "এই ছবিটা দেখুন। ভেতরে রং করো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "craft-color-inside-lines"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to color inside a drawn outline”."
+    },
+    "examples": [
+     {
+      "id": "cutting-folding-and-coloring-paper--craft-color-inside-lines--example-1--b9aa1785ba54bb59",
+      "text": "দাগের ভেতরে হলুদ রং করো",
+      "fallback": [
+       {
+        "clip": "b9aa1785ba54bb591a66"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "expressing-comfort-and-rest-needs": {
+   "kid-too-much-noise": {
+    "word": {
+     "id": "expressing-comfort-and-rest-needs--kid-too-much-noise--word--3e3399b38b3c8bd6",
+     "text": "এত আওয়াজে পারছি না",
+     "fallback": [
+      {
+       "word": "kid-too-much-noise"
+      }
+     ]
+    },
+    "ask": {
+     "id": "expressing-comfort-and-rest-needs--kid-too-much-noise--ask--3649365ecc90cfd6",
+     "text": "মন দিয়ে শুনুন। এত আওয়াজে পারছি না। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "kid-too-much-noise"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “tell someone there is too much noise”."
+    },
+    "yes": {
+     "id": "expressing-comfort-and-rest-needs--kid-too-much-noise--yes--1f0744fec64308b3",
+     "text": "বাহ্। এত আওয়াজে পারছি না।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "kid-too-much-noise"
+      }
+     ],
+     "english": "Wow! This is “tell someone there is too much noise”."
+    },
+    "recast": {
+     "id": "expressing-comfort-and-rest-needs--kid-too-much-noise--recast--6c99d8283657029c",
+     "text": "এই ছবিটা দেখুন। এত আওয়াজে পারছি না।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kid-too-much-noise"
+      }
+     ],
+     "english": "Look at this picture. This is “tell someone there is too much noise”."
+    },
+    "examples": [
+     {
+      "id": "expressing-comfort-and-rest-needs--kid-too-much-noise--example-1--20a7da5f7d8446b5",
+      "text": "এত আওয়াজে আমি পড়তে পারছি না",
+      "fallback": [
+       {
+        "clip": "20a7da5f7d8446b5d75d"
+       }
+      ]
+     }
+    ]
+   },
+   "kid-dark-makes-scared": {
+    "word": {
+     "id": "expressing-comfort-and-rest-needs--kid-dark-makes-scared--word--478c587a77ddb991",
+     "text": "অন্ধকারে ভয় লাগছে",
+     "fallback": [
+      {
+       "word": "kid-dark-makes-scared"
+      }
+     ]
+    },
+    "ask": {
+     "id": "expressing-comfort-and-rest-needs--kid-dark-makes-scared--ask--0987c47475345614",
+     "text": "খুঁজে দেখুন। অন্ধকারে ভয় লাগছে।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "kid-dark-makes-scared"
+      }
+     ],
+     "english": "Find “say that the dark is making you scared”."
+    },
+    "yes": {
+     "id": "expressing-comfort-and-rest-needs--kid-dark-makes-scared--yes--ea0c5871531b35c2",
+     "text": "দারুণ। অন্ধকারে ভয় লাগছে।",
+     "fallback": [
+      {
+       "clip": "2550f4c8d44680437ed0"
+      },
+      {
+       "word": "kid-dark-makes-scared"
+      }
+     ],
+     "english": "Great! This is “say that the dark is making you scared”."
+    },
+    "recast": {
+     "id": "expressing-comfort-and-rest-needs--kid-dark-makes-scared--recast--affa1d3e4084d707",
+     "text": "এই ছবিটা দেখুন। অন্ধকারে ভয় লাগছে।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kid-dark-makes-scared"
+      }
+     ],
+     "english": "Look at this picture. This is “say that the dark is making you scared”."
+    },
+    "examples": [
+     {
+      "id": "expressing-comfort-and-rest-needs--kid-dark-makes-scared--example-1--2ee45b083b17df7f",
+      "text": "ওখানে অন্ধকার, আমার ভয় লাগছে",
+      "fallback": [
+       {
+        "clip": "2ee45b083b17df7f5772"
+       }
+      ]
+     }
+    ]
+   },
+   "kid-want-to-be-alone-bit": {
+    "word": {
+     "id": "expressing-comfort-and-rest-needs--kid-want-to-be-alone-bit--word--90857e331ec243dd",
+     "text": "একটু একা থাকব",
+     "fallback": [
+      {
+       "word": "kid-want-to-be-alone-bit"
+      }
+     ]
+    },
+    "ask": {
+     "id": "expressing-comfort-and-rest-needs--kid-want-to-be-alone-bit--ask--7ccc19114f79dd63",
+     "text": "খুঁজে দেখুন। একটু একা থাকব।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "kid-want-to-be-alone-bit"
+      }
+     ],
+     "english": "Find “tell a friend you want a little time alone”."
+    },
+    "yes": {
+     "id": "expressing-comfort-and-rest-needs--kid-want-to-be-alone-bit--yes--dab1f692ab788b02",
+     "text": "দারুণ। একটু একা থাকব।",
+     "fallback": [
+      {
+       "clip": "2550f4c8d44680437ed0"
+      },
+      {
+       "word": "kid-want-to-be-alone-bit"
+      }
+     ],
+     "english": "Great! This is “tell a friend you want a little time alone”."
+    },
+    "recast": {
+     "id": "expressing-comfort-and-rest-needs--kid-want-to-be-alone-bit--recast--c4eb3030f9503241",
+     "text": "এই ছবিটা দেখুন। একটু একা থাকব।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kid-want-to-be-alone-bit"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a friend you want a little time alone”."
+    },
+    "examples": [
+     {
+      "id": "expressing-comfort-and-rest-needs--kid-want-to-be-alone-bit--example-1--d8847bbfa438c6a4",
+      "text": "আমি এখন একটু একা থাকব",
+      "fallback": [
+       {
+        "clip": "d8847bbfa438c6a43b5a"
+       }
+      ]
+     }
+    ]
+   },
+   "kid-please-sit-by-me": {
+    "word": {
+     "id": "expressing-comfort-and-rest-needs--kid-please-sit-by-me--word--13d238a05fd27888",
+     "text": "পাশে বসবে?",
+     "fallback": [
+      {
+       "word": "kid-please-sit-by-me"
+      }
+     ]
+    },
+    "ask": {
+     "id": "expressing-comfort-and-rest-needs--kid-please-sit-by-me--ask--17975dab21fada52",
+     "text": "মন দিয়ে শুনুন। পাশে বসবে?। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "kid-please-sit-by-me"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “ask a friend to sit next to you”."
+    },
+    "yes": {
+     "id": "expressing-comfort-and-rest-needs--kid-please-sit-by-me--yes--f1aa4000309d798b",
+     "text": "চমৎকার। পাশে বসবে?।",
+     "fallback": [
+      {
+       "clip": "222f1b867ceaed1f878d"
+      },
+      {
+       "word": "kid-please-sit-by-me"
+      }
+     ],
+     "english": "Excellent! This is “ask a friend to sit next to you”."
+    },
+    "recast": {
+     "id": "expressing-comfort-and-rest-needs--kid-please-sit-by-me--recast--b36d687f425fdf92",
+     "text": "এই ছবিটা দেখুন। পাশে বসবে?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kid-please-sit-by-me"
+      }
+     ],
+     "english": "Look at this picture. This is “ask a friend to sit next to you”."
+    },
+    "examples": [
+     {
+      "id": "expressing-comfort-and-rest-needs--kid-please-sit-by-me--example-1--b1e4cd87c4e363d6",
+      "text": "তুমি একটু আমার পাশে বসবে?",
+      "fallback": [
+       {
+        "clip": "b1e4cd87c4e363d69201"
+       }
+      ]
+     }
+    ]
+   },
+   "kid-need-rest": {
+    "word": {
+     "id": "expressing-comfort-and-rest-needs--kid-need-rest--word--2d5ca600c2f12df7",
+     "text": "একটু বিশ্রাম চাই",
+     "fallback": [
+      {
+       "word": "kid-need-rest"
+      }
+     ]
+    },
+    "ask": {
+     "id": "expressing-comfort-and-rest-needs--kid-need-rest--ask--095a8d58b3e42b67",
+     "text": "মন দিয়ে শুনুন। একটু বিশ্রাম চাই। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "kid-need-rest"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “tell someone you need a break and rest”."
+    },
+    "yes": {
+     "id": "expressing-comfort-and-rest-needs--kid-need-rest--yes--031b279631889a2e",
+     "text": "হ্যাঁ, ঠিক হয়েছে। একটু বিশ্রাম চাই।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "kid-need-rest"
+      }
+     ],
+     "english": "Yes! This is “tell someone you need a break and rest”."
+    },
+    "recast": {
+     "id": "expressing-comfort-and-rest-needs--kid-need-rest--recast--22de0497d98e159c",
+     "text": "এই ছবিটা দেখুন। একটু বিশ্রাম চাই।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kid-need-rest"
+      }
+     ],
+     "english": "Look at this picture. This is “tell someone you need a break and rest”."
+    },
+    "examples": [
+     {
+      "id": "expressing-comfort-and-rest-needs--kid-need-rest--example-1--8b2fa4e8394feb42",
+      "text": "দৌড়ে ক্লান্ত হয়েছি, একটু বিশ্রাম চাই",
+      "fallback": [
+       {
+        "clip": "8b2fa4e8394feb42bd97"
+       }
+      ]
+     }
+    ]
+   },
+   "kid-want-to-head-home": {
+    "word": {
+     "id": "expressing-comfort-and-rest-needs--kid-want-to-head-home--word--88242dec2299a6f4",
+     "text": "আমি বাড়ি যেতে চাই",
+     "fallback": [
+      {
+       "word": "kid-want-to-head-home"
+      }
+     ]
+    },
+    "ask": {
+     "id": "expressing-comfort-and-rest-needs--kid-want-to-head-home--ask--485db4c10aa0dcb7",
+     "text": "খুঁজে দেখুন। আমি বাড়ি যেতে চাই।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "kid-want-to-head-home"
+      }
+     ],
+     "english": "Find “tell a familiar adult you want to go home”."
+    },
+    "yes": {
+     "id": "expressing-comfort-and-rest-needs--kid-want-to-head-home--yes--3f60ac04676a9c6e",
+     "text": "হ্যাঁ, ঠিক হয়েছে। আমি বাড়ি যেতে চাই।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "kid-want-to-head-home"
+      }
+     ],
+     "english": "Yes! This is “tell a familiar adult you want to go home”."
+    },
+    "recast": {
+     "id": "expressing-comfort-and-rest-needs--kid-want-to-head-home--recast--7c00c99a1f4fb483",
+     "text": "এই ছবিটা দেখুন। আমি বাড়ি যেতে চাই।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kid-want-to-head-home"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a familiar adult you want to go home”."
+    },
+    "examples": [
+     {
+      "id": "expressing-comfort-and-rest-needs--kid-want-to-head-home--example-1--5b416944cad411fc",
+      "text": "আব্বু, আমি এখন বাড়ি যেতে চাই",
+      "fallback": [
+       {
+        "clip": "5b416944cad411fc7061"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "finding-lost-things-at-school": {
+   "schoolbag-went-missing": {
+    "word": {
+     "id": "finding-lost-things-at-school--schoolbag-went-missing--word--45b49d8b63299db3",
+     "text": "ব্যাগটা হারিয়ে গেছে",
+     "fallback": [
+      {
+       "word": "schoolbag-went-missing"
+      }
+     ]
+    },
+    "ask": {
+     "id": "finding-lost-things-at-school--schoolbag-went-missing--ask--9e2c3d0cd6916f07",
+     "text": "ব্যাগটা হারিয়ে গেছে। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "schoolbag-went-missing"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “tell a teacher a school bag is missing”? Show me."
+    },
+    "yes": {
+     "id": "finding-lost-things-at-school--schoolbag-went-missing--yes--0397007afe778671",
+     "text": "বাহ্। ব্যাগটা হারিয়ে গেছে।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "schoolbag-went-missing"
+      }
+     ],
+     "english": "Wow! This is “tell a teacher a school bag is missing”."
+    },
+    "recast": {
+     "id": "finding-lost-things-at-school--schoolbag-went-missing--recast--bcaa6a3b8d69a2bd",
+     "text": "এই ছবিটা দেখুন। ব্যাগটা হারিয়ে গেছে।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "schoolbag-went-missing"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a teacher a school bag is missing”."
+    },
+    "examples": [
+     {
+      "id": "finding-lost-things-at-school--schoolbag-went-missing--example-1--a646dbeb541eec8b",
+      "text": "স্যার, আমার ব্যাগটা হারিয়ে গেছে",
+      "fallback": [
+       {
+        "clip": "a646dbeb541eec8b7b11"
+       }
+      ]
+     }
+    ]
+   },
+   "school-where-last-kept": {
+    "word": {
+     "id": "finding-lost-things-at-school--school-where-last-kept--word--e525cd6f5aa4ba91",
+     "text": "শেষ কোথায় রেখেছিলে?",
+     "fallback": [
+      {
+       "word": "school-where-last-kept"
+      }
+     ]
+    },
+    "ask": {
+     "id": "finding-lost-things-at-school--school-where-last-kept--ask--c2fde10b461d64f1",
+     "text": "মন দিয়ে শুনুন। শেষ কোথায় রেখেছিলে?। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "school-where-last-kept"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “ask where a lost item was last put”."
+    },
+    "yes": {
+     "id": "finding-lost-things-at-school--school-where-last-kept--yes--cc297115c5778966",
+     "text": "হ্যাঁ, ঠিক হয়েছে। শেষ কোথায় রেখেছিলে?।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "school-where-last-kept"
+      }
+     ],
+     "english": "Yes! This is “ask where a lost item was last put”."
+    },
+    "recast": {
+     "id": "finding-lost-things-at-school--school-where-last-kept--recast--acef0956a0a8b25c",
+     "text": "এই ছবিটা দেখুন। শেষ কোথায় রেখেছিলে?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "school-where-last-kept"
+      }
+     ],
+     "english": "Look at this picture. This is “ask where a lost item was last put”."
+    },
+    "examples": [
+     {
+      "id": "finding-lost-things-at-school--school-where-last-kept--example-1--33e9c52a8fb22ef2",
+      "text": "খাতাটা শেষ কোথায় রেখেছিলে?",
+      "fallback": [
+       {
+        "clip": "33e9c52a8fb22ef2eedb"
+       }
+      ]
+     }
+    ]
+   },
+   "school-look-here-first": {
+    "word": {
+     "id": "finding-lost-things-at-school--school-look-here-first--word--e4cb604e119fd72c",
+     "text": "এখানে খুঁজে দেখো",
+     "fallback": [
+      {
+       "word": "school-look-here-first"
+      }
+     ]
+    },
+    "ask": {
+     "id": "finding-lost-things-at-school--school-look-here-first--ask--77c72a4f68b0b782",
+     "text": "খুঁজে দেখুন। এখানে খুঁজে দেখো।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "school-look-here-first"
+      }
+     ],
+     "english": "Find “ask a child to check for something in this place”."
+    },
+    "yes": {
+     "id": "finding-lost-things-at-school--school-look-here-first--yes--7a384e29f5a6ee59",
+     "text": "চমৎকার। এখানে খুঁজে দেখো।",
+     "fallback": [
+      {
+       "clip": "222f1b867ceaed1f878d"
+      },
+      {
+       "word": "school-look-here-first"
+      }
+     ],
+     "english": "Excellent! This is “ask a child to check for something in this place”."
+    },
+    "recast": {
+     "id": "finding-lost-things-at-school--school-look-here-first--recast--3e683168ae98099e",
+     "text": "এই ছবিটা দেখুন। এখানে খুঁজে দেখো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "school-look-here-first"
+      }
+     ],
+     "english": "Look at this picture. This is “ask a child to check for something in this place”."
+    },
+    "examples": [
+     {
+      "id": "finding-lost-things-at-school--school-look-here-first--example-1--e2200b904dca84ec",
+      "text": "এখানে বেঞ্চের নিচে খুঁজে দেখো",
+      "fallback": [
+       {
+        "clip": "e2200b904dca84ec6204"
+       }
+      ]
+     }
+    ]
+   },
+   "school-i-found-it": {
+    "word": {
+     "id": "finding-lost-things-at-school--school-i-found-it--word--8711c0fc243b33ca",
+     "text": "পেয়ে গেছি",
+     "fallback": [
+      {
+       "word": "school-i-found-it"
+      }
+     ]
+    },
+    "ask": {
+     "id": "finding-lost-things-at-school--school-i-found-it--ask--0c1c2af528b21d19",
+     "text": "পেয়ে গেছি। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "school-i-found-it"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “announce that you have found your missing item”? Show me."
+    },
+    "yes": {
+     "id": "finding-lost-things-at-school--school-i-found-it--yes--86a23950a91eae78",
+     "text": "শাবাশ। পেয়ে গেছি।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "school-i-found-it"
+      }
+     ],
+     "english": "Well done! This is “announce that you have found your missing item”."
+    },
+    "recast": {
+     "id": "finding-lost-things-at-school--school-i-found-it--recast--b06248788a0fbe39",
+     "text": "এই ছবিটা দেখুন। পেয়ে গেছি।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "school-i-found-it"
+      }
+     ],
+     "english": "Look at this picture. This is “announce that you have found your missing item”."
+    },
+    "examples": [
+     {
+      "id": "finding-lost-things-at-school--school-i-found-it--example-1--9bbb260adf7d6198",
+      "text": "এই তো, আমার ব্যাগটা পেয়ে গেছি",
+      "fallback": [
+       {
+        "clip": "9bbb260adf7d6198a2dc"
+       }
+      ]
+     }
+    ]
+   },
+   "school-my-name-is-written": {
+    "word": {
+     "id": "finding-lost-things-at-school--school-my-name-is-written--word--d8dd3587ec339ffa",
+     "text": "আমার নাম লেখা আছে",
+     "fallback": [
+      {
+       "word": "school-my-name-is-written"
+      }
+     ]
+    },
+    "ask": {
+     "id": "finding-lost-things-at-school--school-my-name-is-written--ask--3b5acad3962cdd8a",
+     "text": "খুঁজে দেখুন। আমার নাম লেখা আছে।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "school-my-name-is-written"
+      }
+     ],
+     "english": "Find “say a name written on an object identifies you as its owner”."
+    },
+    "yes": {
+     "id": "finding-lost-things-at-school--school-my-name-is-written--yes--128318fe1eb79f68",
+     "text": "শাবাশ। আমার নাম লেখা আছে।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "school-my-name-is-written"
+      }
+     ],
+     "english": "Well done! This is “say a name written on an object identifies you as its owner”."
+    },
+    "recast": {
+     "id": "finding-lost-things-at-school--school-my-name-is-written--recast--6a5201401948f174",
+     "text": "এই ছবিটা দেখুন। আমার নাম লেখা আছে।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "school-my-name-is-written"
+      }
+     ],
+     "english": "Look at this picture. This is “say a name written on an object identifies you as its owner”."
+    },
+    "examples": [
+     {
+      "id": "finding-lost-things-at-school--school-my-name-is-written--example-1--b1d7393e6ec0cee1",
+      "text": "ব্যাগে আমার নাম লেখা আছে",
+      "fallback": [
+       {
+        "clip": "b1d7393e6ec0cee114aa"
+       }
+      ]
+     }
+    ]
+   },
+   "school-turn-it-in": {
+    "word": {
+     "id": "finding-lost-things-at-school--school-turn-it-in--word--69c3bb0e56fd381a",
+     "text": "জমা দিয়ে দাও",
+     "fallback": [
+      {
+       "word": "school-turn-it-in"
+      }
+     ]
+    },
+    "ask": {
+     "id": "finding-lost-things-at-school--school-turn-it-in--ask--cc7b62d0ff822d8c",
+     "text": "জমা দিয়ে দাও। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "school-turn-it-in"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “ask someone to turn a found item in to a school adult”? Show me."
+    },
+    "yes": {
+     "id": "finding-lost-things-at-school--school-turn-it-in--yes--7e872519a5f6d7e8",
+     "text": "বাহ্। জমা দিয়ে দাও।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "school-turn-it-in"
+      }
+     ],
+     "english": "Wow! This is “ask someone to turn a found item in to a school adult”."
+    },
+    "recast": {
+     "id": "finding-lost-things-at-school--school-turn-it-in--recast--d2d249a9a3527fe0",
+     "text": "এই ছবিটা দেখুন। জমা দিয়ে দাও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "school-turn-it-in"
+      }
+     ],
+     "english": "Look at this picture. This is “ask someone to turn a found item in to a school adult”."
+    },
+    "examples": [
+     {
+      "id": "finding-lost-things-at-school--school-turn-it-in--example-1--bccbc52abcec2ab9",
+      "text": "ওই জিনিসটা দপ্তরির কাছে জমা দিয়ে দাও",
+      "fallback": [
+       {
+        "clip": "bccbc52abcec2ab9b568"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "words-sentences-and-answers-for-kids": {
+   "kids-standalone-word": {
+    "word": {
+     "id": "words-sentences-and-answers-for-kids--kids-standalone-word--word--3b067af4734540bc",
+     "text": "একটা শব্দ",
+     "fallback": [
+      {
+       "word": "kids-standalone-word"
+      }
+     ]
+    },
+    "ask": {
+     "id": "words-sentences-and-answers-for-kids--kids-standalone-word--ask--5c9954ed530b059e",
+     "text": "একটা শব্দ। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "kids-standalone-word"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “one meaningful written Bengali word”? Show me."
+    },
+    "yes": {
+     "id": "words-sentences-and-answers-for-kids--kids-standalone-word--yes--597cc7db1a7894f8",
+     "text": "একদম ঠিক। একটা শব্দ।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "kids-standalone-word"
+      }
+     ],
+     "english": "Exactly right! This is “one meaningful written Bengali word”."
+    },
+    "recast": {
+     "id": "words-sentences-and-answers-for-kids--kids-standalone-word--recast--97b63813426f99c8",
+     "text": "এই ছবিটা দেখুন। একটা শব্দ।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-standalone-word"
+      }
+     ],
+     "english": "Look at this picture. This is “one meaningful written Bengali word”."
+    },
+    "examples": [
+     {
+      "id": "words-sentences-and-answers-for-kids--kids-standalone-word--example-1--e6a82d9e1a7f1567",
+      "text": "আম একটা শব্দ",
+      "fallback": [
+       {
+        "clip": "e6a82d9e1a7f15671e20"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-say-whole-sentence": {
+    "word": {
+     "id": "words-sentences-and-answers-for-kids--kids-say-whole-sentence--word--28e1bca60b4087fc",
+     "text": "পুরো বাক্য",
+     "fallback": [
+      {
+       "word": "kids-say-whole-sentence"
+      }
+     ]
+    },
+    "ask": {
+     "id": "words-sentences-and-answers-for-kids--kids-say-whole-sentence--ask--0e49f7784e68891c",
+     "text": "মন দিয়ে শুনুন। পুরো বাক্য। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "kids-say-whole-sentence"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “a complete short spoken or written Bengali sentence”."
+    },
+    "yes": {
+     "id": "words-sentences-and-answers-for-kids--kids-say-whole-sentence--yes--44aeccf03f909066",
+     "text": "একদম ঠিক। পুরো বাক্য।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "kids-say-whole-sentence"
+      }
+     ],
+     "english": "Exactly right! This is “a complete short spoken or written Bengali sentence”."
+    },
+    "recast": {
+     "id": "words-sentences-and-answers-for-kids--kids-say-whole-sentence--recast--e81c2bdf12faaf12",
+     "text": "এই ছবিটা দেখুন। পুরো বাক্য।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-say-whole-sentence"
+      }
+     ],
+     "english": "Look at this picture. This is “a complete short spoken or written Bengali sentence”."
+    },
+    "examples": [
+     {
+      "id": "words-sentences-and-answers-for-kids--kids-say-whole-sentence--example-1--a91e5fbeed788752",
+      "text": "পুরো বাক্যটা পড়ো",
+      "fallback": [
+       {
+        "clip": "a91e5fbeed78875203b9"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-spell-it-out": {
+    "word": {
+     "id": "words-sentences-and-answers-for-kids--kids-spell-it-out--word--786205f6d42cc33a",
+     "text": "বানানটা বলো",
+     "fallback": [
+      {
+       "word": "kids-spell-it-out"
+      }
+     ]
+    },
+    "ask": {
+     "id": "words-sentences-and-answers-for-kids--kids-spell-it-out--ask--ca75d4f95c619ac6",
+     "text": "বানানটা বলো। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "kids-spell-it-out"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “ask a learner to spell a word out loud”? Show me."
+    },
+    "yes": {
+     "id": "words-sentences-and-answers-for-kids--kids-spell-it-out--yes--fed192bb8d79ef85",
+     "text": "শাবাশ। বানানটা বলো।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "kids-spell-it-out"
+      }
+     ],
+     "english": "Well done! This is “ask a learner to spell a word out loud”."
+    },
+    "recast": {
+     "id": "words-sentences-and-answers-for-kids--kids-spell-it-out--recast--fdd98a2fbf75921a",
+     "text": "এই ছবিটা দেখুন। বানানটা বলো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-spell-it-out"
+      }
+     ],
+     "english": "Look at this picture. This is “ask a learner to spell a word out loud”."
+    },
+    "examples": [
+     {
+      "id": "words-sentences-and-answers-for-kids--kids-spell-it-out--example-1--128ea0b8163869e9",
+      "text": "আম শব্দটার বানানটা বলো",
+      "fallback": [
+       {
+        "clip": "128ea0b8163869e9596e"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-read-a-bit-slower": {
+    "word": {
+     "id": "words-sentences-and-answers-for-kids--kids-read-a-bit-slower--word--ed56791a248ea225",
+     "text": "আস্তে করে পড়ো",
+     "fallback": [
+      {
+       "word": "kids-read-a-bit-slower"
+      }
+     ]
+    },
+    "ask": {
+     "id": "words-sentences-and-answers-for-kids--kids-read-a-bit-slower--ask--a244dee78e965747",
+     "text": "খুঁজে দেখুন। আস্তে করে পড়ো।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "kids-read-a-bit-slower"
+      }
+     ],
+     "english": "Find “tell a child to read slowly rather than rush”."
+    },
+    "yes": {
+     "id": "words-sentences-and-answers-for-kids--kids-read-a-bit-slower--yes--56726f5479131b63",
+     "text": "খুব ভালো। আস্তে করে পড়ো।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "kids-read-a-bit-slower"
+      }
+     ],
+     "english": "Very good! This is “tell a child to read slowly rather than rush”."
+    },
+    "recast": {
+     "id": "words-sentences-and-answers-for-kids--kids-read-a-bit-slower--recast--80c2a16c10f044aa",
+     "text": "এই ছবিটা দেখুন। আস্তে করে পড়ো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-read-a-bit-slower"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to read slowly rather than rush”."
+    },
+    "examples": [
+     {
+      "id": "words-sentences-and-answers-for-kids--kids-read-a-bit-slower--example-1--1a483011b8e620f8",
+      "text": "এক একটা শব্দ আস্তে করে পড়ো",
+      "fallback": [
+       {
+        "clip": "1a483011b8e620f859ac"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-ask-the-question": {
+    "word": {
+     "id": "words-sentences-and-answers-for-kids--kids-ask-the-question--word--62f41c6c9ccde49e",
+     "text": "প্রশ্ন করো",
+     "fallback": [
+      {
+       "word": "kids-ask-the-question"
+      }
+     ]
+    },
+    "ask": {
+     "id": "words-sentences-and-answers-for-kids--kids-ask-the-question--ask--a2b7b91747b6bad0",
+     "text": "মন দিয়ে শুনুন। প্রশ্ন করো। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "kids-ask-the-question"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “invite a child to ask a question”."
+    },
+    "yes": {
+     "id": "words-sentences-and-answers-for-kids--kids-ask-the-question--yes--af58f3112e83adc9",
+     "text": "হ্যাঁ, ঠিক হয়েছে। প্রশ্ন করো।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "kids-ask-the-question"
+      }
+     ],
+     "english": "Yes! This is “invite a child to ask a question”."
+    },
+    "recast": {
+     "id": "words-sentences-and-answers-for-kids--kids-ask-the-question--recast--9da1ace8409c11bc",
+     "text": "এই ছবিটা দেখুন। প্রশ্ন করো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-ask-the-question"
+      }
+     ],
+     "english": "Look at this picture. This is “invite a child to ask a question”."
+    },
+    "examples": [
+     {
+      "id": "words-sentences-and-answers-for-kids--kids-ask-the-question--example-1--3a74adc38c89d5a5",
+      "text": "কিছু না বুঝলে প্রশ্ন করো",
+      "fallback": [
+       {
+        "clip": "3a74adc38c89d5a54723"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-give-an-answer": {
+    "word": {
+     "id": "words-sentences-and-answers-for-kids--kids-give-an-answer--word--3043e45d8a0b1f96",
+     "text": "জবাব দাও",
+     "fallback": [
+      {
+       "word": "kids-give-an-answer"
+      }
+     ]
+    },
+    "ask": {
+     "id": "words-sentences-and-answers-for-kids--kids-give-an-answer--ask--042c044c6c959c54",
+     "text": "খুঁজে দেখুন। জবাব দাও।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "kids-give-an-answer"
+      }
+     ],
+     "english": "Find “ask a child to answer a question”."
+    },
+    "yes": {
+     "id": "words-sentences-and-answers-for-kids--kids-give-an-answer--yes--bc1fbfc10f82d553",
+     "text": "খুব ভালো। জবাব দাও।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "kids-give-an-answer"
+      }
+     ],
+     "english": "Very good! This is “ask a child to answer a question”."
+    },
+    "recast": {
+     "id": "words-sentences-and-answers-for-kids--kids-give-an-answer--recast--49663c4e12c44051",
+     "text": "এই ছবিটা দেখুন। জবাব দাও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-give-an-answer"
+      }
+     ],
+     "english": "Look at this picture. This is “ask a child to answer a question”."
+    },
+    "examples": [
+     {
+      "id": "words-sentences-and-answers-for-kids--kids-give-an-answer--example-1--c7dc16571087fb1f",
+      "text": "বন্ধুর প্রশ্নের জবাব দাও",
+      "fallback": [
+       {
+        "clip": "c7dc16571087fb1fc70c"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "steps-for-children-to-wash-hands": {
+   "kids-turn-water-tap-on": {
+    "word": {
+     "id": "steps-for-children-to-wash-hands--kids-turn-water-tap-on--word--d02a59df4e83774c",
+     "text": "কলটা খোলো",
+     "fallback": [
+      {
+       "word": "kids-turn-water-tap-on"
+      }
+     ]
+    },
+    "ask": {
+     "id": "steps-for-children-to-wash-hands--kids-turn-water-tap-on--ask--d35efdcab9092f73",
+     "text": "কলটা খোলো। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "kids-turn-water-tap-on"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “tell a child to turn on the water tap”? Show me."
+    },
+    "yes": {
+     "id": "steps-for-children-to-wash-hands--kids-turn-water-tap-on--yes--e49e7faebbd14a0e",
+     "text": "হ্যাঁ, ঠিক হয়েছে। কলটা খোলো।",
+     "fallback": [
+      {
+       "clip": "dea1369867f34247851b"
+      },
+      {
+       "word": "kids-turn-water-tap-on"
+      }
+     ],
+     "english": "Yes! This is “tell a child to turn on the water tap”."
+    },
+    "recast": {
+     "id": "steps-for-children-to-wash-hands--kids-turn-water-tap-on--recast--dcce9d83a17cdd06",
+     "text": "এই ছবিটা দেখুন। কলটা খোলো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-turn-water-tap-on"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to turn on the water tap”."
+    },
+    "examples": [
+     {
+      "id": "steps-for-children-to-wash-hands--kids-turn-water-tap-on--example-1--2cc728c446a7ceb1",
+      "text": "হাত ধোয়ার আগে কলটা খোলো",
+      "fallback": [
+       {
+        "clip": "2cc728c446a7ceb1ecc5"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-wet-your-hands": {
+    "word": {
+     "id": "steps-for-children-to-wash-hands--kids-wet-your-hands--word--fe8bba7297f420aa",
+     "text": "হাত ভেজাও",
+     "fallback": [
+      {
+       "word": "kids-wet-your-hands"
+      }
+     ]
+    },
+    "ask": {
+     "id": "steps-for-children-to-wash-hands--kids-wet-your-hands--ask--f79d6448db77e029",
+     "text": "হাত ভেজাও। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "kids-wet-your-hands"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “tell a child to wet their hands under water”? Show me."
+    },
+    "yes": {
+     "id": "steps-for-children-to-wash-hands--kids-wet-your-hands--yes--1717659632dbe28b",
+     "text": "একদম ঠিক। হাত ভেজাও।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "kids-wet-your-hands"
+      }
+     ],
+     "english": "Exactly right! This is “tell a child to wet their hands under water”."
+    },
+    "recast": {
+     "id": "steps-for-children-to-wash-hands--kids-wet-your-hands--recast--11d0f58da3b0bcb3",
+     "text": "এই ছবিটা দেখুন। হাত ভেজাও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-wet-your-hands"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to wet their hands under water”."
+    },
+    "examples": [
+     {
+      "id": "steps-for-children-to-wash-hands--kids-wet-your-hands--example-1--5eab23fd92e7d786",
+      "text": "আগে পানি দিয়ে হাত ভেজাও",
+      "fallback": [
+       {
+        "clip": "5eab23fd92e7d786e498"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-put-soap-on-hands": {
+    "word": {
+     "id": "steps-for-children-to-wash-hands--kids-put-soap-on-hands--word--fa2dffabb25a8904",
+     "text": "সাবান মাখো",
+     "fallback": [
+      {
+       "word": "kids-put-soap-on-hands"
+      }
+     ]
+    },
+    "ask": {
+     "id": "steps-for-children-to-wash-hands--kids-put-soap-on-hands--ask--3fb7bbf9ec86cc5e",
+     "text": "সাবান মাখো। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "kids-put-soap-on-hands"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “tell a child to rub soap on their hands”? Show me."
+    },
+    "yes": {
+     "id": "steps-for-children-to-wash-hands--kids-put-soap-on-hands--yes--3adc67cbff967660",
+     "text": "বাহ্। সাবান মাখো।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "kids-put-soap-on-hands"
+      }
+     ],
+     "english": "Wow! This is “tell a child to rub soap on their hands”."
+    },
+    "recast": {
+     "id": "steps-for-children-to-wash-hands--kids-put-soap-on-hands--recast--c5cdad0c856864ba",
+     "text": "এই ছবিটা দেখুন। সাবান মাখো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-put-soap-on-hands"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to rub soap on their hands”."
+    },
+    "examples": [
+     {
+      "id": "steps-for-children-to-wash-hands--kids-put-soap-on-hands--example-1--78040212b6d8cb98",
+      "text": "হাতের দুই পাশে সাবান মাখো",
+      "fallback": [
+       {
+        "clip": "78040212b6d8cb98ff48"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-rub-between-fingers": {
+    "word": {
+     "id": "steps-for-children-to-wash-hands--kids-rub-between-fingers--word--9494203ad7ef78bb",
+     "text": "আঙুলের ফাঁকে ঘষো",
+     "fallback": [
+      {
+       "word": "kids-rub-between-fingers"
+      }
+     ]
+    },
+    "ask": {
+     "id": "steps-for-children-to-wash-hands--kids-rub-between-fingers--ask--898500680fe7b23d",
+     "text": "মন দিয়ে শুনুন। আঙুলের ফাঁকে ঘষো। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "kids-rub-between-fingers"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “tell a child to rub in the gaps between fingers”."
+    },
+    "yes": {
+     "id": "steps-for-children-to-wash-hands--kids-rub-between-fingers--yes--c05e39f31af0242b",
+     "text": "খুব ভালো। আঙুলের ফাঁকে ঘষো।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "kids-rub-between-fingers"
+      }
+     ],
+     "english": "Very good! This is “tell a child to rub in the gaps between fingers”."
+    },
+    "recast": {
+     "id": "steps-for-children-to-wash-hands--kids-rub-between-fingers--recast--a47562948155de53",
+     "text": "এই ছবিটা দেখুন। আঙুলের ফাঁকে ঘষো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-rub-between-fingers"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to rub in the gaps between fingers”."
+    },
+    "examples": [
+     {
+      "id": "steps-for-children-to-wash-hands--kids-rub-between-fingers--example-1--c44aa8bcfbbd9bb8",
+      "text": "আঙুলের ফাঁকে ভালো করে ঘষো",
+      "fallback": [
+       {
+        "clip": "c44aa8bcfbbd9bb803c7"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-rinse-the-soap-away": {
+    "word": {
+     "id": "steps-for-children-to-wash-hands--kids-rinse-the-soap-away--word--fa8421d980337b39",
+     "text": "সাবানটা ধুয়ে ফেলো",
+     "fallback": [
+      {
+       "word": "kids-rinse-the-soap-away"
+      }
+     ]
+    },
+    "ask": {
+     "id": "steps-for-children-to-wash-hands--kids-rinse-the-soap-away--ask--37b958bad5965a81",
+     "text": "সাবানটা ধুয়ে ফেলো। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "kids-rinse-the-soap-away"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “tell a child to rinse suds off under running water”? Show me."
+    },
+    "yes": {
+     "id": "steps-for-children-to-wash-hands--kids-rinse-the-soap-away--yes--015aed464787a807",
+     "text": "শাবাশ। সাবানটা ধুয়ে ফেলো।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "kids-rinse-the-soap-away"
+      }
+     ],
+     "english": "Well done! This is “tell a child to rinse suds off under running water”."
+    },
+    "recast": {
+     "id": "steps-for-children-to-wash-hands--kids-rinse-the-soap-away--recast--391403ad818cf8df",
+     "text": "এই ছবিটা দেখুন। সাবানটা ধুয়ে ফেলো।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-rinse-the-soap-away"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to rinse suds off under running water”."
+    },
+    "examples": [
+     {
+      "id": "steps-for-children-to-wash-hands--kids-rinse-the-soap-away--example-1--50024e3088808a9b",
+      "text": "এবার পানি দিয়ে সাবানটা ধুয়ে ফেলো",
+      "fallback": [
+       {
+        "clip": "50024e3088808a9b389d"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-dry-your-hands": {
+    "word": {
+     "id": "steps-for-children-to-wash-hands--kids-dry-your-hands--word--65bc3ff3f4b04b46",
+     "text": "হাতটা মুছে নাও",
+     "fallback": [
+      {
+       "word": "kids-dry-your-hands"
+      }
+     ]
+    },
+    "ask": {
+     "id": "steps-for-children-to-wash-hands--kids-dry-your-hands--ask--e284a3ead492d491",
+     "text": "হাতটা মুছে নাও। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "kids-dry-your-hands"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “tell a child to dry their hands with a towel”? Show me."
+    },
+    "yes": {
+     "id": "steps-for-children-to-wash-hands--kids-dry-your-hands--yes--9cbc42a0f6e82c98",
+     "text": "খুব ভালো। হাতটা মুছে নাও।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "kids-dry-your-hands"
+      }
+     ],
+     "english": "Very good! This is “tell a child to dry their hands with a towel”."
+    },
+    "recast": {
+     "id": "steps-for-children-to-wash-hands--kids-dry-your-hands--recast--085e860d3d1a0c1c",
+     "text": "এই ছবিটা দেখুন। হাতটা মুছে নাও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-dry-your-hands"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to dry their hands with a towel”."
+    },
+    "examples": [
+     {
+      "id": "steps-for-children-to-wash-hands--kids-dry-your-hands--example-1--aad087549111e499",
+      "text": "তোয়ালে দিয়ে হাতটা মুছে নাও",
+      "fallback": [
+       {
+        "clip": "aad087549111e4996dc1"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "standing-and-stepping-in-a-game": {
+   "game-stand-beside-me": {
+    "word": {
+     "id": "standing-and-stepping-in-a-game--game-stand-beside-me--word--b58350043df66313",
+     "text": "আমার পাশে দাঁড়াও",
+     "fallback": [
+      {
+       "word": "game-stand-beside-me"
+      }
+     ]
+    },
+    "ask": {
+     "id": "standing-and-stepping-in-a-game--game-stand-beside-me--ask--dc87d2a109550312",
+     "text": "মন দিয়ে শুনুন। আমার পাশে দাঁড়াও। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "game-stand-beside-me"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “tell a friend to stand beside you”."
+    },
+    "yes": {
+     "id": "standing-and-stepping-in-a-game--game-stand-beside-me--yes--9ffd579c8a564f2a",
+     "text": "একদম ঠিক। আমার পাশে দাঁড়াও।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "game-stand-beside-me"
+      }
+     ],
+     "english": "Exactly right! This is “tell a friend to stand beside you”."
+    },
+    "recast": {
+     "id": "standing-and-stepping-in-a-game--game-stand-beside-me--recast--2ce84dfbe489b8ff",
+     "text": "এই ছবিটা দেখুন। আমার পাশে দাঁড়াও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "game-stand-beside-me"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a friend to stand beside you”."
+    },
+    "examples": [
+     {
+      "id": "standing-and-stepping-in-a-game--game-stand-beside-me--example-1--4e7d1f8ae004f993",
+      "text": "এসো, আমার পাশে দাঁড়াও",
+      "fallback": [
+       {
+        "clip": "4e7d1f8ae004f9939a70"
+       }
+      ]
+     }
+    ]
+   },
+   "game-return-to-your-spot": {
+    "word": {
+     "id": "standing-and-stepping-in-a-game--game-return-to-your-spot--word--f3ac6c8aeb8a124c",
+     "text": "নিজের জায়গায় যাও",
+     "fallback": [
+      {
+       "word": "game-return-to-your-spot"
+      }
+     ]
+    },
+    "ask": {
+     "id": "standing-and-stepping-in-a-game--game-return-to-your-spot--ask--7518b27bfa21442b",
+     "text": "মন দিয়ে শুনুন। নিজের জায়গায় যাও। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "game-return-to-your-spot"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “tell a child to return to their own spot in a game”."
+    },
+    "yes": {
+     "id": "standing-and-stepping-in-a-game--game-return-to-your-spot--yes--2657b93ddc3720bf",
+     "text": "শাবাশ। নিজের জায়গায় যাও।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "game-return-to-your-spot"
+      }
+     ],
+     "english": "Well done! This is “tell a child to return to their own spot in a game”."
+    },
+    "recast": {
+     "id": "standing-and-stepping-in-a-game--game-return-to-your-spot--recast--f0bc9e2d7abc99f3",
+     "text": "এই ছবিটা দেখুন। নিজের জায়গায় যাও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "game-return-to-your-spot"
+      }
+     ],
+     "english": "Look at this picture. This is “tell a child to return to their own spot in a game”."
+    },
+    "examples": [
+     {
+      "id": "standing-and-stepping-in-a-game--game-return-to-your-spot--example-1--2700388dfb805889",
+      "text": "আবার নিজের জায়গায় যাও",
+      "fallback": [
+       {
+        "clip": "2700388dfb8058894873"
+       }
+      ]
+     }
+    ]
+   },
+   "game-step-forward-once": {
+    "word": {
+     "id": "standing-and-stepping-in-a-game--game-step-forward-once--word--019417bc2674cbe4",
+     "text": "এক পা সামনে",
+     "fallback": [
+      {
+       "word": "game-step-forward-once"
+      }
+     ]
+    },
+    "ask": {
+     "id": "standing-and-stepping-in-a-game--game-step-forward-once--ask--f907fb3496b86f88",
+     "text": "এক পা সামনে। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "game-step-forward-once"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “give the direction to take one step forward”? Show me."
+    },
+    "yes": {
+     "id": "standing-and-stepping-in-a-game--game-step-forward-once--yes--bb0e5f3ee7760b68",
+     "text": "শাবাশ। এক পা সামনে।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "game-step-forward-once"
+      }
+     ],
+     "english": "Well done! This is “give the direction to take one step forward”."
+    },
+    "recast": {
+     "id": "standing-and-stepping-in-a-game--game-step-forward-once--recast--0754a762b3f5f61d",
+     "text": "এই ছবিটা দেখুন। এক পা সামনে।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "game-step-forward-once"
+      }
+     ],
+     "english": "Look at this picture. This is “give the direction to take one step forward”."
+    },
+    "examples": [
+     {
+      "id": "standing-and-stepping-in-a-game--game-step-forward-once--example-1--5d8a11d10d737445",
+      "text": "এবার এক পা সামনে দাও",
+      "fallback": [
+       {
+        "clip": "5d8a11d10d737445a98d"
+       }
+      ]
+     }
+    ]
+   },
+   "game-step-back-once": {
+    "word": {
+     "id": "standing-and-stepping-in-a-game--game-step-back-once--word--e9bb240679b548fd",
+     "text": "এক পা পেছনে",
+     "fallback": [
+      {
+       "word": "game-step-back-once"
+      }
+     ]
+    },
+    "ask": {
+     "id": "standing-and-stepping-in-a-game--game-step-back-once--ask--fe09150d79febd38",
+     "text": "মন দিয়ে শুনুন। এক পা পেছনে। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "game-step-back-once"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “give the direction to take one step backwards”."
+    },
+    "yes": {
+     "id": "standing-and-stepping-in-a-game--game-step-back-once--yes--605455beb1130815",
+     "text": "খুব ভালো। এক পা পেছনে।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "game-step-back-once"
+      }
+     ],
+     "english": "Very good! This is “give the direction to take one step backwards”."
+    },
+    "recast": {
+     "id": "standing-and-stepping-in-a-game--game-step-back-once--recast--a8eb7b1b3eb62c9f",
+     "text": "এই ছবিটা দেখুন। এক পা পেছনে।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "game-step-back-once"
+      }
+     ],
+     "english": "Look at this picture. This is “give the direction to take one step backwards”."
+    },
+    "examples": [
+     {
+      "id": "standing-and-stepping-in-a-game--game-step-back-once--example-1--f1747162411ea332",
+      "text": "এক পা পেছনে যাও",
+      "fallback": [
+       {
+        "clip": "f1747162411ea332a48e"
+       }
+      ]
+     }
+    ]
+   },
+   "game-stand-this-side": {
+    "word": {
+     "id": "standing-and-stepping-in-a-game--game-stand-this-side--word--69ed9e86be0b7bc4",
+     "text": "দাগের এপাশে দাঁড়াও",
+     "fallback": [
+      {
+       "word": "game-stand-this-side"
+      }
+     ]
+    },
+    "ask": {
+     "id": "standing-and-stepping-in-a-game--game-stand-this-side--ask--51ac1f210034383d",
+     "text": "দাগের এপাশে দাঁড়াও। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "game-stand-this-side"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “stand on the same side of a line as the speaker”? Show me."
+    },
+    "yes": {
+     "id": "standing-and-stepping-in-a-game--game-stand-this-side--yes--00b987f8a6312e65",
+     "text": "একদম ঠিক। দাগের এপাশে দাঁড়াও।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "game-stand-this-side"
+      }
+     ],
+     "english": "Exactly right! This is “stand on the same side of a line as the speaker”."
+    },
+    "recast": {
+     "id": "standing-and-stepping-in-a-game--game-stand-this-side--recast--46cc13475e564a90",
+     "text": "এই ছবিটা দেখুন। দাগের এপাশে দাঁড়াও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "game-stand-this-side"
+      }
+     ],
+     "english": "Look at this picture. This is “stand on the same side of a line as the speaker”."
+    },
+    "examples": [
+     {
+      "id": "standing-and-stepping-in-a-game--game-stand-this-side--example-1--2ef04784b2abb9f9",
+      "text": "আমার সঙ্গে দাগের এপাশে দাঁড়াও",
+      "fallback": [
+       {
+        "clip": "2ef04784b2abb9f90e4b"
+       }
+      ]
+     }
+    ]
+   },
+   "game-stand-other-side": {
+    "word": {
+     "id": "standing-and-stepping-in-a-game--game-stand-other-side--word--6454a9d7feb19a34",
+     "text": "দাগের ওপাশে দাঁড়াও",
+     "fallback": [
+      {
+       "word": "game-stand-other-side"
+      }
+     ]
+    },
+    "ask": {
+     "id": "standing-and-stepping-in-a-game--game-stand-other-side--ask--31acf1f2017bb77f",
+     "text": "খুঁজে দেখুন। দাগের ওপাশে দাঁড়াও।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "game-stand-other-side"
+      }
+     ],
+     "english": "Find “stand across a line on the side opposite the speaker”."
+    },
+    "yes": {
+     "id": "standing-and-stepping-in-a-game--game-stand-other-side--yes--9204d0ab0e35bf49",
+     "text": "একদম ঠিক। দাগের ওপাশে দাঁড়াও।",
+     "fallback": [
+      {
+       "clip": "1ca7acf0ecab1a177511"
+      },
+      {
+       "word": "game-stand-other-side"
+      }
+     ],
+     "english": "Exactly right! This is “stand across a line on the side opposite the speaker”."
+    },
+    "recast": {
+     "id": "standing-and-stepping-in-a-game--game-stand-other-side--recast--d9a9b66fe1f757c8",
+     "text": "এই ছবিটা দেখুন। দাগের ওপাশে দাঁড়াও।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "game-stand-other-side"
+      }
+     ],
+     "english": "Look at this picture. This is “stand across a line on the side opposite the speaker”."
+    },
+    "examples": [
+     {
+      "id": "standing-and-stepping-in-a-game--game-stand-other-side--example-1--2222f6c77259d12b",
+      "text": "তুমি দাগের ওপাশে দাঁড়াও",
+      "fallback": [
+       {
+        "clip": "2222f6c77259d12b83af"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "how-old-children-are": {
+   "kids-ask-someone-age": {
+    "word": {
+     "id": "how-old-children-are--kids-ask-someone-age--word--ea8ddbf9709cf268",
+     "text": "তোমার বয়স কত?",
+     "fallback": [
+      {
+       "word": "kids-ask-someone-age"
+      }
+     ]
+    },
+    "ask": {
+     "id": "how-old-children-are--kids-ask-someone-age--ask--cac5bb8b2e8a1fb5",
+     "text": "খুঁজে দেখুন। তোমার বয়স কত?।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "kids-ask-someone-age"
+      }
+     ],
+     "english": "Find “ask another child how old they are”."
+    },
+    "yes": {
+     "id": "how-old-children-are--kids-ask-someone-age--yes--497fa58402a61f72",
+     "text": "খুব ভালো। তোমার বয়স কত?।",
+     "fallback": [
+      {
+       "clip": "55afe9376bda1b8e2632"
+      },
+      {
+       "word": "kids-ask-someone-age"
+      }
+     ],
+     "english": "Very good! This is “ask another child how old they are”."
+    },
+    "recast": {
+     "id": "how-old-children-are--kids-ask-someone-age--recast--2c2323d679cba310",
+     "text": "এই ছবিটা দেখুন। তোমার বয়স কত?।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-ask-someone-age"
+      }
+     ],
+     "english": "Look at this picture. This is “ask another child how old they are”."
+    },
+    "examples": [
+     {
+      "id": "how-old-children-are--kids-ask-someone-age--example-1--2a049cfcb7be00a4",
+      "text": "ভাই, তোমার বয়স কত?",
+      "fallback": [
+       {
+        "clip": "2a049cfcb7be00a4e450"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-answer-eight-years": {
+    "word": {
+     "id": "how-old-children-are--kids-answer-eight-years--word--f9ecfe9d94b253c9",
+     "text": "আমার আট বছর",
+     "fallback": [
+      {
+       "word": "kids-answer-eight-years"
+      }
+     ]
+    },
+    "ask": {
+     "id": "how-old-children-are--kids-answer-eight-years--ask--ad6d1eda857e0998",
+     "text": "মন দিয়ে শুনুন। আমার আট বছর। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "kids-answer-eight-years"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “say you are eight years old”."
+    },
+    "yes": {
+     "id": "how-old-children-are--kids-answer-eight-years--yes--a0b1da09cc608db0",
+     "text": "বাহ্। আমার আট বছর।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "kids-answer-eight-years"
+      }
+     ],
+     "english": "Wow! This is “say you are eight years old”."
+    },
+    "recast": {
+     "id": "how-old-children-are--kids-answer-eight-years--recast--2601e306ebb923c5",
+     "text": "এই ছবিটা দেখুন। আমার আট বছর।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-answer-eight-years"
+      }
+     ],
+     "english": "Look at this picture. This is “say you are eight years old”."
+    },
+    "examples": [
+     {
+      "id": "how-old-children-are--kids-answer-eight-years--example-1--6173f8d3f472f7c4",
+      "text": "আমার বয়স আট বছর",
+      "fallback": [
+       {
+        "clip": "6173f8d3f472f7c46022"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-about-to-turn-nine": {
+    "word": {
+     "id": "how-old-children-are--kids-about-to-turn-nine--word--3c5929e6d74126fb",
+     "text": "এবার নয় হবে",
+     "fallback": [
+      {
+       "word": "kids-about-to-turn-nine"
+      }
+     ]
+    },
+    "ask": {
+     "id": "how-old-children-are--kids-about-to-turn-nine--ask--91c7f522aa759e1c",
+     "text": "এবার নয় হবে। কোন ছবিতে আছে? দেখান।",
+     "fallback": [
+      {
+       "word": "kids-about-to-turn-nine"
+      },
+      {
+       "clip": "0dd848c246a115d48cd7"
+      }
+     ],
+     "english": "Which picture shows “say you will turn nine on your next birthday”? Show me."
+    },
+    "yes": {
+     "id": "how-old-children-are--kids-about-to-turn-nine--yes--bee0a23ae8b10d22",
+     "text": "শাবাশ। এবার নয় হবে।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "kids-about-to-turn-nine"
+      }
+     ],
+     "english": "Well done! This is “say you will turn nine on your next birthday”."
+    },
+    "recast": {
+     "id": "how-old-children-are--kids-about-to-turn-nine--recast--d90f34195fbc8fc7",
+     "text": "এই ছবিটা দেখুন। এবার নয় হবে।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-about-to-turn-nine"
+      }
+     ],
+     "english": "Look at this picture. This is “say you will turn nine on your next birthday”."
+    },
+    "examples": [
+     {
+      "id": "how-old-children-are--kids-about-to-turn-nine--example-1--ce6702e1d7fbe137",
+      "text": "এবার আমার নয় বছর হবে",
+      "fallback": [
+       {
+        "clip": "ce6702e1d7fbe1373fc2"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-we-are-same-age": {
+    "word": {
+     "id": "how-old-children-are--kids-we-are-same-age--word--53c2a0c0dfdf6648",
+     "text": "আমরা একই বয়সী",
+     "fallback": [
+      {
+       "word": "kids-we-are-same-age"
+      }
+     ]
+    },
+    "ask": {
+     "id": "how-old-children-are--kids-we-are-same-age--ask--0e47259319d77cb3",
+     "text": "মন দিয়ে শুনুন। আমরা একই বয়সী। ছবিটা দেখান।",
+     "fallback": [
+      {
+       "clip": "5769c5c7eaad60efcad8"
+      },
+      {
+       "word": "kids-we-are-same-age"
+      },
+      {
+       "clip": "2d5683d6e8af4a593adb"
+      }
+     ],
+     "english": "Listen carefully. Show me the picture for “say two children are the same age”."
+    },
+    "yes": {
+     "id": "how-old-children-are--kids-we-are-same-age--yes--35315f81ab1f1dcc",
+     "text": "শাবাশ। আমরা একই বয়সী।",
+     "fallback": [
+      {
+       "clip": "65f148ba29bda45be88a"
+      },
+      {
+       "word": "kids-we-are-same-age"
+      }
+     ],
+     "english": "Well done! This is “say two children are the same age”."
+    },
+    "recast": {
+     "id": "how-old-children-are--kids-we-are-same-age--recast--e07a2b2838baa13d",
+     "text": "এই ছবিটা দেখুন। আমরা একই বয়সী।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-we-are-same-age"
+      }
+     ],
+     "english": "Look at this picture. This is “say two children are the same age”."
+    },
+    "examples": [
+     {
+      "id": "how-old-children-are--kids-we-are-same-age--example-1--ca55164d60ed2444",
+      "text": "দেখো, আমরা দুজন একই বয়সী",
+      "fallback": [
+       {
+        "clip": "ca55164d60ed24440595"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-older-than-me": {
+    "word": {
+     "id": "how-old-children-are--kids-older-than-me--word--fb6b274631c63e17",
+     "text": "আমার চেয়ে বড়",
+     "fallback": [
+      {
+       "word": "kids-older-than-me"
+      }
+     ]
+    },
+    "ask": {
+     "id": "how-old-children-are--kids-older-than-me--ask--1b7356006f524ecf",
+     "text": "খুঁজে দেখুন। আমার চেয়ে বড়।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "kids-older-than-me"
+      }
+     ],
+     "english": "Find “say someone is older than you”."
+    },
+    "yes": {
+     "id": "how-old-children-are--kids-older-than-me--yes--125ba0db6031cb3e",
+     "text": "বাহ্। আমার চেয়ে বড়।",
+     "fallback": [
+      {
+       "clip": "2120d49e2f81ccdd2f9c"
+      },
+      {
+       "word": "kids-older-than-me"
+      }
+     ],
+     "english": "Wow! This is “say someone is older than you”."
+    },
+    "recast": {
+     "id": "how-old-children-are--kids-older-than-me--recast--a2d76e5bafccb910",
+     "text": "এই ছবিটা দেখুন। আমার চেয়ে বড়।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-older-than-me"
+      }
+     ],
+     "english": "Look at this picture. This is “say someone is older than you”."
+    },
+    "examples": [
+     {
+      "id": "how-old-children-are--kids-older-than-me--example-1--b1ee128cec01115c",
+      "text": "আমার ভাই আমার চেয়ে বড়",
+      "fallback": [
+       {
+        "clip": "b1ee128cec01115ca33d"
+       }
+      ]
+     }
+    ]
+   },
+   "kids-younger-than-me": {
+    "word": {
+     "id": "how-old-children-are--kids-younger-than-me--word--c566ec0abe442dd0",
+     "text": "আমার চেয়ে ছোট",
+     "fallback": [
+      {
+       "word": "kids-younger-than-me"
+      }
+     ]
+    },
+    "ask": {
+     "id": "how-old-children-are--kids-younger-than-me--ask--26c02878c220c071",
+     "text": "খুঁজে দেখুন। আমার চেয়ে ছোট।",
+     "fallback": [
+      {
+       "clip": "1c3e995c88536b28997a"
+      },
+      {
+       "word": "kids-younger-than-me"
+      }
+     ],
+     "english": "Find “say someone is younger than you”."
+    },
+    "yes": {
+     "id": "how-old-children-are--kids-younger-than-me--yes--96503d09dbdcc56d",
+     "text": "চমৎকার। আমার চেয়ে ছোট।",
+     "fallback": [
+      {
+       "clip": "222f1b867ceaed1f878d"
+      },
+      {
+       "word": "kids-younger-than-me"
+      }
+     ],
+     "english": "Excellent! This is “say someone is younger than you”."
+    },
+    "recast": {
+     "id": "how-old-children-are--kids-younger-than-me--recast--d0cffe19c8bda97a",
+     "text": "এই ছবিটা দেখুন। আমার চেয়ে ছোট।",
+     "fallback": [
+      {
+       "clip": "f54f7b8d42940a27814f"
+      },
+      {
+       "word": "kids-younger-than-me"
+      }
+     ],
+     "english": "Look at this picture. This is “say someone is younger than you”."
+    },
+    "examples": [
+     {
+      "id": "how-old-children-are--kids-younger-than-me--example-1--ad36d9592b417c4a",
+      "text": "আমার বোন আমার চেয়ে ছোট",
+      "fallback": [
+       {
+        "clip": "ad36d9592b417c4a7da2"
+       }
+      ]
+     }
+    ]
+   }
   }
  },
  "edgeClips": {
@@ -123613,7 +132957,157 @@ window.PTB_NURTURER = {
   "621bb6a38894ad37c4d0": "আপনি কোথা থেকে এসেছেন?",
   "cf4b9a60738e97e7403b": "আমি ঢাকা থেকে এসেছি",
   "7f640b5cc64cc7fed081": "আমি কাছেই কাজ করি",
-  "87cf6d42055cb8658af2": "আমি এখানে পড়াশোনা করি"
+  "87cf6d42055cb8658af2": "আমি এখানে পড়াশোনা করি",
+  "b872fa558bb299079a9b": "আমাদের শিক্ষক বোর্ডে লিখছেন",
+  "83798525c419b2d4c252": "শিক্ষিকা আমার খাতা দেখছেন",
+  "087b58514f95997d3e14": "ছাত্রটা নতুন পড়া পড়ছে",
+  "dbc0c60f2bb8821427ce": "ছাত্রীটা খাতায় লিখছে",
+  "516043a10abce4a8e472": "আজ প্রধান শিক্ষক আমাদের সঙ্গে কথা বলবেন",
+  "f609c61b168e024512d2": "দপ্তরি দরজা খুলে দিয়েছেন",
+  "94907d6f92bb3af59537": "পেনসিলটা একটু দাও",
+  "7bc5a53169fa4771b9de": "রবার দিয়ে দাগটা মোছো",
+  "9088bdd28e488d5ef3d7": "পেনসিল কাটার কলটা কোথায়?",
+  "526ebba5f6b2d7aab599": "স্কেলটা ধরে সোজা দাগ টানো",
+  "60f3145f626054df2c2b": "ফাঁকা পাতায় তোমার নাম লেখো",
+  "3100639f5e59f00aa1ab": "এই অক্ষরটা চিনতে পারো?",
+  "e696cc5e1709994a9b08": "কথা বলার আগে হাত তোলো",
+  "4f06130c19ce0c8622ff": "নিজের চেয়ারে বসে পড়ো",
+  "ee382e29e01b8114a1d6": "এবার তোমরা দুজন জায়গা বদলাও",
+  "a32489c9b0cf3a54f300": "গল্পটা চুপচাপ শোনো",
+  "26f3360720aa3d30798a": "শেষ কথাটা জোরে পড়ো",
+  "71265bf30de909682ddc": "একবারে একজন করে বলো",
+  "1ac75bc8c3d827eb8862": "আমি স্কুলের ফটকে আছি",
+  "6e70d13a04e31268c371": "সকালে আমরা সারিতে দাঁড়াই",
+  "e0053fcece658104fa05": "এবার পড়া শুরু হবে",
+  "ecea3e11caa41b1a004c": "দুপুরের বিরতিতে খাবার খাব",
+  "879ea05d31acb87192c5": "ছুটির ঘণ্টা বেজেছে",
+  "f9776d9c84987ad0ad03": "এবার বাড়ি ফেরার সময়",
+  "b10c5d4bc94e27399b87": "আমি কি তোমাদের সঙ্গে খেলতে পারি?",
+  "d508d3080d14ad11f196": "এসো, আমাদের দলে খেলো",
+  "ce42920e7bac9d471862": "এবার তোমার পালা",
+  "cab03ebea4abc6a874c2": "আমার পালা কখন আসবে?",
+  "c2ffc7c96bb3dfe5dd5d": "চলো, আমরা একসঙ্গে খেলি",
+  "5feb1f84ff786c422b3f": "এই খেলাটা আবার খেলি",
+  "5de77e001555d59c95d7": "তোমার পেনসিলটা একটু ধার দেবে?",
+  "1c83f1f06b670fda3fe7": "পড়া হলে বইটা ফিরিয়ে দেব",
+  "6a2d6d3659d964d0229b": "এসো, পিঠাটা ভাগ করে খাই",
+  "ed46f8e7ebbc12ebcdb2": "সবাই একটা করে নাও",
+  "15d9a0a22bd9bb40faf9": "পেনসিলটা এখন ব্যবহার করছি, একটু দাঁড়াও",
+  "b3a80023a224648709fc": "আমি আঁকা শেষ করি, তুমি একটু পরে নিও",
+  "0116d3700463e94972be": "আমার ছবিটা টেনো না, এটা কোরো না",
+  "578d6830427008122975": "হাতটা ছেড়ে দাও, আমার লাগছে",
+  "e5e0e5888f7b42aed131": "ইচ্ছে করে করি নাই, হাত লেগেছিল",
+  "d6850d4ccc669024f910": "আমাকে মাফ করো, আমি ভুল করেছি",
+  "ea04de7d4ef8a457d902": "দাঁড়াও, আমি ঠিক করে দিই",
+  "94ad0b06743b12b00ccb": "চলো, আমরা আবার বন্ধু হই",
+  "2b1aefdffe151de6a25c": "আমি দৌড়াতে গিয়ে পড়ে গেছি",
+  "a57d9c270f37d691b0a3": "আমার ডান হাঁটুতে লেগেছে",
+  "fa0199d199ad82b3b14b": "কনুইটা একটু ছড়ে গেছে",
+  "190a6b0b8c357d000887": "আমি একা উঠতে পারছি না",
+  "ba4c3fdd336e8ad83b1c": "উঠব, একটু হাত ধরেন",
+  "8a47b28d57ef6ea6a79c": "আমার আম্মুকে একটু ডাকেন",
+  "e9481afa89f3a126975f": "একটু বাইরে যেতে পারি?",
+  "3eba537e909e6ba11860": "ম্যাডাম, এখন একটু পানি খেতে পারি?",
+  "61693676cea038c2b88d": "ম্যাডাম, আমি হাত ধুতে যাব",
+  "caadc462ecd5527e6d5d": "ম্যাডাম, এখন ঘরে ঢুকতে পারি?",
+  "6adfe405da91fddd52db": "এই কাঁচিটা নিতে পারি?",
+  "61be08e5a74e1bb4a78e": "ম্যাডাম, একটু টয়লেটে যেতে পারি?",
+  "1f4c074345254daaff40": "আজ অঙ্কে যোগ শিখেছি",
+  "630c3989112bc070e95b": "বাংলা পড়া শেষ করো",
+  "f2972775e33a1e23e6b3": "বিজ্ঞানে গাছ কীভাবে বড় হয় দেখেছি",
+  "4545d96ce58c4b23cead": "ছবি আঁকার সময় সবাই রং নাও",
+  "6ef15fac866a3f0d712b": "আজ আমরা নতুন গান শিখব",
+  "b76f15742ebedaac827a": "পড়ার আগে একটু শরীরচর্চা করি",
+  "07b97ddf0c371b7f9527": "আজ আমার বাড়ির পড়া আছে",
+  "25b349a979a012bf3716": "আম্মু, আগে কোনটা করব?",
+  "93d762288215cf20f06e": "এই অঙ্কটা আমি বুঝি নাই",
+  "360e7a94460a10e2ccd0": "একটা উদাহরণ করে দেখান",
+  "1c82bc879c20d6bfba97": "আমার বাড়ির পড়া শেষ করেছি",
+  "8ce79384e8f15115fbe4": "দাদা, আমার খাতাটা একটু দেখেন",
+  "6e18f673bc8db84895a1": "দাদি, একটা গল্প বলেন",
+  "212d09ffd2c8bb2ed16a": "গল্পের মানুষগুলোকে দেখাও",
+  "5d85c6152ec61101095c": "গল্পের জায়গাটা কোথায়?",
+  "1bd1ecb72464a53d7e40": "গল্পে আগে কী হলো?",
+  "806c355f23a81974cbf0": "তারপর কী হলো বলো",
+  "972bcfad4c9c916a53df": "গল্পের শেষে কী হলো?",
+  "f970514227c1f42b172d": "কোন পাতায় খুলব, আপা?",
+  "583d377e574b4ac4ceed": "স্যার, কত লাইন লিখব?",
+  "a83f268aec6086b97ad7": "এই দাগ থেকে শুরু করি?",
+  "608b30688e1492310d70": "এই দুইটা কাজই করতে হবে?",
+  "9f61998c807555fdbd74": "দেখেন, আমি এতটুকু করেছি",
+  "f15895e24e4e558d1d2d": "আমার কাজ আর কতটা বাকি?",
+  "d1787635e4ac179c5426": "স্কুলের জামাটা পরে নাও",
+  "87d5ab319ff38976d083": "বের হওয়ার আগে জুতার ফিতা বাঁধো",
+  "b01ea5c8580faacb87a1": "খাতার সঙ্গে বইটাও ব্যাগে ঢোকাও",
+  "b0178b561ad452fe0b11": "দুপুরের খাবারটা সঙ্গে নাও",
+  "6a62e8ee66df63488293": "দেখো, স্কুলে দেরি হচ্ছে",
+  "0588726e9611188f5ced": "সব নিয়েছ? চলো, বের হই",
+  "e877d66e6a0af7d93b79": "আজ আমাকে নিতে আব্বু আসবেন",
+  "9fd70971dc13db166370": "আমি এই বেঞ্চে অপেক্ষা করব",
+  "307fdee96d1505bdd003": "আমার ভাইয়া না এলে আমি একা যাব না",
+  "1a15de8a1c84e5bc846a": "এখনো আমাকে নিতে কেউ আসে নাই",
+  "60290fd7b5bf959e76cd": "আমার বাড়িতে একবার ফোন দেন",
+  "cd9aa34e2393f7721d06": "ম্যাডাম, ফটক পর্যন্ত আমার সঙ্গে আসবেন?",
+  "d574be7db89c83b06626": "খেলা শেষ, এবার খেলনা গুছাও",
+  "0a14cf88fdacb437823a": "বইগুলো ঠিক জায়গায় রাখো",
+  "89fc116cc0522de115e0": "কাগজের ময়লাটা তুলে ফেলো",
+  "e9c70c074ee5b8b894ad": "টেবিলের পানিটা মুছে দাও",
+  "bcd52b8a3e3031ac32ff": "ভেজা জামাটা বাইরে ঝুলিয়ে দাও",
+  "788536dc91a2c68c1b7f": "শুকনা জামাটা ভাঁজ করে রাখো",
+  "41606cc04066cf7ffe36": "আজ বিকেলে আমাদের বাসায় আসবে?",
+  "d0a8bc4528179395d769": "তোমাদের সঙ্গে খেলতে কয়টায় আসব?",
+  "4ed0a851182185727336": "আজ একটু আগে এসো",
+  "1038ece5de352791c0b4": "আজ পড়া আছে, তাই আসতে পারব না",
+  "0feea3ebec81d1c3b853": "ঠিক আছে, চলো অন্য দিন খেলি",
+  "f21fe5e085bc32e8615d": "শুক্রবার তোমার সঙ্গে দেখা হবে",
+  "f6ccccfd9b4bd3571bbf": "দুই হাত দিয়ে বলটা ধরো",
+  "8c55a75c9675dee9fd89": "বলটা আমার দিকে ছুড়ো",
+  "6ffc1652b1c8e8890fb1": "এত জোরে না, আস্তে দাও",
+  "30bf1888ca89ea4d3099": "বলটা পা দিয়ে সামনে মারো",
+  "88a3d9675bca64935a8e": "বলটা মাটির ওপর দিয়ে গড়িয়ে দাও",
+  "15d41626f6f3b82c7b01": "ওখান থেকে বলটা নিয়ে এসো",
+  "41e7756c9b483ddb094c": "কাগজটা এক হাতে চেপে ধরো",
+  "11be88669f33d61a84a4": "কালো দাগটা ধরে কাটো",
+  "7994807efc347535a7d0": "কাগজটা ঠিক মাঝখানে ভাঁজ করো",
+  "26fdcfcff6ade6aae0dd": "এই টুকরার পেছনে আঠা লাগাও",
+  "5f25976dbfbca27c76c8": "এই দুই টুকরা একসঙ্গে জোড়া দাও",
+  "b9aa1785ba54bb591a66": "দাগের ভেতরে হলুদ রং করো",
+  "20a7da5f7d8446b5d75d": "এত আওয়াজে আমি পড়তে পারছি না",
+  "2ee45b083b17df7f5772": "ওখানে অন্ধকার, আমার ভয় লাগছে",
+  "d8847bbfa438c6a43b5a": "আমি এখন একটু একা থাকব",
+  "b1e4cd87c4e363d69201": "তুমি একটু আমার পাশে বসবে?",
+  "8b2fa4e8394feb42bd97": "দৌড়ে ক্লান্ত হয়েছি, একটু বিশ্রাম চাই",
+  "5b416944cad411fc7061": "আব্বু, আমি এখন বাড়ি যেতে চাই",
+  "a646dbeb541eec8b7b11": "স্যার, আমার ব্যাগটা হারিয়ে গেছে",
+  "33e9c52a8fb22ef2eedb": "খাতাটা শেষ কোথায় রেখেছিলে?",
+  "e2200b904dca84ec6204": "এখানে বেঞ্চের নিচে খুঁজে দেখো",
+  "9bbb260adf7d6198a2dc": "এই তো, আমার ব্যাগটা পেয়ে গেছি",
+  "b1d7393e6ec0cee114aa": "ব্যাগে আমার নাম লেখা আছে",
+  "bccbc52abcec2ab9b568": "ওই জিনিসটা দপ্তরির কাছে জমা দিয়ে দাও",
+  "e6a82d9e1a7f15671e20": "আম একটা শব্দ",
+  "a91e5fbeed78875203b9": "পুরো বাক্যটা পড়ো",
+  "128ea0b8163869e9596e": "আম শব্দটার বানানটা বলো",
+  "1a483011b8e620f859ac": "এক একটা শব্দ আস্তে করে পড়ো",
+  "3a74adc38c89d5a54723": "কিছু না বুঝলে প্রশ্ন করো",
+  "c7dc16571087fb1fc70c": "বন্ধুর প্রশ্নের জবাব দাও",
+  "2cc728c446a7ceb1ecc5": "হাত ধোয়ার আগে কলটা খোলো",
+  "5eab23fd92e7d786e498": "আগে পানি দিয়ে হাত ভেজাও",
+  "78040212b6d8cb98ff48": "হাতের দুই পাশে সাবান মাখো",
+  "c44aa8bcfbbd9bb803c7": "আঙুলের ফাঁকে ভালো করে ঘষো",
+  "50024e3088808a9b389d": "এবার পানি দিয়ে সাবানটা ধুয়ে ফেলো",
+  "aad087549111e4996dc1": "তোয়ালে দিয়ে হাতটা মুছে নাও",
+  "4e7d1f8ae004f9939a70": "এসো, আমার পাশে দাঁড়াও",
+  "2700388dfb8058894873": "আবার নিজের জায়গায় যাও",
+  "5d8a11d10d737445a98d": "এবার এক পা সামনে দাও",
+  "f1747162411ea332a48e": "এক পা পেছনে যাও",
+  "2ef04784b2abb9f90e4b": "আমার সঙ্গে দাগের এপাশে দাঁড়াও",
+  "2222f6c77259d12b83af": "তুমি দাগের ওপাশে দাঁড়াও",
+  "2a049cfcb7be00a4e450": "ভাই, তোমার বয়স কত?",
+  "6173f8d3f472f7c46022": "আমার বয়স আট বছর",
+  "ce6702e1d7fbe1373fc2": "এবার আমার নয় বছর হবে",
+  "ca55164d60ed24440595": "দেখো, আমরা দুজন একই বয়সী",
+  "b1ee128cec01115ca33d": "আমার ভাই আমার চেয়ে বড়",
+  "ad36d9592b417c4a7da2": "আমার বোন আমার চেয়ে ছোট"
  },
  "display": {
   "revealed": {

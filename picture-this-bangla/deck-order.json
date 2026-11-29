@@ -193,6 +193,62 @@
    "tier": 1
   },
   {
+   "id": "people-children-meet-at-school",
+   "tier": 1
+  },
+  {
+   "id": "short-classroom-directions-for-kids",
+   "tier": 1
+  },
+  {
+   "id": "joining-a-game-with-friends",
+   "tier": 1
+  },
+  {
+   "id": "sharing-and-borrowing-with-friends",
+   "tier": 1
+  },
+  {
+   "id": "settling-a-small-disagreement",
+   "tier": 1
+  },
+  {
+   "id": "telling-a-grown-up-about-a-playground-injury",
+   "tier": 1
+  },
+  {
+   "id": "asking-a-teacher-for-permission",
+   "tier": 1
+  },
+  {
+   "id": "getting-ready-for-school-at-home",
+   "tier": 1
+  },
+  {
+   "id": "waiting-for-a-trusted-school-pickup",
+   "tier": 1
+  },
+  {
+   "id": "childrens-ball-play-directions",
+   "tier": 1
+  },
+  {
+   "id": "expressing-comfort-and-rest-needs",
+   "tier": 1
+  },
+  {
+   "id": "finding-lost-things-at-school",
+   "tier": 1
+  },
+  {
+   "id": "steps-for-children-to-wash-hands",
+   "tier": 1
+  },
+  {
+   "id": "standing-and-stepping-in-a-game",
+   "tier": 1
+  },
+  {
    "id": "where-things-are",
    "tier": 2
   },
@@ -398,6 +454,50 @@
   },
   {
    "id": "recognizing-atm-and-card-payment-terms",
+   "tier": 2
+  },
+  {
+   "id": "childrens-pencil-and-paper-things",
+   "tier": 2
+  },
+  {
+   "id": "landmarks-of-a-school-day",
+   "tier": 2
+  },
+  {
+   "id": "things-children-learn-at-school",
+   "tier": 2
+  },
+  {
+   "id": "getting-through-homework",
+   "tier": 2
+  },
+  {
+   "id": "listening-to-a-childrens-story",
+   "tier": 2
+  },
+  {
+   "id": "checking-classwork-instructions",
+   "tier": 2
+  },
+  {
+   "id": "children-tidying-up-at-home",
+   "tier": 2
+  },
+  {
+   "id": "making-plans-with-a-friend",
+   "tier": 2
+  },
+  {
+   "id": "cutting-folding-and-coloring-paper",
+   "tier": 2
+  },
+  {
+   "id": "words-sentences-and-answers-for-kids",
+   "tier": 2
+  },
+  {
+   "id": "how-old-children-are",
    "tier": 2
   },
   {
