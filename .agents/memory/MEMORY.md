@@ -6,3 +6,4 @@
 - [Voice Lab accent](voice-lab-accent.md) — British is the initial default; retain each student's selected accent.
 - [Human Voices visuals](human-voices-visuals.md) — Use speech-timed people and actions as ESL comprehension support, not decorative metaphors.
 - [Picture This Bangla independence](picture-this-bangla-independence.md) — Separate project and domain requested; domain selection can wait until publishing.
+- [Asset delivery limits](asset-delivery-limits.md) — Download cards limit each file to 100 MiB; large project exports need smaller companion media archives.

@@ -1,0 +1,58 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "dT0SrlZnil8BwwoIyD8MC"
+uri = "file://generated-artifacts/picture-this-bangla-export/picture-this-bangla-project.zip"
+type = "unspecified"
+title = "1. Picture This Bangla — import this project ZIP"
+description = "93.9 MB. Import into a NEW Replit project. Includes artwork, branding, core audio, reporting backend and README setup instructions."
+logical_id = "36f7ab4a-271a-4e26-904f-e898cdc5e67f"
+content_hash = "sha256:fd8c2798bb51c51910bb88fe3d2800c46afdcefd4afb2a6ea7cb492a9ae1c5ad"
+size = 93941157
+mtime_ms = 1795934409692
+storage_uri = "gcs://replit-rams-assets-sisko/rams/assets/repl:a12b1027-b9c4-41f1-be23-8bf9c36342a5/36f7ab4a-271a-4e26-904f-e898cdc5e67f/a5e08935-deb1-4950-9ec3-160a3e2272b4"
+storage_version_token = "1795934483903436"
+content_type = "application/octet-stream"
+
+[[outputs]]
+id = "c4bIjyS_zQc-0v_2CTLZi"
+uri = "file://generated-artifacts/picture-this-bangla-export/picture-this-bangla-question-audio.zip"
+type = "unspecified"
+title = "2. Picture This Bangla — question audio"
+description = "50.2 MB. Upload this ZIP unchanged into the new project's root, alongside server.py."
+logical_id = "872e2cb0-0cb1-49c3-af7e-6eaa22b33779"
+content_hash = "sha256:e3dfef9a219789d4ac718af052f2fc354e0183aae9dcea5f22fd0cd84da1c8c8"
+size = 50163691
+mtime_ms = 1795934400025
+storage_uri = "gcs://replit-rams-assets-sisko/rams/assets/repl:a12b1027-b9c4-41f1-be23-8bf9c36342a5/872e2cb0-0cb1-49c3-af7e-6eaa22b33779/7f2f1c61-7de4-4144-96fc-54196e66dd65"
+storage_version_token = "1795934485751955"
+content_type = "application/octet-stream"
+
+[[outputs]]
+id = "NjKDDWx6KlvTwQsnL-yZ0"
+uri = "file://generated-artifacts/picture-this-bangla-export/picture-this-bangla-coach-audio-1.zip"
+type = "unspecified"
+title = "3. Picture This Bangla — Coach Me! audio part 1"
+description = "96.5 MB. Required companion ZIP. Upload unchanged into the new project's root."
+logical_id = "26635a40-9b56-4134-b47b-3e314b0568b6"
+content_hash = "sha256:ee5a1583ce23ef554fac6ef42cade21a4599be16369c9ffd1d643db5fcc45501"
+size = 96495362
+mtime_ms = 1795934403057
+storage_uri = "gcs://replit-rams-assets-sisko/rams/assets/repl:a12b1027-b9c4-41f1-be23-8bf9c36342a5/26635a40-9b56-4134-b47b-3e314b0568b6/b25ef94e-42cd-440b-94ca-ae4ee41760ec"
+storage_version_token = "1795934487980139"
+content_type = "application/octet-stream"
+
+[[outputs]]
+id = "bcnXdoJWedqzaWr_SDxF4"
+uri = "file://generated-artifacts/picture-this-bangla-export/picture-this-bangla-coach-audio-2.zip"
+type = "unspecified"
+title = "4. Picture This Bangla — Coach Me! audio part 2"
+description = "97.4 MB. Required companion ZIP. After uploading all three audio ZIPs, click Run to install and verify them automatically."
+logical_id = "02a7072b-ca18-43c4-96a8-3d933e8426f3"
+content_hash = "sha256:fc9217624c614863cc35ae97274bc9f19e45a183d143834d63187e3b20bd1fa8"
+size = 97387973
+mtime_ms = 1795934406152
+storage_uri = "gcs://replit-rams-assets-sisko/rams/assets/repl:a12b1027-b9c4-41f1-be23-8bf9c36342a5/02a7072b-ca18-43c4-96a8-3d933e8426f3/6d87a109-972c-484c-9426-5e6a5b3091ee"
+storage_version_token = "1795934490087803"
+content_type = "application/octet-stream"
