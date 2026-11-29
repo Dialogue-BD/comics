@@ -5,3 +5,4 @@
 - [Design and writing](design-and-writing.md) — Present the visual/textual communication course as equally about writing and graphic design.
 - [Voice Lab accent](voice-lab-accent.md) — British is the initial default; retain each student's selected accent.
 - [Human Voices visuals](human-voices-visuals.md) — Use speech-timed people and actions as ESL comprehension support, not decorative metaphors.
+- [Picture This Bangla independence](picture-this-bangla-independence.md) — Separate project and domain requested; domain selection can wait until publishing.
