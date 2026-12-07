@@ -1,777 +1,2061 @@
 {
   "lessonId": "L04",
   "youtubeId": "bpfH_z9deO0",
-  "model": "gemini-3.5-flash-lite",
-  "fps": 0.2,
-  "directedAt": "2026-12-07T16:12:31Z",
-  "lessonSummary": "Lesson 4 covers numbers 1-3, money, food, clothes, ball, rock, egg, star, and starfish, featuring interactive counting and identification with Coach Maya.",
+  "model": "gemini-4-hydrogen",
+  "fps": 1.0,
+  "directedAt": "2026-12-07T19:54:46Z",
+  "lessonSummary": "Lesson 4 introduces numbers one to three, singular and plural nouns, voiced and voiceless 'th' pronunciation, everyday objects (money, food, clothes, ball, rock, egg, star, starfish), negation ('is not', 'that is not'), and 'for' phrases plus compound nouns like 'baby clothes' and 'cat food'.",
   "usageMetadata": {
-    "initial_input_tokens": 51995,
     "input_tokens_by_modality": [
       {
         "modality": "text",
-        "tokens": 5995
+        "tokens": 22303
       },
       {
         "modality": "video",
-        "tokens": 46000
+        "tokens": 121598
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 22718
       }
     ],
     "total_cached_tokens": 0,
-    "total_input_tokens": 51995,
-    "total_output_tokens": 6245,
-    "total_thought_tokens": 0,
-    "total_tokens": 58240,
-    "total_tool_use_tokens": 0
+    "total_input_tokens": 143901,
+    "total_output_tokens": 22718,
+    "total_thought_tokens": 2761,
+    "total_tokens": 169380,
+    "total_tool_use_tokens": 0,
+    "initial_input_tokens": 143901
   },
-  "estimatedUsd": 0.03121,
+  "estimatedUsd": 0.40694,
   "clips": {
     "L04_s0_title": {
       "id": "L04_s0_title",
       "role": "title",
       "slideIdx": 0,
-      "spoken": "Hi! I am Maya. One, two, three! Let us learn numbers, money, food, and clothes!",
-      "displayText": "Hi! I am Maya. One, two, three! Let us learn numbers, money, food, and clothes!",
-      "style": "Warm, bright, inviting tone with an energetic welcoming smile and clear pacing.",
-      "actingNotes": "00:00 — holds up 1, 2, 3 fingers smiling warmly while welcoming the students to lesson 4."
+      "spoken": "Lesson four. <short pause> Hello! <chuckle> <short pause> One. <short pause> Two. <short pause> Three. <short pause> One, two, three. <short pause> One, two, three.",
+      "displayText": "Lesson four. Hello! One. Two. Three. One, two, three. One, two, three.",
+      "style": "Warm, radiant greeting with an upbeat, welcoming smile; slow and crisp on the first three numbers, then lightly rhythmic on the repeated counts.",
+      "actingNotes": "00:00-00:30 — Coach holds up four fingers with a bright smile on 'Lesson four', waves cheerfully on 'Hello!', then counts fingers deliberately before speeding up smoothly."
     },
     "L04_s1_i0": {
       "id": "L04_s1_i0",
       "role": "contrast_item",
       "slideIdx": 1,
-      "spoken": "1. one",
-      "displayText": "1. one",
-      "style": "Clear, crisp, deliberate beginner pacing with a friendly rise on the digit.",
-      "actingNotes": "00:05 — holds up 1 finger smiling."
+      "spoken": "One.",
+      "displayText": "One.",
+      "style": "Clear, steady rising-falling tone at a relaxed beginner pace, giving learners time to watch the single finger raised.",
+      "actingNotes": "00:11 — Raises one index finger, glances toward it, and pronounces the number cleanly."
     },
     "L04_s1_i1": {
       "id": "L04_s1_i1",
       "role": "contrast_item",
       "slideIdx": 1,
-      "spoken": "2. two",
-      "displayText": "2. two",
-      "style": "Clear, friendly tone matching number progression.",
-      "actingNotes": "00:08 — holds up 2 fingers."
+      "spoken": "Two.",
+      "displayText": "Two.",
+      "style": "Bright, crisp articulation with a slight upward lilt, keeping pace unhurried and inviting.",
+      "actingNotes": "00:14 — Holds up two fingers clearly next to her face with an encouraging expression."
     },
     "L04_s1_i2": {
       "id": "L04_s1_i2",
       "role": "contrast_item",
       "slideIdx": 1,
-      "spoken": "3. three",
-      "displayText": "3. three",
-      "style": "Bright, encouraging tone emphasizing the number three.",
-      "actingNotes": "00:09 — holds up 3 fingers with an encouraging smile."
+      "spoken": "Three.",
+      "displayText": "Three.",
+      "style": "Careful, articulated 'th' onset followed by a warm descending cadence to signal completion of the set.",
+      "actingNotes": "00:16 — Holds up three fingers steadily and emphasizes the clean ending of the count."
     },
-    "L04_s2_i0": {
-      "id": "L04_s2_i0",
-      "role": "intro_item",
+    "L04_s2_f0": {
+      "id": "L04_s2_f0",
+      "role": "form_step",
       "slideIdx": 2,
-      "spoken": "money",
-      "displayText": "money",
-      "style": "Enthusiastic and clear beginner vocabulary introduction.",
-      "actingNotes": "04:05 — points to money proudly."
+      "spoken": "Three. <short pause> Three. <short pause> Th, <short pause> th. <short pause> Three.",
+      "displayText": "Three. Three. Th, th. Three.",
+      "style": "Focused, close-up instructional tone; airy and unvoiced on the sustained fricative, with slow, exaggerated mouth clarity.",
+      "actingNotes": "00:31-00:40 — Extreme close-up on mouth; places tongue gently between teeth and blows steady voiceless air for 'th' before releasing into 'three'."
     },
-    "L04_s2_i1": {
-      "id": "L04_s2_i1",
-      "role": "intro_item",
+    "L04_s2_f1": {
+      "id": "L04_s2_f1",
+      "role": "form_step",
       "slideIdx": 2,
-      "spoken": "food",
-      "displayText": "food",
-      "style": "Warm, engaging tone bringing fingers cheerfully toward the mouth.",
-      "actingNotes": "05:40 — holds bowl of food smiling."
+      "spoken": "This, <short pause> that, <short pause> these, <short pause> those, <short pause> the. <short pause> Th, <short pause> th.",
+      "displayText": "This, that, these, those, the. Th, th.",
+      "style": "Rich, resonant voiced buzzing tone; steady rhythmic pauses between each word so learners feel the vocal vibration.",
+      "actingNotes": "00:41-00:52 — Tilts head slightly as she sustains the voiced 'th' vibration and lists each word with clear lip and tongue movement."
+    },
+    "L04_s2_f2": {
+      "id": "L04_s2_f2",
+      "role": "form_step",
+      "slideIdx": 2,
+      "spoken": "Three. <short pause> This. <short pause> Th, <short pause> th. <short pause> Three, <short pause> this.",
+      "displayText": "Three. This. Th, th. Three, this.",
+      "style": "Clear A/B contrast delivery; breathy and light on the voiceless sound, then noticeably fuller and buzzing on the voiced sound.",
+      "actingNotes": "00:53-01:04 — Glances left and right between the two sound categories, contrasting crisp unvoiced air against resonant voiced vibration."
     },
     "L04_s3_i0": {
       "id": "L04_s3_i0",
-      "role": "intro_item",
+      "role": "contrast_item",
       "slideIdx": 3,
-      "spoken": "clothes",
-      "displayText": "clothes",
-      "style": "Gentle, inviting vocabulary delivery.",
-      "actingNotes": "06:20 — holds up shirts and pants."
+      "spoken": "One man.",
+      "displayText": "One man.",
+      "style": "Neutral, well-paced modeling with a slight lift on 'one' and firm, grounded landing on 'man'.",
+      "actingNotes": "01:06 — Single male illustration appears; spoken steadily to anchor the singular noun."
+    },
+    "L04_s3_i1": {
+      "id": "L04_s3_i1",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "Two men.",
+      "displayText": "Two men.",
+      "style": "Upbeat, distinct vowel contrast on 'men', spoken with clear separation between the two words.",
+      "actingNotes": "01:08 — Two male figures appear; voice lifts slightly to highlight the plural form."
+    },
+    "L04_s3_i2": {
+      "id": "L04_s3_i2",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "Three men.",
+      "displayText": "Three men.",
+      "style": "Crisp 'th' onset and settled, conclusive downward pitch on the final syllable.",
+      "actingNotes": "01:11 — Three men walk in; delivered with reassuring completeness."
     },
     "L04_s4_i0": {
       "id": "L04_s4_i0",
-      "role": "intro_item",
+      "role": "contrast_item",
       "slideIdx": 4,
-      "spoken": "ball",
-      "displayText": "ball",
-      "style": "Playful, bright, rounded tone.",
-      "actingNotes": "07:18 — holds up a yellow smiley ball."
+      "spoken": "One woman.",
+      "displayText": "One woman.",
+      "style": "Smooth, friendly cadence with clean rounding on the first syllable of 'woman'.",
+      "actingNotes": "01:17 — Single woman appears on screen; spoken evenly at a comfortable beginner tempo."
     },
     "L04_s4_i1": {
       "id": "L04_s4_i1",
-      "role": "intro_item",
+      "role": "contrast_item",
       "slideIdx": 4,
-      "spoken": "rock",
-      "displayText": "rock",
-      "style": "Firm, crisp, solid tone.",
-      "actingNotes": "08:10 — holds two rocks firmly."
+      "spoken": "Two women.",
+      "displayText": "Two women.",
+      "style": "Bright, clear articulation highlighting the vowel shift in 'women' without rushing.",
+      "actingNotes": "01:19 — Two women appear side by side; voice lightly emphasizes the irregular plural."
+    },
+    "L04_s4_i2": {
+      "id": "L04_s4_i2",
+      "role": "contrast_item",
+      "slideIdx": 4,
+      "spoken": "Three women.",
+      "displayText": "Three women.",
+      "style": "Warm, resolved descending pitch, maintaining crisp pronunciation of both 'three' and 'women'.",
+      "actingNotes": "01:21 — Three women appear; finishes the trio with gentle finality."
     },
     "L04_s5_i0": {
       "id": "L04_s5_i0",
-      "role": "intro_item",
+      "role": "contrast_item",
       "slideIdx": 5,
-      "spoken": "egg",
-      "displayText": "egg",
-      "style": "Gentle, curious, clear pronunciation.",
-      "actingNotes": "09:10 — holds an egg gently."
+      "spoken": "One boy.",
+      "displayText": "One boy.",
+      "style": "Cheerful, open tone with a rounded vowel glide on 'boy'.",
+      "actingNotes": "01:26 — Single boy stands on screen; bright and welcoming delivery."
     },
-    "L04_s6_left": {
-      "id": "L04_s6_left",
-      "role": "compound_left",
+    "L04_s5_i1": {
+      "id": "L04_s5_i1",
+      "role": "contrast_item",
+      "slideIdx": 5,
+      "spoken": "Two boys.",
+      "displayText": "Two boys.",
+      "style": "Playful, bouncy inflection matching the jumping boys, with a crisp plural 'z' ending.",
+      "actingNotes": "01:28 — Two boys leap into the frame with a spring sound; voice matches their lively energy."
+    },
+    "L04_s5_i2": {
+      "id": "L04_s5_i2",
+      "role": "contrast_item",
+      "slideIdx": 5,
+      "spoken": "Three boys.",
+      "displayText": "Three boys.",
+      "style": "Energetic yet grounded final cadence, clearly audible plural ending.",
+      "actingNotes": "01:31 — Three smiling boys appear; warm, conclusive delivery."
+    },
+    "L04_s6_i0": {
+      "id": "L04_s6_i0",
+      "role": "contrast_item",
       "slideIdx": 6,
-      "spoken": "Look! This is a star.",
-      "displayText": "Look! This is a star.",
-      "style": "Excited, twinkling tone to introduce the compound concept.",
-      "actingNotes": "09:55 — holds a blue paper star smiling."
+      "spoken": "One kid.",
+      "displayText": "One kid.",
+      "style": "Gentle, steady phrasing with crisp final 'd' consonant.",
+      "actingNotes": "01:35 — Girl holding books appears; calm, clear modeling."
     },
-    "L04_s6_right": {
-      "id": "L04_s6_right",
-      "role": "compound_right",
+    "L04_s6_i1": {
+      "id": "L04_s6_i1",
+      "role": "contrast_item",
       "slideIdx": 6,
-      "spoken": "And This is a fish.",
-      "displayText": "And This is a fish.",
-      "style": "Playful, curious tone.",
-      "actingNotes": "13:00 — gestures to fish graphic."
+      "spoken": "Two kids.",
+      "displayText": "Two kids.",
+      "style": "Light, lively rise on 'two' and brisk plural 'kids' to match the active visual.",
+      "actingNotes": "01:37 — Two kids jump excitedly into view; upbeat and engaging tone."
     },
-    "L04_s6_res": {
-      "id": "L04_s6_res",
-      "role": "compound_result",
+    "L04_s6_i2": {
+      "id": "L04_s6_i2",
+      "role": "contrast_item",
       "slideIdx": 6,
-      "spoken": "Yes! Put them together: starfish!",
-      "displayText": "Yes! Put them together: starfish!",
-      "style": "Triumphant, cheerful discovery tone.",
-      "actingNotes": "13:05 — reveals starfish proudly."
-    },
-    "L04_s7_q0": {
-      "id": "L04_s7_q0",
-      "role": "quiz_prompt",
-      "slideIdx": 7,
-      "spoken": "Where's the money?",
-      "displayText": "Where's the money?",
-      "style": "Inquiring, bright tone with a rising prompt inflection.",
-      "actingNotes": "07:05 — points down to money on table."
-    },
-    "L04_s7_ok0": {
-      "id": "L04_s7_ok0",
-      "role": "quiz_hit",
-      "slideIdx": 7,
-      "spoken": "Here! money! Good job!",
-      "displayText": "Here! money! Good job!",
-      "style": "Enthusiastic reinforcement tone.",
-      "actingNotes": "07:12 — taps finger on money."
-    },
-    "L04_s7_tap0": {
-      "id": "L04_s7_tap0",
-      "role": "quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That's money.",
-      "displayText": "That's money.",
-      "style": "Affirming, clear statement tone.",
-      "actingNotes": "07:13 — confirms with a smile."
+      "spoken": "Three kids.",
+      "displayText": "Three kids.",
+      "style": "Warm, completed downward inflection with clear plural ending.",
+      "actingNotes": "01:40 — Three children stand waving; finishes the counting set smoothly."
     },
     "L04_s7_i0": {
       "id": "L04_s7_i0",
-      "role": "intro_item",
+      "role": "contrast_item",
       "slideIdx": 7,
-      "spoken": "money",
-      "displayText": "money",
-      "style": "Clear vocabulary reminder.",
-      "actingNotes": "07:14 — points to money."
-    },
-    "L04_s7_q1": {
-      "id": "L04_s7_q1",
-      "role": "quiz_prompt",
-      "slideIdx": 7,
-      "spoken": "Where's the food?",
-      "displayText": "Where's the food?",
-      "style": "Inquiring, bright tone.",
-      "actingNotes": "07:15 — points to food bowl."
-    },
-    "L04_s7_ok1": {
-      "id": "L04_s7_ok1",
-      "role": "quiz_hit",
-      "slideIdx": 7,
-      "spoken": "Here! food! Good job!",
-      "displayText": "Here! food! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "07:16 — taps bowl."
-    },
-    "L04_s7_tap1": {
-      "id": "L04_s7_tap1",
-      "role": "quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That's food.",
-      "displayText": "That's food.",
-      "style": "Affirming statement.",
-      "actingNotes": "07:17 — nods."
+      "spoken": "One fish.",
+      "displayText": "One fish.",
+      "style": "Smooth, curious tone with clean 'sh' ending.",
+      "actingNotes": "01:44 — Green fish swims in with bubble sound; spoken softly and clearly."
     },
     "L04_s7_i1": {
       "id": "L04_s7_i1",
-      "role": "intro_item",
+      "role": "contrast_item",
       "slideIdx": 7,
-      "spoken": "food",
-      "displayText": "food",
-      "style": "Clear vocabulary reminder.",
-      "actingNotes": "07:18 — points to food."
-    },
-    "L04_s7_q2": {
-      "id": "L04_s7_q2",
-      "role": "quiz_prompt",
-      "slideIdx": 7,
-      "spoken": "Where are the clothes?",
-      "displayText": "Where are the clothes?",
-      "style": "Inquiring prompt tone.",
-      "actingNotes": "07:00 — points to clothes stack."
-    },
-    "L04_s7_ok2": {
-      "id": "L04_s7_ok2",
-      "role": "quiz_hit",
-      "slideIdx": 7,
-      "spoken": "Here! clothes! Good job!",
-      "displayText": "Here! clothes! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "07:02 — taps clothes stack."
-    },
-    "L04_s7_tap2": {
-      "id": "L04_s7_tap2",
-      "role": "quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That's clothes.",
-      "displayText": "That's clothes.",
-      "style": "Affirming statement.",
-      "actingNotes": "07:03 — nods."
+      "spoken": "Two fish.",
+      "displayText": "Two fish.",
+      "style": "Light, subtly knowing inflection emphasizing that 'fish' stays unchanged.",
+      "actingNotes": "01:46 — Two discus fish appear; steady pacing lets learners notice no plural 's'."
     },
     "L04_s7_i2": {
       "id": "L04_s7_i2",
-      "role": "intro_item",
+      "role": "contrast_item",
       "slideIdx": 7,
-      "spoken": "clothes",
-      "displayText": "clothes",
-      "style": "Clear vocabulary reminder.",
-      "actingNotes": "07:04 — points to clothes."
+      "spoken": "Three fish.",
+      "displayText": "Three fish.",
+      "style": "Friendly, smiling conclusion with crisp 'sh' sound.",
+      "actingNotes": "01:48 — Three goldfish appear; gentle smile in the voice confirms the invariant plural."
     },
-    "L04_s7_q3": {
-      "id": "L04_s7_q3",
-      "role": "quiz_prompt",
-      "slideIdx": 7,
-      "spoken": "Where's the ball?",
-      "displayText": "Where's the ball?",
-      "style": "Inquiring prompt tone.",
-      "actingNotes": "07:59 — points to ball."
-    },
-    "L04_s7_ok3": {
-      "id": "L04_s7_ok3",
-      "role": "quiz_hit",
-      "slideIdx": 7,
-      "spoken": "Here! ball! Good job!",
-      "displayText": "Here! ball! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "08:00 — taps ball."
-    },
-    "L04_s7_tap3": {
-      "id": "L04_s7_tap3",
-      "role": "quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That's ball.",
-      "displayText": "That's ball.",
-      "style": "Affirming statement.",
-      "actingNotes": "08:01 — nods."
-    },
-    "L04_s7_i3": {
-      "id": "L04_s7_i3",
-      "role": "intro_item",
-      "slideIdx": 7,
-      "spoken": "ball",
-      "displayText": "ball",
-      "style": "Clear vocabulary reminder.",
-      "actingNotes": "08:02 — points to ball."
-    },
-    "L04_s7_q4": {
-      "id": "L04_s7_q4",
-      "role": "quiz_prompt",
-      "slideIdx": 7,
-      "spoken": "Where's the rock?",
-      "displayText": "Where's the rock?",
-      "style": "Inquiring prompt tone.",
-      "actingNotes": "08:59 — points to rock."
-    },
-    "L04_s7_ok4": {
-      "id": "L04_s7_ok4",
-      "role": "quiz_hit",
-      "slideIdx": 7,
-      "spoken": "Here! rock! Good job!",
-      "displayText": "Here! rock! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "09:00 — taps rock."
-    },
-    "L04_s7_tap4": {
-      "id": "L04_s7_tap4",
-      "role": "quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That's rock.",
-      "displayText": "That's rock.",
-      "style": "Affirming statement.",
-      "actingNotes": "09:01 — nods."
-    },
-    "L04_s7_i4": {
-      "id": "L04_s7_i4",
-      "role": "intro_item",
-      "slideIdx": 7,
-      "spoken": "rock",
-      "displayText": "rock",
-      "style": "Clear vocabulary reminder.",
-      "actingNotes": "09:02 — points to rock."
-    },
-    "L04_s7_q5": {
-      "id": "L04_s7_q5",
-      "role": "quiz_prompt",
-      "slideIdx": 7,
-      "spoken": "Where's the egg?",
-      "displayText": "Where's the egg?",
-      "style": "Inquiring prompt tone.",
-      "actingNotes": "09:43 — points to egg."
-    },
-    "L04_s7_ok5": {
-      "id": "L04_s7_ok5",
-      "role": "quiz_hit",
-      "slideIdx": 7,
-      "spoken": "Here! egg! Good job!",
-      "displayText": "Here! egg! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "09:44 — taps egg."
-    },
-    "L04_s7_tap5": {
-      "id": "L04_s7_tap5",
-      "role": "quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That's egg.",
-      "displayText": "That's egg.",
-      "style": "Affirming statement.",
-      "actingNotes": "09:45 — nods."
-    },
-    "L04_s7_i5": {
-      "id": "L04_s7_i5",
-      "role": "intro_item",
-      "slideIdx": 7,
-      "spoken": "egg",
-      "displayText": "egg",
-      "style": "Clear vocabulary reminder.",
-      "actingNotes": "09:46 — points to egg."
-    },
-    "L04_s8_main": {
-      "id": "L04_s8_main",
-      "role": "scene",
+    "L04_s8_i0": {
+      "id": "L04_s8_i0",
+      "role": "contrast_item",
       "slideIdx": 8,
-      "spoken": "Let us count! <short pause> One, two, three eggs! <short pause> And one, two starfish! <short pause> Three eggs and two starfish!",
-      "displayText": "Let's count! One, two, three eggs! And one, two starfish! Three eggs and two starfish!",
-      "style": "Energetic, counting-focused pace with warm enthusiastic inflection.",
-      "actingNotes": "10:40 — counts eggs and starfish on screen with pointing gestures."
+      "spoken": "One book.",
+      "displayText": "One book.",
+      "style": "Calm, grounded tone with a soft, clean 'k' release.",
+      "actingNotes": "01:52 — Single green hardcover book sits on table; measured, clear delivery."
     },
-    "L04_s9_intro": {
-      "id": "L04_s9_intro",
-      "role": "review_intro",
-      "slideIdx": 9,
-      "spoken": "One, two, three, money, food, clothes, ball, rock, egg, star, starfish! <short pause> Bye!",
-      "displayText": "One, two, three, money, food, clothes, ball, rock, egg, star, starfish! Bye!",
-      "style": "Fast, joyful wrap-up review tone with a cheerful goodbye wave.",
-      "actingNotes": "19:40 — waves goodbye happily at the end of the lesson."
+    "L04_s8_i1": {
+      "id": "L04_s8_i1",
+      "role": "contrast_item",
+      "slideIdx": 8,
+      "spoken": "Two books.",
+      "displayText": "Two books.",
+      "style": "Slightly brisker, crisp plural 'ks' ending as a second item stacks.",
+      "actingNotes": "01:54 — Orange book drops onto the green book; voice keeps pace with the stack."
+    },
+    "L04_s8_i2": {
+      "id": "L04_s8_i2",
+      "role": "contrast_item",
+      "slideIdx": 8,
+      "spoken": "Three books.",
+      "displayText": "Three books.",
+      "style": "Satisfied, conclusive downward cadence on the stacked trio.",
+      "actingNotes": "01:56 — Brown book lands on top; warm ending tone."
     },
     "L04_s9_i0": {
       "id": "L04_s9_i0",
-      "role": "review_item",
+      "role": "contrast_item",
       "slideIdx": 9,
-      "spoken": "one",
-      "displayText": "one",
-      "style": "Crisp review tone.",
-      "actingNotes": "10:41 — points to number one."
-    },
-    "L04_s9_q0": {
-      "id": "L04_s9_q0",
-      "role": "review_quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's the one?",
-      "displayText": "Where's the one?",
-      "style": "Inquiring prompt.",
-      "actingNotes": "10:42 — points to one."
-    },
-    "L04_s9_ok0": {
-      "id": "L04_s9_ok0",
-      "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "Here! one! Good job!",
-      "displayText": "Here! one! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "10:43 — taps one."
-    },
-    "L04_s9_tap0": {
-      "id": "L04_s9_tap0",
-      "role": "review_quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That's one.",
-      "displayText": "That's one.",
-      "style": "Affirming statement.",
-      "actingNotes": "10:44 — nods."
+      "spoken": "One photo.",
+      "displayText": "One photo.",
+      "style": "Crisp, clear 'f' onset on 'photo' with even two-syllable stress.",
+      "actingNotes": "02:01 — Instant photo snaps onto wood table with shutter sound."
     },
     "L04_s9_i1": {
       "id": "L04_s9_i1",
-      "role": "review_item",
+      "role": "contrast_item",
       "slideIdx": 9,
-      "spoken": "two",
-      "displayText": "two",
-      "style": "Crisp review tone.",
-      "actingNotes": "10:45 — points to two."
-    },
-    "L04_s9_q1": {
-      "id": "L04_s9_q1",
-      "role": "review_quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's the two?",
-      "displayText": "Where's the two?",
-      "style": "Inquiring prompt.",
-      "actingNotes": "10:46 — points to two."
-    },
-    "L04_s9_ok1": {
-      "id": "L04_s9_ok1",
-      "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "Here! two! Good job!",
-      "displayText": "Here! two! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "10:47 — taps two."
-    },
-    "L04_s9_tap1": {
-      "id": "L04_s9_tap1",
-      "role": "review_quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That's two.",
-      "displayText": "That's two.",
-      "style": "Affirming statement.",
-      "actingNotes": "10:48 — nods."
+      "spoken": "Two photos.",
+      "displayText": "Two photos.",
+      "style": "Light, engaging lift with a clear voiced 'z' plural ending.",
+      "actingNotes": "02:03 — Two photos snap into place; voice stays bright and rhythmic."
     },
     "L04_s9_i2": {
       "id": "L04_s9_i2",
-      "role": "review_item",
+      "role": "contrast_item",
       "slideIdx": 9,
-      "spoken": "three",
-      "displayText": "three",
-      "style": "Crisp review tone.",
-      "actingNotes": "10:49 — points to three."
+      "spoken": "Three photos.",
+      "displayText": "Three photos.",
+      "style": "Warm, resolved ending cadence with distinct plural ending.",
+      "actingNotes": "02:05 — Three photos appear after shutter clicks; smooth, confident closure."
     },
-    "L04_s9_q2": {
-      "id": "L04_s9_q2",
-      "role": "review_quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's the three?",
-      "displayText": "Where's the three?",
-      "style": "Inquiring prompt.",
-      "actingNotes": "10:50 — points to three."
+    "L04_s10_i0": {
+      "id": "L04_s10_i0",
+      "role": "contrast_item",
+      "slideIdx": 10,
+      "spoken": "One computer.",
+      "displayText": "One computer.",
+      "style": "Clear, slightly slower multi-syllable pacing with natural stress on the middle syllable of 'computer'.",
+      "actingNotes": "02:10 — Single laptop appears; articulated clearly for beginner comprehension."
     },
-    "L04_s9_ok2": {
-      "id": "L04_s9_ok2",
-      "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "Here! three! Good job!",
-      "displayText": "Here! three! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "10:51 — taps three."
+    "L04_s10_i1": {
+      "id": "L04_s10_i1",
+      "role": "contrast_item",
+      "slideIdx": 10,
+      "spoken": "Two computers.",
+      "displayText": "Two computers.",
+      "style": "Steady, encouraging tone with crisp plural 'z' after 'computer'.",
+      "actingNotes": "02:12 — Laptop and desktop monitor appear; clear rhythmic delivery."
     },
-    "L04_s9_tap2": {
-      "id": "L04_s9_tap2",
-      "role": "review_quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That's three.",
-      "displayText": "That's three.",
-      "style": "Affirming statement.",
-      "actingNotes": "10:52 — nods."
+    "L04_s10_i2": {
+      "id": "L04_s10_i2",
+      "role": "contrast_item",
+      "slideIdx": 10,
+      "spoken": "Three computers.",
+      "displayText": "Three computers.",
+      "style": "Relaxed downward pitch landing solidly on the final plural syllable.",
+      "actingNotes": "02:14 — Three computers appear with typing sounds; calm, finished tone."
     },
-    "L04_s9_i3": {
-      "id": "L04_s9_i3",
-      "role": "review_item",
-      "slideIdx": 9,
-      "spoken": "money",
-      "displayText": "money",
-      "style": "Crisp review tone.",
-      "actingNotes": "14:55 — points to money."
+    "L04_s11_i0": {
+      "id": "L04_s11_i0",
+      "role": "contrast_item",
+      "slideIdx": 11,
+      "spoken": "One zebra.",
+      "displayText": "One zebra.",
+      "style": "Bright, clear 'z' onset and long 'ee' vowel in 'zebra'.",
+      "actingNotes": "02:19 — Single zebra stands on white background; upbeat and clear."
     },
-    "L04_s9_q3": {
-      "id": "L04_s9_q3",
-      "role": "review_quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's the money?",
-      "displayText": "Where's the money?",
-      "style": "Inquiring prompt.",
-      "actingNotes": "14:56 — points to money."
+    "L04_s11_i1": {
+      "id": "L04_s11_i1",
+      "role": "contrast_item",
+      "slideIdx": 11,
+      "spoken": "Two zebras.",
+      "displayText": "Two zebras.",
+      "style": "Smooth, melodic rise on 'two' and clear plural 'z' ending.",
+      "actingNotes": "02:21 — Two grazing zebras appear; unhurried, friendly pace."
     },
-    "L04_s9_ok3": {
-      "id": "L04_s9_ok3",
-      "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "Here! money! Good job!",
-      "displayText": "Here! money! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "14:57 — taps money."
+    "L04_s11_i2": {
+      "id": "L04_s11_i2",
+      "role": "contrast_item",
+      "slideIdx": 11,
+      "spoken": "Three zebras.",
+      "displayText": "Three zebras.",
+      "style": "Warm, settling intonation wrapping up the animal set.",
+      "actingNotes": "02:23 — Trio of zebras standing together; gentle downward cadence."
     },
-    "L04_s9_tap3": {
-      "id": "L04_s9_tap3",
-      "role": "review_quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That's money.",
-      "displayText": "That's money.",
-      "style": "Affirming statement.",
-      "actingNotes": "14:58 — nods."
+    "L04_s12_i0": {
+      "id": "L04_s12_i0",
+      "role": "contrast_item",
+      "slideIdx": 12,
+      "spoken": "One house.",
+      "displayText": "One house.",
+      "style": "Clear, open vowel glide on 'house' with crisp final 's'.",
+      "actingNotes": "02:28 — Single house illustration appears; simple and steady."
     },
-    "L04_s9_i4": {
-      "id": "L04_s9_i4",
-      "role": "review_item",
-      "slideIdx": 9,
-      "spoken": "food",
-      "displayText": "food",
-      "style": "Crisp review tone.",
-      "actingNotes": "15:30 — points to food."
+    "L04_s12_i1": {
+      "id": "L04_s12_i1",
+      "role": "contrast_item",
+      "slideIdx": 12,
+      "spoken": "Two houses.",
+      "displayText": "Two houses.",
+      "style": "Careful, distinct two-syllable pronunciation of 'houses' so learners catch the extra syllable.",
+      "actingNotes": "02:30 — Two houses appear; voice clearly separates the '-es' ending."
     },
-    "L04_s9_q4": {
-      "id": "L04_s9_q4",
-      "role": "review_quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's the food?",
+    "L04_s12_i2": {
+      "id": "L04_s12_i2",
+      "role": "contrast_item",
+      "slideIdx": 12,
+      "spoken": "Three houses.",
+      "displayText": "Three houses.",
+      "style": "Warm, resolved conclusion with crisp 'th' and clear two-syllable 'houses'.",
+      "actingNotes": "02:32 — Three colorful houses appear; finishes the number drills calmly."
+    },
+    "L04_s13_i0": {
+      "id": "L04_s13_i0",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "Two boys and one fish. <short pause> Two boys and one fish.",
+      "displayText": "Two boys and one fish. Two boys and one fish.",
+      "style": "Warm, observational storytelling tone; connects the two nouns smoothly through a gentle 'and' with a brief pause before repeating.",
+      "actingNotes": "02:36-02:42 — Video shows two smiling boys admiring a fish they caught; teacher speaks warmly and repeats for reinforcement."
+    },
+    "L04_s13_i1": {
+      "id": "L04_s13_i1",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "Two dogs and one doghouse. <short pause> Two dogs and one doghouse.",
+      "displayText": "Two dogs and one doghouse. Two dogs and one doghouse.",
+      "style": "Affectionate, cheerful voice with a gentle smile, pausing cleanly between the two passes.",
+      "actingNotes": "02:44-02:51 — Two puppies rest in a red doghouse wagging tails; warm, playful observational cadence."
+    },
+    "L04_s13_i2": {
+      "id": "L04_s13_i2",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "Three kids and water. <short pause> Three kids and water.",
+      "displayText": "Three kids and water. Three kids and water.",
+      "style": "Upbeat, playful underwater mood; crisp numbers and smooth rounding on 'water'.",
+      "actingNotes": "02:53-03:00 — Three smiling kids wave underwater in a pool; bright, buoyant tone."
+    },
+    "L04_s13_i3": {
+      "id": "L04_s13_i3",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "Lily and two dogs. <short pause> Lily and two dogs.",
+      "displayText": "Lily and two dogs. Lily and two dogs.",
+      "style": "Tender, smiling tone as she names the toddler and counts her two furry companions.",
+      "actingNotes": "03:02-03:13 — Toddler sits in sand pointing near two dogs; gentle, affectionate pacing."
+    },
+    "L04_s14_i0": {
+      "id": "L04_s14_i0",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "Lily and two cats. <short pause> Lily and two cats.",
+      "displayText": "Lily and two cats. Lily and two cats.",
+      "style": "Sweet, delighted warmth matching the toddler petting the cats, spoken clearly at a gentle pace.",
+      "actingNotes": "03:14-03:24 — Toddler pets two orange cats lying near a green hose; soft, smiling narration."
+    },
+    "L04_s14_i1": {
+      "id": "L04_s14_i1",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "Three kids and one dog. <short pause> Three kids and one dog.",
+      "displayText": "Three kids and one dog. Three kids and one dog.",
+      "style": "Breezy, sunny storytelling cadence with clear counting stress on 'three' and 'one'.",
+      "actingNotes": "03:25-03:40 — Three children walk a white dog across a sunlit green field; peaceful, steady pacing."
+    },
+    "L04_s14_i2": {
+      "id": "L04_s14_i2",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "Two women and one car. <short pause> Two women and one car.",
+      "displayText": "Two women and one car. Two women and one car.",
+      "style": "Joyful, bright energy matching the open-top road trip vibe, pausing clearly between repetitions.",
+      "actingNotes": "03:42-03:50 — Two women laugh and wave in a blue convertible; cheerful, lively delivery."
+    },
+    "L04_s14_i3": {
+      "id": "L04_s14_i3",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "A photo of two birds and one birdhouse.",
+      "displayText": "A photo of two birds and one birdhouse.",
+      "style": "Light, admiring tone with clean phrase grouping on 'a photo of' and clear counting on 'two' and 'one'.",
+      "actingNotes": "03:52-04:01 — Camera graphic appears beside a tilted photo of two bluebirds at a wooden birdhouse."
+    },
+    "L04_s15_i0": {
+      "id": "L04_s15_i0",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "This is ONE dollar. <short pause> One dollar. <short pause> One dollar.",
+      "displayText": "This is one dollar. One dollar. One dollar.",
+      "style": "Clear, bright teaching tone; leans playfully on 'one' first, then repeats 'one dollar' steadily like a vocal anchor.",
+      "actingNotes": "04:04-04:13 — Holds up a crisp one-dollar bill and points directly at it with a warm, inviting smile."
+    },
+    "L04_s15_i1": {
+      "id": "L04_s15_i1",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "Who is THIS on the dollar? <short pause> Who is this? <long pause> This is George Washington.",
+      "displayText": "Who is this on the dollar? Who is this? This is George Washington.",
+      "style": "Inquisitive rising pitch on the question, generous wait time, then proud, clear reveal on the name.",
+      "actingNotes": "04:14-04:26 — Points closely to the portrait on the bill, raises eyebrows asking 'Who is this?', waits, then smiles brightly on 'George Washington'."
+    },
+    "L04_s15_i2": {
+      "id": "L04_s15_i2",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "One dollar, <short pause> two dollars, <short pause> three dollars. <short pause> <chuckle> Three George Washingtons!",
+      "displayText": "One dollar, two dollars, three dollars. Three George Washingtons!",
+      "style": "Crisp rhythmic counting building up to an amused, playful chuckle on 'Three George Washingtons!'.",
+      "actingNotes": "04:27-04:44 — Adds bills one by one into a fan in her hand, then taps the three portraits with a delighted grin."
+    },
+    "L04_s16_i0": {
+      "id": "L04_s16_i0",
+      "role": "intro_item",
+      "slideIdx": 16,
+      "spoken": "What's THIS? <short pause> What's this? <short pause> This is money. <short pause> Money. <short pause> Money.",
+      "displayText": "What's this? What's this? This is money. Money. Money.",
+      "style": "Curious rising question with stretched interest, followed by a crisp, clear reveal and steady repetitions.",
+      "actingNotes": "04:50-05:08 — Fans cash and flips bills onto her palm while smiling brightly, then holds the stack forward with both hands."
+    },
+    "L04_s16_i1": {
+      "id": "L04_s16_i1",
+      "role": "intro_item",
+      "slideIdx": 16,
+      "spoken": "Money. <short pause> Money. <short pause> Dollars. <short pause> Dollars. <short pause> Money.",
+      "displayText": "Money. Money. Dollars. Dollars. Money.",
+      "style": "Steady, grounded word-labeling rhythm across changing visuals, clear and unhurried.",
+      "actingNotes": "05:09-05:31 — Voice labels bills, coins, international currencies, and stacks of cash across montage clips."
+    },
+    "L04_s17_i0": {
+      "id": "L04_s17_i0",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "What is THIS? <short pause> This is food. <short pause> Food. <short pause> Food.",
+      "displayText": "What is this? This is food. Food. Food.",
+      "style": "Warm, satisfied post-bite tone; inquisitive question then soft, appreciative emphasis on 'food'.",
+      "actingNotes": "05:33-05:46 — Takes a spoonful of rice and curry from a bowl, smiles warmly, and points with spoon to introduce 'food'."
+    },
+    "L04_s17_i1": {
+      "id": "L04_s17_i1",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "And this is a glass of water.",
+      "displayText": "And this is a glass of water.",
+      "style": "Smooth, refreshing, conversational delivery right after taking a sip.",
+      "actingNotes": "05:48-05:55 — Sets down sip of water, holds the glass up beside the food bowl, and smiles."
+    },
+    "L04_s17_i2": {
+      "id": "L04_s17_i2",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "Food. <short pause> Water. <short pause> Food, <short pause> food, <short pause> food. <short pause> Mmm, <short pause> food.",
+      "displayText": "Food. Water. Food, food, food. Mmm, food.",
+      "style": "Alternating clear labels at first, then growing warmly appreciative with a genuine, cozy 'mmm' over delicious meal photos.",
+      "actingNotes": "05:56-06:15 — Compares bowl and glass, then voices 'mmm, food' warmly over burgers and fresh salads."
+    },
+    "L04_s18_i0": {
+      "id": "L04_s18_i0",
+      "role": "intro_item",
+      "slideIdx": 18,
+      "spoken": "What are THESE? <short pause> These are clothes. <short pause> Clothes.",
+      "displayText": "What are these? These are clothes. Clothes.",
+      "style": "Curious plural prompt with rising pitch on 'these', followed by clear, distinct articulation of 'clothes'.",
+      "actingNotes": "06:20-06:28 — Holds folded shirts and jeans in one arm and a coral blouse on a hanger in the other."
+    },
+    "L04_s18_i1": {
+      "id": "L04_s18_i1",
+      "role": "intro_item",
+      "slideIdx": 18,
+      "spoken": "Clothes. <short pause> Clothes. <short pause> These are clothes.",
+      "displayText": "Clothes. Clothes. These are clothes.",
+      "style": "Clean, bright repetition matching quick visual transitions from folded piles to hanging racks.",
+      "actingNotes": "06:42-06:53 — Labels colorful outfit collages and clothes gliding onto a pink-and-blue rack."
+    },
+    "L04_s18_i2": {
+      "id": "L04_s18_i2",
+      "role": "intro_item",
+      "slideIdx": 18,
+      "spoken": "Clothes. <short pause> Clothes.",
+      "displayText": "Clothes. Clothes.",
+      "style": "Calm, balanced double repetition over packed wardrobe racks.",
+      "actingNotes": "06:54-06:58 — Speaks clearly over wide shots of full clothing racks."
+    },
+    "L04_s18_i3": {
+      "id": "L04_s18_i3",
+      "role": "intro_item",
+      "slideIdx": 18,
+      "spoken": "Clothes. <short pause> Clothes. <short pause> Money, <short pause> food, <short pause> clothes.",
+      "displayText": "Clothes. Clothes. Money, food, clothes.",
+      "style": "Enthusiastic show-and-tell energy at the closet, shifting into crisp, rhythmic table-pointing recap.",
+      "actingNotes": "06:59-07:15 — Slides open wooden closet door presenting hanging outfits, then points one by one to cash, bowl, and folded shirts."
+    },
+    "L04_s19_f0": {
+      "id": "L04_s19_f0",
+      "role": "form_step",
+      "slideIdx": 19,
+      "spoken": "This is money. <short pause> Money.",
+      "displayText": "This is money. Money.",
+      "style": "Clear, steady singular pointing tone, anchoring 'this is' with a crisp beat.",
+      "actingNotes": "07:11 — Index finger taps directly on the stack of cash on the blue table."
+    },
+    "L04_s19_f1": {
+      "id": "L04_s19_f1",
+      "role": "form_step",
+      "slideIdx": 19,
+      "spoken": "This is food. <short pause> Food.",
+      "displayText": "This is food. Food.",
+      "style": "Steady, matching singular cadence linking 'this is' to the uncountable food bowl.",
+      "actingNotes": "07:13 — Finger moves right to tap beside the rice and curry bowl."
+    },
+    "L04_s19_f2": {
+      "id": "L04_s19_f2",
+      "role": "form_step",
+      "slideIdx": 19,
+      "spoken": "These are clothes. <short pause> Clothes, <short pause> or clothes.",
+      "displayText": "These are clothes. Clothes, or clothes.",
+      "style": "Reassuring, helpful teaching tone; demonstrates the full 'th' version slowly, then the relaxed casual pronunciation.",
+      "actingNotes": "06:29-06:36 — Pauses slightly to show both accepted pronunciations of 'clothes' while holding up the shirts."
+    },
+    "L04_s20_i0": {
+      "id": "L04_s20_i0",
+      "role": "contrast_item",
+      "slideIdx": 20,
+      "spoken": "What's this? <short pause> This is a BALL. <short pause> This is a ball.",
+      "displayText": "What's this? This is a ball. This is a ball.",
+      "style": "Playful, bouncy inflection with bright curiosity on the question and a cheerful highlight on 'ball'.",
+      "actingNotes": "07:17-07:23 — Twirls and points at a bright yellow smiley-face ball with wide, cheerful eyes."
+    },
+    "L04_s20_i1": {
+      "id": "L04_s20_i1",
+      "role": "contrast_item",
+      "slideIdx": 20,
+      "spoken": "These are balls. <short pause> These are balls.",
+      "displayText": "These are balls. These are balls.",
+      "style": "Upbeat plural emphasis with a crisp final 'z' sound, keeping rhythm lively.",
+      "actingNotes": "07:24-07:30 — Brings up a second small pink ball, holding one in each hand to show plural."
+    },
+    "L04_s21_i0": {
+      "id": "L04_s21_i0",
+      "role": "contrast_item",
+      "slideIdx": 21,
+      "spoken": "What are THESE? <short pause> These are rocks. <short pause> Rocks.",
+      "displayText": "What are these? These are rocks. Rocks.",
+      "style": "Earthy, grounded tone; rising curiosity on 'these' followed by crisp, firm 'ks' on 'rocks'.",
+      "actingNotes": "08:06-08:13 — Holds up a stone in each hand, shifting her gaze between them as she introduces 'rocks'."
+    },
+    "L04_s21_i1": {
+      "id": "L04_s21_i1",
+      "role": "contrast_item",
+      "slideIdx": 21,
+      "spoken": "This is a rock. <short pause> This is a rock.",
+      "displayText": "This is a rock. This is a rock.",
+      "style": "Clear singular contrast, lowering slightly on one rock then raising the other cleanly.",
+      "actingNotes": "08:14-08:17 — Lifts the larger gray rock first, then raises the smaller brown rock separately."
+    },
+    "L04_s22_i0": {
+      "id": "L04_s22_i0",
+      "role": "intro_item",
+      "slideIdx": 22,
+      "spoken": "A rock and water. <short pause> A rock and water.",
+      "displayText": "A rock and water. A rock and water.",
+      "style": "Calm, scenic tone matching gentle ocean waves washing against stone.",
+      "actingNotes": "08:29-08:33 — Smooth white pebble rests on wet sand as gentle sea foam approaches."
+    },
+    "L04_s22_i1": {
+      "id": "L04_s22_i1",
+      "role": "intro_item",
+      "slideIdx": 22,
+      "spoken": "A bird and a rock. <short pause> A bird and a rock.",
+      "displayText": "A bird and a rock. A bird and a rock.",
+      "style": "Warm, intrigued observational delivery with clear separation on 'and'.",
+      "actingNotes": "08:39-08:45 — Puffin perches calmly atop a coastal rock while turning its head."
+    },
+    "L04_s22_i2": {
+      "id": "L04_s22_i2",
+      "role": "intro_item",
+      "slideIdx": 22,
+      "spoken": "Lily and a rock. <short pause> Lily and a rock.",
+      "displayText": "Lily and a rock. Lily and a rock.",
+      "style": "Light, amused fondness as the toddler sits on and stands up from a big field rock.",
+      "actingNotes": "08:46-08:57 — Toddler wearing a big pink bow sits on a rock in a dry meadow, then stands and grins."
+    },
+    "L04_s23_i0": {
+      "id": "L04_s23_i0",
+      "role": "contrast_item",
+      "slideIdx": 23,
+      "spoken": "What's this? <short pause> This is an EGG. <short pause> This is an egg.",
+      "displayText": "What's this? This is an egg. This is an egg.",
+      "style": "Delicate, bright curiosity; clean linking between 'an' and 'egg' at a clear pace.",
+      "actingNotes": "09:08-09:16 — Holds a single brown egg gently between thumb and fingers, smiling warmly."
+    },
+    "L04_s23_i1": {
+      "id": "L04_s23_i1",
+      "role": "contrast_item",
+      "slideIdx": 23,
+      "spoken": "These are eggs. <short pause> Eggs.",
+      "displayText": "These are eggs. Eggs.",
+      "style": "Crisp plural clarity with a light, cheerful lift as more eggs appear.",
+      "actingNotes": "09:19-09:26 — Brings up two white eggs in her right hand alongside the brown egg."
+    },
+    "L04_s24_f0": {
+      "id": "L04_s24_f0",
+      "role": "form_step",
+      "slideIdx": 24,
+      "spoken": "A ball. <short pause> A rock. <short pause> A star.",
+      "displayText": "A ball. A rock. A star.",
+      "style": "Brisk, rhythmic three-beat list modeling the light 'a' article before consonants.",
+      "actingNotes": "09:49-09:52 — Teacher steps clearly through consonant-initial nouns so learners hear 'a' cleanly."
+    },
+    "L04_s24_f1": {
+      "id": "L04_s24_f1",
+      "role": "form_step",
+      "slideIdx": 24,
+      "spoken": "An egg. <short pause> An egg. <short pause> This is an egg.",
+      "displayText": "An egg. An egg. This is an egg.",
+      "style": "Clear, smooth linking on 'an-egg' so learners hear the 'n' bridge naturally before the vowel.",
+      "actingNotes": "09:12-09:16 — Holds the brown egg near her face and models the 'an egg' phrasing distinctly."
+    },
+    "L04_s25_i0": {
+      "id": "L04_s25_i0",
+      "role": "contrast_item",
+      "slideIdx": 25,
+      "spoken": "What's this? <short pause> This is a STAR. <short pause> Star. <short pause> Star.",
+      "displayText": "What's this? This is a star. Star. Star.",
+      "style": "Soft, sparkly wonder; slightly gentler tone on 'star' with crisp 'r' ending.",
+      "actingNotes": "09:54-10:05 — Holds a shiny silver paper star delicately on her fingertip with a bright, gentle smile."
+    },
+    "L04_s25_i1": {
+      "id": "L04_s25_i1",
+      "role": "contrast_item",
+      "slideIdx": 25,
+      "spoken": "Stars. <short pause> Stars. <short pause> Stars. <short pause> Stars.",
+      "displayText": "Stars. Stars. Stars. Stars.",
+      "style": "Dreamy, awed cadence slowing slightly over twinkling string lights and the vast night sky.",
+      "actingNotes": "10:16-10:26 — Voices glowing star lights in a window, then a sweeping view of shooting stars in space."
+    },
+    "L04_s26_i0": {
+      "id": "L04_s26_i0",
+      "role": "contrast_item",
+      "slideIdx": 26,
+      "spoken": "One rock.",
+      "displayText": "One rock.",
+      "style": "Solid, crisp singular delivery with clean final 'k'.",
+      "actingNotes": "10:40 — Single round grey rock appears on white background."
+    },
+    "L04_s26_i1": {
+      "id": "L04_s26_i1",
+      "role": "contrast_item",
+      "slideIdx": 26,
+      "spoken": "Two rocks.",
+      "displayText": "Two rocks.",
+      "style": "Brisk, clear plural 'ks' ending matching the second rock dropping in.",
+      "actingNotes": "10:42 — Two smooth stones appear together."
+    },
+    "L04_s26_i2": {
+      "id": "L04_s26_i2",
+      "role": "contrast_item",
+      "slideIdx": 26,
+      "spoken": "Three rocks.",
+      "displayText": "Three rocks.",
+      "style": "Clean, resolved downward inflection completing the rock count.",
+      "actingNotes": "10:44 — Three varied rocks appear on screen."
+    },
+    "L04_s27_i0": {
+      "id": "L04_s27_i0",
+      "role": "contrast_item",
+      "slideIdx": 27,
+      "spoken": "One ball.",
+      "displayText": "One ball.",
+      "style": "Bouncy, clear singular modeling.",
+      "actingNotes": "10:49 — Basketball bounces in on the left."
+    },
+    "L04_s27_i1": {
+      "id": "L04_s27_i1",
+      "role": "contrast_item",
+      "slideIdx": 27,
+      "spoken": "Two balls.",
+      "displayText": "Two balls.",
+      "style": "Lively upward lift with clear plural 'z' sound.",
+      "actingNotes": "10:51 — Soccer ball and baseball bounce in together."
+    },
+    "L04_s27_i2": {
+      "id": "L04_s27_i2",
+      "role": "contrast_item",
+      "slideIdx": 27,
+      "spoken": "Three balls.",
+      "displayText": "Three balls.",
+      "style": "Bright, finished cadence on the trio of tennis balls.",
+      "actingNotes": "10:53 — Three green tennis balls bounce into place."
+    },
+    "L04_s28_i0": {
+      "id": "L04_s28_i0",
+      "role": "contrast_item",
+      "slideIdx": 28,
+      "spoken": "One star.",
+      "displayText": "One star.",
+      "style": "Light, twinkling clarity on the single star.",
+      "actingNotes": "10:58 — Iridescent purple star chimes into view."
+    },
+    "L04_s28_i1": {
+      "id": "L04_s28_i1",
+      "role": "contrast_item",
+      "slideIdx": 28,
+      "spoken": "Two stars.",
+      "displayText": "Two stars.",
+      "style": "Cheerful lift with crisp plural 'z' ending.",
+      "actingNotes": "11:00 — Glittery pink and gold stars appear."
+    },
+    "L04_s28_i2": {
+      "id": "L04_s28_i2",
+      "role": "contrast_item",
+      "slideIdx": 28,
+      "spoken": "Three stars.",
+      "displayText": "Three stars.",
+      "style": "Warm, completed descending pitch.",
+      "actingNotes": "11:02 — Three colorful drawn stars chime onto screen."
+    },
+    "L04_s29_i0": {
+      "id": "L04_s29_i0",
+      "role": "contrast_item",
+      "slideIdx": 29,
+      "spoken": "One egg.",
+      "displayText": "One egg.",
+      "style": "Gentle, precise singular counting.",
+      "actingNotes": "11:06 — Single beige egg lands softly."
+    },
+    "L04_s29_i1": {
+      "id": "L04_s29_i1",
+      "role": "contrast_item",
+      "slideIdx": 29,
+      "spoken": "Two eggs.",
+      "displayText": "Two eggs.",
+      "style": "Clear, friendly two-item cadence with clean plural 'z'.",
+      "actingNotes": "11:08 — Two brown eggs appear."
+    },
+    "L04_s29_i2": {
+      "id": "L04_s29_i2",
+      "role": "contrast_item",
+      "slideIdx": 29,
+      "spoken": "Three eggs.",
+      "displayText": "Three eggs.",
+      "style": "Warm, concluding tone wrapping up the counting drills.",
+      "actingNotes": "11:10 — Three brown eggs settle together."
+    },
+    "L04_s30_f0": {
+      "id": "L04_s30_f0",
+      "role": "form_step",
+      "slideIdx": 30,
+      "spoken": "Is THIS food? <short pause> Is this food?",
+      "displayText": "Is this food? Is this food?",
+      "style": "Skeptical, playfully puzzled rising inflection as she eyes the rock near her teeth.",
+      "actingNotes": "11:14-11:19 — Holds a big grey rock beside her cheek, tilts her head, and asks with raised eyebrows."
+    },
+    "L04_s30_f1": {
+      "id": "L04_s30_f1",
+      "role": "form_step",
+      "slideIdx": 30,
+      "spoken": "No, <short pause> this is NOT food. <short pause> This is a rock.",
+      "displayText": "No, this is not food. This is a rock.",
+      "style": "Emphatic, humorous shake-of-the-head negation stressing 'not', followed by a matter-of-fact correction.",
+      "actingNotes": "11:20-11:23 — Smiles and shakes head firmly, stressing 'not' before pointing at the rock."
+    },
+    "L04_s30_f2": {
+      "id": "L04_s30_f2",
+      "role": "form_step",
+      "slideIdx": 30,
+      "spoken": "A rock is NOT food.",
+      "displayText": "A rock is not food.",
+      "style": "Playfully firm, definitive warning tone with a crisp hit on 'not'.",
+      "actingNotes": "11:24-11:27 — Graphic of a man about to bite a rock gets stamped with a big red X as she wags a finger."
+    },
+    "L04_s31_f0": {
+      "id": "L04_s31_f0",
+      "role": "form_step",
+      "slideIdx": 31,
+      "spoken": "Are these rocks?",
+      "displayText": "Are these rocks?",
+      "style": "Light, teasing question with crisp rising pitch at the end.",
+      "actingNotes": "11:28-11:31 — Holds eggs up in both hands and glances between them inquisitively."
+    },
+    "L04_s31_f1": {
+      "id": "L04_s31_f1",
+      "role": "form_step",
+      "slideIdx": 31,
+      "spoken": "No, <short pause> these are NOT rocks. <short pause> These are not rocks.",
+      "displayText": "No, these are not rocks. These are not rocks.",
+      "style": "Bright, clear negation with cheerful head-shake and crisp emphasis on 'not'.",
+      "actingNotes": "11:32-11:35 — Shakes head while gently tilting the eggs, making the negation playful and memorable."
+    },
+    "L04_s31_f2": {
+      "id": "L04_s31_f2",
+      "role": "form_step",
+      "slideIdx": 31,
+      "spoken": "What are these? <short pause> These are eggs. <short pause> Eggs.",
+      "displayText": "What are these? These are eggs. Eggs.",
+      "style": "Inquisitive quick prompt leading into a smiling, clear reveal.",
+      "actingNotes": "11:36-11:43 — Drops hands slightly on the question, then raises all three eggs proudly."
+    },
+    "L04_s32_f0": {
+      "id": "L04_s32_f0",
+      "role": "form_step",
+      "slideIdx": 32,
+      "spoken": "Are eggs food? <short pause> Are eggs food?",
+      "displayText": "Are eggs food? Are eggs food?",
+      "style": "Thoughtful, genuinely curious rising inflection giving learners space to answer.",
+      "actingNotes": "11:44-11:49 — Looks thoughtfully from the white eggs to the brown egg with tilted head."
+    },
+    "L04_s32_f1": {
+      "id": "L04_s32_f1",
+      "role": "form_step",
+      "slideIdx": 32,
+      "spoken": "Yes! <short pause> Eggs are food. <short pause> Eggs are food. <short pause> Eggs are food.",
+      "displayText": "Yes! Eggs are food. Eggs are food. Eggs are food.",
+      "style": "Enthusiastic nodding confirmation on 'Yes!', shifting into relaxed, appetizing narration over cooking eggs.",
+      "actingNotes": "11:50-12:05 — Big happy nod on 'Yes!', transitioning to eggs frying in a pan and a woman eating them."
+    },
+    "L04_s33_i0": {
+      "id": "L04_s33_i0",
+      "role": "intro_item",
+      "slideIdx": 33,
+      "spoken": "Who is this? <short pause> This is baby Leo. <short pause> Baby Leo.",
+      "displayText": "Who is this? This is baby Leo. Baby Leo.",
+      "style": "Warm, affectionate baby-talk softness with delighted giggles in the smile.",
+      "actingNotes": "12:06-12:16 — Baby in a red headband waves a toy fish and beams happily at the camera."
+    },
+    "L04_s33_i1": {
+      "id": "L04_s33_i1",
+      "role": "intro_item",
+      "slideIdx": 33,
+      "spoken": "No, baby, <short pause> that's NOT food!",
+      "displayText": "No, baby, that's not food!",
+      "style": "Gentle, amused maternal correction—firm on 'not' yet warm and smiling.",
+      "actingNotes": "12:18-12:23 — Adult hand gently pulls the toy fish away as the baby tries to chew it."
+    },
+    "L04_s33_i2": {
+      "id": "L04_s33_i2",
+      "role": "intro_item",
+      "slideIdx": 33,
+      "spoken": "Here's a man. <short pause> No, baby, <short pause> that's NOT food!",
+      "displayText": "Here's a man. No, baby, that's not food!",
+      "style": "Bright presentation of the toy, followed immediately by playful, warm urgency as it goes toward the mouth.",
+      "actingNotes": "12:24-12:34 — Hands the baby a wooden man figure; baby puts it straight to mouth and adult gently removes it."
+    },
+    "L04_s33_i3": {
+      "id": "L04_s33_i3",
+      "role": "intro_item",
+      "slideIdx": 33,
+      "spoken": "Here's a dog. <short pause> No, baby, <short pause> that's NOT food!",
+      "displayText": "Here's a dog. No, baby, that's not food!",
+      "style": "Smiling, rhythmic repetition building comedic familiarity on the third toy.",
+      "actingNotes": "12:37-12:44 — Offers a toy dog; baby opens mouth wide to bite it and adult gently intervenes."
+    },
+    "L04_s34_i0": {
+      "id": "L04_s34_i0",
+      "role": "contrast_item",
+      "slideIdx": 34,
+      "spoken": "A ball?",
+      "displayText": "A ball?",
+      "style": "Quick, surprised upward question expecting a correction.",
+      "actingNotes": "12:46 — Ping-pong player prepares to serve a white egg instead of a ball."
+    },
+    "L04_s34_i1": {
+      "id": "L04_s34_i1",
+      "role": "contrast_item",
+      "slideIdx": 34,
+      "spoken": "No, no, no, <short pause> that's NOT a ball! <short pause> That's an EGG! <short pause> That's an egg!",
+      "displayText": "No, no, no, that's not a ball! That's an egg! That's an egg!",
+      "style": "Urgent, comic alarm stopping the serve, then wide-eyed relief pointing out 'egg'.",
+      "actingNotes": "12:46-12:55 — Coach holds hands up in front of the ping-pong paddle looking shocked, then points directly at the egg."
+    },
+    "L04_s35_f0": {
+      "id": "L04_s35_f0",
+      "role": "form_step",
+      "slideIdx": 35,
+      "spoken": "This is a star.",
+      "displayText": "This is a star.",
+      "style": "Clear, bright setup tone presenting the first component.",
+      "actingNotes": "12:56-12:59 — Holds out open palm under a floating gold star graphic."
+    },
+    "L04_s35_f1": {
+      "id": "L04_s35_f1",
+      "role": "form_step",
+      "slideIdx": 35,
+      "spoken": "And this is a fish.",
+      "displayText": "And this is a fish.",
+      "style": "Smooth, connective cadence building the compound word puzzle.",
+      "actingNotes": "13:00-13:02 — Keeps palm extended under a green fish graphic."
+    },
+    "L04_s35_f2": {
+      "id": "L04_s35_f2",
+      "role": "form_step",
+      "slideIdx": 35,
+      "spoken": "And this is a STARFISH! <short pause> Starfish. <short pause> Starfish. <short pause> This is a starfish.",
+      "displayText": "And this is a starfish! Starfish. Starfish. This is a starfish.",
+      "style": "Delighted 'aha!' reveal putting both words together smoothly, then clear, steady repetitions.",
+      "actingNotes": "13:03-13:14 — Beams at the real starfish graphic above her hand, smiling proudly as she repeats the compound word."
+    },
+    "L04_s36_i0": {
+      "id": "L04_s36_i0",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "Two girls and one ball. <short pause> Two girls and one ball.",
+      "displayText": "Two girls and one ball. Two girls and one ball.",
+      "style": "Cheerful, sunny outdoor tone with clear counting emphasis on 'two' and 'one'.",
+      "actingNotes": "13:15-13:23 — Two little girls play with a soccer ball on green grass."
+    },
+    "L04_s36_i1": {
+      "id": "L04_s36_i1",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "Who is this girl? <short pause> Lily. <short pause> This is Lily.",
+      "displayText": "Who is this girl? Lily. This is Lily.",
+      "style": "Warm, recognizing smile in the voice—rising question followed by fond identification.",
+      "actingNotes": "13:24-13:32 — Pink arrow points to the toddler in the white dress picking up the ball."
+    },
+    "L04_s36_i2": {
+      "id": "L04_s36_i2",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "Two women and clothes. <short pause> Two women and clothes.",
+      "displayText": "Two women and clothes. Two women and clothes.",
+      "style": "Conversational, clear pacing with crisp plural endings.",
+      "actingNotes": "13:33-13:40 — Two women inspect dresses on a clothing rack."
+    },
+    "L04_s36_i3": {
+      "id": "L04_s36_i3",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "People and food. <short pause> People and food.",
+      "displayText": "People and food. People and food.",
+      "style": "Warm, convivial family-dinner cadence.",
+      "actingNotes": "13:41-13:50 — Multi-generational family passes dishes around a bright dining table."
+    },
+    "L04_s37_i0": {
+      "id": "L04_s37_i0",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "Three kids and three balls. <short pause> Three kids and three balls.",
+      "displayText": "Three kids and three balls. Three kids and three balls.",
+      "style": "Playful, rhythmic pairing of the two 'three' phrases.",
+      "actingNotes": "13:51-14:05 — Two boys and a girl toss colorful balls on a park lawn."
+    },
+    "L04_s37_i1": {
+      "id": "L04_s37_i1",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "A starfish and a rock and water.",
+      "displayText": "A starfish and a rock and water.",
+      "style": "Calm, serene sunset tone linking three nouns cleanly with gentle 'and' beats.",
+      "actingNotes": "14:06-14:15 — Orange starfish rests on a coastal boulder against golden sea light."
+    },
+    "L04_s37_i2": {
+      "id": "L04_s37_i2",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "Lily and a cat and two rocks.",
+      "displayText": "Lily and a cat and two rocks.",
+      "style": "Amused, tender observational tone as the toddler places pebbles on the cat.",
+      "actingNotes": "14:17-14:30 — Toddler pets an orange cat and carefully sets two small rocks on its fur."
+    },
+    "L04_s37_i3": {
+      "id": "L04_s37_i3",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "A boy and a ball. <short pause> A boy and a ball.",
+      "displayText": "A boy and a ball. A boy and a ball.",
+      "style": "Bright, active rhythm matching a toddler walking behind a soccer ball.",
+      "actingNotes": "14:31-14:38 — Little boy in a blue shirt walks after a soccer ball across sunny grass."
+    },
+    "L04_s38_i0": {
+      "id": "L04_s38_i0",
+      "role": "intro_item",
+      "slideIdx": 38,
+      "spoken": "A woman and stars. <short pause> A woman and stars.",
+      "displayText": "A woman and stars. A woman and stars.",
+      "style": "Soft, glowing admiration matching the warm lantern display.",
+      "actingNotes": "14:39-14:47 — Woman touches glowing orange and woven star lanterns."
+    },
+    "L04_s38_i1": {
+      "id": "L04_s38_i1",
+      "role": "intro_item",
+      "slideIdx": 38,
+      "spoken": "A starfish and rocks. <short pause> A starfish and rocks.",
+      "displayText": "A starfish and rocks. A starfish and rocks.",
+      "style": "Clear, unhurried coastal description with crisp final 'ks'.",
+      "actingNotes": "14:48-14:56 — Spiky starfish sits on sunlit sand surrounded by dark rocks."
+    },
+    "L04_s38_i2": {
+      "id": "L04_s38_i2",
+      "role": "intro_item",
+      "slideIdx": 38,
+      "spoken": "Money and a computer. <short pause> Money and a computer.",
+      "displayText": "Money and a computer. Money and a computer.",
+      "style": "Steady, matter-of-fact phrasing over hands counting bills beside a laptop.",
+      "actingNotes": "14:57-15:04 — Hands count paper bills right above an open laptop keyboard."
+    },
+    "L04_s38_i3": {
+      "id": "L04_s38_i3",
+      "role": "intro_item",
+      "slideIdx": 38,
+      "spoken": "One woman and THREE babies! <short pause> One woman and three babies.",
+      "displayText": "One woman and three babies! One woman and three babies.",
+      "style": "Impressed, smiling lift on 'three' as the mom feeds triplets in a row.",
+      "actingNotes": "15:05-15:12 — Mother spoon-feeds three babies seated side by side in high chairs."
+    },
+    "L04_s39_i0": {
+      "id": "L04_s39_i0",
+      "role": "intro_item",
+      "slideIdx": 39,
+      "spoken": "I'm a starfish! <short pause> I'm a starfish!",
+      "displayText": "I'm a starfish! I'm a starfish!",
+      "style": "Cute, high-spirited playful character voice with bubbly cartoon enthusiasm.",
+      "actingNotes": "15:13-15:20 — Animated smiling pink starfish bounces onto screen with speech bubble."
+    },
+    "L04_s39_i1": {
+      "id": "L04_s39_i1",
+      "role": "intro_item",
+      "slideIdx": 39,
+      "spoken": "Three starfish and water. <short pause> Three starfish and water.",
+      "displayText": "Three starfish and water. Three starfish and water.",
+      "style": "Calm, smooth narration reminding learners that 'starfish' stays unchanged in the plural.",
+      "actingNotes": "15:21-15:28 — Three real starfish lie in shallow rippling clear water."
+    },
+    "L04_s40_i0": {
+      "id": "L04_s40_i0",
+      "role": "intro_item",
+      "slideIdx": 40,
+      "spoken": "Who are these for? <short pause> Lily is in a car FOR kids. <short pause> A car for kids.",
+      "displayText": "Who are these for? Lily is in a car for kids. A car for kids.",
+      "style": "Curious opening question, shifting into delighted warmth and gentle emphasis on 'for' to introduce purpose.",
+      "actingNotes": "15:30-15:51 — Shows 'Who are these for?' collage, then toddler driving a mini electric car with a huge grin."
+    },
+    "L04_s40_i1": {
+      "id": "L04_s40_i1",
+      "role": "intro_item",
+      "slideIdx": 40,
+      "spoken": "These are books FOR kids. <short pause> Books for kids.",
+      "displayText": "These are books for kids. Books for kids.",
+      "style": "Warm, inviting library tone with clear stress on 'for' to reinforce the new structure.",
+      "actingNotes": "15:52-16:02 — Coach gestures proudly toward a colorful shelf of children's picture books."
+    },
+    "L04_s41_i0": {
+      "id": "L04_s41_i0",
+      "role": "intro_item",
+      "slideIdx": 41,
+      "spoken": "Who are these clothes for? <short pause> For men! <short pause> These are clothes for men.",
+      "displayText": "Who are these clothes for? For men! These are clothes for men.",
+      "style": "Crisp question, bright quick answer 'For men!', then smooth full-sentence confirmation.",
+      "actingNotes": "16:03-16:12 — Flat-lay displays of jeans, hats, watches, and menswear."
+    },
+    "L04_s41_i1": {
+      "id": "L04_s41_i1",
+      "role": "intro_item",
+      "slideIdx": 41,
+      "spoken": "Who are these clothes for? <short pause> For women! <short pause> These are clothes for women.",
+      "displayText": "Who are these clothes for? For women! These are clothes for women.",
+      "style": "Engaging Q&A rhythm with upbeat reveal on 'For women!'.",
+      "actingNotes": "16:13-16:20 — Hands browse white blouses and summer dresses on hangers."
+    },
+    "L04_s41_i2": {
+      "id": "L04_s41_i2",
+      "role": "intro_item",
+      "slideIdx": 41,
+      "spoken": "Who are these clothes for? <short pause> For kids! <short pause> These are clothes for kids.",
+      "displayText": "Who are these clothes for? For kids! These are clothes for kids.",
+      "style": "Bright, cheerful upward energy on 'For kids!' followed by smooth full sentence.",
+      "actingNotes": "16:21-16:29 — Small colorful cardigans, shirts, and children's shoes appear on low racks."
+    },
+    "L04_s42_i0": {
+      "id": "L04_s42_i0",
+      "role": "contrast_item",
+      "slideIdx": 42,
+      "spoken": "Well, <short pause> clothes for girls. <short pause> These are NOT clothes for boys.",
+      "displayText": "Well, clothes for girls. These are not clothes for boys.",
+      "style": "Playfully corrective pause on 'Well,' before narrowing to 'girls', then crisp contrast on 'not'.",
+      "actingNotes": "16:29-16:35 — Zooms gently on the pink dresses and girl outfits, contrasting them against boys' wear."
+    },
+    "L04_s42_i1": {
+      "id": "L04_s42_i1",
+      "role": "contrast_item",
+      "slideIdx": 42,
+      "spoken": "These are clothes for boys. <short pause> These are clothes for boys.",
+      "displayText": "These are clothes for boys. These are clothes for boys.",
+      "style": "Clear, affirmative emphasis on 'These' to contrast with the previous slide.",
+      "actingNotes": "16:36-16:42 — Overhead shot of blue tees, shorts, caps, and sneakers."
+    },
+    "L04_s43_i0": {
+      "id": "L04_s43_i0",
+      "role": "intro_item",
+      "slideIdx": 43,
+      "spoken": "Who are these clothes for? <short pause> For babies! <short pause> These are clothes for babies. <short pause> These are baby clothes.",
+      "displayText": "Who are these clothes for? For babies! These are clothes for babies. These are baby clothes.",
+      "style": "Warm, tender cooing warmth on 'For babies!' and 'baby clothes', pacing gently through the compound shift.",
+      "actingNotes": "16:43-17:05 — Displays tiny pink and blue onesies, booties, and baby outfits."
+    },
+    "L04_s43_i1": {
+      "id": "L04_s43_i1",
+      "role": "intro_item",
+      "slideIdx": 43,
+      "spoken": "These are clothes for dogs. <short pause> <chuckle> What? <short pause> Clothes for dogs?",
+      "displayText": "These are clothes for dogs. What? Clothes for dogs?",
+      "style": "Playful, amused surprise—mock-astonished rising pitch on 'What?' and 'Clothes for dogs?'.",
+      "actingNotes": "17:06-17:14 — Four dogs wearing hoodies and coats appear; teacher chuckles at the silliness."
+    },
+    "L04_s44_f0": {
+      "id": "L04_s44_f0",
+      "role": "form_step",
+      "slideIdx": 44,
+      "spoken": "Clothes for babies. <short pause> Baby clothes. <short pause> Baby clothes.",
+      "displayText": "Clothes for babies. Baby clothes. Baby clothes.",
+      "style": "Clean instructional rhythm showing the inversion from prepositional phrase to compound noun.",
+      "actingNotes": "16:48-16:58 — Transitions cleanly from 'clothes for babies' to the shorter 'baby clothes' caption."
+    },
+    "L04_s44_f1": {
+      "id": "L04_s44_f1",
+      "role": "form_step",
+      "slideIdx": 44,
+      "spoken": "Food for cats. <short pause> Cat food. <short pause> Cat food.",
+      "displayText": "Food for cats. Cat food. Cat food.",
+      "style": "Crisp, parallel transformation cadence highlighting the dropped 'for' and 's'.",
+      "actingNotes": "18:12-18:20 — Shows open tin of food and an orange tabby looking up."
+    },
+    "L04_s44_f2": {
+      "id": "L04_s44_f2",
+      "role": "form_step",
+      "slideIdx": 44,
+      "spoken": "Food for dogs. <short pause> Dog food. <short pause> Dog food.",
+      "displayText": "Food for dogs. Dog food. Dog food.",
+      "style": "Steady, matching rhythmic reduction with clear compound stress on 'Dog'.",
+      "actingNotes": "18:28-18:34 — Kibble pours into a metal bowl as caption flips to 'dog food'."
+    },
+    "L04_s45_i0": {
+      "id": "L04_s45_i0",
+      "role": "intro_item",
+      "slideIdx": 45,
+      "spoken": "Are these clothes for ME? <short pause> <chuckle> No, <short pause> these are baby clothes. <short pause> I'm NOT a baby.",
+      "displayText": "Are these clothes for me? No, these are baby clothes. I'm not a baby.",
+      "style": "Humorous, self-amused rising question, warm chuckle on 'No', and playful emphasis on 'not'.",
+      "actingNotes": "17:15-17:30 — Holds tiny heart-patterned baby onesie and pink shorts up beside her shoulders, laughing warmly."
+    },
+    "L04_s45_i1": {
+      "id": "L04_s45_i1",
+      "role": "intro_item",
+      "slideIdx": 45,
+      "spoken": "Who is a baby? <short pause> Leo is a baby. <short pause> These are clothes for Leo.",
+      "displayText": "Who is a baby? Leo is a baby. These are clothes for Leo.",
+      "style": "Warm, conspiratorial question leading into a loving, smiling realization.",
+      "actingNotes": "17:31-17:42 — Points upward thinking 'Who is a baby?', then gestures fondly with the tiny clothes."
+    },
+    "L04_s46_i0": {
+      "id": "L04_s46_i0",
+      "role": "intro_item",
+      "slideIdx": 46,
+      "spoken": "Who is this food for? <short pause> For Kiwi! <short pause> This food is for Kiwi.",
+      "displayText": "Who is this food for? For Kiwi! This food is for Kiwi.",
+      "style": "Curious upward prompt followed by bright, cheerful delight when the parrot hops in.",
+      "actingNotes": "17:43-17:55 — Red arrow points to small glass bowl; bright green parrot leans in eating happily."
+    },
+    "L04_s46_i1": {
+      "id": "L04_s46_i1",
+      "role": "intro_item",
+      "slideIdx": 46,
+      "spoken": "This is food for birds. <short pause> Food for birds.",
+      "displayText": "This is food for birds. Food for birds.",
+      "style": "Light, gentle tone with crisp plural 'z' on 'birds'.",
+      "actingNotes": "17:56-18:02 — Finch pecks seeds from a black feeder bowl."
+    },
+    "L04_s46_i2": {
+      "id": "L04_s46_i2",
+      "role": "intro_item",
+      "slideIdx": 46,
+      "spoken": "And this is food for horses. <short pause> Food for horses.",
+      "displayText": "And this is food for horses. Food for horses.",
+      "style": "Warm, unhurried country cadence with clear two-syllable 'horses'.",
+      "actingNotes": "18:03-18:10 — White horse munches on a pile of dry hay."
+    },
+    "L04_s47_i0": {
+      "id": "L04_s47_i0",
+      "role": "intro_item",
+      "slideIdx": 47,
+      "spoken": "And this is food for cats, <short pause> or cat food. <short pause> Cat food.",
+      "displayText": "And this is food for cats, or cat food. Cat food.",
+      "style": "Clear explanatory linkage using 'or' to connect both forms smoothly.",
+      "actingNotes": "18:11-18:20 — Cat pops up meowing beside a tin of wet food."
+    },
+    "L04_s47_i1": {
+      "id": "L04_s47_i1",
+      "role": "intro_item",
+      "slideIdx": 47,
+      "spoken": "A cat and cat food. <short pause> A cat and cat food.",
+      "displayText": "A cat and cat food. A cat and cat food.",
+      "style": "Steady, cozy observational tone as the cat nibbles kibble.",
+      "actingNotes": "18:21-18:27 — Tabby cat eats from a mound of dry brown kibble."
+    },
+    "L04_s47_i2": {
+      "id": "L04_s47_i2",
+      "role": "intro_item",
+      "slideIdx": 47,
+      "spoken": "This is food for dogs, <short pause> or dog food. <short pause> Dog food.",
+      "displayText": "This is food for dogs, or dog food. Dog food.",
+      "style": "Friendly, parallel explanation reinforcing the compound noun structure.",
+      "actingNotes": "18:28-18:34 — Dry dog kibble fills a stainless bowl."
+    },
+    "L04_s47_i3": {
+      "id": "L04_s47_i3",
+      "role": "intro_item",
+      "slideIdx": 47,
+      "spoken": "A dog and dog food.",
+      "displayText": "A dog and dog food.",
+      "style": "Cheerful, warm description matching the scruffy terrier.",
+      "actingNotes": "18:35-18:39 — Small white-and-tan terrier sniffs and eats from a dog bowl."
+    },
+    "L04_s47_i4": {
+      "id": "L04_s47_i4",
+      "role": "intro_item",
+      "slideIdx": 47,
+      "spoken": "This is baby food. <short pause> Baby food. <short pause> Baby food.",
+      "displayText": "This is baby food. Baby food. Baby food.",
+      "style": "Soft, affectionate tone with tender pacing over baby purees.",
+      "actingNotes": "18:40-18:54 — Two orange baby food jars sit on counter while mom feeds baby in background."
+    },
+    "L04_s48_i0": {
+      "id": "L04_s48_i0",
+      "role": "contrast_item",
+      "slideIdx": 48,
+      "spoken": "People food.",
+      "displayText": "People food.",
+      "style": "Crisp, clear contrast stress on 'People'.",
+      "actingNotes": "18:55-18:58 — Plate of grilled chicken, rice, and fresh vegetables."
+    },
+    "L04_s48_i1": {
+      "id": "L04_s48_i1",
+      "role": "contrast_item",
+      "slideIdx": 48,
+      "spoken": "Dog food.",
+      "displayText": "Dog food.",
+      "style": "Distinct contrasting drop in pitch highlighting 'Dog' against the split screen.",
+      "actingNotes": "18:59-19:04 — Split screen places dog kibble directly above the plate of people food."
+    },
+    "L04_s49_q0": {
+      "id": "L04_s49_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 49,
+      "spoken": "Wheeere's the food?",
       "displayText": "Where's the food?",
-      "style": "Inquiring prompt.",
-      "actingNotes": "15:31 — points to food."
+      "style": "Playful, stretched rising curiosity inviting the learner to search the tray.",
+      "actingNotes": "19:07-19:09 — Mom sits beside toddler and wooden tray, asking gently 'Where's the food?'."
     },
-    "L04_s9_ok4": {
-      "id": "L04_s9_ok4",
-      "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "Here! food! Good job!",
-      "displayText": "Here! food! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "15:32 — taps food."
+    "L04_s49_ok0": {
+      "id": "L04_s49_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 49,
+      "spoken": "<cheer> HERE! <short pause> Food! Good job!",
+      "displayText": "Here! Food! Good job!",
+      "style": "Bright, joyful burst of praise celebrating a correct point.",
+      "actingNotes": "19:12-19:14 — Toddler points to the rice bowl and mom cheers warmly."
     },
-    "L04_s9_tap4": {
-      "id": "L04_s9_tap4",
-      "role": "review_quiz_tap",
-      "slideIdx": 9,
+    "L04_s49_tap0": {
+      "id": "L04_s49_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 49,
       "spoken": "That's food.",
       "displayText": "That's food.",
-      "style": "Affirming statement.",
-      "actingNotes": "15:33 — nods."
+      "style": "Gentle, reassuring confirmation.",
+      "actingNotes": "19:12 — Calmly confirms the selected food bowl."
     },
-    "L04_s9_i5": {
-      "id": "L04_s9_i5",
-      "role": "review_item",
-      "slideIdx": 9,
-      "spoken": "clothes",
-      "displayText": "clothes",
-      "style": "Crisp review tone.",
-      "actingNotes": "16:04 — points to clothes."
+    "L04_s49_i0": {
+      "id": "L04_s49_i0",
+      "role": "intro_item",
+      "slideIdx": 49,
+      "spoken": "Food.",
+      "displayText": "Food.",
+      "style": "Crisp, clean single-word label.",
+      "actingNotes": "19:12 — Clean vocabulary anchor for the food item."
     },
-    "L04_s9_q5": {
-      "id": "L04_s9_q5",
-      "role": "review_quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where are the clothes?",
+    "L04_s49_q1": {
+      "id": "L04_s49_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 49,
+      "spoken": "Wheeere are the clothes?",
       "displayText": "Where are the clothes?",
-      "style": "Inquiring prompt.",
-      "actingNotes": "16:05 — points to clothes."
+      "style": "Warm, inquisitive plural search prompt with stretched 'where'.",
+      "actingNotes": "19:15 — Asks playfully while toddler eyes the folded shirt pile."
     },
-    "L04_s9_ok5": {
-      "id": "L04_s9_ok5",
-      "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "Here! clothes! Good job!",
-      "displayText": "Here! clothes! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "16:06 — taps clothes."
+    "L04_s49_ok1": {
+      "id": "L04_s49_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 49,
+      "spoken": "<cheer> HERE! <short pause> Clothes! Good job!",
+      "displayText": "Here! Clothes! Good job!",
+      "style": "Warm, enthusiastic praise on finding the pile.",
+      "actingNotes": "19:17 — Toddler reaches toward the clothes and mom praises brightly."
     },
-    "L04_s9_tap5": {
-      "id": "L04_s9_tap5",
-      "role": "review_quiz_tap",
-      "slideIdx": 9,
+    "L04_s49_tap1": {
+      "id": "L04_s49_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 49,
       "spoken": "That's clothes.",
       "displayText": "That's clothes.",
-      "style": "Affirming statement.",
-      "actingNotes": "16:07 — nods."
+      "style": "Clear, encouraging label confirmation.",
+      "actingNotes": "19:17 — Confirms the clothes pile gently."
     },
-    "L04_s9_i6": {
-      "id": "L04_s9_i6",
-      "role": "review_item",
-      "slideIdx": 9,
-      "spoken": "ball",
-      "displayText": "ball",
-      "style": "Crisp review tone.",
-      "actingNotes": "10:50 — points to ball."
+    "L04_s49_i1": {
+      "id": "L04_s49_i1",
+      "role": "intro_item",
+      "slideIdx": 49,
+      "spoken": "Clothes.",
+      "displayText": "Clothes.",
+      "style": "Distinct, unhurried single-word modeling.",
+      "actingNotes": "19:17 — Vocabulary anchor for clothes."
     },
-    "L04_s9_q6": {
-      "id": "L04_s9_q6",
-      "role": "review_quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's the ball?",
-      "displayText": "Where's the ball?",
-      "style": "Inquiring prompt.",
-      "actingNotes": "10:51 — points to ball."
+    "L04_s49_q2": {
+      "id": "L04_s49_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 49,
+      "spoken": "Where's the glass of water?",
+      "displayText": "Where's the glass of water?",
+      "style": "Curious rising prompt with smooth phrase grouping on 'glass of water'.",
+      "actingNotes": "19:19 — Toddler looks across the sunlit wooden tray."
     },
-    "L04_s9_ok6": {
-      "id": "L04_s9_ok6",
-      "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "Here! ball! Good job!",
-      "displayText": "Here! ball! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "10:52 — taps ball."
+    "L04_s49_ok2": {
+      "id": "L04_s49_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 49,
+      "spoken": "<cheer> HERE! <short pause> Glass of water! Good job!",
+      "displayText": "Here! Glass of water! Good job!",
+      "style": "Delighted, encouraging celebration.",
+      "actingNotes": "19:21 — Toddler taps the water glass; mom cheers 'Right!'."
     },
-    "L04_s9_tap6": {
-      "id": "L04_s9_tap6",
-      "role": "review_quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That's ball.",
-      "displayText": "That's ball.",
-      "style": "Affirming statement.",
-      "actingNotes": "10:53 — nods."
+    "L04_s49_tap2": {
+      "id": "L04_s49_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 49,
+      "spoken": "That's glass of water.",
+      "displayText": "That's glass of water.",
+      "style": "Warm, steady confirmation.",
+      "actingNotes": "19:21 — Confirms the tapped water glass."
     },
-    "L04_s9_i7": {
-      "id": "L04_s9_i7",
-      "role": "review_item",
-      "slideIdx": 9,
-      "spoken": "rock",
-      "displayText": "rock",
-      "style": "Crisp review tone.",
-      "actingNotes": "09:03 — points to rock."
+    "L04_s49_i2": {
+      "id": "L04_s49_i2",
+      "role": "intro_item",
+      "slideIdx": 49,
+      "spoken": "Glass of water.",
+      "displayText": "Glass of water.",
+      "style": "Clean, crisp phrase anchor.",
+      "actingNotes": "19:21 — Clear pronunciation of the phrase."
     },
-    "L04_s9_q7": {
-      "id": "L04_s9_q7",
-      "role": "review_quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's the rock?",
+    "L04_s49_q3": {
+      "id": "L04_s49_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 49,
+      "spoken": "Wheeere's the rock?",
       "displayText": "Where's the rock?",
-      "style": "Inquiring prompt.",
-      "actingNotes": "09:04 — points to rock."
+      "style": "Playful, inquisitive search tone with rising inflection.",
+      "actingNotes": "19:22 — Prompts the toddler toward the large grey stone on the tray."
     },
-    "L04_s9_ok7": {
-      "id": "L04_s9_ok7",
-      "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "Here! rock! Good job!",
-      "displayText": "Here! rock! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "09:05 — taps rock."
+    "L04_s49_ok3": {
+      "id": "L04_s49_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 49,
+      "spoken": "<cheer> HERE! <short pause> Rock! Good job!",
+      "displayText": "Here! Rock! Good job!",
+      "style": "Bright, approving praise with crisp ending.",
+      "actingNotes": "19:24 — Toddler touches the rock; mom confirms happily."
     },
-    "L04_s9_tap7": {
-      "id": "L04_s9_tap7",
-      "role": "review_quiz_tap",
-      "slideIdx": 9,
+    "L04_s49_tap3": {
+      "id": "L04_s49_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 49,
       "spoken": "That's rock.",
       "displayText": "That's rock.",
-      "style": "Affirming statement.",
-      "actingNotes": "09:06 — nods."
+      "style": "Calm, affirming delivery.",
+      "actingNotes": "19:24 — Confirms the rock item."
     },
-    "L04_s9_i8": {
-      "id": "L04_s9_i8",
-      "role": "review_item",
-      "slideIdx": 9,
-      "spoken": "egg",
-      "displayText": "egg",
-      "style": "Crisp review tone.",
-      "actingNotes": "11:05 — points to egg."
+    "L04_s49_i3": {
+      "id": "L04_s49_i3",
+      "role": "intro_item",
+      "slideIdx": 49,
+      "spoken": "Rock.",
+      "displayText": "Rock.",
+      "style": "Firm, crisp single-word modeling.",
+      "actingNotes": "19:24 — Clean anchor for rock."
     },
-    "L04_s9_q8": {
-      "id": "L04_s9_q8",
-      "role": "review_quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's the egg?",
-      "displayText": "Where's the egg?",
-      "style": "Inquiring prompt.",
-      "actingNotes": "11:06 — points to egg."
+    "L04_s49_q4": {
+      "id": "L04_s49_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 49,
+      "spoken": "Wheeere are the eggs?",
+      "displayText": "Where are the eggs?",
+      "style": "Gentle, curious plural prompt with clear rising pitch.",
+      "actingNotes": "19:25 — Prompts toddler toward the three eggs on the tray."
     },
-    "L04_s9_ok8": {
-      "id": "L04_s9_ok8",
-      "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "Here! egg! Good job!",
-      "displayText": "Here! egg! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "11:07 — taps egg."
+    "L04_s49_ok4": {
+      "id": "L04_s49_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 49,
+      "spoken": "<cheer> HERE! <short pause> Eggs! Good job!",
+      "displayText": "Here! Eggs! Good job!",
+      "style": "Warm, proud praise celebrating the tap.",
+      "actingNotes": "19:27 — Toddler touches the eggs; mom says 'Good!' warmly."
     },
-    "L04_s9_tap8": {
-      "id": "L04_s9_tap8",
-      "role": "review_quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That's egg.",
-      "displayText": "That's egg.",
-      "style": "Affirming statement.",
-      "actingNotes": "11:08 — nods."
+    "L04_s49_tap4": {
+      "id": "L04_s49_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 49,
+      "spoken": "That's eggs.",
+      "displayText": "That's eggs.",
+      "style": "Friendly, gentle confirmation.",
+      "actingNotes": "19:27 — Confirms the eggs."
     },
-    "L04_s9_i9": {
-      "id": "L04_s9_i9",
-      "role": "review_item",
-      "slideIdx": 9,
-      "spoken": "star",
-      "displayText": "star",
-      "style": "Crisp review tone.",
-      "actingNotes": "10:59 — points to star."
+    "L04_s49_i4": {
+      "id": "L04_s49_i4",
+      "role": "intro_item",
+      "slideIdx": 49,
+      "spoken": "Eggs.",
+      "displayText": "Eggs.",
+      "style": "Crisp plural word anchor.",
+      "actingNotes": "19:27 — Clear anchor for eggs."
     },
-    "L04_s9_q9": {
-      "id": "L04_s9_q9",
-      "role": "review_quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's the star?",
+    "L04_s49_q5": {
+      "id": "L04_s49_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 49,
+      "spoken": "Wheeere's the money?",
+      "displayText": "Where's the money?",
+      "style": "Upbeat, playful question guiding attention to the coins.",
+      "actingNotes": "19:28 — Toddler scans the upper corner of the wooden tray."
+    },
+    "L04_s49_ok5": {
+      "id": "L04_s49_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 49,
+      "spoken": "<cheer> HERE! <short pause> Money! Good job!",
+      "displayText": "Here! Money! Good job!",
+      "style": "Bright, delighted celebration.",
+      "actingNotes": "19:31 — Toddler reaches for the coins; mom beams 'Right!'."
+    },
+    "L04_s49_tap5": {
+      "id": "L04_s49_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 49,
+      "spoken": "That's money.",
+      "displayText": "That's money.",
+      "style": "Clear, reassuring label confirmation.",
+      "actingNotes": "19:31 — Confirms the money coins."
+    },
+    "L04_s49_i5": {
+      "id": "L04_s49_i5",
+      "role": "intro_item",
+      "slideIdx": 49,
+      "spoken": "Money.",
+      "displayText": "Money.",
+      "style": "Smooth, clean two-syllable anchor.",
+      "actingNotes": "19:31 — Clear anchor for money."
+    },
+    "L04_s49_q6": {
+      "id": "L04_s49_q6",
+      "role": "quiz_prompt",
+      "slideIdx": 49,
+      "spoken": "Wheeere's the ball?",
+      "displayText": "Where's the ball?",
+      "style": "Bouncy, inquisitive prompt with rising pitch.",
+      "actingNotes": "19:33 — Prompts toddler to find the small blue ball."
+    },
+    "L04_s49_ok6": {
+      "id": "L04_s49_ok6",
+      "role": "quiz_hit",
+      "slideIdx": 49,
+      "spoken": "<cheer> HERE! <short pause> Ball! Good job!",
+      "displayText": "Here! Ball! Good job!",
+      "style": "Lively, cheerful praise.",
+      "actingNotes": "19:35 — Toddler points directly at the blue ball; mom cheers 'Good!'."
+    },
+    "L04_s49_tap6": {
+      "id": "L04_s49_tap6",
+      "role": "quiz_tap",
+      "slideIdx": 49,
+      "spoken": "That's ball.",
+      "displayText": "That's ball.",
+      "style": "Steady, approving confirmation.",
+      "actingNotes": "19:35 — Confirms the ball."
+    },
+    "L04_s49_i6": {
+      "id": "L04_s49_i6",
+      "role": "intro_item",
+      "slideIdx": 49,
+      "spoken": "Ball.",
+      "displayText": "Ball.",
+      "style": "Clean, rounded single-word anchor.",
+      "actingNotes": "19:35 — Clear anchor for ball."
+    },
+    "L04_s49_q7": {
+      "id": "L04_s49_q7",
+      "role": "quiz_prompt",
+      "slideIdx": 49,
+      "spoken": "Wheeere's the star?",
       "displayText": "Where's the star?",
-      "style": "Inquiring prompt.",
-      "actingNotes": "11:00 — points to star."
+      "style": "Soft, curious searching tone.",
+      "actingNotes": "19:36 — Toddler looks at the silver paper star."
     },
-    "L04_s9_ok9": {
-      "id": "L04_s9_ok9",
-      "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "Here! star! Good job!",
-      "displayText": "Here! star! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "11:01 — taps star."
+    "L04_s49_ok7": {
+      "id": "L04_s49_ok7",
+      "role": "quiz_hit",
+      "slideIdx": 49,
+      "spoken": "<cheer> HERE! <short pause> Star! Good job!",
+      "displayText": "Here! Star! Good job!",
+      "style": "Warm, happy praise.",
+      "actingNotes": "19:38 — Toddler pokes the star; mom says 'Right!' warmly."
     },
-    "L04_s9_tap9": {
-      "id": "L04_s9_tap9",
-      "role": "review_quiz_tap",
-      "slideIdx": 9,
+    "L04_s49_tap7": {
+      "id": "L04_s49_tap7",
+      "role": "quiz_tap",
+      "slideIdx": 49,
       "spoken": "That's star.",
       "displayText": "That's star.",
-      "style": "Affirming statement.",
-      "actingNotes": "11:02 — nods."
+      "style": "Calm, gentle confirmation.",
+      "actingNotes": "19:38 — Confirms the star."
     },
-    "L04_s9_i10": {
-      "id": "L04_s9_i10",
+    "L04_s49_i7": {
+      "id": "L04_s49_i7",
+      "role": "intro_item",
+      "slideIdx": 49,
+      "spoken": "Star.",
+      "displayText": "Star.",
+      "style": "Crisp, clear single-word modeling.",
+      "actingNotes": "19:38 — Clear anchor for star."
+    },
+    "L04_s49_q8": {
+      "id": "L04_s49_q8",
+      "role": "quiz_prompt",
+      "slideIdx": 49,
+      "spoken": "Wheeere's the baby bird?",
+      "displayText": "Where's the baby bird?",
+      "style": "Sweet, affectionate rising question inviting the final tap.",
+      "actingNotes": "19:39 — Prompts toddler toward the yellow toy chick on the tray."
+    },
+    "L04_s49_ok8": {
+      "id": "L04_s49_ok8",
+      "role": "quiz_hit",
+      "slideIdx": 49,
+      "spoken": "<cheer> HERE! <short pause> Baby bird! Good job!",
+      "displayText": "Here! Baby bird! Good job!",
+      "style": "Joyful, affectionate celebratory praise as toddler picks up the toy chick.",
+      "actingNotes": "19:42-19:46 — Toddler grabs the yellow chick cheerfully; mom cheers 'Yeah! That's right!'."
+    },
+    "L04_s49_tap8": {
+      "id": "L04_s49_tap8",
+      "role": "quiz_tap",
+      "slideIdx": 49,
+      "spoken": "That's baby bird.",
+      "displayText": "That's baby bird.",
+      "style": "Tender, smiling confirmation.",
+      "actingNotes": "19:42 — Confirms the baby bird."
+    },
+    "L04_s49_i8": {
+      "id": "L04_s49_i8",
+      "role": "intro_item",
+      "slideIdx": 49,
+      "spoken": "Baby bird.",
+      "displayText": "Baby bird.",
+      "style": "Warm, clear two-word anchor.",
+      "actingNotes": "19:42 — Clear anchor for baby bird."
+    },
+    "L04_s50_intro": {
+      "id": "L04_s50_intro",
+      "role": "review_intro",
+      "slideIdx": 50,
+      "spoken": "One, two, three. <short pause> Dollar, <short pause> money, <short pause> food, <short pause> clothes, <short pause> ball, <short pause> rock, <short pause> egg, <short pause> star, <short pause> starfish, <short pause> baby clothes, <short pause> cat food. <short pause> Bye!",
+      "displayText": "One, two, three. Dollar, money, food, clothes, ball, rock, egg, star, starfish, baby clothes, cat food. Bye!",
+      "style": "Upbeat, proud review sweep with steady rhythmic taps between each learned item and a warm, cheerful farewell wave.",
+      "actingNotes": "19:48-20:03 — Wraps up the lesson briskly over the sunlit laundry clothesline outro."
+    },
+    "L04_s50_i0": {
+      "id": "L04_s50_i0",
       "role": "review_item",
-      "slideIdx": 9,
-      "spoken": "starfish",
-      "displayText": "starfish",
-      "style": "Crisp review tone.",
-      "actingNotes": "13:10 — points to starfish."
+      "slideIdx": 50,
+      "spoken": "One, two, three.",
+      "displayText": "One, two, three.",
+      "style": "Crisp, rhythmic three-count review item.",
+      "actingNotes": "00:27 — Quick rhythmic finger-count recap."
     },
-    "L04_s9_q10": {
-      "id": "L04_s9_q10",
+    "L04_s50_q0": {
+      "id": "L04_s50_q0",
       "role": "review_quiz_prompt",
-      "slideIdx": 9,
+      "slideIdx": 50,
+      "spoken": "Where's the one, two, three?",
+      "displayText": "Where's the one, two, three?",
+      "style": "Bright, quick quiz prompt with rising inflection.",
+      "actingNotes": "19:07 — Uses the gentle quiz cadence from the review tray."
+    },
+    "L04_s50_ok0": {
+      "id": "L04_s50_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 50,
+      "spoken": "<cheer> HERE! <short pause> One, two, three! Good job!",
+      "displayText": "Here! One, two, three! Good job!",
+      "style": "Warm, enthusiastic review praise.",
+      "actingNotes": "19:13 — Bright praise celebrating the correct tap."
+    },
+    "L04_s50_tap0": {
+      "id": "L04_s50_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's one, two, three.",
+      "displayText": "That's one, two, three.",
+      "style": "Clear, affirming tap confirmation.",
+      "actingNotes": "19:13 — Steady confirmation."
+    },
+    "L04_s50_i1": {
+      "id": "L04_s50_i1",
+      "role": "review_item",
+      "slideIdx": 50,
+      "spoken": "Dollar.",
+      "displayText": "Dollar.",
+      "style": "Clean, crisp review word.",
+      "actingNotes": "04:10 — Clear two-syllable recall."
+    },
+    "L04_s50_q1": {
+      "id": "L04_s50_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where's the dollar?",
+      "displayText": "Where's the dollar?",
+      "style": "Curious, rising quiz prompt.",
+      "actingNotes": "19:29 — Matches quiz search inflection."
+    },
+    "L04_s50_ok1": {
+      "id": "L04_s50_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 50,
+      "spoken": "<cheer> HERE! <short pause> Dollar! Good job!",
+      "displayText": "Here! Dollar! Good job!",
+      "style": "Cheerful, approving praise.",
+      "actingNotes": "19:31 — Warm celebratory feedback."
+    },
+    "L04_s50_tap1": {
+      "id": "L04_s50_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's dollar.",
+      "displayText": "That's dollar.",
+      "style": "Friendly, steady confirmation.",
+      "actingNotes": "19:31 — Calm confirmation."
+    },
+    "L04_s50_i2": {
+      "id": "L04_s50_i2",
+      "role": "review_item",
+      "slideIdx": 50,
+      "spoken": "Money.",
+      "displayText": "Money.",
+      "style": "Bright, clear review word.",
+      "actingNotes": "05:01 — Clean single-item modeling."
+    },
+    "L04_s50_q2": {
+      "id": "L04_s50_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where's the money?",
+      "displayText": "Where's the money?",
+      "style": "Inquisitive, friendly rising question.",
+      "actingNotes": "19:28 — Playful search tone."
+    },
+    "L04_s50_ok2": {
+      "id": "L04_s50_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 50,
+      "spoken": "<cheer> HERE! <short pause> Money! Good job!",
+      "displayText": "Here! Money! Good job!",
+      "style": "Bright, encouraging praise.",
+      "actingNotes": "19:31 — Upbeat affirmation."
+    },
+    "L04_s50_tap2": {
+      "id": "L04_s50_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's money.",
+      "displayText": "That's money.",
+      "style": "Clear, approving tap label.",
+      "actingNotes": "19:31 — Gentle confirmation."
+    },
+    "L04_s50_i3": {
+      "id": "L04_s50_i3",
+      "role": "review_item",
+      "slideIdx": 50,
+      "spoken": "Food.",
+      "displayText": "Food.",
+      "style": "Warm, clear review modeling.",
+      "actingNotes": "05:43 — Crisp single-syllable recall."
+    },
+    "L04_s50_q3": {
+      "id": "L04_s50_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where's the food?",
+      "displayText": "Where's the food?",
+      "style": "Warm, inquisitive quiz prompt.",
+      "actingNotes": "19:08 — Gentle rising question."
+    },
+    "L04_s50_ok3": {
+      "id": "L04_s50_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 50,
+      "spoken": "<cheer> HERE! <short pause> Food! Good job!",
+      "displayText": "Here! Food! Good job!",
+      "style": "Happy, uplifting praise.",
+      "actingNotes": "19:13 — Bright positive reinforcement."
+    },
+    "L04_s50_tap3": {
+      "id": "L04_s50_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's food.",
+      "displayText": "That's food.",
+      "style": "Steady, encouraging confirmation.",
+      "actingNotes": "19:13 — Calm label check."
+    },
+    "L04_s50_i4": {
+      "id": "L04_s50_i4",
+      "role": "review_item",
+      "slideIdx": 50,
+      "spoken": "Clothes.",
+      "displayText": "Clothes.",
+      "style": "Crisp, clear review pronunciation.",
+      "actingNotes": "06:27 — Distinct, unhurried modeling."
+    },
+    "L04_s50_q4": {
+      "id": "L04_s50_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where are the clothes?",
+      "displayText": "Where are the clothes?",
+      "style": "Rising plural quiz prompt.",
+      "actingNotes": "19:15 — Clear plural search prompt."
+    },
+    "L04_s50_ok4": {
+      "id": "L04_s50_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 50,
+      "spoken": "<cheer> HERE! <short pause> Clothes! Good job!",
+      "displayText": "Here! Clothes! Good job!",
+      "style": "Bright, rewarding praise.",
+      "actingNotes": "19:17 — Warm encouragement."
+    },
+    "L04_s50_tap4": {
+      "id": "L04_s50_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's clothes.",
+      "displayText": "That's clothes.",
+      "style": "Clear, calm confirmation.",
+      "actingNotes": "19:17 — Steady label confirmation."
+    },
+    "L04_s50_i5": {
+      "id": "L04_s50_i5",
+      "role": "review_item",
+      "slideIdx": 50,
+      "spoken": "Ball.",
+      "displayText": "Ball.",
+      "style": "Bouncy, crisp single-word review.",
+      "actingNotes": "07:31 — Clear rounded vowel."
+    },
+    "L04_s50_q5": {
+      "id": "L04_s50_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where's the ball?",
+      "displayText": "Where's the ball?",
+      "style": "Playful, rising quiz question.",
+      "actingNotes": "19:33 — Light searching pitch."
+    },
+    "L04_s50_ok5": {
+      "id": "L04_s50_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 50,
+      "spoken": "<cheer> HERE! <short pause> Ball! Good job!",
+      "displayText": "Here! Ball! Good job!",
+      "style": "Cheerful, energetic praise.",
+      "actingNotes": "19:35 — Upbeat celebration."
+    },
+    "L04_s50_tap5": {
+      "id": "L04_s50_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's ball.",
+      "displayText": "That's ball.",
+      "style": "Friendly, clear confirmation.",
+      "actingNotes": "19:35 — Steady confirmation."
+    },
+    "L04_s50_i6": {
+      "id": "L04_s50_i6",
+      "role": "review_item",
+      "slideIdx": 50,
+      "spoken": "Rock.",
+      "displayText": "Rock.",
+      "style": "Firm, crisp single-word modeling.",
+      "actingNotes": "08:24 — Clean final 'k' release."
+    },
+    "L04_s50_q6": {
+      "id": "L04_s50_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where's the rock?",
+      "displayText": "Where's the rock?",
+      "style": "Curious rising quiz prompt.",
+      "actingNotes": "19:22 — Clear search question."
+    },
+    "L04_s50_ok6": {
+      "id": "L04_s50_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 50,
+      "spoken": "<cheer> HERE! <short pause> Rock! Good job!",
+      "displayText": "Here! Rock! Good job!",
+      "style": "Warm, approving praise.",
+      "actingNotes": "19:24 — Happy affirmation."
+    },
+    "L04_s50_tap6": {
+      "id": "L04_s50_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's rock.",
+      "displayText": "That's rock.",
+      "style": "Calm, steady confirmation.",
+      "actingNotes": "19:24 — Simple confirmation."
+    },
+    "L04_s50_i7": {
+      "id": "L04_s50_i7",
+      "role": "review_item",
+      "slideIdx": 50,
+      "spoken": "Egg.",
+      "displayText": "Egg.",
+      "style": "Clean, bright single-word review.",
+      "actingNotes": "09:28 — Crisp vowel onset."
+    },
+    "L04_s50_q7": {
+      "id": "L04_s50_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where's the egg?",
+      "displayText": "Where's the egg?",
+      "style": "Gentle, rising quiz prompt.",
+      "actingNotes": "19:25 — Light search inflection."
+    },
+    "L04_s50_ok7": {
+      "id": "L04_s50_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 50,
+      "spoken": "<cheer> HERE! <short pause> Egg! Good job!",
+      "displayText": "Here! Egg! Good job!",
+      "style": "Bright, encouraging praise.",
+      "actingNotes": "19:27 — Warm celebratory tone."
+    },
+    "L04_s50_tap7": {
+      "id": "L04_s50_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's egg.",
+      "displayText": "That's egg.",
+      "style": "Clear, gentle confirmation.",
+      "actingNotes": "19:27 — Steady label check."
+    },
+    "L04_s50_i8": {
+      "id": "L04_s50_i8",
+      "role": "review_item",
+      "slideIdx": 50,
+      "spoken": "Star.",
+      "displayText": "Star.",
+      "style": "Bright, clear single-word review.",
+      "actingNotes": "10:00 — Gentle sparkle in tone."
+    },
+    "L04_s50_q8": {
+      "id": "L04_s50_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where's the star?",
+      "displayText": "Where's the star?",
+      "style": "Soft, curious rising prompt.",
+      "actingNotes": "19:36 — Inquisitive search tone."
+    },
+    "L04_s50_ok8": {
+      "id": "L04_s50_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 50,
+      "spoken": "<cheer> HERE! <short pause> Star! Good job!",
+      "displayText": "Here! Star! Good job!",
+      "style": "Warm, enthusiastic praise.",
+      "actingNotes": "19:38 — Joyful reinforcement."
+    },
+    "L04_s50_tap8": {
+      "id": "L04_s50_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's star.",
+      "displayText": "That's star.",
+      "style": "Friendly, steady confirmation.",
+      "actingNotes": "19:38 — Calm confirmation."
+    },
+    "L04_s50_i9": {
+      "id": "L04_s50_i9",
+      "role": "review_item",
+      "slideIdx": 50,
+      "spoken": "Starfish.",
+      "displayText": "Starfish.",
+      "style": "Smooth, clear compound-word review.",
+      "actingNotes": "13:07 — Clean stress on 'Star'."
+    },
+    "L04_s50_q9": {
+      "id": "L04_s50_q9",
+      "role": "review_quiz_prompt",
+      "slideIdx": 50,
       "spoken": "Where's the starfish?",
       "displayText": "Where's the starfish?",
-      "style": "Inquiring prompt.",
-      "actingNotes": "13:11 — points to starfish."
+      "style": "Playful, rising quiz question.",
+      "actingNotes": "19:07 — Crisp search inflection."
     },
-    "L04_s9_ok10": {
-      "id": "L04_s9_ok10",
+    "L04_s50_ok9": {
+      "id": "L04_s50_ok9",
       "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "Here! starfish! Good job!",
-      "displayText": "Here! starfish! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "13:12 — taps starfish."
+      "slideIdx": 50,
+      "spoken": "<cheer> HERE! <short pause> Starfish! Good job!",
+      "displayText": "Here! Starfish! Good job!",
+      "style": "Bright, joyful praise.",
+      "actingNotes": "19:13 — Enthusiastic celebration."
     },
-    "L04_s9_tap10": {
-      "id": "L04_s9_tap10",
+    "L04_s50_tap9": {
+      "id": "L04_s50_tap9",
       "role": "review_quiz_tap",
-      "slideIdx": 9,
+      "slideIdx": 50,
       "spoken": "That's starfish.",
       "displayText": "That's starfish.",
-      "style": "Affirming statement.",
-      "actingNotes": "13:13 — nods."
+      "style": "Clear, affirming tap confirmation.",
+      "actingNotes": "19:13 — Steady label confirmation."
+    },
+    "L04_s50_i10": {
+      "id": "L04_s50_i10",
+      "role": "review_item",
+      "slideIdx": 50,
+      "spoken": "Baby clothes.",
+      "displayText": "Baby clothes.",
+      "style": "Warm, tender compound-noun modeling.",
+      "actingNotes": "16:57 — Soft, affectionate cadence."
+    },
+    "L04_s50_q10": {
+      "id": "L04_s50_q10",
+      "role": "review_quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where are the baby clothes?",
+      "displayText": "Where are the baby clothes?",
+      "style": "Warm, rising plural quiz prompt.",
+      "actingNotes": "19:15 — Gentle plural search question."
+    },
+    "L04_s50_ok10": {
+      "id": "L04_s50_ok10",
+      "role": "review_quiz_hit",
+      "slideIdx": 50,
+      "spoken": "<cheer> HERE! <short pause> Baby clothes! Good job!",
+      "displayText": "Here! Baby clothes! Good job!",
+      "style": "Sweet, delighted praise.",
+      "actingNotes": "19:17 — Warm, encouraging praise."
+    },
+    "L04_s50_tap10": {
+      "id": "L04_s50_tap10",
+      "role": "review_quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's baby clothes.",
+      "displayText": "That's baby clothes.",
+      "style": "Gentle, reassuring confirmation.",
+      "actingNotes": "19:17 — Calm confirmation."
+    },
+    "L04_s50_i11": {
+      "id": "L04_s50_i11",
+      "role": "review_item",
+      "slideIdx": 50,
+      "spoken": "Cat food.",
+      "displayText": "Cat food.",
+      "style": "Crisp, clear compound-noun review.",
+      "actingNotes": "18:18 — Clear stress on 'Cat'."
+    },
+    "L04_s50_q11": {
+      "id": "L04_s50_q11",
+      "role": "review_quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where's the cat food?",
+      "displayText": "Where's the cat food?",
+      "style": "Bright, curious rising quiz prompt.",
+      "actingNotes": "19:08 — Friendly search question."
+    },
+    "L04_s50_ok11": {
+      "id": "L04_s50_ok11",
+      "role": "review_quiz_hit",
+      "slideIdx": 50,
+      "spoken": "<cheer> HERE! <short pause> Cat food! Good job!",
+      "displayText": "Here! Cat food! Good job!",
+      "style": "Upbeat, warm concluding praise.",
+      "actingNotes": "19:45 — Happy final quiz reinforcement."
+    },
+    "L04_s50_tap11": {
+      "id": "L04_s50_tap11",
+      "role": "review_quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's cat food.",
+      "displayText": "That's cat food.",
+      "style": "Clear, approving final confirmation.",
+      "actingNotes": "19:45 — Warm, steady closure."
     }
   }
 }

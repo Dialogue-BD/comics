@@ -1,804 +1,1881 @@
 {
   "lessonId": "L03",
   "youtubeId": "VxhXtgkEkNE",
-  "model": "gemini-3.5-flash-lite",
-  "fps": 0.2,
-  "directedAt": "2026-12-07T16:12:33Z",
-  "lessonSummary": "Lesson 3 covers English plurals and demonstratives like this, that, these, and those, comparing singular and plural nouns such as man and men, woman and women, person and people, kid and kids, water, book, and glass.",
+  "model": "gemini-4-hydrogen",
+  "fps": 1.0,
+  "directedAt": "2026-12-07T19:54:37Z",
+  "lessonSummary": "Lesson 3 introduces singular and plural nouns (including irregular plurals man/men, woman/women, person/people, and unchanged fish), the words book, water, glass, kid, and baby zebra, the prepositions of and for, and demonstrative pronouns this/that/these/those paired with is/are.",
   "usageMetadata": {
-    "initial_input_tokens": 56948,
     "input_tokens_by_modality": [
       {
         "modality": "text",
-        "tokens": 6462
+        "tokens": 21042
       },
       {
         "modality": "video",
-        "tokens": 50486
+        "tokens": 133539
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 20223
       }
     ],
     "total_cached_tokens": 0,
-    "total_input_tokens": 56948,
-    "total_output_tokens": 6797,
-    "total_thought_tokens": 0,
-    "total_tokens": 63745,
-    "total_tool_use_tokens": 0
+    "total_input_tokens": 154581,
+    "total_output_tokens": 20223,
+    "total_thought_tokens": 3000,
+    "total_tokens": 177804,
+    "total_tool_use_tokens": 0,
+    "initial_input_tokens": 154581
   },
-  "estimatedUsd": 0.03408,
+  "estimatedUsd": 0.40604,
   "clips": {
     "L03_s0_title": {
       "id": "L03_s0_title",
       "role": "title",
       "slideIdx": 0,
-      "spoken": "Hi! I am Maya. I am a person. And look, people! Let us learn plurals!",
-      "displayText": "Hi! I'm Maya. I'm a person. And look, people! Let's learn plurals!",
-      "style": "Warm, welcoming, and upbeat tone with an inviting smile and natural pacing to introduce the lesson topic.",
-      "actingNotes": "00:00 — Maya smiles brightly, gesturing to herself then sweeping her hand outward for plurals."
+      "spoken": "Lesson three. <short pause> Hello! <short pause> Who am I? <short pause> I'm Maya!",
+      "displayText": "Lesson three. Hello! Who am I? I'm Maya!",
+      "style": "Warm, welcoming mid-high pitch with bright opening energy. Crisp upward curiosity on the self-question followed by a cheerful, smiling self-reveal.",
+      "actingNotes": "00:01 — holds up three fingers smiling, waves warmly on Hello, points thumb to chest with an inquisitive tilt on Who am I, then beams brightly."
     },
     "L03_s1_i0": {
       "id": "L03_s1_i0",
-      "role": "contrast_item",
+      "role": "intro_item",
       "slideIdx": 1,
-      "spoken": "This is a dog.",
-      "displayText": "This is a dog.",
-      "style": "Clear, gentle, and deliberate tone emphasizing the singular subject.",
-      "actingNotes": "06:49 — Holds up 1 finger with a warm, encouraging smile."
-    },
-    "L03_s1_i1": {
-      "id": "L03_s1_i1",
-      "role": "contrast_item",
-      "slideIdx": 1,
-      "spoken": "These ARE dogs.",
-      "displayText": "These ARE dogs.",
-      "style": "Enthusiastic and expansive tone with stress on ARE to highlight plurality.",
-      "actingNotes": "06:50 — Sweeps open hand across multiple fingers to show plural items."
+      "spoken": "Who is this? <short pause> Who is this? <long pause> This is Superman. <short pause> Superman.",
+      "displayText": "Who is this? Who is this? This is Superman. Superman.",
+      "style": "Inquisitive, slightly hushed opening questions with rising inflection, pausing before a bold, heroic, triumphant reveal on the superhero name.",
+      "actingNotes": "00:10 — voiceover over flying Superman graphic; repeats the question at a slightly higher pitch, then delivers Superman cleanly as fanfare plays."
     },
     "L03_s2_i0": {
       "id": "L03_s2_i0",
-      "role": "contrast_item",
+      "role": "intro_item",
       "slideIdx": 2,
-      "spoken": "THESE are books.",
-      "displayText": "THESE are books.",
-      "style": "Firm, close-range vocal placement with emphasis on THESE.",
-      "actingNotes": "13:53 — Puts hand close to chest to signal near objects."
+      "spoken": "Who's that? <short pause> Is that Superman? <long pause> <sigh> No, that's NOT Superman.",
+      "displayText": "Who's that? Is that Superman? No, that's not Superman.",
+      "style": "Excited gasp and breathless anticipation on the questions, dropping into gentle, playful disappointment and clear stress on NOT.",
+      "actingNotes": "00:21 — gasps and leans in pointing far at the caped silhouette, clasps hands eagerly, then shakes head with a wry grin on no."
     },
     "L03_s2_i1": {
       "id": "L03_s2_i1",
-      "role": "contrast_item",
+      "role": "intro_item",
       "slideIdx": 2,
-      "spoken": "THOSE are houses.",
-      "displayText": "THOSE are houses.",
-      "style": "Stretched vowel and projecting voice pointing into the distance.",
-      "actingNotes": "14:05 — Points far across the room to signal distant objects."
+      "spoken": "What's that? <short pause> Is that a horse? <long pause> No, no, that's NOT a horse. <short pause> That's a zebra.",
+      "displayText": "What's that? Is that a horse? No, no, that's not a horse. That's a zebra.",
+      "style": "Curious, squinting wonder on the first questions, then light, amused correction stressing NOT before a clear, crisp introduction of zebra.",
+      "actingNotes": "00:38 — gasps softly pointing far into the savanna, leans forward to check, shakes head with a gentle smile, and taps finger on zebra."
+    },
+    "L03_s2_i2": {
+      "id": "L03_s2_i2",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Aw, a baby zebra. <short pause> It's a baby zebra.",
+      "displayText": "Aw, a baby zebra. It's a baby zebra.",
+      "style": "Tender, softened, affectionate tone with a gentle downward sigh on Aw and warm, slow pacing.",
+      "actingNotes": "00:56 — voice softens into a sweet, melting coo over the close-up of the foal standing beside its mother."
     },
     "L03_s3_i0": {
       "id": "L03_s3_i0",
-      "role": "contrast_item",
+      "role": "intro_item",
       "slideIdx": 3,
-      "spoken": "1 MAN. Man.",
-      "displayText": "1 man. man",
-      "style": "Clear, crisp articulation focusing on the singular vowel sound.",
-      "actingNotes": "04:25 — Holds up 1 finger, tilting head with friendly curiosity."
+      "spoken": "What's this? <short pause> What's this? <long pause> This is a book. <short pause> Book.",
+      "displayText": "What's this? What's this? This is a book. Book.",
+      "style": "Bright, playful mystery on the questions while fluttering pages, then steady, grounded clarity on book.",
+      "actingNotes": "01:05 — flips pages of a green hardcover near the camera with raised eyebrows, then hugs the book to her chest while announcing it."
     },
     "L03_s3_i1": {
       "id": "L03_s3_i1",
-      "role": "contrast_item",
+      "role": "intro_item",
       "slideIdx": 3,
-      "spoken": "2 MEN. Men.",
-      "displayText": "2 men. men",
-      "style": "Upbeat, contrasting tone highlighting the vowel shift to plural.",
-      "actingNotes": "04:30 — Holds up 2 fingers, accentuating the plural vowel change."
+      "spoken": "Book. <short pause> Book.",
+      "displayText": "Book. Book.",
+      "style": "Calm, steady voiceover cadence with crisp final consonant release and even spacing for visual absorption.",
+      "actingNotes": "01:18 — clear, unhurried voiceover over a close-up of a reader holding an open black hardcover book."
+    },
+    "L03_s3_i2": {
+      "id": "L03_s3_i2",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "Book. <short pause> Book.",
+      "displayText": "Book. Book.",
+      "style": "Measured, neutral-warm repetition matching the previous clip's rhythm to anchor the noun across different visuals.",
+      "actingNotes": "01:23 — steady voiceover as hands turn pages in an indexed dictionary and then another reader opens a book in a bookstore."
     },
     "L03_s4_i0": {
       "id": "L03_s4_i0",
-      "role": "contrast_item",
+      "role": "intro_item",
       "slideIdx": 4,
-      "spoken": "1 WOMAN. Woman.",
-      "displayText": "1 woman. woman",
-      "style": "Gentle, nurturing tone with clear pronunciation.",
-      "actingNotes": "04:55 — Holds up 1 finger while pointing to the singular figure."
+      "spoken": "What's this? <short pause> Is this a boy, <short pause> or a girl? <long pause> A boy. <short pause> This is a boy.",
+      "displayText": "What's this? Is this a boy, or a girl? A boy. This is a boy.",
+      "style": "Upward inflection on boy and falling-rising contrast on girl, followed by a decisive, affirming nod on the answer.",
+      "actingNotes": "01:34 — shrugs with open palm holding up a small wooden boy doll, points carefully between options, then smiles warmly on This is a boy."
     },
     "L03_s4_i1": {
       "id": "L03_s4_i1",
-      "role": "contrast_item",
+      "role": "intro_item",
       "slideIdx": 4,
-      "spoken": "2 WOMEN. Women.",
-      "displayText": "2 women. women",
-      "style": "Bright, engaging tone emphasizing the plural vowel change.",
-      "actingNotes": "04:58 — Holds up 2 fingers and smiles warmly at the camera."
+      "spoken": "Is this a fish, <short pause> or a bird? <long pause> A bird. <short pause> This is a bird, NOT a fish.",
+      "displayText": "Is this a fish, or a bird? A bird. This is a bird, not a fish.",
+      "style": "Playfully incredulous choice prompt, brightening immediately on bird with crisp contrastive emphasis on NOT.",
+      "actingNotes": "01:47 — holds up a bright red plush cardinal, widens eyes playfully on fish or a bird, and taps the bird cheerfully."
+    },
+    "L03_s4_i2": {
+      "id": "L03_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "This is a baby. <short pause> Is this a baby girl, <short pause> or a baby boy?",
+      "displayText": "This is a baby. Is this a baby girl, or a baby boy?",
+      "style": "Gentle, affectionate warmth suited to holding a baby, shifting smoothly into a lilting either-or question.",
+      "actingNotes": "02:06 — cradles a baby doll next to a real toddler girl in a purple bow, gesturing gently while looking warmly toward the camera."
+    },
+    "L03_s4_i3": {
+      "id": "L03_s4_i3",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "This is a baby girl. <short pause> A baby girl.",
+      "displayText": "This is a baby girl. A baby girl.",
+      "style": "Sweet, delighted confirmation with soft, smiling articulation and tender downward cadence.",
+      "actingNotes": "02:16 — smiles fondly down at the baby girl and doll, repeating the phrase gently as the toddler smiles back."
     },
     "L03_s5_i0": {
       "id": "L03_s5_i0",
-      "role": "contrast_item",
+      "role": "intro_item",
       "slideIdx": 5,
-      "spoken": "1 PERSON. A person.",
-      "displayText": "1 person. a person",
-      "style": "Calm, instructive tone pointing to a single figure.",
-      "actingNotes": "09:20 — Taps shoulder gently to signify one singular entity."
+      "spoken": "What's this? <long pause> This is water. <short pause> Water. <short pause> This is water.",
+      "displayText": "What's this? This is water. Water. This is water.",
+      "style": "Curious, slightly prolonged vowel on the question, then clear, smooth enunciation on water with gentle rhythmic repetition.",
+      "actingNotes": "02:23 — points down into a tall clear glass of water, wiggles fingers above the surface to show liquid, and holds the glass up proudly."
     },
     "L03_s5_i1": {
       "id": "L03_s5_i1",
-      "role": "contrast_item",
+      "role": "intro_item",
       "slideIdx": 5,
-      "spoken": "Many PEOPLE. People.",
-      "displayText": "many people. people",
-      "style": "Enthusiastic and broad vocal sweep emphasizing the irregular plural.",
-      "actingNotes": "09:44 — Sweeps both arms open toward the full group."
+      "spoken": "This is a glass of water. <short pause> A glass of water.",
+      "displayText": "This is a glass of water. A glass of water.",
+      "style": "Crisp, rhythmic phrasing with light emphasis on glass so learners distinguish the container from the liquid.",
+      "actingNotes": "02:37 — taps the outside of the tall glass with her fingernails twice so it clinks, then holds it steady at eye level."
     },
-    "L03_s6_i0": {
-      "id": "L03_s6_i0",
-      "role": "contrast_item",
+    "L03_s6_f0": {
+      "id": "L03_s6_f0",
+      "role": "form_step",
       "slideIdx": 6,
-      "spoken": "1 KID. A kid.",
-      "displayText": "1 kid. a kid",
-      "style": "Friendly, high-energy tone indicating a single child.",
-      "actingNotes": "11:35 — Holds hand at child height with an encouraging nod."
+      "spoken": "A glass of water. <short pause> This is a glass of water.",
+      "displayText": "A glass of water. This is a glass of water.",
+      "style": "Clear, deliberate teaching cadence highlighting the linking word of without sounding robotic.",
+      "actingNotes": "02:43 — taps the glass gently while highlighting of in the onscreen phrase, holding the glass upright."
     },
-    "L03_s6_i1": {
-      "id": "L03_s6_i1",
-      "role": "contrast_item",
+    "L03_s6_f1": {
+      "id": "L03_s6_f1",
+      "role": "form_step",
       "slideIdx": 6,
-      "spoken": "KIDS.",
-      "displayText": "kids",
-      "style": "Upbeat and lively tone celebrating the plural group.",
-      "actingNotes": "11:46 — Waves hands across multiple child figures."
+      "spoken": "A photo of Kiwi and me.",
+      "displayText": "A photo of Kiwi and me.",
+      "style": "Warm, fond tone with gentle stress on of to draw a parallel with a glass of water.",
+      "actingNotes": "02:46 — holds up a printed photograph of herself smiling with her green parrot perched on her finger."
+    },
+    "L03_s6_f2": {
+      "id": "L03_s6_f2",
+      "role": "form_step",
+      "slideIdx": 6,
+      "spoken": "This is a photo of a glass of water.",
+      "displayText": "This is a photo of a glass of water.",
+      "style": "Clear, slightly slower voiceover articulation connecting photo, of, and glass of water smoothly.",
+      "actingNotes": "04:12 — camera shutter clicks as a Polaroid-style photo of a hand holding a glass of water lands on wood."
     },
     "L03_s7_i0": {
       "id": "L03_s7_i0",
       "role": "intro_item",
       "slideIdx": 7,
-      "spoken": "WATER.",
-      "displayText": "water",
-      "style": "Smooth, refreshing vocal tone with gentle emphasis.",
-      "actingNotes": "02:30 — Holds up glass of water, smiling brightly."
+      "spoken": "Water. <short pause> Water.",
+      "displayText": "Water. Water.",
+      "style": "Calm, soothing voiceover pace matching flowing underwater and stream imagery.",
+      "actingNotes": "03:06 — steady voiceover over sunlit ocean water and a rushing forest stream."
     },
     "L03_s7_i1": {
       "id": "L03_s7_i1",
       "role": "intro_item",
       "slideIdx": 7,
-      "spoken": "GLASS.",
-      "displayText": "glass",
-      "style": "Clear, crisp pronunciation with a friendly nod.",
-      "actingNotes": "02:37 — Taps the side of the glass lightly."
+      "spoken": "Glass. <short pause> Glass of water.",
+      "displayText": "Glass. Glass of water.",
+      "style": "Crisp, clean voiceover announcing the empty glass first, then adding of water as liquid pours in.",
+      "actingNotes": "03:23 — speaks Glass over an empty tumbler on a kitchen counter, then Glass of water as water streams in."
     },
-    "L03_s8_i0": {
-      "id": "L03_s8_i0",
+    "L03_s7_i2": {
+      "id": "L03_s7_i2",
       "role": "intro_item",
+      "slideIdx": 7,
+      "spoken": "This is water. <short pause> Oh, the water is COLD! <short pause> Ooh!",
+      "displayText": "This is water. Oh, the water is cold! Ooh!",
+      "style": "Bright, conversational outdoor energy, turning into a sudden playful shiver and high exclamation on COLD and Ooh.",
+      "actingNotes": "03:34 — crouching by a mountain creek with a bundled toddler, dips her hand into the stream, shakes water off, and shivers dramatically."
+    },
+    "L03_s8_f0": {
+      "id": "L03_s8_f0",
+      "role": "form_step",
       "slideIdx": 8,
-      "spoken": "BOOK.",
-      "displayText": "book",
-      "style": "Warm and engaging instructional tone.",
-      "actingNotes": "01:13 — Holds up a book and flips pages playfully."
+      "spoken": "Man. <short pause> Men. <short pause> Man, men. <short pause> Man, men.",
+      "displayText": "Man. Men. Man, men. Man, men.",
+      "style": "Clean, exaggerated vowel contrast: open, bright on man and tighter, shorter on men, alternating rhythmically.",
+      "actingNotes": "04:27 — holds one wooden man doll in her right hand and three in her left, bobbing each hand cleanly as she alternates words."
     },
-    "L03_s9_q0": {
-      "id": "L03_s9_q0",
-      "role": "quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where are the MEN?",
-      "displayText": "Where are the men?",
-      "style": "Rising inflection with playful curiosity on MEN.",
-      "actingNotes": "17:55 — Tilts head forward, pointing expectantly at the screen."
-    },
-    "L03_s9_ok0": {
-      "id": "L03_s9_ok0",
-      "role": "quiz_hit",
-      "slideIdx": 9,
-      "spoken": "HERE! MEN! Good job!",
-      "displayText": "Here! men! Good job!",
-      "style": "Enthusiastic, praising tone with high energy.",
-      "actingNotes": "17:56 — Nods energetically with a big approving smile."
-    },
-    "L03_s9_tap0": {
-      "id": "L03_s9_tap0",
-      "role": "quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That is men.",
-      "displayText": "That's men.",
-      "style": "Affirmative, clear concluding tone.",
-      "actingNotes": "17:58 — Points decisively at the correct group."
+    "L03_s8_f1": {
+      "id": "L03_s8_f1",
+      "role": "form_step",
+      "slideIdx": 8,
+      "spoken": "Woman. <short pause> Women. <short pause> Woman, women. <short pause> Woman, women.",
+      "displayText": "Woman. Women. Woman, women. Woman, women.",
+      "style": "Deliberate, easy-to-hear vowel contrast between rounded woman and bright, quick women with steady alternating rhythm.",
+      "actingNotes": "04:55 — holds up one female figure in a red dress on the right and three female dolls on the left, lifting each side in turn."
     },
     "L03_s9_i0": {
       "id": "L03_s9_i0",
-      "role": "intro_item",
+      "role": "contrast_item",
       "slideIdx": 9,
-      "spoken": "MEN.",
-      "displayText": "men",
-      "style": "Clear, reinforcing pronunciation.",
-      "actingNotes": "07:55 — Smiles warmly while pointing to the word caption."
-    },
-    "L03_s9_q1": {
-      "id": "L03_s9_q1",
-      "role": "quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where are the WOMEN?",
-      "displayText": "Where are the women?",
-      "style": "Playful, rising questioning tone.",
-      "actingNotes": "18:00 — Raises eyebrows with friendly engagement."
-    },
-    "L03_s9_ok1": {
-      "id": "L03_s9_ok1",
-      "role": "quiz_hit",
-      "slideIdx": 9,
-      "spoken": "HERE! WOMEN! Good job!",
-      "displayText": "Here! women! Good job!",
-      "style": "Bright, celebratory tone with warm praise.",
-      "actingNotes": "18:02 — Claps hands lightly in encouragement."
-    },
-    "L03_s9_tap1": {
-      "id": "L03_s9_tap1",
-      "role": "quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That is women.",
-      "displayText": "That's women.",
-      "style": "Satisfied, affirming tone.",
-      "actingNotes": "18:04 — Gestures cleanly to the target group."
+      "spoken": "man",
+      "displayText": "man",
+      "style": "Crisp, isolated singular pronunciation with clear open vowel and firm smile.",
+      "actingNotes": "04:48 — raises the single wooden man figure distinctly to camera."
     },
     "L03_s9_i1": {
       "id": "L03_s9_i1",
-      "role": "intro_item",
+      "role": "contrast_item",
       "slideIdx": 9,
-      "spoken": "WOMEN.",
-      "displayText": "women",
-      "style": "Clear, distinct articulation.",
-      "actingNotes": "08:05 — Nods approvingly at the camera."
-    },
-    "L03_s9_q2": {
-      "id": "L03_s9_q2",
-      "role": "quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where are the PEOPLE?",
-      "displayText": "Where are the people?",
-      "style": "Curious, inviting tone with rising pitch.",
-      "actingNotes": "10:09 — Sweeps hands wide across the scene."
-    },
-    "L03_s9_ok2": {
-      "id": "L03_s9_ok2",
-      "role": "quiz_hit",
-      "slideIdx": 9,
-      "spoken": "HERE! PEOPLE! Good job!",
-      "displayText": "Here! people! Good job!",
-      "style": "Upbeat, energetic praise.",
-      "actingNotes": "10:11 — Smiles broadly with an approving nod."
-    },
-    "L03_s9_tap2": {
-      "id": "L03_s9_tap2",
-      "role": "quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That is people.",
-      "displayText": "That's people.",
-      "style": "Clear, reassuring confirmation.",
-      "actingNotes": "10:13 — Points directly to the group illustration."
-    },
-    "L03_s9_i2": {
-      "id": "L03_s9_i2",
-      "role": "intro_item",
-      "slideIdx": 9,
-      "spoken": "PEOPLE.",
-      "displayText": "people",
-      "style": "Warm, inclusive instructional tone.",
-      "actingNotes": "10:10 — Holds open hands invitingly."
-    },
-    "L03_s9_q3": {
-      "id": "L03_s9_q3",
-      "role": "quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where are the KIDS?",
-      "displayText": "Where are the kids?",
-      "style": "Playful, energetic questioning voice.",
-      "actingNotes": "11:58 — Bounces slightly with engaging curiosity."
-    },
-    "L03_s9_ok3": {
-      "id": "L03_s9_ok3",
-      "role": "quiz_hit",
-      "slideIdx": 9,
-      "spoken": "HERE! KIDS! Good job!",
-      "displayText": "Here! kids! Good job!",
-      "style": "Enthusiastic and joyful praise.",
-      "actingNotes": "12:00 — Gives a cheerful thumbs up."
-    },
-    "L03_s9_tap3": {
-      "id": "L03_s9_tap3",
-      "role": "quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That is kids.",
-      "displayText": "That's kids.",
-      "style": "Clear, affirming confirmation.",
-      "actingNotes": "12:02 — Points to the children in the clip."
-    },
-    "L03_s9_i3": {
-      "id": "L03_s9_i3",
-      "role": "intro_item",
-      "slideIdx": 9,
-      "spoken": "KIDS.",
-      "displayText": "kids",
-      "style": "Lively, bright pronunciation.",
-      "actingNotes": "11:59 — Smiles with bright energy."
-    },
-    "L03_s9_q4": {
-      "id": "L03_s9_q4",
-      "role": "quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where is the BOOK?",
-      "displayText": "Where's the book?",
-      "style": "Curious, searching tone with rising inflection.",
-      "actingNotes": "19:46 — Looks around playfully searching for the book."
-    },
-    "L03_s9_ok4": {
-      "id": "L03_s9_ok4",
-      "role": "quiz_hit",
-      "slideIdx": 9,
-      "spoken": "HERE! BOOK! Good job!",
-      "displayText": "Here! book! Good job!",
-      "style": "Warm, encouraging tone of discovery.",
-      "actingNotes": "19:48 — Points happily at the open book."
-    },
-    "L03_s9_tap4": {
-      "id": "L03_s9_tap4",
-      "role": "quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That is book.",
-      "displayText": "That's book.",
-      "style": "Clear, satisfying confirmation.",
-      "actingNotes": "19:50 — Nods approvingly."
-    },
-    "L03_s9_i4": {
-      "id": "L03_s9_i4",
-      "role": "intro_item",
-      "slideIdx": 9,
-      "spoken": "BOOK.",
-      "displayText": "book",
-      "style": "Calm, inviting instructional voice.",
-      "actingNotes": "19:47 — Holds a book flat on her palm."
-    },
-    "L03_s9_q5": {
-      "id": "L03_s9_q5",
-      "role": "quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where is the GLASS OF WATER?",
-      "displayText": "Where's the glass of water?",
-      "style": "Inquisitive, melodic tone.",
-      "actingNotes": "20:04 — Gestures gracefully toward the glass."
-    },
-    "L03_s9_ok5": {
-      "id": "L03_s9_ok5",
-      "role": "quiz_hit",
-      "slideIdx": 9,
-      "spoken": "HERE! GLASS OF WATER! Good job!",
-      "displayText": "Here! glass of water! Good job!",
-      "style": "Enthusiastic, bright praise.",
-      "actingNotes": "20:06 — Smiles warmly with an encouraging nod."
-    },
-    "L03_s9_tap5": {
-      "id": "L03_s9_tap5",
-      "role": "quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That is glass of water.",
-      "displayText": "That's glass of water.",
-      "style": "Clear, affirming confirmation.",
-      "actingNotes": "20:08 — Points cleanly to the glass."
-    },
-    "L03_s9_i5": {
-      "id": "L03_s9_i5",
-      "role": "intro_item",
-      "slideIdx": 9,
-      "spoken": "GLASS OF WATER.",
-      "displayText": "glass of water",
-      "style": "Smooth, refreshing vocal tone.",
-      "actingNotes": "20:05 — Holds up a glass of water clearly."
-    },
-    "L03_s10_main": {
-      "id": "L03_s10_main",
-      "role": "tpr",
-      "slideIdx": 10,
-      "spoken": "Where are the people here? <short pause> Here! <short pause> Where is a book? Point! <short pause> Where is a phone? Point! <short pause> Where is a man or woman?",
-      "displayText": "Where are the people here? Here! Where's a book? Point! Where's a phone? Point! Where's a man or woman?",
-      "style": "Interactive, lively classroom game pacing with encouraging pauses for student pointing.",
-      "actingNotes": "17:20 — Sweeps arms invitingly across the screen, encouraging classroom participation."
-    },
-    "L03_s11_intro": {
-      "id": "L03_s11_intro",
-      "role": "review_intro",
-      "slideIdx": 11,
-      "spoken": "These, those, are, men, women, person, people, kid, kids, water, book, glass. Bye!",
-      "displayText": "These, those, are, men, women, person, people, kid, kids, water, book, glass. Bye!",
-      "style": "Rapid, upbeat review pace with cheerful sign-off energy.",
-      "actingNotes": "21:35 — Waves goodbye cheerfully with a bright, satisfied smile."
-    },
-    "L03_s11_i0": {
-      "id": "L03_s11_i0",
-      "role": "review_item",
-      "slideIdx": 11,
-      "spoken": "THESE, ARE.",
-      "displayText": "these, are",
-      "style": "Clear, crisp instructional emphasis.",
-      "actingNotes": "15:40 — Points to nearby items clearly."
-    },
-    "L03_s11_q0": {
-      "id": "L03_s11_q0",
-      "role": "review_quiz_prompt",
-      "slideIdx": 11,
-      "spoken": "Tap THESE!",
-      "displayText": "Tap: these!",
-      "style": "Encouraging, prompt-driven tone.",
-      "actingNotes": "15:42 — Gestures toward close-up objects."
-    },
-    "L03_s11_ok0": {
-      "id": "L03_s11_ok0",
-      "role": "review_quiz_hit",
-      "slideIdx": 11,
-      "spoken": "HERE! THESE! Good job!",
-      "displayText": "Here! these! Good job!",
-      "style": "Enthusiastic and warm praise.",
-      "actingNotes": "15:44 — Nods happily."
-    },
-    "L03_s11_tap0": {
-      "id": "L03_s11_tap0",
-      "role": "review_quiz_tap",
-      "slideIdx": 11,
-      "spoken": "That is these.",
-      "displayText": "That's these.",
-      "style": "Clear confirmation tone.",
-      "actingNotes": "15:45 — Points directly to the items."
-    },
-    "L03_s11_i1": {
-      "id": "L03_s11_i1",
-      "role": "review_item",
-      "slideIdx": 11,
-      "spoken": "THOSE.",
-      "displayText": "those",
-      "style": "Projecting tone pointing into distance.",
-      "actingNotes": "15:48 — Extends arm outward."
-    },
-    "L03_s11_q1": {
-      "id": "L03_s11_q1",
-      "role": "review_quiz_prompt",
-      "slideIdx": 11,
-      "spoken": "Tap THOSE!",
-      "displayText": "Tap: those!",
-      "style": "Engaging prompt voice.",
-      "actingNotes": "15:50 — Points far away."
-    },
-    "L03_s11_ok1": {
-      "id": "L03_s11_ok1",
-      "role": "review_quiz_hit",
-      "slideIdx": 11,
-      "spoken": "HERE! THOSE! Good job!",
-      "displayText": "Here! those! Good job!",
-      "style": "Warm, encouraging praise.",
-      "actingNotes": "15:52 — Smiles approvingly."
-    },
-    "L03_s11_tap1": {
-      "id": "L03_s11_tap1",
-      "role": "review_quiz_tap",
-      "slideIdx": 11,
-      "spoken": "That is those.",
-      "displayText": "That's those.",
-      "style": "Clear confirmation.",
-      "actingNotes": "15:54 — Nods with satisfaction."
-    },
-    "L03_s11_i2": {
-      "id": "L03_s11_i2",
-      "role": "review_item",
-      "slideIdx": 11,
-      "spoken": "MEN.",
+      "spoken": "men",
       "displayText": "men",
-      "style": "Clear, distinct articulation.",
-      "actingNotes": "16:15 — Points to the men figures."
+      "style": "Crisp, isolated plural pronunciation with bright, tight vowel contrast against man.",
+      "actingNotes": "04:49 — lifts the cluster of three wooden men figures with a clear nod."
     },
-    "L03_s11_q2": {
-      "id": "L03_s11_q2",
-      "role": "review_quiz_prompt",
+    "L03_s10_f0": {
+      "id": "L03_s10_f0",
+      "role": "form_step",
+      "slideIdx": 10,
+      "spoken": "House. <short pause> Houses. <short pause> House. <short pause> Houses.",
+      "displayText": "House. Houses. House. Houses.",
+      "style": "Clear, upbeat teaching rhythm with crisp final sibilant burst on the plural ending.",
+      "actingNotes": "05:23 — holds one miniature white toy house on the right and three colorful toy houses in her left palm."
+    },
+    "L03_s10_f1": {
+      "id": "L03_s10_f1",
+      "role": "form_step",
+      "slideIdx": 10,
+      "spoken": "Photo. <short pause> Photos. <short pause> Photo. <short pause> Photos.",
+      "displayText": "Photo. Photos. Photo. Photos.",
+      "style": "Smooth, bright delivery with a clear voiced z-like plural ending on photos.",
+      "actingNotes": "05:32 — holds a single portrait photo in one hand and fans out a stack of photos in the other."
+    },
+    "L03_s10_f2": {
+      "id": "L03_s10_f2",
+      "role": "form_step",
+      "slideIdx": 10,
+      "spoken": "Car. <short pause> Cars. <short pause> Car. <short pause> Cars.",
+      "displayText": "Car. Cars. Car. Cars.",
+      "style": "Playful, energetic contrast holding each vowel smoothly before adding the crisp plural ending.",
+      "actingNotes": "05:41 — displays one small silver toy car on the right, then lifts two toy cars together on the left."
+    },
+    "L03_s10_f3": {
+      "id": "L03_s10_f3",
+      "role": "form_step",
+      "slideIdx": 10,
+      "spoken": "Girl. <short pause> Girls. <short pause> Girls.",
+      "displayText": "Girl. Girls. Girls.",
+      "style": "Warm, encouraging tone repeating the plural clearly so the final s-sound is unmistakable.",
+      "actingNotes": "05:50 — holds up one yellow-dressed girl doll, then brings two matching girl dolls together smiling."
+    },
+    "L03_s10_f4": {
+      "id": "L03_s10_f4",
+      "role": "form_step",
+      "slideIdx": 10,
+      "spoken": "Boy. <short pause> Boys. <short pause> Boys.",
+      "displayText": "Boy. Boys. Boys.",
+      "style": "Clear, cheerful pitch curve matching girl/girls with an approachable, steady cadence.",
+      "actingNotes": "05:58 — holds one blue-shirted boy figure, then puts two identical boy dolls side by side."
+    },
+    "L03_s11_f0": {
+      "id": "L03_s11_f0",
+      "role": "form_step",
       "slideIdx": 11,
-      "spoken": "Where are the MEN?",
+      "spoken": "Book. <short pause> Books. <short pause> Book. <short pause> Books.",
+      "displayText": "Book. Books. Book. Books.",
+      "style": "Crisp, percussive consonant clarity, distinctly separating single book from plural books.",
+      "actingNotes": "06:04 — lifts one brown hardcover in her right hand and a thick stack of four books in her left."
+    },
+    "L03_s11_f1": {
+      "id": "L03_s11_f1",
+      "role": "form_step",
+      "slideIdx": 11,
+      "spoken": "Horse. <short pause> Horses. <short pause> Horse, horses.",
+      "displayText": "Horse. Horses. Horse, horses.",
+      "style": "Clear two-syllable plural ending on horses with lively, rhythmic pacing.",
+      "actingNotes": "06:17 — holds a single white toy horse, then lifts three dark toy horses in her left hand."
+    },
+    "L03_s11_f2": {
+      "id": "L03_s11_f2",
+      "role": "form_step",
+      "slideIdx": 11,
+      "spoken": "Phone. <short pause> Phones. <short pause> Phones.",
+      "displayText": "Phone. Phones. Phones.",
+      "style": "Smooth, everyday conversational tone with clean plural articulation on phones.",
+      "actingNotes": "06:26 — shows one smartphone screen facing camera, then holds up two smartphones side by side."
+    },
+    "L03_s11_f3": {
+      "id": "L03_s11_f3",
+      "role": "form_step",
+      "slideIdx": 11,
+      "spoken": "Glass. <short pause> Glass. <short pause> Glasses. <short pause> Glasses.",
+      "displayText": "Glass. Glass. Glasses. Glasses.",
+      "style": "Playful, bright cadence emphasizing the extra syllable in glasses as the props clink.",
+      "actingNotes": "06:35 — taps one small tumbler so it rings, then gently clinks two clear glasses together while smiling."
+    },
+    "L03_s11_f4": {
+      "id": "L03_s11_f4",
+      "role": "form_step",
+      "slideIdx": 11,
+      "spoken": "Dog. <short pause> Dogs. <short pause> Dogs.",
+      "displayText": "Dog. Dogs. Dogs.",
+      "style": "Friendly, open delivery gesturing smoothly from one dog image to a group.",
+      "actingNotes": "06:49 — holds out right hand beneath a golden retriever graphic, then spreads left hand under a pack of dogs."
+    },
+    "L03_s12_f0": {
+      "id": "L03_s12_f0",
+      "role": "form_step",
+      "slideIdx": 12,
+      "spoken": "Cat. <short pause> Cats. <short pause> Cats.",
+      "displayText": "Cat. Cats. Cats.",
+      "style": "Light, upbeat pacing with a crisp final s-sound on cats.",
+      "actingNotes": "06:58 — gestures to one lounging gray cat on the left, then spreads hand toward five cats on the right."
+    },
+    "L03_s12_f1": {
+      "id": "L03_s12_f1",
+      "role": "form_step",
+      "slideIdx": 12,
+      "spoken": "Baby. <short pause> Babies. <short pause> Babies.",
+      "displayText": "Baby. Babies. Babies.",
+      "style": "Warm, gentle affection in the voice while showing the plural ending on babies.",
+      "actingNotes": "07:08 — gestures fondly toward one baby image, then opens hand under three sitting babies."
+    },
+    "L03_s12_f2": {
+      "id": "L03_s12_f2",
+      "role": "form_step",
+      "slideIdx": 12,
+      "spoken": "Computer. <short pause> Computers.",
+      "displayText": "Computer. Computers.",
+      "style": "Clear, balanced three-syllable articulation with an easy plural finish.",
+      "actingNotes": "07:17 — palms open beneath one laptop graphic, then a laptop and desktop monitor."
+    },
+    "L03_s12_f3": {
+      "id": "L03_s12_f3",
+      "role": "form_step",
+      "slideIdx": 12,
+      "spoken": "Bird. <short pause> Birds. <short pause> Birds.",
+      "displayText": "Bird. Birds. Birds.",
+      "style": "Crisp, airy delivery matching the soaring birds graphic.",
+      "actingNotes": "07:27 — gestures beneath a single flying osprey, then toward a flock of four seagulls."
+    },
+    "L03_s12_f4": {
+      "id": "L03_s12_f4",
+      "role": "form_step",
+      "slideIdx": 12,
+      "spoken": "Fish. <short pause> Fish. <short pause> Fish. <short pause> Fish. <short pause> <chuckle> One fish, two fish.",
+      "displayText": "Fish. Fish. Fish. Fish. One fish, two fish.",
+      "style": "Cheeky, amused surprise with a raised eyebrow and light chuckle highlighting that the word stays identical.",
+      "actingNotes": "07:37 — holds one plush fish on the right and a bunch of four plush fish on the left, squinting playfully to show it stays fish."
+    },
+    "L03_s13_i0": {
+      "id": "L03_s13_i0",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "Men. <short pause> Men. <short pause> Men.",
+      "displayText": "Men. Men. Men.",
+      "style": "Steady, grounded voiceover pacing giving learners time to absorb the real-world scene.",
+      "actingNotes": "07:56 — calm voiceover as three adult men talk outdoors over a tablet."
+    },
+    "L03_s13_i1": {
+      "id": "L03_s13_i1",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "Women. <short pause> Women. <short pause> Women.",
+      "displayText": "Women. Women. Women.",
+      "style": "Warm, clear voiceover repeating the irregular plural naturally across the shot.",
+      "actingNotes": "08:05 — even-paced voiceover over three women chatting together outdoors."
+    },
+    "L03_s13_i2": {
+      "id": "L03_s13_i2",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "Men and women. <short pause> Men and women.",
+      "displayText": "Men and women. Men and women.",
+      "style": "Smooth, conversational rhythm linking both irregular plurals seamlessly.",
+      "actingNotes": "08:14 — natural voiceover over a mixed group of young men and women laughing together in a yard."
+    },
+    "L03_s14_i0": {
+      "id": "L03_s14_i0",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "Houses. <short pause> Houses.",
+      "displayText": "Houses. Houses.",
+      "style": "Unhurried, clear voiceover with crisp plural ending over an aerial street view.",
+      "actingNotes": "08:24 — smooth voiceover over a drone shot flying down a suburban street lined with homes."
+    },
+    "L03_s14_i1": {
+      "id": "L03_s14_i1",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "Cars. <short pause> Cars.",
+      "displayText": "Cars. Cars.",
+      "style": "Crisp, steady voiceover matching the busy highway rhythm.",
+      "actingNotes": "08:42 — clear voiceover over multiple lanes of evening freeway traffic."
+    },
+    "L03_s14_i2": {
+      "id": "L03_s14_i2",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "Phones. <short pause> Phones.",
+      "displayText": "Phones. Phones.",
+      "style": "Clean, bright voiceover over a tabletop array of mobile phones.",
+      "actingNotes": "08:49 — relaxed voiceover as four smartphones sit on a desk and one buzzes."
+    },
+    "L03_s14_i3": {
+      "id": "L03_s14_i3",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "Books. <short pause> Books.",
+      "displayText": "Books. Books.",
+      "style": "Measured, calm voiceover panning across stacks of paperbacks.",
+      "actingNotes": "08:55 — clear voiceover as the camera glides past tall stacks of books."
+    },
+    "L03_s14_i4": {
+      "id": "L03_s14_i4",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "Fish. <short pause> Fish.",
+      "displayText": "Fish. Fish.",
+      "style": "Light, wonder-filled voiceover reinforcing the unchanged plural form.",
+      "actingNotes": "09:03 — calm voiceover over a colorful school of blue-and-yellow reef fish."
+    },
+    "L03_s14_i5": {
+      "id": "L03_s14_i5",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "Photos. <short pause> Photos.",
+      "displayText": "Photos. Photos.",
+      "style": "Warm, unhurried voiceover as hands flip through a photo album.",
+      "actingNotes": "09:10 — gentle voiceover as someone turns pages filled with travel snapshots."
+    },
+    "L03_s15_i0": {
+      "id": "L03_s15_i0",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "A man is a person.",
+      "displayText": "A man is a person.",
+      "style": "Clear, explanatory cadence with gentle emphasis on person to introduce the umbrella noun.",
+      "actingNotes": "09:19 — points cleanly to a headshot of a smiling man as the label person appears."
+    },
+    "L03_s15_i1": {
+      "id": "L03_s15_i1",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "A woman is a person.",
+      "displayText": "A woman is a person.",
+      "style": "Matching warm rhythm, building the pattern smoothly from man to woman.",
+      "actingNotes": "09:23 — points up toward a smiling woman with glasses as person appears under her photo."
+    },
+    "L03_s15_i2": {
+      "id": "L03_s15_i2",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "A boy is a person.",
+      "displayText": "A boy is a person.",
+      "style": "Bright, steady pattern delivery keeping pitch open and inviting.",
+      "actingNotes": "09:27 — points to a smiling young boy in a blue shirt."
+    },
+    "L03_s15_i3": {
+      "id": "L03_s15_i3",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "A girl is a person.",
+      "displayText": "A girl is a person.",
+      "style": "Cheerful, consistent rhythm reinforcing the inclusive category word.",
+      "actingNotes": "09:30 — points toward a smiling girl with braids."
+    },
+    "L03_s15_i4": {
+      "id": "L03_s15_i4",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "A baby is a person.",
+      "displayText": "A baby is a person.",
+      "style": "Soft, smiling warmth on baby before landing firmly on person.",
+      "actingNotes": "09:34 — opens palm gently toward an infant lying on a blanket."
+    },
+    "L03_s16_f0": {
+      "id": "L03_s16_f0",
+      "role": "form_step",
+      "slideIdx": 16,
+      "spoken": "Person, <short pause> person, <short pause> person, <short pause> person, <short pause> person. <long pause> People. <short pause> People. <short pause> People.",
+      "displayText": "Person, person, person, person, person. People. People. People.",
+      "style": "Staccato counting beats for each single person, pausing before sweeping into a broad, inclusive, rounded delivery of people.",
+      "actingNotes": "09:53 — taps above each individual wooden doll one by one, then circles her hand widely around the whole group on people."
+    },
+    "L03_s17_i0": {
+      "id": "L03_s17_i0",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "People. <short pause> People.",
+      "displayText": "People. People.",
+      "style": "Clear, observant voiceover cadence as a bustling crowd walks past.",
+      "actingNotes": "10:09 — steady voiceover over a busy daytime crowd on a city street."
+    },
+    "L03_s17_i1": {
+      "id": "L03_s17_i1",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "People and phones. <short pause> People and phones.",
+      "displayText": "People and phones. People and phones.",
+      "style": "Smooth, natural pairing phrase with light stress on both nouns.",
+      "actingNotes": "10:16 — clear voiceover over a three-panel split screen of people scrolling on smartphones."
+    },
+    "L03_s17_i2": {
+      "id": "L03_s17_i2",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "People and computers. <short pause> People and computers.",
+      "displayText": "People and computers. People and computers.",
+      "style": "Even, rhythmic voiceover linking people and computers cleanly across a multi-tile video.",
+      "actingNotes": "10:25 — calm voiceover over a nine-grid montage of people working on laptops."
+    },
+    "L03_s18_i0": {
+      "id": "L03_s18_i0",
+      "role": "intro_item",
+      "slideIdx": 18,
+      "spoken": "Who is this person? <short pause> Who's this person? <short pause> Who's this man? <long pause> This is Abraham Lincoln.",
+      "displayText": "Who is this person? Who's this person? Who's this man? This is Abraham Lincoln.",
+      "style": "Curious, leaning-in questions transitioning naturally from Who is to Who's, then proud, clear identification.",
+      "actingNotes": "10:32 — holds up a five-dollar bill, pointing closely to Lincoln's portrait with raised brows, then beams on the reveal."
+    },
+    "L03_s18_i1": {
+      "id": "L03_s18_i1",
+      "role": "intro_item",
+      "slideIdx": 18,
+      "spoken": "Who is that person? <short pause> Who's that person? <long pause> That's Sam.",
+      "displayText": "Who is that person? Who's that person? That's Sam.",
+      "style": "Squinting curiosity pointing at a distant figure, brightening into happy recognition when he turns around.",
+      "actingNotes": "10:56 — points far toward a man walking away on a mountain trail, watches him turn, and smiles warmly on the name."
+    },
+    "L03_s19_i0": {
+      "id": "L03_s19_i0",
+      "role": "contrast_item",
+      "slideIdx": 19,
+      "spoken": "Boy, <short pause> girl, <short pause> boy, <short pause> girl. <short pause> Kid, <short pause> kid, <short pause> kid, <short pause> kid.",
+      "displayText": "Boy, girl, boy, girl. Kid, kid, kid, kid.",
+      "style": "Crisp, rhythmic pointing beats, first alternating boy and girl, then unifying all four under the upbeat beat of kid.",
+      "actingNotes": "11:33 — lines up four child dolls on a blue table and points down from above onto each head in rhythm."
+    },
+    "L03_s19_i1": {
+      "id": "L03_s19_i1",
+      "role": "contrast_item",
+      "slideIdx": 19,
+      "spoken": "Kids. <short pause> Kids. <short pause> Kids.",
+      "displayText": "Kids. Kids. Kids.",
+      "style": "Warm, sweeping plural emphasis circling all four children together.",
+      "actingNotes": "11:45 — circles her hand broadly over the row of four toy kids, emphasizing the plural s-sound."
+    },
+    "L03_s20_i0": {
+      "id": "L03_s20_i0",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "Kids and a baby bird. <short pause> A baby bird and kids.",
+      "displayText": "Kids and a baby bird. A baby bird and kids.",
+      "style": "Playful, delighted voice reversing the word order smoothly as a toy chick hops past.",
+      "actingNotes": "11:51 — winds up a fuzzy yellow chick that hops right across in front of the four child dolls."
+    },
+    "L03_s20_i1": {
+      "id": "L03_s20_i1",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "Girls and boys, <short pause> or kids. <short pause> Kids.",
+      "displayText": "Girls and boys, or kids. Kids.",
+      "style": "Cheerful, sunny outdoor energy highlighting the simpler umbrella word kids.",
+      "actingNotes": "11:59 — lively voiceover as six children run laughing across a grassy field toward the camera."
+    },
+    "L03_s21_f0": {
+      "id": "L03_s21_f0",
+      "role": "form_step",
+      "slideIdx": 21,
+      "spoken": "Who's that kid? <short pause> Who is, <short pause> who's that kid?",
+      "displayText": "Who's that kid? Who is, who's that kid?",
+      "style": "Playful curiosity pointing far, then slowing down for the clear breakdown from Who is into Who's.",
+      "actingNotes": "12:15 — points across a dry meadow toward a toddler in a blue shirt, then gestures to show Who and is squeezing into Who's."
+    },
+    "L03_s21_f1": {
+      "id": "L03_s21_f1",
+      "role": "form_step",
+      "slideIdx": 21,
+      "spoken": "That's Lily. <short pause> That kid is Lily.",
+      "displayText": "That's Lily. That kid is Lily.",
+      "style": "Warm, fond recognition with a gentle smile as the child turns in the field.",
+      "actingNotes": "12:30 — grins brightly and points toward the toddler, nodding affectionately."
+    },
+    "L03_s21_f2": {
+      "id": "L03_s21_f2",
+      "role": "form_step",
+      "slideIdx": 21,
+      "spoken": "Lily is a kid. <short pause> Is Lily a boy, <short pause> or a girl? <long pause> A girl! <short pause> Lily is a girl, NOT a boy.",
+      "displayText": "Lily is a kid. Is Lily a boy, or a girl? A girl! Lily is a girl, not a boy.",
+      "style": "Gentle conversational tone beside the toddler, teasingly upbeat on the question, then bright and emphatic on A girl and NOT.",
+      "actingNotes": "12:37 — sits beside the real toddler holding the red plush cardinal, shrugs playfully on boy or girl, and shakes finger smiling."
+    },
+    "L03_s22_i0": {
+      "id": "L03_s22_i0",
+      "role": "intro_item",
+      "slideIdx": 22,
+      "spoken": "This is a house for kids. <short pause> A house for kids.",
+      "displayText": "This is a house for kids. A house for kids.",
+      "style": "Cheerful, clear voiceover stressing for lightly to connect the playhouse to its purpose.",
+      "actingNotes": "12:56 — clear voiceover as a red arrow points to a colorful plastic backyard playhouse beside parents and a child."
+    },
+    "L03_s22_i1": {
+      "id": "L03_s22_i1",
+      "role": "intro_item",
+      "slideIdx": 22,
+      "spoken": "This is a car for kids. <short pause> A car for kids.",
+      "displayText": "This is a car for kids. A car for kids.",
+      "style": "Upbeat, smiling voiceover highlighting for as a toddler steers a miniature ride-on car.",
+      "actingNotes": "13:16 — clear voiceover over a red arrow pointing at a toddler's ride-on toy car."
+    },
+    "L03_s23_i0": {
+      "id": "L03_s23_i0",
+      "role": "contrast_item",
+      "slideIdx": 23,
+      "spoken": "this, <short pause> these. <short pause> This is a bird. <short pause> These are birds.",
+      "displayText": "this, these. This is a bird. These are birds.",
+      "style": "Crisp, clear contrast between short vowel in this and long smiling vowel in these while keeping the referent close.",
+      "actingNotes": "13:38 — taps right beside the plush red cardinal close to her hand, then models the plural nearby."
+    },
+    "L03_s23_i1": {
+      "id": "L03_s23_i1",
+      "role": "contrast_item",
+      "slideIdx": 23,
+      "spoken": "that, <short pause> those. <short pause> That's a fish. <short pause> Those are fish.",
+      "displayText": "that, those. That's a fish. Those are fish.",
+      "style": "Clean, directional contrast reaching outward vocally and pointing across the table for that and those.",
+      "actingNotes": "13:41 — extends her right arm far across the blue table toward the plush clownfish."
+    },
+    "L03_s24_f0": {
+      "id": "L03_s24_f0",
+      "role": "form_step",
+      "slideIdx": 24,
+      "spoken": "This, this, this. <short pause> These. <short pause> These.",
+      "displayText": "This, this, this. These. These.",
+      "style": "Three crisp, quick singular taps followed by a smooth, circled plural pronunciation of these.",
+      "actingNotes": "13:49 — taps the nearby glass, cardinal, and horse one at a time, then circles above all three together."
+    },
+    "L03_s24_f1": {
+      "id": "L03_s24_f1",
+      "role": "form_step",
+      "slideIdx": 24,
+      "spoken": "That, that, that. <short pause> Those. <short pause> Those.",
+      "displayText": "That, that, that. Those. Those.",
+      "style": "Three distinct outward points transitioning into a broad, open vowel on those.",
+      "actingNotes": "14:02 — points across the table to the distant boy doll, brown book, and clownfish, then sweeps hand toward all three."
+    },
+    "L03_s24_f2": {
+      "id": "L03_s24_f2",
+      "role": "form_step",
+      "slideIdx": 24,
+      "spoken": "This, that, these, those. <short pause> Th, th. <short pause> These, those.",
+      "displayText": "This, that, these, those. Th, th. These, those.",
+      "style": "Slow, hyper-clear phonetic demonstration buzzing the voiced th-sound cleanly before contrasting these and those.",
+      "actingNotes": "14:21 — tight close-up on her mouth showing her tongue gently between her teeth to voice the th-sound."
+    },
+    "L03_s25_i0": {
+      "id": "L03_s25_i0",
+      "role": "contrast_item",
+      "slideIdx": 25,
+      "spoken": "This man, <short pause> that man.",
+      "displayText": "This man, that man.",
+      "style": "Balanced two-beat contrast: grounded near focus on this man, reaching outward on that man.",
+      "actingNotes": "14:39 — touches right above the nearby man figure on the right, then points far to the man on the left."
+    },
+    "L03_s25_i1": {
+      "id": "L03_s25_i1",
+      "role": "contrast_item",
+      "slideIdx": 25,
+      "spoken": "These men, <short pause> those men.",
+      "displayText": "These men, those men.",
+      "style": "Clear plural contrast, lifting pitch slightly on these men and opening smoothly on those men.",
+      "actingNotes": "14:42 — circles fingers over two men close by, then points across to two men on the far side of the table."
+    },
+    "L03_s26_f0": {
+      "id": "L03_s26_f0",
+      "role": "form_step",
+      "slideIdx": 26,
+      "spoken": "This is a girl. <short pause> This is a girl. <short pause> These are girls. <short pause> These are girls.",
+      "displayText": "This is a girl. This is a girl. These are girls. These are girls.",
+      "style": "Clear, steady teaching cadence stressing is for one and smoothly shifting to are for two.",
+      "actingNotes": "15:27 — points with one finger to a single girl doll near her, then circles over two girl dolls on the blue table."
+    },
+    "L03_s26_f1": {
+      "id": "L03_s26_f1",
+      "role": "form_step",
+      "slideIdx": 26,
+      "spoken": "That is a boy. <short pause> Those are boys. <short pause> Those are boys.",
+      "displayText": "That is a boy. Those are boys. Those are boys.",
+      "style": "Clear outward contrast moving from singular That is to plural Those are with crisp agreement.",
+      "actingNotes": "15:33 — points across the table to one distant boy doll, then gestures toward two distant boy dolls."
+    },
+    "L03_s26_f2": {
+      "id": "L03_s26_f2",
+      "role": "form_step",
+      "slideIdx": 26,
+      "spoken": "Is, <short pause> are. <short pause> Is, <short pause> are. <short pause> These are girls, <short pause> those are boys.",
+      "displayText": "Is, are. Is, are. These are girls, those are boys.",
+      "style": "Crisp grammatical pairing contrasting singular is against plural are before sealing the rule in a full sentence.",
+      "actingNotes": "15:58 — holds up one finger on is and two fingers on are, smiling while pointing to the nearby girls and distant boys."
+    },
+    "L03_s27_i0": {
+      "id": "L03_s27_i0",
+      "role": "contrast_item",
+      "slideIdx": 27,
+      "spoken": "These are houses.",
+      "displayText": "These are houses.",
+      "style": "Crisp, clear near-plural statement with steady pacing.",
+      "actingNotes": "16:13 — circles fingers over four colorful miniature houses directly in front of her."
+    },
+    "L03_s27_i1": {
+      "id": "L03_s27_i1",
+      "role": "contrast_item",
+      "slideIdx": 27,
+      "spoken": "Those are men.",
+      "displayText": "Those are men.",
+      "style": "Clear far-plural statement reaching vocally toward the opposite side of the table.",
+      "actingNotes": "16:16 — points across the blue table toward the four standing wooden men dolls."
+    },
+    "L03_s28_i0": {
+      "id": "L03_s28_i0",
+      "role": "contrast_item",
+      "slideIdx": 28,
+      "spoken": "These are dogs.",
+      "displayText": "These are dogs.",
+      "style": "Warm, smiling near-plural delivery tapping above the toy dogs.",
+      "actingNotes": "16:25 — gestures right over a toy dog figurine and a fluffy tan plush puppy near her."
+    },
+    "L03_s28_i1": {
+      "id": "L03_s28_i1",
+      "role": "contrast_item",
+      "slideIdx": 28,
+      "spoken": "Those are women.",
+      "displayText": "Those are women.",
+      "style": "Clear, smooth far-plural contrast pointing across to the women figures.",
+      "actingNotes": "16:30 — points across the table toward the four female dolls in red and pink dresses."
+    },
+    "L03_s29_i0": {
+      "id": "L03_s29_i0",
+      "role": "contrast_item",
+      "slideIdx": 29,
+      "spoken": "These are kids.",
+      "displayText": "These are kids.",
+      "style": "Upbeat, friendly near-plural statement focusing closely on the four toy children.",
+      "actingNotes": "16:51 — circles above the four small kid dolls standing close to her right side."
+    },
+    "L03_s29_i1": {
+      "id": "L03_s29_i1",
+      "role": "contrast_item",
+      "slideIdx": 29,
+      "spoken": "Those are books.",
+      "displayText": "Those are books.",
+      "style": "Clear, steady far-plural contrast pointing out to the stack of books.",
+      "actingNotes": "16:55 — points across the table to the tall stack of hardcover books."
+    },
+    "L03_s30_ln0": {
+      "id": "L03_s30_ln0",
+      "role": "story_line",
+      "slideIdx": 30,
+      "spoken": "Maya: Sam, what are these?",
+      "displayText": "Maya: Sam, what are these?",
+      "style": "Friendly, conversational question directed across the desk with rising pitch on these.",
+      "actingNotes": "17:21 — turns smiling to Sam across the table, tapping her fingers right above the group of people dolls near her."
+    },
+    "L03_s30_ln1": {
+      "id": "L03_s30_ln1",
+      "role": "story_line",
+      "slideIdx": 30,
+      "spoken": "Sam: Those are people.",
+      "displayText": "Sam: Those are people.",
+      "style": "Calm, natural male response pointing back across the table with gentle emphasis on Those.",
+      "actingNotes": "17:25 — Sam points across the blue table toward the dolls near Maya and replies clearly."
+    },
+    "L03_s30_ln2": {
+      "id": "L03_s30_ln2",
+      "role": "story_line",
+      "slideIdx": 30,
+      "spoken": "Maya: What are those?",
+      "displayText": "Maya: What are those?",
+      "style": "Warm, inquisitive prompt pointing toward the items near Sam.",
+      "actingNotes": "17:28 — Maya extends her arm across the desk toward the four little houses near Sam."
+    },
+    "L03_s30_ln3": {
+      "id": "L03_s30_ln3",
+      "role": "story_line",
+      "slideIdx": 30,
+      "spoken": "Sam: These are houses.",
+      "displayText": "Sam: These are houses.",
+      "style": "Relaxed, affirming reply touching near himself on These.",
+      "actingNotes": "17:30 — Sam gestures right over the four houses sitting in front of him."
+    },
+    "L03_s30_ln4": {
+      "id": "L03_s30_ln4",
+      "role": "story_line",
+      "slideIdx": 30,
+      "spoken": "Maya: What's this?",
+      "displayText": "Maya: What's this?",
+      "style": "Quick, bright singular question tapping right beside the baby doll.",
+      "actingNotes": "17:34 — Maya points down at the baby doll sitting right next to her."
+    },
+    "L03_s30_ln5": {
+      "id": "L03_s30_ln5",
+      "role": "story_line",
+      "slideIdx": 30,
+      "spoken": "Sam: That's a baby.",
+      "displayText": "Sam: That's a baby.",
+      "style": "Friendly, easy response pointing across to the baby doll.",
+      "actingNotes": "17:36 — Sam points across the desk at the baby doll beside Maya."
+    },
+    "L03_s30_ln6": {
+      "id": "L03_s30_ln6",
+      "role": "story_line",
+      "slideIdx": 30,
+      "spoken": "Maya: And what's that?",
+      "displayText": "Maya: And what's that?",
+      "style": "Curious, connecting upward inflection pointing toward the glass on Sam's side.",
+      "actingNotes": "17:39 — Maya points across the table at the clear glass resting on its side near Sam."
+    },
+    "L03_s30_ln7": {
+      "id": "L03_s30_ln7",
+      "role": "story_line",
+      "slideIdx": 30,
+      "spoken": "Sam: This is a glass.",
+      "displayText": "Sam: This is a glass.",
+      "style": "Clear, steady answer lifting the glass slightly toward himself.",
+      "actingNotes": "17:41 — Sam picks up the clear glass close to him and holds it out briefly."
+    },
+    "L03_s30_ln8": {
+      "id": "L03_s30_ln8",
+      "role": "story_line",
+      "slideIdx": 30,
+      "spoken": "Maya: What are these?",
+      "displayText": "Maya: What are these?",
+      "style": "Warm, conversational plural prompt circling near her own side.",
+      "actingNotes": "17:53 — Maya points down to the group of wooden men dolls on her side of the table."
+    },
+    "L03_s30_ln9": {
+      "id": "L03_s30_ln9",
+      "role": "story_line",
+      "slideIdx": 30,
+      "spoken": "Sam: Those are men.",
+      "displayText": "Sam: Those are men.",
+      "style": "Clear, natural answer pointing across to the men figures.",
+      "actingNotes": "17:55 — Sam leans slightly and points across at the men dolls near Maya."
+    },
+    "L03_s30_ln10": {
+      "id": "L03_s30_ln10",
+      "role": "story_line",
+      "slideIdx": 30,
+      "spoken": "Maya: What are those?",
+      "displayText": "Maya: What are those?",
+      "style": "Upbeat, curious prompt pointing across toward Sam's side.",
+      "actingNotes": "17:59 — Maya points over toward the four women dolls standing in front of Sam."
+    },
+    "L03_s30_ln11": {
+      "id": "L03_s30_ln11",
+      "role": "story_line",
+      "slideIdx": 30,
+      "spoken": "Sam: These are women.",
+      "displayText": "Sam: These are women.",
+      "style": "Steady, friendly answer indicating the nearby dolls.",
+      "actingNotes": "18:02 — Sam gestures closely above the four women dolls right in front of him."
+    },
+    "L03_s31_ln0": {
+      "id": "L03_s31_ln0",
+      "role": "story_line",
+      "slideIdx": 31,
+      "spoken": "Sam: Maya, what are these?",
+      "displayText": "Sam: Maya, what are these?",
+      "style": "Friendly, inquisitive turn-swap prompt tapping right above his side of the desk.",
+      "actingNotes": "18:07 — Sam looks across at Maya and points down to the four wooden kids right in front of him."
+    },
+    "L03_s31_ln1": {
+      "id": "L03_s31_ln1",
+      "role": "story_line",
+      "slideIdx": 31,
+      "spoken": "Maya: Those are kids.",
+      "displayText": "Maya: Those are kids.",
+      "style": "Bright, clear answer pointing across the table toward the children figures.",
+      "actingNotes": "18:10 — Maya points across to the four kid dolls on Sam's side smiling warmly."
+    },
+    "L03_s31_ln2": {
+      "id": "L03_s31_ln2",
+      "role": "story_line",
+      "slideIdx": 31,
+      "spoken": "Sam: What are those?",
+      "displayText": "Sam: What are those?",
+      "style": "Playful, curious question pointing toward the colorful plush fish.",
+      "actingNotes": "18:12 — Sam points across the desk to the bouquet of plush fish Maya is holding."
+    },
+    "L03_s31_ln3": {
+      "id": "L03_s31_ln3",
+      "role": "story_line",
+      "slideIdx": 31,
+      "spoken": "Maya: These are fish.",
+      "displayText": "Maya: These are fish.",
+      "style": "Cheerful, smiling reply hugging the plush fish slightly closer.",
+      "actingNotes": "18:14 — Maya beams and shakes the plush fish gently near herself."
+    },
+    "L03_s31_ln4": {
+      "id": "L03_s31_ln4",
+      "role": "story_line",
+      "slideIdx": 31,
+      "spoken": "Sam: What are these?",
+      "displayText": "Sam: What are these?",
+      "style": "Relaxed, clear prompt resting beside the stack of books.",
+      "actingNotes": "18:18 — Sam taps the top of the stack of books sitting beside him."
+    },
+    "L03_s31_ln5": {
+      "id": "L03_s31_ln5",
+      "role": "story_line",
+      "slideIdx": 31,
+      "spoken": "Maya: Those are books.",
+      "displayText": "Maya: Those are books.",
+      "style": "Prompt, friendly confirmation pointing across to Sam's stack.",
+      "actingNotes": "18:19 — Maya points across the table at the pile of books near Sam."
+    },
+    "L03_s31_ln6": {
+      "id": "L03_s31_ln6",
+      "role": "story_line",
+      "slideIdx": 31,
+      "spoken": "Sam: What's that?",
+      "displayText": "Sam: What's that?",
+      "style": "Crisp, clear singular question pointing across to the glass.",
+      "actingNotes": "18:22 — Sam points across the desk to the tall glass of water next to Maya."
+    },
+    "L03_s31_ln7": {
+      "id": "L03_s31_ln7",
+      "role": "story_line",
+      "slideIdx": 31,
+      "spoken": "Maya: This is a glass of water.",
+      "displayText": "Maya: This is a glass of water.",
+      "style": "Warm, satisfied answer lifting the glass before taking a sip.",
+      "actingNotes": "18:24 — Maya picks up the glass of water near her, smiles, and lifts it to take a sip."
+    },
+    "L03_s31_ln8": {
+      "id": "L03_s31_ln8",
+      "role": "story_line",
+      "slideIdx": 31,
+      "spoken": "Sam: Maya, what are these?",
+      "displayText": "Sam: Maya, what are these?",
+      "style": "Engaged, conversational question hovering over the toy horses.",
+      "actingNotes": "18:28 — Sam gestures right over the brown and black toy horses in front of him."
+    },
+    "L03_s31_ln9": {
+      "id": "L03_s31_ln9",
+      "role": "story_line",
+      "slideIdx": 31,
+      "spoken": "Maya: Those are horses.",
+      "displayText": "Maya: Those are horses.",
+      "style": "Clear, crisp reply pointing across the desk at the horses.",
+      "actingNotes": "18:31 — Maya points across the table toward the two toy horses."
+    },
+    "L03_s31_ln10": {
+      "id": "L03_s31_ln10",
+      "role": "story_line",
+      "slideIdx": 31,
+      "spoken": "Sam: What are those?",
+      "displayText": "Sam: What are those?",
+      "style": "Curious, outward question pointing to the pair of glasses.",
+      "actingNotes": "18:33 — Sam points across to the two clear glasses of water next to Maya."
+    },
+    "L03_s31_ln11": {
+      "id": "L03_s31_ln11",
+      "role": "story_line",
+      "slideIdx": 31,
+      "spoken": "Maya: These are glasses of water.",
+      "displayText": "Maya: These are glasses of water.",
+      "style": "Clear, natural plural phrasing smoothly articulating glasses of water.",
+      "actingNotes": "18:35 — Maya taps near the two glasses of water right in front of her."
+    },
+    "L03_s31_ln12": {
+      "id": "L03_s31_ln12",
+      "role": "story_line",
+      "slideIdx": 31,
+      "spoken": "Sam: And those?",
+      "displayText": "Sam: And those?",
+      "style": "Short, lively follow-up prompt pointing further to the birds.",
+      "actingNotes": "18:39 — Sam points past the glasses toward the group of bird toys beside Maya."
+    },
+    "L03_s31_ln13": {
+      "id": "L03_s31_ln13",
+      "role": "story_line",
+      "slideIdx": 31,
+      "spoken": "Maya: These are birds.",
+      "displayText": "Maya: These are birds.",
+      "style": "Bright, cheerful closing answer touching near the bird toys.",
+      "actingNotes": "18:41 — Maya points down over the plush cardinal and small bird figurines near her."
+    },
+    "L03_s32_i0": {
+      "id": "L03_s32_i0",
+      "role": "intro_item",
+      "slideIdx": 32,
+      "spoken": "Who are those people? <long pause> That's Sam and Lily. <short pause> Sam and Lily.",
+      "displayText": "Who are those people? That's Sam and Lily. Sam and Lily.",
+      "style": "Curious squinting question pointing across a wide field, softening into warm recognition when spotting them walking hand-in-hand.",
+      "actingNotes": "18:47 — points far into a grassy field toward a distant man and small child walking together, smiling brightly on the reveal."
+    },
+    "L03_s32_i1": {
+      "id": "L03_s32_i1",
+      "role": "intro_item",
+      "slideIdx": 32,
+      "spoken": "<cheer> I'm Superman! <short pause> I'm Superman!",
+      "displayText": "I'm Superman! I'm Superman!",
+      "style": "Playful, breathless child-like hero voice filled with joyful whooshing energy.",
+      "actingNotes": "19:00 — lively voiceover with playful swoosh sound effects as a young boy in a red cape runs across a sunlit meadow."
+    },
+    "L03_s33_i0": {
+      "id": "L03_s33_i0",
+      "role": "intro_item",
+      "slideIdx": 33,
+      "spoken": "A bird and water. <short pause> Who is this bird? <short pause> This is Kiwi.",
+      "displayText": "A bird and water. Who is this bird? This is Kiwi.",
+      "style": "Affectionate, proud pet-owner warmth with bright rising curiosity on the question.",
+      "actingNotes": "19:09 — fond voiceover as a bright green parrot dips its beak into a clear bowl of water."
+    },
+    "L03_s33_i1": {
+      "id": "L03_s33_i1",
+      "role": "intro_item",
+      "slideIdx": 33,
+      "spoken": "Lily and water. <short pause> Lily and water.",
+      "displayText": "Lily and water. Lily and water.",
+      "style": "Gentle, tender voiceover watching a toddler splash her hand in shallow pond water.",
+      "actingNotes": "19:21 — warm, relaxed voiceover as a child in a pink coat splashes fingers along the water's edge."
+    },
+    "L03_s33_i2": {
+      "id": "L03_s33_i2",
+      "role": "intro_item",
+      "slideIdx": 33,
+      "spoken": "Women and horses and water.",
+      "displayText": "Women and horses and water.",
+      "style": "Breezy, rhythmic phrasing connecting all three nouns smoothly across ocean waves.",
+      "actingNotes": "19:36 — open, cheerful voiceover as two women gallop horses along the wet surf at the beach."
+    },
+    "L03_s33_i3": {
+      "id": "L03_s33_i3",
+      "role": "intro_item",
+      "slideIdx": 33,
+      "spoken": "A girl and a book. <short pause> A girl and a book.",
+      "displayText": "A girl and a book. A girl and a book.",
+      "style": "Light, sunny voiceover matching a peaceful outdoor reading scene.",
+      "actingNotes": "19:46 — calm, smiling voiceover as a young girl lies on green grass reading an open picture book."
+    },
+    "L03_s34_i0": {
+      "id": "L03_s34_i0",
+      "role": "intro_item",
+      "slideIdx": 34,
+      "spoken": "People and horses. <short pause> People and horses.",
+      "displayText": "People and horses. People and horses.",
+      "style": "Steady, clear voiceover combining the two plural nouns naturally.",
+      "actingNotes": "19:55 — even-paced voiceover as four riders guide horses through a misty meadow."
+    },
+    "L03_s34_i1": {
+      "id": "L03_s34_i1",
+      "role": "intro_item",
+      "slideIdx": 34,
+      "spoken": "A boy and a glass of water.",
+      "displayText": "A boy and a glass of water.",
+      "style": "Clear, natural voiceover smoothly linking the singular noun and the prepositional phrase.",
+      "actingNotes": "20:03 — calm voiceover as a young boy raises a fluted glass and takes a drink."
+    },
+    "L03_s34_i2": {
+      "id": "L03_s34_i2",
+      "role": "intro_item",
+      "slideIdx": 34,
+      "spoken": "People and cars. <short pause> People and cars.",
+      "displayText": "People and cars. People and cars.",
+      "style": "Upbeat, observational voiceover over a casual parking-lot car meet.",
+      "actingNotes": "20:13 — clear voiceover over an overhead shot of spectators walking between parked classic cars."
+    },
+    "L03_s34_i3": {
+      "id": "L03_s34_i3",
+      "role": "intro_item",
+      "slideIdx": 34,
+      "spoken": "Men and glasses of water.",
+      "displayText": "Men and glasses of water.",
+      "style": "Crisp, measured voiceover highlighting the plural men and multi-syllable glasses of water.",
+      "actingNotes": "20:21 — steady voiceover over suited businessmen talking at a conference table with water glasses in front of them."
+    },
+    "L03_s35_i0": {
+      "id": "L03_s35_i0",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "Kids and phones. <short pause> Kids and phones.",
+      "displayText": "Kids and phones. Kids and phones.",
+      "style": "Casual, modern voiceover pacing as children look down at their devices.",
+      "actingNotes": "20:31 — clear voiceover over a row of kids sitting on outdoor steps absorbed in smartphones."
+    },
+    "L03_s35_i1": {
+      "id": "L03_s35_i1",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "Kids and books. <short pause> Kids and books.",
+      "displayText": "Kids and books. Kids and books.",
+      "style": "Bright, cheerful voiceover matching six kids sitting in a row reading colorful books.",
+      "actingNotes": "20:38 — warm voiceover as children sit barefoot against a gray wall holding open books."
+    },
+    "L03_s35_i2": {
+      "id": "L03_s35_i2",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "A girl and a baby and a book.",
+      "displayText": "A girl and a baby and a book.",
+      "style": "Soft, affectionate voiceover gently pacing the three linked nouns.",
+      "actingNotes": "20:53 — tender voiceover as an older sister holds a baby while reading a board book and kisses the baby's head."
+    },
+    "L03_s35_i3": {
+      "id": "L03_s35_i3",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "Kids and horses. <short pause> Kids and horses.",
+      "displayText": "Kids and horses. Kids and horses.",
+      "style": "Calm, steady voiceover over a peaceful riding-ring scene.",
+      "actingNotes": "21:10 — unhurried voiceover as two helmeted children ride ponies in an outdoor arena."
+    },
+    "L03_s36_q0": {
+      "id": "L03_s36_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 36,
+      "spoken": "Where are the men?",
       "displayText": "Where are the men?",
-      "style": "Playful, rising inquiry.",
-      "actingNotes": "16:16 — Tilts head with curiosity."
+      "style": "Bright, expectant quiz prompt with clear rising pitch on men.",
+      "actingNotes": "Grid listening prompt — spoken clearly and expectantly so the learner scans for the plural men."
     },
-    "L03_s11_ok2": {
-      "id": "L03_s11_ok2",
-      "role": "review_quiz_hit",
-      "slideIdx": 11,
-      "spoken": "HERE! MEN! Good job!",
-      "displayText": "Here! men! Good job!",
-      "style": "Enthusiastic praise.",
-      "actingNotes": "16:18 — Smiles brightly."
+    "L03_s36_ok0": {
+      "id": "L03_s36_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 36,
+      "spoken": "HERE! <short pause> Men! <short pause> Good job!",
+      "displayText": "Here! Men! Good job!",
+      "style": "Upbeat, celebratory chime in the voice stressing HERE and applauding warmly.",
+      "actingNotes": "Grid hit feedback — bright, approving confirmation rewarding a correct tap."
     },
-    "L03_s11_tap2": {
-      "id": "L03_s11_tap2",
-      "role": "review_quiz_tap",
-      "slideIdx": 11,
-      "spoken": "That is men.",
+    "L03_s36_tap0": {
+      "id": "L03_s36_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 36,
+      "spoken": "That's men.",
       "displayText": "That's men.",
-      "style": "Clear confirmation.",
-      "actingNotes": "16:19 — Gestures to the group."
+      "style": "Clean, friendly neutral confirmation labeling the tapped tile.",
+      "actingNotes": "Grid tap label — crisp, single-beat identification."
     },
-    "L03_s11_i3": {
-      "id": "L03_s11_i3",
-      "role": "review_item",
-      "slideIdx": 11,
-      "spoken": "WOMEN.",
-      "displayText": "women",
-      "style": "Warm, clear pronunciation.",
-      "actingNotes": "16:25 — Points to women figures."
+    "L03_s36_i0": {
+      "id": "L03_s36_i0",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "men",
+      "displayText": "men",
+      "style": "Crisp, clear isolated pronunciation with tight front vowel.",
+      "actingNotes": "Grid vocabulary preview — clean standalone model."
     },
-    "L03_s11_q3": {
-      "id": "L03_s11_q3",
-      "role": "review_quiz_prompt",
-      "slideIdx": 11,
-      "spoken": "Where are the WOMEN?",
+    "L03_s36_q1": {
+      "id": "L03_s36_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 36,
+      "spoken": "Where are the women?",
       "displayText": "Where are the women?",
-      "style": "Engaging questioning tone.",
-      "actingNotes": "16:26 — Raises eyebrows inquiringly."
+      "style": "Clear, inviting quiz question rising gently at the end.",
+      "actingNotes": "Grid listening prompt — encourages scanning for the plural women."
     },
-    "L03_s11_ok3": {
-      "id": "L03_s11_ok3",
-      "role": "review_quiz_hit",
-      "slideIdx": 11,
-      "spoken": "HERE! WOMEN! Good job!",
-      "displayText": "Here! women! Good job!",
-      "style": "Warm, cheerful praise.",
-      "actingNotes": "16:28 — Nods approvingly."
+    "L03_s36_ok1": {
+      "id": "L03_s36_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 36,
+      "spoken": "HERE! <short pause> Women! <short pause> Good job!",
+      "displayText": "Here! Women! Good job!",
+      "style": "Warm, cheerful praise with bright emphasis on HERE and smiling cadence.",
+      "actingNotes": "Grid hit feedback — enthusiastic, encouraging approval."
     },
-    "L03_s11_tap3": {
-      "id": "L03_s11_tap3",
-      "role": "review_quiz_tap",
-      "slideIdx": 11,
-      "spoken": "That is women.",
+    "L03_s36_tap1": {
+      "id": "L03_s36_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 36,
+      "spoken": "That's women.",
       "displayText": "That's women.",
-      "style": "Clear confirmation.",
-      "actingNotes": "16:30 — Points cleanly."
+      "style": "Crisp, supportive confirmation keeping the irregular vowel clean.",
+      "actingNotes": "Grid tap label — direct, clear feedback."
     },
-    "L03_s11_i4": {
-      "id": "L03_s11_i4",
-      "role": "review_item",
-      "slideIdx": 11,
-      "spoken": "PERSON.",
-      "displayText": "person",
-      "style": "Calm, singular instructional tone.",
-      "actingNotes": "09:20 — Taps single figure."
+    "L03_s36_i1": {
+      "id": "L03_s36_i1",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "women",
+      "displayText": "women",
+      "style": "Clear, isolated word model highlighting the crisp first syllable.",
+      "actingNotes": "Grid vocabulary preview — steady standalone pronunciation."
     },
-    "L03_s11_q4": {
-      "id": "L03_s11_q4",
-      "role": "review_quiz_prompt",
-      "slideIdx": 11,
-      "spoken": "Where is the PERSON?",
-      "displayText": "Where's the person?",
-      "style": "Inquisitive questioning tone.",
-      "actingNotes": "09:22 — Points to single photo."
-    },
-    "L03_s11_ok4": {
-      "id": "L03_s11_ok4",
-      "role": "review_quiz_hit",
-      "slideIdx": 11,
-      "spoken": "HERE! PERSON! Good job!",
-      "displayText": "Here! person! Good job!",
-      "style": "Encouraging praise.",
-      "actingNotes": "09:24 — Smiles happily."
-    },
-    "L03_s11_tap4": {
-      "id": "L03_s11_tap4",
-      "role": "review_quiz_tap",
-      "slideIdx": 11,
-      "spoken": "That is person.",
-      "displayText": "That's person.",
-      "style": "Clear confirmation.",
-      "actingNotes": "09:26 — Nods warmly."
-    },
-    "L03_s11_i5": {
-      "id": "L03_s11_i5",
-      "role": "review_item",
-      "slideIdx": 11,
-      "spoken": "PEOPLE.",
-      "displayText": "people",
-      "style": "Broad, inclusive instructional tone.",
-      "actingNotes": "09:44 — Sweeps arms open."
-    },
-    "L03_s11_q5": {
-      "id": "L03_s11_q5",
-      "role": "review_quiz_prompt",
-      "slideIdx": 11,
-      "spoken": "Where are the PEOPLE?",
+    "L03_s36_q2": {
+      "id": "L03_s36_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 36,
+      "spoken": "Where are the people?",
       "displayText": "Where are the people?",
-      "style": "Engaging inquiry.",
-      "actingNotes": "09:46 — Gestures broadly."
+      "style": "Curious, encouraging quiz prompt with natural plural agreement.",
+      "actingNotes": "Grid listening prompt — warm, unhurried delivery."
     },
-    "L03_s11_ok5": {
-      "id": "L03_s11_ok5",
-      "role": "review_quiz_hit",
-      "slideIdx": 11,
-      "spoken": "HERE! PEOPLE! Good job!",
-      "displayText": "Here! people! Good job!",
-      "style": "Upbeat praise.",
-      "actingNotes": "09:48 — Smiles brightly."
+    "L03_s36_ok2": {
+      "id": "L03_s36_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 36,
+      "spoken": "HERE! <short pause> People! <short pause> Good job!",
+      "displayText": "Here! People! Good job!",
+      "style": "Bright, rewarding confirmation with lively lift on HERE.",
+      "actingNotes": "Grid hit feedback — energetic, positive reinforcement."
     },
-    "L03_s11_tap5": {
-      "id": "L03_s11_tap5",
-      "role": "review_quiz_tap",
-      "slideIdx": 11,
-      "spoken": "That is people.",
+    "L03_s36_tap2": {
+      "id": "L03_s36_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 36,
+      "spoken": "That's people.",
       "displayText": "That's people.",
-      "style": "Clear confirmation.",
-      "actingNotes": "09:50 — Points to group."
+      "style": "Friendly, neutral-bright tile identification.",
+      "actingNotes": "Grid tap label — clear, concise naming."
     },
-    "L03_s11_i6": {
-      "id": "L03_s11_i6",
-      "role": "review_item",
-      "slideIdx": 11,
-      "spoken": "KID.",
-      "displayText": "kid",
-      "style": "Friendly, singular tone.",
-      "actingNotes": "12:16 — Points to single child."
+    "L03_s36_i2": {
+      "id": "L03_s36_i2",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "people",
+      "displayText": "people",
+      "style": "Smooth, rounded standalone model of people.",
+      "actingNotes": "Grid vocabulary preview — clear single-word audio."
     },
-    "L03_s11_q6": {
-      "id": "L03_s11_q6",
-      "role": "review_quiz_prompt",
-      "slideIdx": 11,
-      "spoken": "Where is the KID?",
-      "displayText": "Where's the kid?",
-      "style": "Curious questioning voice.",
-      "actingNotes": "12:18 — Tilts head with a smile."
-    },
-    "L03_s11_ok6": {
-      "id": "L03_s11_ok6",
-      "role": "review_quiz_hit",
-      "slideIdx": 11,
-      "spoken": "HERE! KID! Good job!",
-      "displayText": "Here! kid! Good job!",
-      "style": "Encouraging praise.",
-      "actingNotes": "12:20 — Nods approvingly."
-    },
-    "L03_s11_tap6": {
-      "id": "L03_s11_tap6",
-      "role": "review_quiz_tap",
-      "slideIdx": 11,
-      "spoken": "That is kid.",
-      "displayText": "That's kid.",
-      "style": "Clear confirmation.",
-      "actingNotes": "12:22 — Points directly."
-    },
-    "L03_s11_i7": {
-      "id": "L03_s11_i7",
-      "role": "review_item",
-      "slideIdx": 11,
-      "spoken": "KIDS.",
-      "displayText": "kids",
-      "style": "Lively plural tone.",
-      "actingNotes": "11:59 — Waves across group."
-    },
-    "L03_s11_q7": {
-      "id": "L03_s11_q7",
-      "role": "review_quiz_prompt",
-      "slideIdx": 11,
-      "spoken": "Where are the KIDS?",
+    "L03_s36_q3": {
+      "id": "L03_s36_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 36,
+      "spoken": "Where are the kids?",
       "displayText": "Where are the kids?",
-      "style": "Engaging inquiry.",
-      "actingNotes": "12:01 — Smiles expectantly."
+      "style": "Playful, upbeat quiz question with crisp plural ending.",
+      "actingNotes": "Grid listening prompt — bright, inviting pitch."
     },
-    "L03_s11_ok7": {
-      "id": "L03_s11_ok7",
-      "role": "review_quiz_hit",
-      "slideIdx": 11,
-      "spoken": "HERE! KIDS! Good job!",
-      "displayText": "Here! kids! Good job!",
-      "style": "Joyful praise.",
-      "actingNotes": "12:03 — Gives thumbs up."
+    "L03_s36_ok3": {
+      "id": "L03_s36_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 36,
+      "spoken": "HERE! <short pause> Kids! <short pause> Good job!",
+      "displayText": "Here! Kids! Good job!",
+      "style": "Cheerful, celebrating tone with upbeat rhythm.",
+      "actingNotes": "Grid hit feedback — joyful affirmation for correct tap."
     },
-    "L03_s11_tap7": {
-      "id": "L03_s11_tap7",
-      "role": "review_quiz_tap",
-      "slideIdx": 11,
-      "spoken": "That is kids.",
+    "L03_s36_tap3": {
+      "id": "L03_s36_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 36,
+      "spoken": "That's kids.",
       "displayText": "That's kids.",
-      "style": "Clear confirmation.",
-      "actingNotes": "12:05 — Points to group."
+      "style": "Clean, friendly confirmation with clear sibilant.",
+      "actingNotes": "Grid tap label — crisp one-phrase confirmation."
     },
-    "L03_s11_i8": {
-      "id": "L03_s11_i8",
-      "role": "review_item",
-      "slideIdx": 11,
-      "spoken": "WATER.",
-      "displayText": "water",
-      "style": "Smooth, refreshing vocal tone.",
-      "actingNotes": "03:00 — Holds glass of water."
+    "L03_s36_i3": {
+      "id": "L03_s36_i3",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "kids",
+      "displayText": "kids",
+      "style": "Upbeat, crisp standalone plural model.",
+      "actingNotes": "Grid vocabulary preview — energetic single word."
     },
-    "L03_s11_q8": {
-      "id": "L03_s11_q8",
-      "role": "review_quiz_prompt",
-      "slideIdx": 11,
-      "spoken": "Where is the WATER?",
-      "displayText": "Where's the water?",
-      "style": "Inquisitive questioning tone.",
-      "actingNotes": "03:02 — Points to glass."
-    },
-    "L03_s11_ok8": {
-      "id": "L03_s11_ok8",
-      "role": "review_quiz_hit",
-      "slideIdx": 11,
-      "spoken": "HERE! WATER! Good job!",
-      "displayText": "Here! water! Good job!",
-      "style": "Warm, encouraging praise.",
-      "actingNotes": "16:40 — Smiles brightly."
-    },
-    "L03_s11_tap8": {
-      "id": "L03_s11_tap8",
-      "role": "review_quiz_tap",
-      "slideIdx": 11,
-      "spoken": "That is water.",
-      "displayText": "That's water.",
-      "style": "Clear confirmation.",
-      "actingNotes": "16:42 — Points to water."
-    },
-    "L03_s11_i9": {
-      "id": "L03_s11_i9",
-      "role": "review_item",
-      "slideIdx": 11,
-      "spoken": "BOOK.",
-      "displayText": "book",
-      "style": "Warm instructional tone.",
-      "actingNotes": "01:15 — Holds book open."
-    },
-    "L03_s11_q9": {
-      "id": "L03_s11_q9",
-      "role": "review_quiz_prompt",
-      "slideIdx": 11,
-      "spoken": "Where is the BOOK?",
+    "L03_s36_q4": {
+      "id": "L03_s36_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 36,
+      "spoken": "Where's the book?",
       "displayText": "Where's the book?",
-      "style": "Curious questioning voice.",
-      "actingNotes": "16:50 — Gestures to books."
+      "style": "Crisp singular contraction quiz prompt with playful curiosity.",
+      "actingNotes": "Grid listening prompt — contrasts Where's against Where are."
     },
-    "L03_s11_ok9": {
-      "id": "L03_s11_ok9",
-      "role": "review_quiz_hit",
-      "slideIdx": 11,
-      "spoken": "HERE! BOOK! Good job!",
-      "displayText": "Here! book! Good job!",
-      "style": "Enthusiastic praise.",
-      "actingNotes": "16:52 — Nods happily."
+    "L03_s36_ok4": {
+      "id": "L03_s36_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 36,
+      "spoken": "HERE! <short pause> Book! <short pause> Good job!",
+      "displayText": "Here! Book! Good job!",
+      "style": "Bright, proud confirmation with crisp final consonant.",
+      "actingNotes": "Grid hit feedback — warm, affirming praise."
     },
-    "L03_s11_tap9": {
-      "id": "L03_s11_tap9",
-      "role": "review_quiz_tap",
-      "slideIdx": 11,
-      "spoken": "That is book.",
+    "L03_s36_tap4": {
+      "id": "L03_s36_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 36,
+      "spoken": "That's book.",
       "displayText": "That's book.",
-      "style": "Clear confirmation.",
-      "actingNotes": "16:54 — Points directly."
+      "style": "Clean, direct label spoken warmly.",
+      "actingNotes": "Grid tap label — concise naming."
     },
-    "L03_s11_i10": {
-      "id": "L03_s11_i10",
+    "L03_s36_i4": {
+      "id": "L03_s36_i4",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "book",
+      "displayText": "book",
+      "style": "Clear, grounded standalone pronunciation.",
+      "actingNotes": "Grid vocabulary preview — clean single word."
+    },
+    "L03_s36_q5": {
+      "id": "L03_s36_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 36,
+      "spoken": "Where's the glass of water?",
+      "displayText": "Where's the glass of water?",
+      "style": "Smooth, curious singular question linking glass of water effortlessly.",
+      "actingNotes": "Grid listening prompt — clear, rhythmic phrasing."
+    },
+    "L03_s36_ok5": {
+      "id": "L03_s36_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 36,
+      "spoken": "HERE! <short pause> Glass of water! <short pause> Good job!",
+      "displayText": "Here! Glass of water! Good job!",
+      "style": "Happy, celebratory tone keeping the three-word target phrase crystal clear.",
+      "actingNotes": "Grid hit feedback — upbeat praise."
+    },
+    "L03_s36_tap5": {
+      "id": "L03_s36_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 36,
+      "spoken": "That's glass of water.",
+      "displayText": "That's glass of water.",
+      "style": "Steady, friendly identification of the target phrase.",
+      "actingNotes": "Grid tap label — natural, clear delivery."
+    },
+    "L03_s36_i5": {
+      "id": "L03_s36_i5",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "glass of water",
+      "displayText": "glass of water",
+      "style": "Smooth, well-paced phrase model with gentle linking on of.",
+      "actingNotes": "Grid vocabulary preview — clean target phrase."
+    },
+    "L03_s36_q6": {
+      "id": "L03_s36_q6",
+      "role": "quiz_prompt",
+      "slideIdx": 36,
+      "spoken": "Where's the zebra?",
+      "displayText": "Where's the zebra?",
+      "style": "Lively, curious quiz prompt with bright rising inflection on zebra.",
+      "actingNotes": "Grid listening prompt — engaging, playful tone."
+    },
+    "L03_s36_ok6": {
+      "id": "L03_s36_ok6",
+      "role": "quiz_hit",
+      "slideIdx": 36,
+      "spoken": "HERE! <short pause> Zebra! <short pause> Good job!",
+      "displayText": "Here! Zebra! Good job!",
+      "style": "Delighted, smiling praise celebrating the correct tap.",
+      "actingNotes": "Grid hit feedback — warm, encouraging burst."
+    },
+    "L03_s36_tap6": {
+      "id": "L03_s36_tap6",
+      "role": "quiz_tap",
+      "slideIdx": 36,
+      "spoken": "That's zebra.",
+      "displayText": "That's zebra.",
+      "style": "Crisp, clear tile confirmation.",
+      "actingNotes": "Grid tap label — clean, upbeat delivery."
+    },
+    "L03_s36_i6": {
+      "id": "L03_s36_i6",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "zebra",
+      "displayText": "zebra",
+      "style": "Clear, bright two-syllable standalone pronunciation.",
+      "actingNotes": "Grid vocabulary preview — crisp target word."
+    },
+    "L03_s36_q7": {
+      "id": "L03_s36_q7",
+      "role": "quiz_prompt",
+      "slideIdx": 36,
+      "spoken": "Where's the person?",
+      "displayText": "Where's the person?",
+      "style": "Inquisitive singular quiz prompt helping contrast person from people.",
+      "actingNotes": "Grid listening prompt — clear singular contraction."
+    },
+    "L03_s36_ok7": {
+      "id": "L03_s36_ok7",
+      "role": "quiz_hit",
+      "slideIdx": 36,
+      "spoken": "HERE! <short pause> Person! <short pause> Good job!",
+      "displayText": "Here! Person! Good job!",
+      "style": "Warm, enthusiastic feedback celebrating the singular distinction.",
+      "actingNotes": "Grid hit feedback — bright, approving tone."
+    },
+    "L03_s36_tap7": {
+      "id": "L03_s36_tap7",
+      "role": "quiz_tap",
+      "slideIdx": 36,
+      "spoken": "That's person.",
+      "displayText": "That's person.",
+      "style": "Friendly, clear single-beat label.",
+      "actingNotes": "Grid tap label — concise identification."
+    },
+    "L03_s36_i7": {
+      "id": "L03_s36_i7",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "person",
+      "displayText": "person",
+      "style": "Steady, clear isolated pronunciation.",
+      "actingNotes": "Grid vocabulary preview — clean singular model."
+    },
+    "L03_s37_intro": {
+      "id": "L03_s37_intro",
+      "role": "review_intro",
+      "slideIdx": 37,
+      "spoken": "Men, <short pause> women, <short pause> person, <short pause> people, <short pause> kid, <short pause> kids, <short pause> book, <short pause> water, <short pause> glass, <short pause> zebra. <long pause> These are dogs. <short pause> Those are houses. <short pause> Bye!",
+      "displayText": "Men, women, person, people, kid, kids, book, water, glass, zebra. These are dogs. Those are houses. Bye!",
+      "style": "Upbeat, rhythmic review recap tapping briskly through every word, then finishing with warm sentence models and a cheerful goodbye wave.",
+      "actingNotes": "Review slide intro — cheerful, proud summation tone moving smoothly from word list to full sentences and a friendly Bye."
+    },
+    "L03_s37_i0": {
+      "id": "L03_s37_i0",
       "role": "review_item",
-      "slideIdx": 11,
-      "spoken": "GLASS.",
-      "displayText": "glass",
-      "style": "Clear, crisp pronunciation.",
-      "actingNotes": "06:36 — Holds up empty glass."
+      "slideIdx": 37,
+      "spoken": "men",
+      "displayText": "men",
+      "style": "Crisp, clear isolated review pronunciation.",
+      "actingNotes": "Review tile — clean standalone model."
     },
-    "L03_s11_q10": {
-      "id": "L03_s11_q10",
+    "L03_s37_q0": {
+      "id": "L03_s37_q0",
       "role": "review_quiz_prompt",
-      "slideIdx": 11,
-      "spoken": "Where is the GLASS?",
-      "displayText": "Where's the glass?",
-      "style": "Inquisitive tone.",
-      "actingNotes": "17:35 — Gestures to glass."
+      "slideIdx": 37,
+      "spoken": "Where are the men?",
+      "displayText": "Where are the men?",
+      "style": "Bright, direct review quiz prompt.",
+      "actingNotes": "Review quiz prompt — rising question pitch."
     },
-    "L03_s11_ok10": {
-      "id": "L03_s11_ok10",
+    "L03_s37_ok0": {
+      "id": "L03_s37_ok0",
       "role": "review_quiz_hit",
-      "slideIdx": 11,
-      "spoken": "HERE! GLASS! Good job!",
-      "displayText": "Here! glass! Good job!",
-      "style": "Warm, cheerful praise.",
-      "actingNotes": "17:37 — Smiles warmly."
+      "slideIdx": 37,
+      "spoken": "HERE! <short pause> Men! <short pause> Good job!",
+      "displayText": "Here! Men! Good job!",
+      "style": "Encouraging, smiling affirmation.",
+      "actingNotes": "Review quiz hit — cheerful praise."
     },
-    "L03_s11_tap10": {
-      "id": "L03_s11_tap10",
+    "L03_s37_tap0": {
+      "id": "L03_s37_tap0",
       "role": "review_quiz_tap",
-      "slideIdx": 11,
-      "spoken": "That is glass.",
+      "slideIdx": 37,
+      "spoken": "That's men.",
+      "displayText": "That's men.",
+      "style": "Clean, friendly confirmation.",
+      "actingNotes": "Review quiz tap — crisp label."
+    },
+    "L03_s37_i1": {
+      "id": "L03_s37_i1",
+      "role": "review_item",
+      "slideIdx": 37,
+      "spoken": "women",
+      "displayText": "women",
+      "style": "Clear, crisp isolated review word.",
+      "actingNotes": "Review tile — bright pronunciation."
+    },
+    "L03_s37_q1": {
+      "id": "L03_s37_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 37,
+      "spoken": "Where are the women?",
+      "displayText": "Where are the women?",
+      "style": "Clear, inviting plural question.",
+      "actingNotes": "Review quiz prompt — steady rising inflection."
+    },
+    "L03_s37_ok1": {
+      "id": "L03_s37_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 37,
+      "spoken": "HERE! <short pause> Women! <short pause> Good job!",
+      "displayText": "Here! Women! Good job!",
+      "style": "Warm, joyful approval.",
+      "actingNotes": "Review quiz hit — upbeat celebration."
+    },
+    "L03_s37_tap1": {
+      "id": "L03_s37_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 37,
+      "spoken": "That's women.",
+      "displayText": "That's women.",
+      "style": "Direct, pleasant confirmation.",
+      "actingNotes": "Review quiz tap — clean naming."
+    },
+    "L03_s37_i2": {
+      "id": "L03_s37_i2",
+      "role": "review_item",
+      "slideIdx": 37,
+      "spoken": "person",
+      "displayText": "person",
+      "style": "Steady, clear singular review word.",
+      "actingNotes": "Review tile — calm standalone model."
+    },
+    "L03_s37_q2": {
+      "id": "L03_s37_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 37,
+      "spoken": "Where's the person?",
+      "displayText": "Where's the person?",
+      "style": "Curious, crisp singular question.",
+      "actingNotes": "Review quiz prompt — clear Where's contraction."
+    },
+    "L03_s37_ok2": {
+      "id": "L03_s37_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 37,
+      "spoken": "HERE! <short pause> Person! <short pause> Good job!",
+      "displayText": "Here! Person! Good job!",
+      "style": "Bright, rewarding confirmation.",
+      "actingNotes": "Review quiz hit — warm praise."
+    },
+    "L03_s37_tap2": {
+      "id": "L03_s37_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 37,
+      "spoken": "That's person.",
+      "displayText": "That's person.",
+      "style": "Friendly, concise confirmation.",
+      "actingNotes": "Review quiz tap — steady label."
+    },
+    "L03_s37_i3": {
+      "id": "L03_s37_i3",
+      "role": "review_item",
+      "slideIdx": 37,
+      "spoken": "people",
+      "displayText": "people",
+      "style": "Smooth, clear plural review model.",
+      "actingNotes": "Review tile — rounded standalone word."
+    },
+    "L03_s37_q3": {
+      "id": "L03_s37_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 37,
+      "spoken": "Where are the people?",
+      "displayText": "Where are the people?",
+      "style": "Upbeat, curious plural quiz prompt.",
+      "actingNotes": "Review quiz prompt — natural rising tone."
+    },
+    "L03_s37_ok3": {
+      "id": "L03_s37_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 37,
+      "spoken": "HERE! <short pause> People! <short pause> Good job!",
+      "displayText": "Here! People! Good job!",
+      "style": "Happy, supportive feedback.",
+      "actingNotes": "Review quiz hit — energetic approval."
+    },
+    "L03_s37_tap3": {
+      "id": "L03_s37_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 37,
+      "spoken": "That's people.",
+      "displayText": "That's people.",
+      "style": "Clear, reassuring label.",
+      "actingNotes": "Review quiz tap — friendly confirmation."
+    },
+    "L03_s37_i4": {
+      "id": "L03_s37_i4",
+      "role": "review_item",
+      "slideIdx": 37,
+      "spoken": "kid",
+      "displayText": "kid",
+      "style": "Crisp, bright singular review word.",
+      "actingNotes": "Review tile — upbeat single word."
+    },
+    "L03_s37_q4": {
+      "id": "L03_s37_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 37,
+      "spoken": "Where's the kid?",
+      "displayText": "Where's the kid?",
+      "style": "Playful, concise singular prompt.",
+      "actingNotes": "Review quiz prompt — lively question curve."
+    },
+    "L03_s37_ok4": {
+      "id": "L03_s37_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 37,
+      "spoken": "HERE! <short pause> Kid! <short pause> Good job!",
+      "displayText": "Here! Kid! Good job!",
+      "style": "Bright, approving celebration.",
+      "actingNotes": "Review quiz hit — cheerful praise."
+    },
+    "L03_s37_tap4": {
+      "id": "L03_s37_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 37,
+      "spoken": "That's kid.",
+      "displayText": "That's kid.",
+      "style": "Quick, friendly identification.",
+      "actingNotes": "Review quiz tap — crisp label."
+    },
+    "L03_s37_i5": {
+      "id": "L03_s37_i5",
+      "role": "review_item",
+      "slideIdx": 37,
+      "spoken": "kids",
+      "displayText": "kids",
+      "style": "Cheerful, crisp plural review model.",
+      "actingNotes": "Review tile — clear final s-sound."
+    },
+    "L03_s37_q5": {
+      "id": "L03_s37_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 37,
+      "spoken": "Where are the kids?",
+      "displayText": "Where are the kids?",
+      "style": "Lively, engaging plural question.",
+      "actingNotes": "Review quiz prompt — bright rising pitch."
+    },
+    "L03_s37_ok5": {
+      "id": "L03_s37_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 37,
+      "spoken": "HERE! <short pause> Kids! <short pause> Good job!",
+      "displayText": "Here! Kids! Good job!",
+      "style": "Joyful, upbeat confirmation.",
+      "actingNotes": "Review quiz hit — celebratory affirmation."
+    },
+    "L03_s37_tap5": {
+      "id": "L03_s37_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 37,
+      "spoken": "That's kids.",
+      "displayText": "That's kids.",
+      "style": "Clear, upbeat naming.",
+      "actingNotes": "Review quiz tap — brisk confirmation."
+    },
+    "L03_s37_i6": {
+      "id": "L03_s37_i6",
+      "role": "review_item",
+      "slideIdx": 37,
+      "spoken": "book",
+      "displayText": "book",
+      "style": "Crisp, steady standalone word.",
+      "actingNotes": "Review tile — clean pronunciation."
+    },
+    "L03_s37_q6": {
+      "id": "L03_s37_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 37,
+      "spoken": "Where's the book?",
+      "displayText": "Where's the book?",
+      "style": "Warm, inquisitive singular question.",
+      "actingNotes": "Review quiz prompt — clear inflection."
+    },
+    "L03_s37_ok6": {
+      "id": "L03_s37_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 37,
+      "spoken": "HERE! <short pause> Book! <short pause> Good job!",
+      "displayText": "Here! Book! Good job!",
+      "style": "Encouraging, smiling feedback.",
+      "actingNotes": "Review quiz hit — warm approval."
+    },
+    "L03_s37_tap6": {
+      "id": "L03_s37_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 37,
+      "spoken": "That's book.",
+      "displayText": "That's book.",
+      "style": "Steady, friendly confirmation.",
+      "actingNotes": "Review quiz tap — crisp label."
+    },
+    "L03_s37_i7": {
+      "id": "L03_s37_i7",
+      "role": "review_item",
+      "slideIdx": 37,
+      "spoken": "water",
+      "displayText": "water",
+      "style": "Smooth, clear standalone model.",
+      "actingNotes": "Review tile — calm, clear pronunciation."
+    },
+    "L03_s37_q7": {
+      "id": "L03_s37_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 37,
+      "spoken": "Where's the water?",
+      "displayText": "Where's the water?",
+      "style": "Gentle, curious quiz question.",
+      "actingNotes": "Review quiz prompt — inviting pitch rise."
+    },
+    "L03_s37_ok7": {
+      "id": "L03_s37_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 37,
+      "spoken": "HERE! <short pause> Water! <short pause> Good job!",
+      "displayText": "Here! Water! Good job!",
+      "style": "Bright, affirming praise.",
+      "actingNotes": "Review quiz hit — cheerful confirmation."
+    },
+    "L03_s37_tap7": {
+      "id": "L03_s37_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 37,
+      "spoken": "That's water.",
+      "displayText": "That's water.",
+      "style": "Calm, friendly label.",
+      "actingNotes": "Review quiz tap — clear naming."
+    },
+    "L03_s37_i8": {
+      "id": "L03_s37_i8",
+      "role": "review_item",
+      "slideIdx": 37,
+      "spoken": "glass",
+      "displayText": "glass",
+      "style": "Crisp, bright standalone pronunciation.",
+      "actingNotes": "Review tile — clear final s-sound."
+    },
+    "L03_s37_q8": {
+      "id": "L03_s37_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 37,
+      "spoken": "Where's the glass?",
+      "displayText": "Where's the glass?",
+      "style": "Clear, expectant quiz prompt.",
+      "actingNotes": "Review quiz prompt — crisp question curve."
+    },
+    "L03_s37_ok8": {
+      "id": "L03_s37_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 37,
+      "spoken": "HERE! <short pause> Glass! <short pause> Good job!",
+      "displayText": "Here! Glass! Good job!",
+      "style": "Upbeat, warm congratulation.",
+      "actingNotes": "Review quiz hit — bright reward."
+    },
+    "L03_s37_tap8": {
+      "id": "L03_s37_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 37,
+      "spoken": "That's glass.",
       "displayText": "That's glass.",
-      "style": "Clear confirmation.",
-      "actingNotes": "17:39 — Nods approvingly."
+      "style": "Simple, crisp confirmation.",
+      "actingNotes": "Review quiz tap — direct label."
+    },
+    "L03_s37_i9": {
+      "id": "L03_s37_i9",
+      "role": "review_item",
+      "slideIdx": 37,
+      "spoken": "zebra",
+      "displayText": "zebra",
+      "style": "Lively, clear two-syllable model.",
+      "actingNotes": "Review tile — bright pronunciation."
+    },
+    "L03_s37_q9": {
+      "id": "L03_s37_q9",
+      "role": "review_quiz_prompt",
+      "slideIdx": 37,
+      "spoken": "Where's the zebra?",
+      "displayText": "Where's the zebra?",
+      "style": "Playful, curious quiz question.",
+      "actingNotes": "Review quiz prompt — engaging upward tone."
+    },
+    "L03_s37_ok9": {
+      "id": "L03_s37_ok9",
+      "role": "review_quiz_hit",
+      "slideIdx": 37,
+      "spoken": "HERE! <short pause> Zebra! <short pause> Good job!",
+      "displayText": "Here! Zebra! Good job!",
+      "style": "Cheerful, celebrating praise.",
+      "actingNotes": "Review quiz hit — enthusiastic approval."
+    },
+    "L03_s37_tap9": {
+      "id": "L03_s37_tap9",
+      "role": "review_quiz_tap",
+      "slideIdx": 37,
+      "spoken": "That's zebra.",
+      "displayText": "That's zebra.",
+      "style": "Friendly, crisp identification.",
+      "actingNotes": "Review quiz tap — clean label."
+    },
+    "L03_s37_i10": {
+      "id": "L03_s37_i10",
+      "role": "review_item",
+      "slideIdx": 37,
+      "spoken": "these",
+      "displayText": "these",
+      "style": "Clear voiced th-sound with bright long vowel.",
+      "actingNotes": "Review tile — crisp demonstrative model."
+    },
+    "L03_s37_q10": {
+      "id": "L03_s37_q10",
+      "role": "review_quiz_prompt",
+      "slideIdx": 37,
+      "spoken": "Tap, <short pause> these!",
+      "displayText": "Tap, these!",
+      "style": "Crisp, playful action prompt keeping these distinct and bright.",
+      "actingNotes": "Review quiz prompt — energetic tap cue."
+    },
+    "L03_s37_ok10": {
+      "id": "L03_s37_ok10",
+      "role": "review_quiz_hit",
+      "slideIdx": 37,
+      "spoken": "HERE! <short pause> These! <short pause> Good job!",
+      "displayText": "Here! These! Good job!",
+      "style": "Warm, encouraging affirmation.",
+      "actingNotes": "Review quiz hit — cheerful reward."
+    },
+    "L03_s37_tap10": {
+      "id": "L03_s37_tap10",
+      "role": "review_quiz_tap",
+      "slideIdx": 37,
+      "spoken": "That's these.",
+      "displayText": "That's these.",
+      "style": "Clear, steady confirmation.",
+      "actingNotes": "Review quiz tap — crisp label."
+    },
+    "L03_s37_i11": {
+      "id": "L03_s37_i11",
+      "role": "review_item",
+      "slideIdx": 37,
+      "spoken": "those",
+      "displayText": "those",
+      "style": "Clear voiced th-sound with rounded open vowel.",
+      "actingNotes": "Review tile — clean demonstrative model."
+    },
+    "L03_s37_q11": {
+      "id": "L03_s37_q11",
+      "role": "review_quiz_prompt",
+      "slideIdx": 37,
+      "spoken": "Tap, <short pause> those!",
+      "displayText": "Tap, those!",
+      "style": "Bright, direct action cue emphasizing the target word cleanly.",
+      "actingNotes": "Review quiz prompt — upbeat tap cue."
+    },
+    "L03_s37_ok11": {
+      "id": "L03_s37_ok11",
+      "role": "review_quiz_hit",
+      "slideIdx": 37,
+      "spoken": "HERE! <short pause> Those! <short pause> Good job!",
+      "displayText": "Here! Those! Good job!",
+      "style": "Upbeat, proud celebratory feedback.",
+      "actingNotes": "Review quiz hit — joyful finish."
+    },
+    "L03_s37_tap11": {
+      "id": "L03_s37_tap11",
+      "role": "review_quiz_tap",
+      "slideIdx": 37,
+      "spoken": "That's those.",
+      "displayText": "That's those.",
+      "style": "Clean, friendly confirmation.",
+      "actingNotes": "Review quiz tap — concise naming."
     }
   }
 }

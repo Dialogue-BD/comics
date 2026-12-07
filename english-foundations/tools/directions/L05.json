@@ -1,741 +1,2196 @@
 {
   "lessonId": "L05",
   "youtubeId": "LvqQzvgYcwg",
-  "model": "gemini-3.5-flash-lite",
-  "fps": 0.2,
-  "directedAt": "2026-12-07T16:12:35Z",
-  "lessonSummary": "Lesson 5 covers numbers four and five, plural pronouns and verb agreement with have, has, don't, doesn't, and any, plus vocabulary for vehicles and compound structures like boat, bicycle, bike, glasses, houseboat, boathouse, and demonstratives this one and that one.",
+  "model": "gemini-4-hydrogen",
+  "fps": 1.0,
+  "directedAt": "2026-12-07T19:56:09Z",
+  "lessonSummary": "Lesson 5 introduces numbers 4 and 5, everyday nouns (bicycle/bike, boat, glasses, boathouse, houseboat), the verb have/has with singular and plural subjects, do/does negatives (don't, doesn't), the pronoun we (we are / we're), and expressing having some vs. not having any / having no.",
   "usageMetadata": {
-    "initial_input_tokens": 62436,
     "input_tokens_by_modality": [
       {
-        "modality": "video",
-        "tokens": 56347
+        "modality": "text",
+        "tokens": 24892
       },
       {
+        "modality": "video",
+        "tokens": 148983
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
         "modality": "text",
-        "tokens": 6089
+        "tokens": 23926
       }
     ],
     "total_cached_tokens": 0,
-    "total_input_tokens": 62436,
-    "total_output_tokens": 7051,
-    "total_thought_tokens": 0,
-    "total_tokens": 69487,
-    "total_tool_use_tokens": 0
+    "total_input_tokens": 173875,
+    "total_output_tokens": 23926,
+    "total_thought_tokens": 3099,
+    "total_tokens": 200900,
+    "total_tool_use_tokens": 0,
+    "initial_input_tokens": 173875
   },
-  "estimatedUsd": 0.03636,
+  "estimatedUsd": 0.4635,
   "clips": {
     "L05_s0_title": {
       "id": "L05_s0_title",
       "role": "title",
       "slideIdx": 0,
-      "spoken": "Hi! I am Maya. Today: four, five... <short pause> we have glasses! Look at Maya!",
-      "displayText": "Hi! I'm Maya. Today: four, five... we have glasses! Look at Maya!",
-      "style": "Bright, welcoming, and playful tone with warm pitch contour and friendly energy to set up the lesson.",
-      "actingNotes": "00:00 — Maya smiles warmly, waving fingers for four and five, then makes circle glasses around her eyes with thumb and index finger."
+      "spoken": "Lesson FIVE. <short pause> Hi, Maya here.",
+      "displayText": "Lesson five. Hi, Maya here.",
+      "style": "Warm, bright, and welcoming with an inviting upward lift on the greeting and a friendly, unhurried pace.",
+      "actingNotes": "00:00 — holds up five open fingers with a big smile for 'Lesson five', then waves cheerfully on 'Hi, Maya here.'"
     },
     "L05_s1_i0": {
       "id": "L05_s1_i0",
       "role": "contrast_item",
       "slideIdx": 1,
-      "spoken": "Look at Maya. Does Maya have glasses? No — Maya DOESN'T have glasses.",
-      "displayText": "Look at Maya. Does Maya have glasses? No — Maya doesn't have glasses.",
-      "style": "Inquiring, gentle tone with a clear shake of the head and negative emphasis on doesn't.",
-      "actingNotes": "00:44 — Maya points to the left side of the screen, tilting her head with a questioning look, then shakes her head gently on doesn't."
+      "spoken": "One, <short pause> two, <short pause> three.",
+      "displayText": "One, two, three.",
+      "style": "Clear, steady counting cadence with crisp articulation and slight pauses between each number.",
+      "actingNotes": "00:06 — raises one, two, then three fingers deliberately while tilting head slightly with bright eye contact."
     },
     "L05_s1_i1": {
       "id": "L05_s1_i1",
       "role": "contrast_item",
       "slideIdx": 1,
-      "spoken": "Now! Now Maya HAS glasses!",
-      "displayText": "Now! Now Maya has glasses!",
-      "style": "Excited, triumphant tone with higher pitch and emphasized has.",
-      "actingNotes": "00:52 — Maya pops real or finger-circle glasses onto her face with a bright, delighted smile."
+      "spoken": "FOUR. <short pause> Four.",
+      "displayText": "Four. Four.",
+      "style": "Distinct, grounded emphasis on the first count followed by a gentle, confirming repetition.",
+      "actingNotes": "00:21 — holds up four fingers steady, glancing toward the text 'four 4' before repeating clearly."
+    },
+    "L05_s1_i2": {
+      "id": "L05_s1_i2",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "FIVE. <short pause> Five.",
+      "displayText": "Five. Five.",
+      "style": "Bright, open vocal energy with a slight lift on the second repetition to complete the set.",
+      "actingNotes": "00:25 — spreads all five fingers wide with an encouraging smile and soft head nod on the repeat."
     },
     "L05_s2_i0": {
       "id": "L05_s2_i0",
       "role": "contrast_item",
       "slideIdx": 2,
-      "spoken": "One, two, three, FOUR! <short pause> Four stars.",
-      "displayText": "One, two, three, four! Four stars.",
-      "style": "Slow, rhythmic counting with strong stress and rising pitch on four.",
-      "actingNotes": "01:08 — Maya counts slowly on her fingers, holding up 4 fingers clearly with an enthusiastic nod."
+      "spoken": "One egg.",
+      "displayText": "One egg.",
+      "style": "Playful, clear, and slightly rhythmic as if presenting a single object in hand.",
+      "actingNotes": "00:34 — extends open palm to the side as the first egg appears, smiling warmly toward the visual."
     },
     "L05_s2_i1": {
       "id": "L05_s2_i1",
       "role": "contrast_item",
       "slideIdx": 2,
-      "spoken": "And one, two, three, four, FIVE! <short pause> Five stars!",
-      "displayText": "And one, two, three, four, five! Five stars!",
-      "style": "Joyful, expansive tone opening wide with full hand display on five.",
-      "actingNotes": "01:13 — Maya opens all 5 fingers wide with a sparkling smile and energetic nod."
+      "spoken": "Two eggs, <short pause> three eggs.",
+      "displayText": "Two eggs, three eggs.",
+      "style": "Stepping upward in pitch slightly with each item to build a natural counting rhythm.",
+      "actingNotes": "00:35 — keeps palm extended as two and three eggs appear, nodding lightly on each plural noun."
+    },
+    "L05_s2_i2": {
+      "id": "L05_s2_i2",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "Four eggs, <short pause> FIVE eggs.",
+      "displayText": "Four eggs, five eggs.",
+      "style": "Warm, bright resolution on the final count with crisp plural endings.",
+      "actingNotes": "00:38 — glances up at the row of eggs with wide, pleased eyes before landing cleanly on 'five eggs'."
     },
     "L05_s3_i0": {
       "id": "L05_s3_i0",
-      "role": "intro_item",
+      "role": "contrast_item",
       "slideIdx": 3,
-      "spoken": "WE! <short pause> We are people. <short pause> We're people!",
-      "displayText": "We! We are people. We're people!",
-      "style": "Inclusive, warm, sweeping tone emphasizing community and shared identity.",
-      "actingNotes": "01:31 — Maya sweeps both arms in a big inclusive circle from her chest out around the viewer."
+      "spoken": "One person.",
+      "displayText": "One person.",
+      "style": "Clear and deliberate with light curiosity as a single figure appears.",
+      "actingNotes": "00:56 — looks sideways toward the single person icon above her palm with a slight head tilt."
     },
-    "L05_s4_r0": {
-      "id": "L05_s4_r0",
-      "role": "matrix_row",
-      "slideIdx": 4,
-      "spoken": "I have a phone. <short pause> I DON'T have ANY money.",
-      "displayText": "I have a phone. I don't have any money.",
-      "style": "Contrasting tone with proud affirmation on have and definitive negative stress on don't and any.",
-      "actingNotes": "03:43 — Maya points to a phone image, then shakes her head firmly with outstretched palms on don't have any."
+    "L05_s3_i1": {
+      "id": "L05_s3_i1",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "Two people, <short pause> three people.",
+      "displayText": "Two people, three people.",
+      "style": "Even, rhythmic delivery highlighting the contrast between singular person and plural people.",
+      "actingNotes": "00:58 — gently tilts head from side to side while watching the second and third people pop in."
     },
-    "L05_s4_r1": {
-      "id": "L05_s4_r1",
-      "role": "matrix_row",
-      "slideIdx": 4,
-      "spoken": "Maya has glasses. <short pause> Sam DOESN'T have ANY glasses.",
-      "displayText": "Maya has glasses. Sam doesn't have any glasses.",
-      "style": "Clear descriptive contrast highlighting has versus doesn't have any.",
-      "actingNotes": "03:52 — Maya points to glasses on herself, then waves a hand dismissively with a negative head shake for Sam."
+    "L05_s3_i2": {
+      "id": "L05_s3_i2",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "Four people, <short pause> FIVE people.",
+      "displayText": "Four people, five people.",
+      "style": "Cheerful, confident wrap-up with clear emphasis on the final count.",
+      "actingNotes": "01:02 — brings other hand up toward the group in a sweeping gesture as all five people appear."
     },
-    "L05_s4_r2": {
-      "id": "L05_s4_r2",
-      "role": "matrix_row",
+    "L05_s4_i0": {
+      "id": "L05_s4_i0",
+      "role": "contrast_item",
       "slideIdx": 4,
-      "spoken": "Do we have books? <short pause> Does Sam have a car?",
-      "displayText": "Do we have books? Does Sam have a car?",
-      "style": "Inquiring, inquisitive tone with rising pitch at the end of each question.",
-      "actingNotes": "04:05 — Maya tilts her head with curious eyebrows raised, gesturing openly with both palms."
+      "spoken": "One star.",
+      "displayText": "One star.",
+      "style": "Light, bright, and sparkling tone matching the star visual.",
+      "actingNotes": "01:08 — holds palm out flat under the gold star with an eager, inviting smile."
+    },
+    "L05_s4_i1": {
+      "id": "L05_s4_i1",
+      "role": "contrast_item",
+      "slideIdx": 4,
+      "spoken": "Two, three, four, <short pause> FIVE stars. <short pause> Five stars. <short pause> Five stars.",
+      "displayText": "Two, three, four, five stars. Five stars. Five stars.",
+      "style": "Lively, quickening count into a joyful, triumphant reveal, followed by two warm, slower confirmations.",
+      "actingNotes": "01:10 — counts briskly as stars chime in, holds up five fingers proudly at 01:16, then settles back to repeat smoothly."
     },
     "L05_s5_i0": {
       "id": "L05_s5_i0",
       "role": "intro_item",
       "slideIdx": 5,
-      "spoken": "This is a BOAT! <short pause> Boat.",
-      "displayText": "This is a boat! Boat.",
-      "style": "Enthusiastic and descriptive tone with gentle wave-like cadence.",
-      "actingNotes": "04:26 — Maya rocks her hand gently side to side like waves beneath a floating boat image."
+      "spoken": "What's THIS? <short pause> This is a bicycle. <short pause> Bicycle. <short pause> Bicycle, <short pause> or bike. <short pause> Bike.",
+      "displayText": "What's this? This is a bicycle. Bicycle. Bicycle, or bike. Bike.",
+      "style": "Curious rising pitch on the question, clear teaching tone for the full word, then relaxed, conversational contrast for the short form.",
+      "actingNotes": "01:28 — tilts head with raised brows asking 'What's this?', holds bike on palm, then shrugs lightly when offering 'or bike'."
     },
     "L05_s5_i1": {
       "id": "L05_s5_i1",
       "role": "intro_item",
       "slideIdx": 5,
-      "spoken": "What's this? <short pause> This is a BICYCLE — or a BIKE! <short pause> Bicycle, bike.",
-      "displayText": "What's this? This is a bicycle — or a bike! Bicycle, bike.",
-      "style": "Playful, questioning curiosity turning into clear definition.",
-      "actingNotes": "04:34 — Maya pedals her hands in small forward circles with a bright, engaging smile."
+      "spoken": "Bicycle. <short pause> Bicycle. <short pause> Bike. <short pause> Bike.",
+      "displayText": "Bicycle. Bicycle. Bike. Bike.",
+      "style": "Clean, crisp voiceover pacing with an encouraging pause after each word for learner absorption.",
+      "actingNotes": "01:57 — calm, clear narration over the animated red bicycle and sunny road POV footage."
+    },
+    "L05_s5_i2": {
+      "id": "L05_s5_i2",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "Bikes for kids. <short pause> Bikes for kids.",
+      "displayText": "Bikes for kids. Bikes for kids.",
+      "style": "Upbeat, friendly phrasing with natural stress on both nouns.",
+      "actingNotes": "02:09 — upbeat voiceover matching the row of colorful children's bicycles."
+    },
+    "L05_s5_i3": {
+      "id": "L05_s5_i3",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "Four kids and four bikes. <short pause> Four kids and four bikes.",
+      "displayText": "Four kids and four bikes. Four kids and four bikes.",
+      "style": "Smooth, rhythmic cadence linking the number to both nouns clearly.",
+      "actingNotes": "02:17 — steady, smiling narration while four kids ride down a sunlit gravel path."
     },
     "L05_s6_i0": {
       "id": "L05_s6_i0",
       "role": "intro_item",
       "slideIdx": 6,
-      "spoken": "What are these? <short pause> GLASSES! <short pause> Glasses!",
-      "displayText": "What are these? Glasses! Glasses!",
-      "style": "Inquisitive opening followed by crisp, punchy emphasis on glasses.",
-      "actingNotes": "05:12 — Maya points two fingers to her eyes, forming neat circles around them."
+      "spoken": "What's THIS? <short pause> This is a boat. <short pause> Boat. <short pause> Boat. <short pause> Boat.",
+      "displayText": "What's this? This is a boat. Boat. Boat. Boat.",
+      "style": "Curious upward inflection on the question, followed by warm, grounded, clear repetitions.",
+      "actingNotes": "02:25 — holds hand out under the boat graphic with raised eyebrows, nodding gently on each repetition of 'boat'."
     },
-    "L05_s7_left": {
-      "id": "L05_s7_left",
-      "role": "compound_left",
+    "L05_s6_i1": {
+      "id": "L05_s6_i1",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "A boat and water. <short pause> A boat and water.",
+      "displayText": "A boat and water. A boat and water.",
+      "style": "Calm, flowing, slightly soothing cadence echoing gentle waves.",
+      "actingNotes": "02:51 — relaxed voiceover accompanying the smooth boat bow gliding through water."
+    },
+    "L05_s6_i2": {
+      "id": "L05_s6_i2",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "A boat <short pause> and water <short pause> and stars.",
+      "displayText": "A boat and water and stars.",
+      "style": "Soft, dreamy pacing with gentle pauses between each visual element.",
+      "actingNotes": "02:56 — soft, wonder-filled delivery matching the starry night sailboat animation."
+    },
+    "L05_s6_i3": {
+      "id": "L05_s6_i3",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "Sam and Lily <short pause> and a boat. <short pause> Sam and Lily and a boat.",
+      "displayText": "Sam and Lily and a boat. Sam and Lily and a boat.",
+      "style": "Fond, affectionate tone with warm smiles audible in the voice.",
+      "actingNotes": "03:06 — tender, happy narration as Sam paddles a yellow kayak with little Lily."
+    },
+    "L05_s7_i0": {
+      "id": "L05_s7_i0",
+      "role": "contrast_item",
       "slideIdx": 7,
-      "spoken": "Look! <short pause> This is a house.",
-      "displayText": "Look! This is a house.",
-      "style": "Inviting, introductory tone with a steady, grounded pace.",
-      "actingNotes": "05:54 — Maya raises her hands to form a pitched roof shape above her head."
+      "spoken": "Glasses for WATER. <short pause> These are glasses. <short pause> These glasses are for water.",
+      "displayText": "Glasses for water. These are glasses. These glasses are for water.",
+      "style": "Clear, explanatory pacing with bright stress on water to set up the contrast.",
+      "actingNotes": "03:35 — holds drinking glasses floating above her hand, pointing directly with a red arrow cue on 'for water'."
     },
-    "L05_s7_right": {
-      "id": "L05_s7_right",
-      "role": "compound_right",
+    "L05_s7_i1": {
+      "id": "L05_s7_i1",
+      "role": "contrast_item",
       "slideIdx": 7,
-      "spoken": "And this is a boat.",
-      "displayText": "And this is a boat.",
-      "style": "Connecting tone with smooth transition to the second component.",
-      "actingNotes": "06:01 — Maya rocks one hand smoothly like a boat gliding over water."
+      "spoken": "Glasses for SEEING. <short pause> And these are also glasses. <short pause> These glasses are for seeing.",
+      "displayText": "Glasses for seeing. And these are also glasses. These glasses are for seeing.",
+      "style": "Playful, illuminating contrast tone with crisp emphasis on seeing.",
+      "actingNotes": "03:46 — points to eyeglasses, then holds two fingers near her eyes and blinks wide on 'for seeing'."
     },
-    "L05_s7_res": {
-      "id": "L05_s7_res",
-      "role": "compound_result",
-      "slideIdx": 7,
-      "spoken": "Yes! <short pause> Put them together: <short pause> HOUSEBOAT!",
-      "displayText": "Yes! Put them together: houseboat!",
-      "style": "Excited reveal tone with high energy and compound stress on houseboat.",
-      "actingNotes": "06:08 — Maya claps her hands together joyfully as the house and boat merge on screen."
-    },
-    "L05_s8_left": {
-      "id": "L05_s8_left",
-      "role": "compound_left",
+    "L05_s8_i0": {
+      "id": "L05_s8_i0",
+      "role": "intro_item",
       "slideIdx": 8,
-      "spoken": "Look! <short pause> This is a boat.",
-      "displayText": "Look! This is a boat.",
-      "style": "Inviting, introductory tone setting up the reverse combination.",
-      "actingNotes": "06:33 — Maya rocks her hand gently like a boat."
+      "spoken": "Glasses. <short pause> Glasses. <short pause> Glasses.",
+      "displayText": "Glasses. Glasses. Glasses.",
+      "style": "Crisp, clear single-word repetitions with even spacing.",
+      "actingNotes": "03:53 — steady narration over close-up shots of clear frames and someone putting on glasses."
     },
-    "L05_s8_right": {
-      "id": "L05_s8_right",
-      "role": "compound_right",
+    "L05_s8_i1": {
+      "id": "L05_s8_i1",
+      "role": "intro_item",
       "slideIdx": 8,
-      "spoken": "And this is a house.",
-      "displayText": "And this is a house.",
-      "style": "Connecting tone introducing the second component.",
-      "actingNotes": "06:40 — Maya makes a roof peak gesture with her fingertips touching."
+      "spoken": "Glasses. <short pause> Glasses.",
+      "displayText": "Glasses. Glasses.",
+      "style": "Smooth, clear, unhurried pronunciation.",
+      "actingNotes": "04:01 — clear confirmation as a bearded man adjusts his glasses."
     },
-    "L05_s8_res": {
-      "id": "L05_s8_res",
-      "role": "compound_result",
+    "L05_s8_i2": {
+      "id": "L05_s8_i2",
+      "role": "intro_item",
       "slideIdx": 8,
-      "spoken": "Yes! <short pause> Put them together: <short pause> BOATHOUSE!",
-      "displayText": "Yes! Put them together: boathouse!",
-      "style": "Excited reveal tone emphasizing the swapped compound structure.",
-      "actingNotes": "06:47 — Maya brings her hands together with a triumphant smile as the boathouse appears."
-    },
-    "L05_s9_q0": {
-      "id": "L05_s9_q0",
-      "role": "quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Tap: <short pause> this one!",
-      "displayText": "Tap: this one!",
-      "style": "Direct, engaging prompt encouraging active student participation.",
-      "actingNotes": "07:10 — Maya points decisively forward with an encouraging nod."
-    },
-    "L05_s9_ok0": {
-      "id": "L05_s9_ok0",
-      "role": "quiz_hit",
-      "slideIdx": 9,
-      "spoken": "Here! <short pause> This one! <short pause> Good job!",
-      "displayText": "Here! This one! Good job!",
-      "style": "Affirming, celebratory tone praising successful student choice.",
-      "actingNotes": "07:15 — Maya gives a bright thumbs up and warm encouraging smile."
-    },
-    "L05_s9_tap0": {
-      "id": "L05_s9_tap0",
-      "role": "quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That's this one.",
-      "displayText": "That's this one.",
-      "style": "Calm, confirmatory instructional voice.",
-      "actingNotes": "07:19 — Maya nods approvingly at the highlighted selection."
+      "spoken": "These are glasses for KIDS. <short pause> These are glasses for kids.",
+      "displayText": "These are glasses for kids. These are glasses for kids.",
+      "style": "Cheerful, affectionate, slightly playful energy.",
+      "actingNotes": "04:06 — holds up colorful striped kid sunglasses, turning them playfully toward the camera with a grin."
     },
     "L05_s9_i0": {
       "id": "L05_s9_i0",
       "role": "intro_item",
       "slideIdx": 9,
-      "spoken": "this one",
-      "displayText": "this one",
-      "style": "Clear vocabulary presentation tone.",
-      "actingNotes": "07:22 — Maya gestures clearly to the item on screen."
-    },
-    "L05_s9_q1": {
-      "id": "L05_s9_q1",
-      "role": "quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's that one?",
-      "displayText": "Where's that one?",
-      "style": "Inquisitive prompting tone with rising inflection.",
-      "actingNotes": "07:30 — Maya points slightly further away with an inquisitive tilt."
-    },
-    "L05_s9_ok1": {
-      "id": "L05_s9_ok1",
-      "role": "quiz_hit",
-      "slideIdx": 9,
-      "spoken": "Here! <short pause> That one! <short pause> Good job!",
-      "displayText": "Here! That one! Good job!",
-      "style": "Celebratory and encouraging affirmation.",
-      "actingNotes": "07:35 — Maya beams and claps lightly in approval."
-    },
-    "L05_s9_tap1": {
-      "id": "L05_s9_tap1",
-      "role": "quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That's that one.",
-      "displayText": "That's that one.",
-      "style": "Clear confirmatory instructional tone.",
-      "actingNotes": "07:40 — Maya nods toward the correct option."
+      "spoken": "Five kids. <short pause> One, two, three, four, five. <short pause> Five kids.",
+      "displayText": "Five kids. One, two, three, four, five. Five kids.",
+      "style": "Joyful, rhythmic counting tone with clear boundaries between numbers.",
+      "actingNotes": "04:24 — brisk, cheerful voiceover counting five smiling children sitting on a brick wall."
     },
     "L05_s9_i1": {
       "id": "L05_s9_i1",
       "role": "intro_item",
       "slideIdx": 9,
-      "spoken": "that one",
-      "displayText": "that one",
-      "style": "Clear vocabulary presentation tone.",
-      "actingNotes": "07:43 — Maya holds a steady, welcoming expression."
-    },
-    "L05_s9_q2": {
-      "id": "L05_s9_q2",
-      "role": "quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's the houseboat?",
-      "displayText": "Where's the houseboat?",
-      "style": "Inquisitive questioning tone.",
-      "actingNotes": "07:51 — Maya gestures openly toward the options."
-    },
-    "L05_s9_ok2": {
-      "id": "L05_s9_ok2",
-      "role": "quiz_hit",
-      "slideIdx": 9,
-      "spoken": "Here! <short pause> Houseboat! <short pause> Good job!",
-      "displayText": "Here! Houseboat! Good job!",
-      "style": "Enthusiastic and rewarding affirmation.",
-      "actingNotes": "07:56 — Maya smiles brightly and nods."
-    },
-    "L05_s9_tap2": {
-      "id": "L05_s9_tap2",
-      "role": "quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That's houseboat.",
-      "displayText": "That's houseboat.",
-      "style": "Confirmatory instructional voice.",
-      "actingNotes": "08:01 — Maya indicates the correct target."
+      "spoken": "Five birds. <short pause> Five birds.",
+      "displayText": "Five birds. Five birds.",
+      "style": "Calm, steady observation tone.",
+      "actingNotes": "04:31 — gentle voiceover over five seagulls standing on a misty beach."
     },
     "L05_s9_i2": {
       "id": "L05_s9_i2",
       "role": "intro_item",
       "slideIdx": 9,
-      "spoken": "houseboat",
-      "displayText": "houseboat",
-      "style": "Clear vocabulary presentation tone.",
-      "actingNotes": "08:04 — Maya presents the word clearly."
-    },
-    "L05_s9_q3": {
-      "id": "L05_s9_q3",
-      "role": "quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's the boathouse?",
-      "displayText": "Where's the boathouse?",
-      "style": "Inquisitive questioning tone.",
-      "actingNotes": "08:12 — Maya tilts her head inquiringly."
-    },
-    "L05_s9_ok3": {
-      "id": "L05_s9_ok3",
-      "role": "quiz_hit",
-      "slideIdx": 9,
-      "spoken": "Here! <short pause> Boathouse! <short pause> Good job!",
-      "displayText": "Here! Boathouse! Good job!",
-      "style": "Enthusiastic and rewarding affirmation.",
-      "actingNotes": "08:17 — Maya gives an approving nod and smile."
-    },
-    "L05_s9_tap3": {
-      "id": "L05_s9_tap3",
-      "role": "quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That's boathouse.",
-      "displayText": "That's boathouse.",
-      "style": "Confirmatory instructional voice.",
-      "actingNotes": "08:22 — Maya confirms the correct choice."
+      "spoken": "Four people and four bikes.",
+      "displayText": "Four people and four bikes.",
+      "style": "Bright, balanced rhythm highlighting the matching numbers.",
+      "actingNotes": "04:35 — clear narration as four cyclists raise their arms in silhouette at sunset."
     },
     "L05_s9_i3": {
       "id": "L05_s9_i3",
       "role": "intro_item",
       "slideIdx": 9,
-      "spoken": "boathouse",
-      "displayText": "boathouse",
-      "style": "Clear vocabulary presentation tone.",
-      "actingNotes": "08:25 — Maya displays the word clearly."
-    },
-    "L05_s9_q4": {
-      "id": "L05_s9_q4",
-      "role": "quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's the bicycle?",
-      "displayText": "Where's the bicycle?",
-      "style": "Inquisitive questioning tone.",
-      "actingNotes": "08:33 — Maya gestures toward the bicycle options."
-    },
-    "L05_s9_ok4": {
-      "id": "L05_s9_ok4",
-      "role": "quiz_hit",
-      "slideIdx": 9,
-      "spoken": "Here! <short pause> Bicycle! <short pause> Good job!",
-      "displayText": "Here! Bicycle! Good job!",
-      "style": "Enthusiastic and rewarding affirmation.",
-      "actingNotes": "08:38 — Maya smiles warmly and nods."
-    },
-    "L05_s9_tap4": {
-      "id": "L05_s9_tap4",
-      "role": "quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That's bicycle.",
-      "displayText": "That's bicycle.",
-      "style": "Confirmatory instructional voice.",
-      "actingNotes": "08:43 — Maya confirms the selection."
-    },
-    "L05_s9_i4": {
-      "id": "L05_s9_i4",
-      "role": "intro_item",
-      "slideIdx": 9,
-      "spoken": "bicycle or bike",
-      "displayText": "bicycle or bike",
-      "style": "Clear vocabulary presentation offering both synonyms.",
-      "actingNotes": "08:46 — Maya gestures gracefully between forms."
-    },
-    "L05_s9_q5": {
-      "id": "L05_s9_q5",
-      "role": "quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where are the glasses?",
-      "displayText": "Where are the glasses?",
-      "style": "Inquisitive plural questioning tone.",
-      "actingNotes": "08:54 — Maya points near her eyes inquiringly."
-    },
-    "L05_s9_ok5": {
-      "id": "L05_s9_ok5",
-      "role": "quiz_hit",
-      "slideIdx": 9,
-      "spoken": "Here! <short pause> Glasses! <short pause> Good job!",
-      "displayText": "Here! Glasses! Good job!",
-      "style": "Enthusiastic and rewarding affirmation.",
-      "actingNotes": "08:59 — Maya gives a bright thumbs up."
-    },
-    "L05_s9_tap5": {
-      "id": "L05_s9_tap5",
-      "role": "quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That's glasses.",
-      "displayText": "That's glasses.",
-      "style": "Confirmatory instructional voice.",
-      "actingNotes": "09:04 — Maya nods approvingly."
-    },
-    "L05_s9_i5": {
-      "id": "L05_s9_i5",
-      "role": "intro_item",
-      "slideIdx": 9,
-      "spoken": "glasses",
-      "displayText": "glasses",
-      "style": "Clear vocabulary presentation tone.",
-      "actingNotes": "09:07 — Maya touches her glasses frame lightly."
-    },
-    "L05_s10_intro": {
-      "id": "L05_s10_intro",
-      "role": "review_intro",
-      "slideIdx": 10,
-      "spoken": "Four, five, we, we're, have, has, do, don't, does, doesn't, any, boat, bicycle, bike, glasses, houseboat, boathouse, this one. <short pause> Bye!",
-      "displayText": "Four, five, we, we're, have, has, do, don't, does, doesn't, any, boat, bicycle, bike, glasses, houseboat, boathouse, this one. Bye!",
-      "style": "Brisk, comprehensive review tone ending with a warm, cheerful goodbye.",
-      "actingNotes": "09:15 — Maya reviews the vocabulary rapidly with energetic nods, finishing with a cheerful wave."
+      "spoken": "Three books <short pause> and money.",
+      "displayText": "Three books and money.",
+      "style": "Clean, matter-of-fact phrasing.",
+      "actingNotes": "04:42 — crisp narration accompanying stacked books and rolled dollar bills."
     },
     "L05_s10_i0": {
       "id": "L05_s10_i0",
-      "role": "review_item",
+      "role": "intro_item",
       "slideIdx": 10,
-      "spoken": "four",
-      "displayText": "four",
-      "style": "Clear review prompt tone.",
-      "actingNotes": "09:22 — Maya holds up four fingers clearly."
-    },
-    "L05_s10_q0": {
-      "id": "L05_s10_q0",
-      "role": "review_quiz_prompt",
-      "slideIdx": 10,
-      "spoken": "Where's the four?",
-      "displayText": "Where's the four?",
-      "style": "Inquisitive review prompt.",
-      "actingNotes": "09:26 — Maya gestures toward the number four."
-    },
-    "L05_s10_ok0": {
-      "id": "L05_s10_ok0",
-      "role": "review_quiz_hit",
-      "slideIdx": 10,
-      "spoken": "Here! <short pause> Four! <short pause> Good job!",
-      "displayText": "Here! Four! Good job!",
-      "style": "Affirming review confirmation.",
-      "actingNotes": "09:30 — Maya smiles and nods encouragingly."
-    },
-    "L05_s10_tap0": {
-      "id": "L05_s10_tap0",
-      "role": "review_quiz_tap",
-      "slideIdx": 10,
-      "spoken": "That's four.",
-      "displayText": "That's four.",
-      "style": "Confirmatory instructional voice.",
-      "actingNotes": "09:34 — Maya indicates the correct item."
+      "spoken": "Two people <short pause> and one bicycle.",
+      "displayText": "Two people and one bicycle.",
+      "style": "Warm, observational cadence with gentle emphasis on the contrast between two and one.",
+      "actingNotes": "04:47 — pleasant voiceover as an older couple rides a tandem bicycle down a sunny path."
     },
     "L05_s10_i1": {
       "id": "L05_s10_i1",
-      "role": "review_item",
+      "role": "intro_item",
       "slideIdx": 10,
-      "spoken": "five",
-      "displayText": "five",
-      "style": "Clear review prompt tone.",
-      "actingNotes": "09:37 — Maya holds up five fingers."
-    },
-    "L05_s10_q1": {
-      "id": "L05_s10_q1",
-      "role": "review_quiz_prompt",
-      "slideIdx": 10,
-      "spoken": "Where's the five?",
-      "displayText": "Where's the five?",
-      "style": "Inquisitive review prompt.",
-      "actingNotes": "09:41 — Maya points to the number five option."
-    },
-    "L05_s10_ok1": {
-      "id": "L05_s10_ok1",
-      "role": "review_quiz_hit",
-      "slideIdx": 10,
-      "spoken": "Here! <short pause> Five! <short pause> Good job!",
-      "displayText": "Here! Five! Good job!",
-      "style": "Affirming review confirmation.",
-      "actingNotes": "09:45 — Maya smiles warmly and nods."
-    },
-    "L05_s10_tap1": {
-      "id": "L05_s10_tap1",
-      "role": "review_quiz_tap",
-      "slideIdx": 10,
-      "spoken": "That's five.",
-      "displayText": "That's five.",
-      "style": "Confirmatory instructional voice.",
-      "actingNotes": "09:49 — Maya confirms the correct choice."
+      "spoken": "Ruff! <short pause> I'm a dog.",
+      "displayText": "Ruff! I'm a dog.",
+      "style": "Playful, friendly character voice with a light, cheeky bark.",
+      "actingNotes": "04:55 — fun, lighthearted delivery for the cartoon dog speech bubble."
     },
     "L05_s10_i2": {
       "id": "L05_s10_i2",
-      "role": "review_item",
+      "role": "intro_item",
       "slideIdx": 10,
-      "spoken": "we, we're",
-      "displayText": "we, we're",
-      "style": "Inclusive review pronunciation tone.",
-      "actingNotes": "09:52 — Maya loops her hands in an inclusive gesture."
+      "spoken": "I'm a STAR! <short pause> I'm a star.",
+      "displayText": "I'm a star! I'm a star.",
+      "style": "Glamorous, playfully dramatic tone with a bright smile in the voice.",
+      "actingNotes": "04:59 — theatrical, upbeat delivery matching the red-carpet paparazzi cartoon."
     },
-    "L05_s10_q2": {
-      "id": "L05_s10_q2",
-      "role": "review_quiz_prompt",
-      "slideIdx": 10,
-      "spoken": "Tap: we!",
-      "displayText": "Tap: we!",
-      "style": "Direct review prompt.",
-      "actingNotes": "09:56 — Maya points forward invitingly."
+    "L05_s11_i0": {
+      "id": "L05_s11_i0",
+      "role": "intro_item",
+      "slideIdx": 11,
+      "spoken": "This is a boat.",
+      "displayText": "This is a boat.",
+      "style": "Clear, neutral building-block statement.",
+      "actingNotes": "05:07 — presents the red rowboat cleanly over her hand."
     },
-    "L05_s10_ok2": {
-      "id": "L05_s10_ok2",
-      "role": "review_quiz_hit",
-      "slideIdx": 10,
-      "spoken": "Here! <short pause> We! <short pause> Good job!",
-      "displayText": "Here! We! Good job!",
-      "style": "Affirming confirmation tone.",
-      "actingNotes": "10:00 — Maya beams with an encouraging thumbs up."
+    "L05_s11_i1": {
+      "id": "L05_s11_i1",
+      "role": "intro_item",
+      "slideIdx": 11,
+      "spoken": "And this is a house.",
+      "displayText": "And this is a house.",
+      "style": "Warm, connected tone bridging to the next concept.",
+      "actingNotes": "05:10 — smoothly transitions to the white house picture with an inviting smile."
     },
-    "L05_s10_tap2": {
-      "id": "L05_s10_tap2",
-      "role": "review_quiz_tap",
-      "slideIdx": 10,
-      "spoken": "That's we.",
-      "displayText": "That's we.",
-      "style": "Confirmatory instructional voice.",
-      "actingNotes": "10:04 — Maya nods approvingly."
+    "L05_s11_i2": {
+      "id": "L05_s11_i2",
+      "role": "intro_item",
+      "slideIdx": 11,
+      "spoken": "And this is a BOATHOUSE. <short pause> A house for boats. <short pause> A boathouse.",
+      "displayText": "And this is a boathouse. A house for boats. A boathouse.",
+      "style": "Illuminating, excited discovery tone emphasizing how the two words combine.",
+      "actingNotes": "05:13 — eyes brighten as she connects the two words, nodding thoughtfully on 'a house for boats'."
     },
-    "L05_s10_i3": {
-      "id": "L05_s10_i3",
-      "role": "review_item",
-      "slideIdx": 10,
-      "spoken": "have, has, glasses",
-      "displayText": "have, has, glasses",
-      "style": "Clear review presentation of verbs and noun.",
-      "actingNotes": "10:07 — Maya touches her glasses frame."
+    "L05_s11_i3": {
+      "id": "L05_s11_i3",
+      "role": "intro_item",
+      "slideIdx": 11,
+      "spoken": "And this is a HOUSEBOAT. <short pause> A houseboat. <short pause> The boat is a house for people.",
+      "displayText": "And this is a houseboat. A houseboat. The boat is a house for people.",
+      "style": "Clear contrast emphasis on the swapped word order, warm and explanatory.",
+      "actingNotes": "05:22 — points directly at the floating houseboat, gesturing calmly to explain 'house for people'."
     },
-    "L05_s10_q3": {
-      "id": "L05_s10_q3",
-      "role": "review_quiz_prompt",
-      "slideIdx": 10,
-      "spoken": "Where are the glasses?",
-      "displayText": "Where are the glasses?",
-      "style": "Inquisitive review prompt.",
-      "actingNotes": "10:11 — Maya points inquiringly near her eyes."
+    "L05_s12_f0": {
+      "id": "L05_s12_f0",
+      "role": "form_step",
+      "slideIdx": 12,
+      "spoken": "Boathouse. <short pause> A house for boats.",
+      "displayText": "Boathouse. A house for boats.",
+      "style": "Crisp, focused form-highlighting tone with clear syllable separation.",
+      "actingNotes": "05:36 — clear voiceover over an aerial view of a wooden boathouse with canoes moored outside."
     },
-    "L05_s10_ok3": {
-      "id": "L05_s10_ok3",
-      "role": "review_quiz_hit",
-      "slideIdx": 10,
-      "spoken": "Here! <short pause> Glasses! <short pause> Good job!",
-      "displayText": "Here! Glasses! Good job!",
-      "style": "Affirming confirmation tone.",
-      "actingNotes": "10:15 — Maya smiles and nods."
+    "L05_s12_f1": {
+      "id": "L05_s12_f1",
+      "role": "form_step",
+      "slideIdx": 12,
+      "spoken": "Houseboat. <short pause> The boat is a house for people.",
+      "displayText": "Houseboat. The boat is a house for people.",
+      "style": "Steady, contrasting emphasis showing the reversed compound structure.",
+      "actingNotes": "05:30 — clear, deliberate explanation emphasizing the boat acting as a home."
     },
-    "L05_s10_tap3": {
-      "id": "L05_s10_tap3",
-      "role": "review_quiz_tap",
-      "slideIdx": 10,
-      "spoken": "That's glasses.",
-      "displayText": "That's glasses.",
-      "style": "Confirmatory instructional voice.",
-      "actingNotes": "10:19 — Maya confirms the correct option."
+    "L05_s12_f2": {
+      "id": "L05_s12_f2",
+      "role": "form_step",
+      "slideIdx": 12,
+      "spoken": "Houseboats. <short pause> These are houseboats. <short pause> Two boats and a boathouse.",
+      "displayText": "Houseboats. These are houseboats. Two boats and a boathouse.",
+      "style": "Smooth, descriptive voiceover pacing with clear plural endings.",
+      "actingNotes": "05:43 — calm narration transitioning from cruising river houseboats to two canoes inside a boathouse."
     },
-    "L05_s10_i4": {
-      "id": "L05_s10_i4",
-      "role": "review_item",
-      "slideIdx": 10,
-      "spoken": "do, don't, does, doesn't, any",
-      "displayText": "do, don't, does, doesn't, any",
-      "style": "Clear review of auxiliary forms.",
-      "actingNotes": "10:22 — Maya gestures with alternating affirmative and negative hand motions."
+    "L05_s13_i0": {
+      "id": "L05_s13_i0",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "Have. <short pause> Have. <short pause> I HAVE two eggs and one star. <short pause> I have.",
+      "displayText": "Have. Have. I have two eggs and one star. I have.",
+      "style": "Clear, grounded verb introduction, proud and personal as she holds real items.",
+      "actingNotes": "06:03 — holds two real eggs in her right hand and a silver paper star in her left, glancing between both."
     },
-    "L05_s10_q4": {
-      "id": "L05_s10_q4",
-      "role": "review_quiz_prompt",
-      "slideIdx": 10,
-      "spoken": "Tap: do!",
-      "displayText": "Tap: do!",
-      "style": "Direct review prompt.",
-      "actingNotes": "10:26 — Maya points forward decisively."
+    "L05_s13_i1": {
+      "id": "L05_s13_i1",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "What do I have? <short pause> I have one computer <short pause> and four rocks.",
+      "displayText": "What do I have? I have one computer and four rocks.",
+      "style": "Playful, inquisitive lift on the question, followed by pleased, deliberate reveal.",
+      "actingNotes": "06:21 — leans head curiously holding a laptop and a handful of rocks, smiling brightly as she answers."
     },
-    "L05_s10_ok4": {
-      "id": "L05_s10_ok4",
-      "role": "review_quiz_hit",
-      "slideIdx": 10,
-      "spoken": "Here! <short pause> Do! <short pause> Good job!",
-      "displayText": "Here! Do! Good job!",
-      "style": "Enthusiastic affirmation.",
-      "actingNotes": "10:30 — Maya smiles brightly and gives a thumbs up."
+    "L05_s13_i2": {
+      "id": "L05_s13_i2",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "What do I have? <short pause> I have five books <short pause> and a glass of water.",
+      "displayText": "What do I have? I have five books and a glass of water.",
+      "style": "Engaging, upbeat curiosity turning into warm, clear demonstration.",
+      "actingNotes": "06:39 — balances a stack of five books on her right palm and lifts a glass of water slightly in her left."
     },
-    "L05_s10_tap4": {
-      "id": "L05_s10_tap4",
-      "role": "review_quiz_tap",
-      "slideIdx": 10,
-      "spoken": "That's do.",
-      "displayText": "That's do.",
-      "style": "Confirmatory instructional voice.",
-      "actingNotes": "10:34 — Maya nods approvingly."
+    "L05_s14_i0": {
+      "id": "L05_s14_i0",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "I have a FISH! <short pause> I have a fish.",
+      "displayText": "I have a fish! I have a fish.",
+      "style": "Excited, boyish pride and wonder in the first line, then gentle echo.",
+      "actingNotes": "06:56 — enthusiastic, proud voiceover for a young boy admiring his blue betta fish in a water bag."
     },
-    "L05_s10_i5": {
-      "id": "L05_s10_i5",
-      "role": "review_item",
-      "slideIdx": 10,
-      "spoken": "boat, this one",
-      "displayText": "boat, this one",
-      "style": "Clear vocabulary review pairing.",
-      "actingNotes": "10:37 — Maya rocks her hand gently for boat."
+    "L05_s14_i1": {
+      "id": "L05_s14_i1",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "I have two dogs. <short pause> I have two dogs.",
+      "displayText": "I have two dogs. I have two dogs.",
+      "style": "Warm, content, affectionate tone.",
+      "actingNotes": "07:03 — gentle voiceover for a smiling woman cradling two small Jack Russell terriers."
     },
-    "L05_s10_q5": {
-      "id": "L05_s10_q5",
-      "role": "review_quiz_prompt",
-      "slideIdx": 10,
+    "L05_s14_i2": {
+      "id": "L05_s14_i2",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "I have a BOAT! <short pause> I have a boat.",
+      "displayText": "I have a boat! I have a boat.",
+      "style": "Confident, breezy, pleased tone.",
+      "actingNotes": "07:10 — smooth, proud delivery for a man cruising in a wooden motorboat."
+    },
+    "L05_s14_i3": {
+      "id": "L05_s14_i3",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "I have a BIKE! <short pause> I have a bike.",
+      "displayText": "I have a bike! I have a bike.",
+      "style": "Bright, energetic, childlike excitement.",
+      "actingNotes": "07:17 — cheerful voiceover as a little kid pushes along on a blue balance bike at sunset."
+    },
+    "L05_s14_i4": {
+      "id": "L05_s14_i4",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "I have two girls. <short pause> I have two girls.",
+      "displayText": "I have two girls. I have two girls.",
+      "style": "Loving, warm, proud motherly tone.",
+      "actingNotes": "07:24 — soft, affectionate narration for a smiling mother hugging her two young daughters."
+    },
+    "L05_s15_ln0": {
+      "id": "L05_s15_ln0",
+      "role": "story_line",
+      "slideIdx": 15,
+      "spoken": "Maya: I have an egg. Sam has clothes.",
+      "displayText": "Maya: I have an egg. Sam has clothes.",
+      "style": "Clear contrast between 'have' and 'has' with friendly, conversational rhythm.",
+      "actingNotes": "07:30 — Maya holds up an egg proudly, then gestures with her thumb toward Sam holding folded clothes."
+    },
+    "L05_s15_ln1": {
+      "id": "L05_s15_ln1",
+      "role": "story_line",
+      "slideIdx": 15,
+      "spoken": "Sam: I have clothes. Maya has an egg.",
+      "displayText": "Sam: I have clothes. Maya has an egg.",
+      "style": "Steady, friendly male voice matching Maya's rhythm with clear stress on 'have' and 'has'.",
+      "actingNotes": "07:37 — Sam points to his chest for 'I have clothes', then thumbs over toward Maya holding the egg."
+    },
+    "L05_s15_ln2": {
+      "id": "L05_s15_ln2",
+      "role": "story_line",
+      "slideIdx": 15,
+      "spoken": "Maya: I have a glass of water. Sam has a rock.",
+      "displayText": "Maya: I have a glass of water. Sam has a rock.",
+      "style": "Light, conversational contrast with a playful glance toward the rock.",
+      "actingNotes": "07:50 — Maya taps her water glass gently, then points over to Sam clutching a large gray rock."
+    },
+    "L05_s15_ln3": {
+      "id": "L05_s15_ln3",
+      "role": "story_line",
+      "slideIdx": 15,
+      "spoken": "Sam: I have a rock. Maya has a glass of water.",
+      "displayText": "Sam: I have a rock. Maya has a glass of water.",
+      "style": "Clear, good-natured male delivery with crisp emphasis on the verb swap.",
+      "actingNotes": "07:56 — Sam lifts the rock near his shoulder, then nods toward Maya as she takes a sip of water."
+    },
+    "L05_s15_ln4": {
+      "id": "L05_s15_ln4",
+      "role": "story_line",
+      "slideIdx": 15,
+      "spoken": "Maya: I have baby food. Sam has a phone.",
+      "displayText": "Maya: I have baby food. Sam has a phone.",
+      "style": "Upbeat, amused teaching tone as she holds a tiny spoon and tub.",
+      "actingNotes": "08:04 — Maya presents baby food and an orange spoon, then points to Sam holding his smartphone."
+    },
+    "L05_s15_ln5": {
+      "id": "L05_s15_ln5",
+      "role": "story_line",
+      "slideIdx": 15,
+      "spoken": "Sam: I have a phone. Maya has baby food.",
+      "displayText": "Sam: I have a phone. Maya has baby food.",
+      "style": "Easygoing, clear male voice with slightly raised pitch on the partner contrast.",
+      "actingNotes": "08:14 — Sam shows his phone screen clearly, then thumbs toward Maya's baby food."
+    },
+    "L05_s15_ln6": {
+      "id": "L05_s15_ln6",
+      "role": "story_line",
+      "slideIdx": 15,
+      "spoken": "Maya: I have a ball. Sam has money.",
+      "displayText": "Maya: I have a ball. Sam has money.",
+      "style": "Cheerful, lively rhythm with an amused glance at Sam's big grin.",
+      "actingNotes": "08:20 — Maya holds a bright yellow smiley ball while Sam fans out cash with wide, thrilled eyes."
+    },
+    "L05_s15_ln7": {
+      "id": "L05_s15_ln7",
+      "role": "story_line",
+      "slideIdx": 15,
+      "spoken": "Sam: I have money. Maya has a ball.",
+      "displayText": "Sam: I have money. Maya has a ball.",
+      "style": "Playful, slightly smug and joyful male tone after clearing his throat.",
+      "actingNotes": "08:27 — Sam clears his throat playfully, points to his chest holding cash, then gestures to Maya's yellow ball."
+    },
+    "L05_s16_f0": {
+      "id": "L05_s16_f0",
+      "role": "form_step",
+      "slideIdx": 16,
+      "spoken": "I have. <short pause> A person has. <short pause> I have. <short pause> A person has.",
+      "displayText": "I have. A person has. I have. A person has.",
+      "style": "Slow, clear grammar-focus voice highlighting the final 's' on 'has'.",
+      "actingNotes": "07:44 — clean blackboard animation highlighting 's' in orange on 'a person has'."
+    },
+    "L05_s16_f1": {
+      "id": "L05_s16_f1",
+      "role": "form_step",
+      "slideIdx": 16,
+      "spoken": "Maya has an egg. <short pause> Sam has clothes.",
+      "displayText": "Maya has an egg. Sam has clothes.",
+      "style": "Even, steady model pronunciation reinforcing third-person singular.",
+      "actingNotes": "07:33 — reinforces both third-person subjects clearly so learners hear 'has' twice."
+    },
+    "L05_s16_f2": {
+      "id": "L05_s16_f2",
+      "role": "form_step",
+      "slideIdx": 16,
+      "spoken": "I have. <short pause> A person has. <short pause> People have.",
+      "displayText": "I have. A person has. People have.",
+      "style": "Crisp, structured triad rhythm building from singular to plural.",
+      "actingNotes": "09:21 — chalk text appears line by line on the board, spotlighting the orange 's' contrast."
+    },
+    "L05_s17_i0": {
+      "id": "L05_s17_i0",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "This woman has a cat.",
+      "displayText": "This woman has a cat.",
+      "style": "Soft, warm, cozy tone matching the quiet window scene.",
+      "actingNotes": "08:35 — gentle narration as a woman pets a fluffy tabby cat by a window."
+    },
+    "L05_s17_i1": {
+      "id": "L05_s17_i1",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "This woman has three dogs.",
+      "displayText": "This woman has three dogs.",
+      "style": "Bright, breezy outdoor energy.",
+      "actingNotes": "08:40 — upbeat narration as a woman walks three dogs down a sunlit grassy hill."
+    },
+    "L05_s17_i2": {
+      "id": "L05_s17_i2",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "This man has one dog.",
+      "displayText": "This man has one dog.",
+      "style": "Warm, steady descriptive tone.",
+      "actingNotes": "08:46 — calm narration as a man in a forest pets a terrier in his arms."
+    },
+    "L05_s17_i3": {
+      "id": "L05_s17_i3",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "This girl has glasses <short pause> and two books.",
+      "displayText": "This girl has glasses and two books.",
+      "style": "Clear, encouraging school-themed phrasing.",
+      "actingNotes": "08:52 — crisp narration over a young girl wearing big round glasses and hugging two notebooks."
+    },
+    "L05_s17_i4": {
+      "id": "L05_s17_i4",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "Lily has glasses. <short pause> Lily has glasses.",
+      "displayText": "Lily has glasses. Lily has glasses.",
+      "style": "Playful, adoring tone with a gentle smile in the voice.",
+      "actingNotes": "09:00 — warm, amused narration as toddler Lily adjusts her colorful striped sunglasses."
+    },
+    "L05_s17_i5": {
+      "id": "L05_s17_i5",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "Lily has a bird.",
+      "displayText": "Lily has a bird.",
+      "style": "Tender, affectionate voiceover as Lily hugs her toy parrot.",
+      "actingNotes": "09:11 — soft, loving delivery watching Lily kiss and cuddle a bright red plush parrot."
+    },
+    "L05_s18_i0": {
+      "id": "L05_s18_i0",
+      "role": "intro_item",
+      "slideIdx": 18,
+      "spoken": "These men have a boat.",
+      "displayText": "These men have a boat.",
+      "style": "Clear, strong emphasis on plural 'have'.",
+      "actingNotes": "09:32 — steady narration as rowers carry a long white shell down a dock at sunrise."
+    },
+    "L05_s18_i1": {
+      "id": "L05_s18_i1",
+      "role": "intro_item",
+      "slideIdx": 18,
+      "spoken": "This man has a bicycle.",
+      "displayText": "This man has a bicycle.",
+      "style": "Crisp contrast returning to singular 'has'.",
+      "actingNotes": "09:38 — clear, rhythmic narration while a man pedals a black bicycle past city buildings."
+    },
+    "L05_s18_i2": {
+      "id": "L05_s18_i2",
+      "role": "intro_item",
+      "slideIdx": 18,
+      "spoken": "These people have one kid.",
+      "displayText": "These people have one kid.",
+      "style": "Warm, happy family tone.",
+      "actingNotes": "09:44 — smiling narration as a young boy jumps happily into his parents' arms in a park."
+    },
+    "L05_s18_i3": {
+      "id": "L05_s18_i3",
+      "role": "intro_item",
+      "slideIdx": 18,
+      "spoken": "These people have two kids.",
+      "displayText": "These people have two kids.",
+      "style": "Upbeat, warm continuation building the count.",
+      "actingNotes": "09:50 — bright narration over a joyful family of four hugging outdoors."
+    },
+    "L05_s18_i4": {
+      "id": "L05_s18_i4",
+      "role": "intro_item",
+      "slideIdx": 18,
+      "spoken": "These people have three kids. <short pause> FOUR kids! <short pause> And these people have FIVE kids. <short pause> Five kids.",
+      "displayText": "These people have three kids. Four kids! And these people have five kids. Five kids.",
+      "style": "Rising excitement with each larger family, ending in an amazed, joyful chuckle on five.",
+      "actingNotes": "09:56 — builds warmth and playful awe across the campfire family of three, lawn family of four, and sofa family of five."
+    },
+    "L05_s19_i0": {
+      "id": "L05_s19_i0",
+      "role": "intro_item",
+      "slideIdx": 19,
+      "spoken": "This boy has a ball.",
+      "displayText": "This boy has a ball.",
+      "style": "Clean, active delivery.",
+      "actingNotes": "10:18 — steady narration as a boy juggles a soccer ball in silhouette at sunset."
+    },
+    "L05_s19_i1": {
+      "id": "L05_s19_i1",
+      "role": "intro_item",
+      "slideIdx": 19,
+      "spoken": "This girl has a horse.",
+      "displayText": "This girl has a horse.",
+      "style": "Gentle, admiring tone.",
+      "actingNotes": "10:25 — calm narration as a young woman saddles and strokes a brown horse."
+    },
+    "L05_s19_i2": {
+      "id": "L05_s19_i2",
+      "role": "intro_item",
+      "slideIdx": 19,
+      "spoken": "This dog has glasses. <short pause> <chuckle> Glasses for a dog!",
+      "displayText": "This dog has glasses. Glasses for a dog!",
+      "style": "Starts clear, then breaks into an amused, delighted chuckle at the silly sight.",
+      "actingNotes": "10:39 — laughs softly while watching a golden retriever wearing black reading glasses."
+    },
+    "L05_s19_i3": {
+      "id": "L05_s19_i3",
+      "role": "intro_item",
+      "slideIdx": 19,
+      "spoken": "This dog has clothes.",
+      "displayText": "This dog has clothes.",
+      "style": "Lighthearted, amused observation.",
+      "actingNotes": "10:48 — smiling delivery for a small black dog sitting outdoors in a gray hoodie."
+    },
+    "L05_s20_i0": {
+      "id": "L05_s20_i0",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "These people have two kids <short pause> and a house.",
+      "displayText": "These people have two kids and a house.",
+      "style": "Warm, proud, balanced pacing.",
+      "actingNotes": "10:53 — pleasant narration as parents hold their two kids in front of their house."
+    },
+    "L05_s20_i1": {
+      "id": "L05_s20_i1",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "These people have two dogs <short pause> and a car.",
+      "displayText": "These people have two dogs and a car.",
+      "style": "Breezy, friendly cadence.",
+      "actingNotes": "11:00 — upbeat voiceover as a couple walks two beagles toward a black car by a lake."
+    },
+    "L05_s20_i2": {
+      "id": "L05_s20_i2",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "This kid has glasses <short pause> and a phone.",
+      "displayText": "This kid has glasses and a phone.",
+      "style": "Clear, smiling tone matching the kid's grin.",
+      "actingNotes": "11:08 — bright narration as a child in glasses smiles while looking at a pink phone."
+    },
+    "L05_s20_i3": {
+      "id": "L05_s20_i3",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "These four people have bikes.",
+      "displayText": "These four people have bikes.",
+      "style": "Crisp, cheerful rhythm.",
+      "actingNotes": "11:14 — upbeat narration over four smiling cyclists stopped on a sunny path."
+    },
+    "L05_s20_i4": {
+      "id": "L05_s20_i4",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "This girl has glasses <short pause> and a dog <short pause> and a book.",
+      "displayText": "This girl has glasses and a dog and a book.",
+      "style": "Warm, relaxed, additive pacing connecting all three items smoothly.",
+      "actingNotes": "11:20 — affectionate voiceover as a woman in glasses reads on the grass with her little terrier."
+    },
+    "L05_s21_f0": {
+      "id": "L05_s21_f0",
+      "role": "form_step",
+      "slideIdx": 21,
+      "spoken": "I have a bike. <short pause> I DO have a bike.",
+      "displayText": "I have a bike. I do have a bike.",
+      "style": "Clear, instructive tone inserting 'do' smoothly for emphasis.",
+      "actingNotes": "11:45 — chalkboard builds the sentence, popping 'do' in purple in the middle."
+    },
+    "L05_s21_f1": {
+      "id": "L05_s21_f1",
+      "role": "form_step",
+      "slideIdx": 21,
+      "spoken": "Do I have a bike? <short pause> Do I have a bike?",
+      "displayText": "Do I have a bike? Do I have a bike?",
+      "style": "Curious, rising yes/no question inflection with a playful shrug.",
+      "actingNotes": "12:04 — raises both palms, taps chin thoughtfully looking up at the bicycle graphic."
+    },
+    "L05_s21_f2": {
+      "id": "L05_s21_f2",
+      "role": "form_step",
+      "slideIdx": 21,
+      "spoken": "No, <short pause> I do NOT have a bike. <short pause> I do not have a bike.",
+      "displayText": "No, I do not have a bike. I do not have a bike.",
+      "style": "Firm, clear negative stress on 'not' with a gentle head shake.",
+      "actingNotes": "12:08 — wags index finger 'no' as a red X crosses out the bike, shaking head calmly on the repeat."
+    },
+    "L05_s22_f0": {
+      "id": "L05_s22_f0",
+      "role": "form_step",
+      "slideIdx": 22,
+      "spoken": "Do not. <short pause> DON'T. <short pause> Don't.",
+      "displayText": "Do not. Don't. Don't.",
+      "style": "Deliberate two-word separation snapping into a crisp, clear contraction.",
+      "actingNotes": "12:19 — watches the letters merge from 'Do not' into 'Don't', articulating the final 't' cleanly."
+    },
+    "L05_s22_f1": {
+      "id": "L05_s22_f1",
+      "role": "form_step",
+      "slideIdx": 22,
+      "spoken": "I don't have a bike. <short pause> I don't have a bike.",
+      "displayText": "I don't have a bike. I don't have a bike.",
+      "style": "Natural, conversational negative rhythm.",
+      "actingNotes": "12:13 — shakes head mildly while smiling toward the camera with a clear, relaxed negative."
+    },
+    "L05_s22_f2": {
+      "id": "L05_s22_f2",
+      "role": "form_step",
+      "slideIdx": 22,
+      "spoken": "I have books, <short pause> but I don't have a bike.",
+      "displayText": "I have books, but I don't have a bike.",
+      "style": "Pleased upward lift on 'have books', contrasting smoothly into the negative.",
+      "actingNotes": "12:30 — hugs three real books close to her shoulder, then shakes head and wags finger on 'don't have a bike'."
+    },
+    "L05_s23_i0": {
+      "id": "L05_s23_i0",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "I don't have a dog.",
+      "displayText": "I don't have a dog.",
+      "style": "Matter-of-fact negative with a slight shake of the head.",
+      "actingNotes": "12:36 — points thumb back toward the crossed-out golden retriever while shaking her head 'no'."
+    },
+    "L05_s23_i1": {
+      "id": "L05_s23_i1",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "I don't have a cat.",
+      "displayText": "I don't have a cat.",
+      "style": "Matching negative cadence with clear diction.",
+      "actingNotes": "12:40 — glances at the crossed-out orange tabby and shakes her head gently."
+    },
+    "L05_s23_i2": {
+      "id": "L05_s23_i2",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "I DO have a girl! <short pause> Lily. <short pause> I do have a girl.",
+      "displayText": "I do have a girl! Lily. I do have a girl.",
+      "style": "Sudden burst of maternal pride and delight, softening warmly on her daughter's name.",
+      "actingNotes": "12:44 — eyes light up and smile widens, presenting toddler Lily's photo on her palm."
+    },
+    "L05_s23_i3": {
+      "id": "L05_s23_i3",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "I have a ball. <short pause> I have a ball.",
+      "displayText": "I have a ball. I have a ball.",
+      "style": "Playful, bouncy energy matching the prop.",
+      "actingNotes": "12:55 — tosses and catches the yellow smiley ball, hugging it playfully to her cheek."
+    },
+    "L05_s23_i4": {
+      "id": "L05_s23_i4",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "I don't have a boat. <short pause> I don't have a boat.",
+      "displayText": "I don't have a boat. I don't have a boat.",
+      "style": "Wistful, clear negative with a relaxed shrug.",
+      "actingNotes": "13:02 — wags finger toward the crossed-out speedboat and shakes her head lightly."
+    },
+    "L05_s24_i0": {
+      "id": "L05_s24_i0",
+      "role": "intro_item",
+      "slideIdx": 24,
+      "spoken": "Sam has a photo, <short pause> and I don't have a photo. <short pause> I don't have a photo.",
+      "displayText": "Sam has a photo, and I don't have a photo. I don't have a photo.",
+      "style": "Bright pointing contrast turning into exaggerated empty-handed disappointment.",
+      "actingNotes": "13:09 — points at Sam holding a baby photo, then turns both palms up with a playful frown."
+    },
+    "L05_s24_i1": {
+      "id": "L05_s24_i1",
+      "role": "intro_item",
+      "slideIdx": 24,
+      "spoken": "Sam has food, <short pause> and I don't have food. <short pause> Sam has food, and I DON'T.",
+      "displayText": "Sam has food, and I don't have food. Sam has food, and I don't.",
+      "style": "Playfully envious contrast, shortening smoothly on the second sentence.",
+      "actingNotes": "13:36 — Sam gazes hungrily at a plate of food while Maya thumbs toward him and shakes her head sadly."
+    },
+    "L05_s24_i2": {
+      "id": "L05_s24_i2",
+      "role": "intro_item",
+      "slideIdx": 24,
+      "spoken": "Sam has books, <short pause> and I don't have books. <short pause> Sam has books, and I DON'T.",
+      "displayText": "Sam has books, and I don't have books. Sam has books, and I don't.",
+      "style": "Clear, rhythmic contrast moving smoothly from full phrase to short tag.",
+      "actingNotes": "13:54 — Sam flips through a stack of books excitedly while Maya holds out empty palms."
+    },
+    "L05_s24_i3": {
+      "id": "L05_s24_i3",
+      "role": "intro_item",
+      "slideIdx": 24,
+      "spoken": "Sam has a computer, <short pause> and I DON'T. <short pause> No computer.",
+      "displayText": "Sam has a computer, and I don't. No computer.",
+      "style": "Playfully dramatic pouting tone turning into a good-natured shrug.",
+      "actingNotes": "14:08 — Sam admires a laptop while Maya shrugs empty-handed; Sam playfully pats her head on 'no computer'."
+    },
+    "L05_s25_f0": {
+      "id": "L05_s25_f0",
+      "role": "form_step",
+      "slideIdx": 25,
+      "spoken": "I do. <short pause> We do. <short pause> A person does. <short pause> People do.",
+      "displayText": "I do. We do. A person does. People do.",
+      "style": "Slow, clear chalkboard drill highlighting the 's' sound in 'does'.",
+      "actingNotes": "14:31 — lines appear on the blackboard with the orange 's' emphasized on 'a person does'."
+    },
+    "L05_s25_f1": {
+      "id": "L05_s25_f1",
+      "role": "form_step",
+      "slideIdx": 25,
+      "spoken": "Does not. <short pause> DOESN'T. <short pause> Doesn't.",
+      "displayText": "Does not. Doesn't. Doesn't.",
+      "style": "Clear, firm male instructional tone demonstrating the contraction cleanly.",
+      "actingNotes": "14:57 — Sam points smoothly as 'Does not' slides together into 'Doesn't' while Maya nods along."
+    },
+    "L05_s25_f2": {
+      "id": "L05_s25_f2",
+      "role": "form_step",
+      "slideIdx": 25,
+      "spoken": "Sam has a photo, <short pause> and Maya doesn't have a photo.",
+      "displayText": "Sam has a photo, and Maya doesn't have a photo.",
+      "style": "Clear, teasing male cadence contrasting 'has' and 'doesn't have'.",
+      "actingNotes": "14:45 — Sam holds the baby photo proudly, gesturing toward Maya who rests her chin on her hand and shrugs."
+    },
+    "L05_s25_f3": {
+      "id": "L05_s25_f3",
+      "role": "form_step",
+      "slideIdx": 25,
+      "spoken": "Maya has a phone, <short pause> and Sam DOESN'T.",
+      "displayText": "Maya has a phone, and Sam doesn't.",
+      "style": "Crisp, teasing satisfaction in Maya's voice with a sharp finish on 'doesn't'.",
+      "actingNotes": "15:03 — Maya holds up a smartphone proudly while Sam frowns and crosses his brow in mock envy."
+    },
+    "L05_s26_f0": {
+      "id": "L05_s26_f0",
+      "role": "form_step",
+      "slideIdx": 26,
+      "spoken": "Do. <short pause> Ooh.",
+      "displayText": "Do. Ooh.",
+      "style": "Slow, focused pronunciation drill isolating the pure rounded vowel.",
+      "actingNotes": "15:14 — close-up framing as Maya rounds her lips tightly to demonstrate the 'ooh' vowel."
+    },
+    "L05_s26_f1": {
+      "id": "L05_s26_f1",
+      "role": "form_step",
+      "slideIdx": 26,
+      "spoken": "Does, <short pause> doesn't. <short pause> Uh.",
+      "displayText": "Does, doesn't. Uh.",
+      "style": "Clear, relaxed open-jaw vowel demonstration.",
+      "actingNotes": "15:18 — Maya relaxes her mouth slightly open to show the central 'uh' sound clearly."
+    },
+    "L05_s26_f2": {
+      "id": "L05_s26_f2",
+      "role": "form_step",
+      "slideIdx": 26,
+      "spoken": "Don't. <short pause> Oh.",
+      "displayText": "Don't. Oh.",
+      "style": "Rich, rounded, crisp demonstration contrasting with the previous vowels.",
+      "actingNotes": "15:23 — Maya rounds her mouth cleanly for 'oh' with clear articulation on the final 't'."
+    },
+    "L05_s26_f3": {
+      "id": "L05_s26_f3",
+      "role": "form_step",
+      "slideIdx": 26,
+      "spoken": "Do, does, doesn't, don't. <short pause> Ooh, uh, oh. <short pause> Do, does, doesn't, don't.",
+      "displayText": "Do, does, doesn't, don't. Ooh, uh, oh. Do, does, doesn't, don't.",
+      "style": "Rhythmic, musical vowel contrast sequence moving cleanly through all three shapes.",
+      "actingNotes": "15:27 — Maya reads down the phonetic list steadily, visibly shifting lip shapes on every word."
+    },
+    "L05_s27_ln0": {
+      "id": "L05_s27_ln0",
+      "role": "story_line",
+      "slideIdx": 27,
+      "spoken": "Maya: I have a fish, and Sam doesn't.",
+      "displayText": "Maya: I have a fish, and Sam doesn't.",
+      "style": "Playfully boastful, bright tone showing off a toy.",
+      "actingNotes": "15:43 — Maya wiggles a plush clownfish cheerfully while Sam looks over with sudden interest."
+    },
+    "L05_s27_ln1": {
+      "id": "L05_s27_ln1",
+      "role": "story_line",
+      "slideIdx": 27,
+      "spoken": "Maya: I have a fish, and Sam doesn't.",
+      "displayText": "Maya: I have a fish, and Sam doesn't.",
+      "style": "Sing-song, teasing repetition while Sam pouts.",
+      "actingNotes": "15:48 — Maya sways happily with the toy fish as Sam frowns and pouts beside her."
+    },
+    "L05_s27_ln2": {
+      "id": "L05_s27_ln2",
+      "role": "story_line",
+      "slideIdx": 27,
+      "spoken": "Sam: Maya, a bird!",
+      "displayText": "Sam: Maya, a bird!",
+      "style": "Urgent, sneaky male whisper-shout meant to distract.",
+      "actingNotes": "15:55 — Sam points excitedly up and away across Maya while subtly reaching for the toy fish."
+    },
+    "L05_s27_ln3": {
+      "id": "L05_s27_ln3",
+      "role": "story_line",
+      "slideIdx": 27,
+      "spoken": "Maya: Where? Where's the bird?",
+      "displayText": "Maya: Where? Where's the bird?",
+      "style": "Genuinely curious, stretched upward inflection while looking around.",
+      "actingNotes": "15:57 — Maya turns her head away scanning the ceiling as Sam snatches the fish with a cheeky grin."
+    },
+    "L05_s27_ln4": {
+      "id": "L05_s27_ln4",
+      "role": "story_line",
+      "slideIdx": 27,
+      "spoken": "Sam: I have a fish, and Maya doesn't!",
+      "displayText": "Sam: I have a fish, and Maya doesn't!",
+      "style": "Triumphant, gleeful male tone rubbing in the prank.",
+      "actingNotes": "16:02 — Sam holds the stolen fish triumphantly while Maya gasps in mock shock."
+    },
+    "L05_s27_ln5": {
+      "id": "L05_s27_ln5",
+      "role": "story_line",
+      "slideIdx": 27,
+      "spoken": "Maya: Hey!",
+      "displayText": "Maya: Hey!",
+      "style": "Playful, indignant protest with a grin underneath.",
+      "actingNotes": "16:04 — Maya turns sharply toward Sam, glaring playfully with hands on hips."
+    },
+    "L05_s27_ln6": {
+      "id": "L05_s27_ln6",
+      "role": "story_line",
+      "slideIdx": 27,
+      "spoken": "Sam: I have a fish, and Maya doesn't.",
+      "displayText": "Sam: I have a fish, and Maya doesn't.",
+      "style": "Smug, cheerful male repetition ending in a playful face-off.",
+      "actingNotes": "16:07 — Sam points his thumb at Maya grinning, before Maya steals the fish right back at 16:12."
+    },
+    "L05_s28_i0": {
+      "id": "L05_s28_i0",
+      "role": "contrast_item",
+      "slideIdx": 28,
+      "spoken": "Two people. <short pause> This one has glasses,",
+      "displayText": "Two people. This one has glasses,",
+      "style": "Clear, crisp setup with a slight upward pause before the contrast.",
+      "actingNotes": "16:14 — steady narration as a red arrow highlights the man wearing dark-rimmed glasses."
+    },
+    "L05_s28_i1": {
+      "id": "L05_s28_i1",
+      "role": "contrast_item",
+      "slideIdx": 28,
+      "spoken": "and this one doesn't.",
+      "displayText": "and this one doesn't.",
+      "style": "Clean, falling contrast intonation completing the pair.",
+      "actingNotes": "16:19 — red arrow shifts to the smiling woman without glasses."
+    },
+    "L05_s29_i0": {
+      "id": "L05_s29_i0",
+      "role": "contrast_item",
+      "slideIdx": 29,
+      "spoken": "Two people. <short pause> The boy has a bike,",
+      "displayText": "Two people. The boy has a bike,",
+      "style": "Smooth, clear narrative pacing setting up the visual comparison.",
+      "actingNotes": "16:34 — gentle voiceover as a boy walks his bicycle alongside a man on a park path."
+    },
+    "L05_s29_i1": {
+      "id": "L05_s29_i1",
+      "role": "contrast_item",
+      "slideIdx": 29,
+      "spoken": "and the man doesn't.",
+      "displayText": "and the man doesn't.",
+      "style": "Calm, crisp resolution emphasizing the negative tag.",
+      "actingNotes": "16:39 — finishes cleanly as the man rests a warm hand on the boy's shoulder."
+    },
+    "L05_s30_i0": {
+      "id": "L05_s30_i0",
+      "role": "contrast_item",
+      "slideIdx": 30,
+      "spoken": "Two women. <short pause> This one has a bird,",
+      "displayText": "Two women. This one has a bird,",
+      "style": "Bright, clear comparison tone with rising expectation.",
+      "actingNotes": "16:53 — crisp voiceover over split-screen footage as a red arrow points to a woman feeding a green parrot."
+    },
+    "L05_s30_i1": {
+      "id": "L05_s30_i1",
+      "role": "contrast_item",
+      "slideIdx": 30,
+      "spoken": "and this one doesn't.",
+      "displayText": "and this one doesn't.",
+      "style": "Clear, falling completion on the second half.",
+      "actingNotes": "16:58 — red arrow moves to an older smiling woman without a bird."
+    },
+    "L05_s31_i0": {
+      "id": "L05_s31_i0",
+      "role": "intro_item",
+      "slideIdx": 31,
+      "spoken": "We. <short pause> We.",
+      "displayText": "We. We.",
+      "style": "Warm, inclusive tone bringing the group together.",
+      "actingNotes": "17:13 — friendly narration over four smiling friends with arms around each other."
+    },
+    "L05_s31_i1": {
+      "id": "L05_s31_i1",
+      "role": "intro_item",
+      "slideIdx": 31,
+      "spoken": "I'm a person. <short pause> And I'm a person. <short pause> WE are people. <short pause> We.",
+      "displayText": "I'm a person. And I'm a person. We are people. We.",
+      "style": "Interactive call-and-response rhythm joining two individual voices into one bright plural statement.",
+      "actingNotes": "17:19 — Maya points to herself, Sam points to himself, then Maya gestures between both of them for 'We are people'."
+    },
+    "L05_s32_f0": {
+      "id": "L05_s32_f0",
+      "role": "form_step",
+      "slideIdx": 32,
+      "spoken": "We. <short pause> We are. <short pause> We're, <short pause> or were. <short pause> We're people.",
+      "displayText": "We. We are. We're, or were. We're people.",
+      "style": "Clear, unhurried pronunciation showing both the careful and relaxed contraction sounds.",
+      "actingNotes": "17:37 — Maya gestures smoothly between herself and Sam while the text transitions from 'We are' to 'We're'."
+    },
+    "L05_s32_f1": {
+      "id": "L05_s32_f1",
+      "role": "form_step",
+      "slideIdx": 32,
+      "spoken": "We are people. <short pause> Are we people?",
+      "displayText": "We are people. Are we people?",
+      "style": "Grounded statement shifting into a gentle, playful rising question.",
+      "actingNotes": "17:48 — Maya nods steadily on 'We are people', keeping her gaze engaged and warm."
+    },
+    "L05_s32_f2": {
+      "id": "L05_s32_f2",
+      "role": "form_step",
+      "slideIdx": 32,
+      "spoken": "Are we kids? <short pause> <chuckle> No, <short pause> we're not kids.",
+      "displayText": "Are we kids? No, we're not kids.",
+      "style": "Silly rising question followed by an amused chuckle and gentle head shake.",
+      "actingNotes": "17:55 — Maya shrugs playfully asking 'Are we kids?', then shakes her head smiling on 'No, we're not kids'."
+    },
+    "L05_s32_f3": {
+      "id": "L05_s32_f3",
+      "role": "form_step",
+      "slideIdx": 32,
+      "spoken": "Are we FISH? <short pause> <laugh> No, we're not fish. <short pause> We're people. <short pause> We're people.",
+      "displayText": "Are we fish? No, we're not fish. We're people. We're people.",
+      "style": "Playful, absurd question turning into warm laughter and a cheerful wrap-up.",
+      "actingNotes": "18:01 — cartoon fish heads pop over both actors with bubbles, then Maya laughs and gestures proudly to Sam and herself."
+    },
+    "L05_s33_r0": {
+      "id": "L05_s33_r0",
+      "role": "matrix_row",
+      "slideIdx": 33,
+      "spoken": "I. <short pause> I am. <short pause> I have.",
+      "displayText": "I. I am. I have.",
+      "style": "Crisp, steady matrix reading with clear pauses between columns.",
+      "actingNotes": "18:13 — clean blackboard chart builds row one steadily for learners to track."
+    },
+    "L05_s33_r1": {
+      "id": "L05_s33_r1",
+      "role": "matrix_row",
+      "slideIdx": 33,
+      "spoken": "We. <short pause> We are. <short pause> We have.",
+      "displayText": "We. We are. We have.",
+      "style": "Even, rhythmic second row matching the exact cadence of the first.",
+      "actingNotes": "18:16 — chalk letters appear for 'We are' and 'We have' with steady pacing."
+    },
+    "L05_s33_r2": {
+      "id": "L05_s33_r2",
+      "role": "matrix_row",
+      "slideIdx": 33,
+      "spoken": "A person. <short pause> A person is. <short pause> A person has.",
+      "displayText": "A person. A person is. A person has.",
+      "style": "Measured instructional tone highlighting the singular 'is' and 'has' endings.",
+      "actingNotes": "18:19 — orange 's' highlights visually on both 'is' and 'has' in the blackboard table."
+    },
+    "L05_s33_r3": {
+      "id": "L05_s33_r3",
+      "role": "matrix_row",
+      "slideIdx": 33,
+      "spoken": "People. <short pause> People are. <short pause> People have.",
+      "displayText": "People. People are. People have.",
+      "style": "Warm, resolved final row completing the grammar matrix cleanly.",
+      "actingNotes": "18:22 — completes the four-row chalk grid cleanly."
+    },
+    "L05_s34_i0": {
+      "id": "L05_s34_i0",
+      "role": "intro_item",
+      "slideIdx": 34,
+      "spoken": "We are boys. <short pause> We are boys.",
+      "displayText": "We are boys. We are boys.",
+      "style": "Bright, playful, youthful energy.",
+      "actingNotes": "18:26 — lively voice as three young brothers point to themselves and smile outdoors."
+    },
+    "L05_s34_i1": {
+      "id": "L05_s34_i1",
+      "role": "intro_item",
+      "slideIdx": 34,
+      "spoken": "We are dogs.",
+      "displayText": "We are dogs.",
+      "style": "Cheerful, friendly cartoon voice.",
+      "actingNotes": "18:36 — bright narration over three animated dogs in a park."
+    },
+    "L05_s34_i2": {
+      "id": "L05_s34_i2",
+      "role": "intro_item",
+      "slideIdx": 34,
+      "spoken": "We're cats.",
+      "displayText": "We're cats.",
+      "style": "Smooth, relaxed cartoon phrasing practicing the contraction.",
+      "actingNotes": "18:43 — pleasant delivery for three cartoon cats lounging on a patio."
+    },
+    "L05_s34_i3": {
+      "id": "L05_s34_i3",
+      "role": "intro_item",
+      "slideIdx": 34,
+      "spoken": "We are birds.",
+      "displayText": "We are birds.",
+      "style": "Light, chirpy, upbeat tone.",
+      "actingNotes": "18:48 — bright, cheerful tone as a bluebird and toucan chat."
+    },
+    "L05_s34_i4": {
+      "id": "L05_s34_i4",
+      "role": "intro_item",
+      "slideIdx": 34,
+      "spoken": "We're kids!",
+      "displayText": "We're kids!",
+      "style": "Happy, energetic exclamation.",
+      "actingNotes": "18:54 — upbeat delivery as two cartoon kids wave happily in a meadow."
+    },
+    "L05_s35_i0": {
+      "id": "L05_s35_i0",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "We have two kids. <short pause> One girl, Lily, <short pause> and one boy, Leo.",
+      "displayText": "We have two kids. One girl, Lily, and one boy, Leo.",
+      "style": "Warm, proud family tone with gentle smiles on each child's name.",
+      "actingNotes": "19:11 — Maya gestures toward Sam and holds up one finger, then pops in a smiling photo of Lily."
+    },
+    "L05_s35_i1": {
+      "id": "L05_s35_i1",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "We don't have a cat. <short pause> We don't have a cat.",
+      "displayText": "We don't have a cat. We don't have a cat.",
+      "style": "Clear plural negative with rhythmic head shakes.",
+      "actingNotes": "19:19 — Maya shakes her head and wags her finger at the crossed-out cat while Sam shakes his head steadily."
+    },
+    "L05_s35_i2": {
+      "id": "L05_s35_i2",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "We don't have a dog.",
+      "displayText": "We don't have a dog.",
+      "style": "Even, steady negative pacing.",
+      "actingNotes": "19:25 — both Maya and Sam shake their heads calmly beside the crossed-out golden retriever."
+    },
+    "L05_s35_i3": {
+      "id": "L05_s35_i3",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "We don't have a ZEBRA! <short pause> <chuckle> No, no zebra.",
+      "displayText": "We don't have a zebra! No, no zebra.",
+      "style": "Playfully surprised tone at the silly animal, melting into a soft chuckle.",
+      "actingNotes": "19:28 — Maya laughs lightly and shakes her head at the crossed-out zebra graphic while Sam grins."
+    },
+    "L05_s36_i0": {
+      "id": "L05_s36_i0",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "We have one car.",
+      "displayText": "We have one car.",
+      "style": "Clear, matter-of-fact affirmative tone.",
+      "actingNotes": "19:35 — Maya holds up one finger proudly as a white SUV graphic appears."
+    },
+    "L05_s36_i1": {
+      "id": "L05_s36_i1",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "We have two computers.",
+      "displayText": "We have two computers.",
+      "style": "Bright, steady counting cadence.",
+      "actingNotes": "19:38 — holds up two fingers cleanly as two laptops float beside her."
+    },
+    "L05_s36_i2": {
+      "id": "L05_s36_i2",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "We have two phones.",
+      "displayText": "We have two phones.",
+      "style": "Upbeat, matching affirmative rhythm.",
+      "actingNotes": "19:41 — shows two fingers again as two smartphones appear above."
+    },
+    "L05_s36_i3": {
+      "id": "L05_s36_i3",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "We don't have a boat.",
+      "displayText": "We don't have a boat.",
+      "style": "Smooth, mildly wistful plural negative.",
+      "actingNotes": "19:45 — both shake their heads gently beneath the crossed-out motorboat."
+    },
+    "L05_s36_i4": {
+      "id": "L05_s36_i4",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "We don't have bicycles. <short pause> No bikes.",
+      "displayText": "We don't have bicycles. No bikes.",
+      "style": "Clear negative followed by a quick, casual summary.",
+      "actingNotes": "19:50 — Maya wags her finger beside the crossed-out bikes as Sam nods 'nope' calmly."
+    },
+    "L05_s37_i0": {
+      "id": "L05_s37_i0",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "<whispers> We have a BABY! <short pause> We have a baby.",
+      "displayText": "We have a baby! We have a baby.",
+      "style": "Tender, hushed, joyful tone so as not to wake the sleeping newborn.",
+      "actingNotes": "19:58 — soft, loving voiceover as parents gently cradle a sleeping newborn."
+    },
+    "L05_s37_i1": {
+      "id": "L05_s37_i1",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "We have one girl.",
+      "displayText": "We have one girl.",
+      "style": "Warm, proud family tone.",
+      "actingNotes": "20:07 — cheerful narration over parents smiling with their daughter on a sofa."
+    },
+    "L05_s37_i2": {
+      "id": "L05_s37_i2",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "We have two kids, <short pause> one boy and one girl.",
+      "displayText": "We have two kids, one boy and one girl.",
+      "style": "Happy, balanced phrasing listing both children clearly.",
+      "actingNotes": "20:22 — warm voiceover as parents sit on front porch steps with their son and daughter."
+    },
+    "L05_s37_i3": {
+      "id": "L05_s37_i3",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "We have FOUR kids! <short pause> We have FIVE kids!",
+      "displayText": "We have four kids! We have five kids!",
+      "style": "Joyful, energetic emphasis climbing excitedly from four to five.",
+      "actingNotes": "20:31 — upbeat narration over two big, smiling families bundled up outdoors and piled onto a bed."
+    },
+    "L05_s37_i4": {
+      "id": "L05_s37_i4",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "We have two dogs <short pause> and NO kids.",
+      "displayText": "We have two dogs and no kids.",
+      "style": "Breezy, contented contrast stressing 'no kids'.",
+      "actingNotes": "20:41 — relaxed, smiling voiceover as a couple strolls along a sandy beach with two beagles."
+    },
+    "L05_s38_i0": {
+      "id": "L05_s38_i0",
+      "role": "intro_item",
+      "slideIdx": 38,
+      "spoken": "This woman has glasses. <short pause> I don't have glasses.",
+      "displayText": "This woman has glasses. I don't have glasses.",
+      "style": "Clear comparison moving from bright observation to mild longing.",
+      "actingNotes": "20:57 — Maya points at the woman in red frames, then shakes her head showing her bare face."
+    },
+    "L05_s38_i1": {
+      "id": "L05_s38_i1",
+      "role": "intro_item",
+      "slideIdx": 38,
+      "spoken": "Here are some glasses! <short pause> Oh, THANK you! <short pause> Now I have glasses! <short pause> Thank you for the glasses!",
+      "displayText": "Here are some glasses! Oh, thank you! Now I have glasses! Thank you for the glasses!",
+      "style": "Friendly male offer followed by Maya's delighted surprise, grateful warmth, and a happy call-out.",
+      "actingNotes": "21:05 — Sam leans in handing red glasses; Maya slips them on smiling wide, then cups her hand to call 'Thank you!' off-screen."
+    },
+    "L05_s39_i0": {
+      "id": "L05_s39_i0",
+      "role": "intro_item",
+      "slideIdx": 39,
+      "spoken": "I don't have any water. <short pause> I have a glass, <short pause> but no water. <short pause> I don't have any water.",
+      "displayText": "I don't have any water. I have a glass, but no water. I don't have any water.",
+      "style": "Thirsty, playfully dramatic disappointment tapping the empty glass.",
+      "actingNotes": "21:25 — Maya tilts an empty drinking glass upside down and taps it twice so it clinks clearly."
+    },
+    "L05_s39_i1": {
+      "id": "L05_s39_i1",
+      "role": "intro_item",
+      "slideIdx": 39,
+      "spoken": "Here, have some water! <short pause> Oh, thank you! <short pause> Now I have some water! <short pause> Thank you for the water!",
+      "displayText": "Here, have some water! Oh, thank you! Now I have some water! Thank you for the water!",
+      "style": "Kind male offer, grateful bright reply, pleased refreshment, and cheerful thanks.",
+      "actingNotes": "21:37 — Sam pours water from a pitcher; Maya drinks happily, lets out a satisfied 'mmm', and calls out thanks."
+    },
+    "L05_s40_i0": {
+      "id": "L05_s40_i0",
+      "role": "intro_item",
+      "slideIdx": 40,
+      "spoken": "I don't have any food. <short pause> No food. <short pause> I don't have any food.",
+      "displayText": "I don't have any food. No food. I don't have any food.",
+      "style": "Hungry, pouting tone showing off a completely bare plate.",
+      "actingNotes": "21:58 — Maya holds up an empty blue plate, tilting it toward the camera with a sad, scrunched brow."
+    },
+    "L05_s40_i1": {
+      "id": "L05_s40_i1",
+      "role": "intro_item",
+      "slideIdx": 40,
+      "spoken": "Here is some food! <short pause> Oh, thank you! <short pause> Now I have food. <short pause> Thank you for the food! <short pause> Mmm.",
+      "displayText": "Here is some food! Oh, thank you! Now I have food. Thank you for the food! Mmm.",
+      "style": "Generous offer turning into pure delight, warm gratitude, and yummy enjoyment.",
+      "actingNotes": "22:07 — Sam swaps her empty plate for one with a pomegranate and pastries; Maya calls thanks and takes a bite."
+    },
+    "L05_s41_i0": {
+      "id": "L05_s41_i0",
+      "role": "intro_item",
+      "slideIdx": 41,
+      "spoken": "I don't have any money. <short pause> I have no money. <short pause> I don't have any money.",
+      "displayText": "I don't have any money. I have no money. I don't have any money.",
+      "style": "Shocked gasp at first, then comical dismay peering into an empty wallet.",
+      "actingNotes": "22:24 — Maya opens a brown wallet wide, gasps dramatically, and shakes it upside down showing it empty."
+    },
+    "L05_s41_i1": {
+      "id": "L05_s41_i1",
+      "role": "intro_item",
+      "slideIdx": 41,
+      "spoken": "Here, have some money! <short pause> Oh, thank you! <short pause> Now I have money. <short pause> One, two, three, four. <short pause> Four dollars. <short pause> Thank you for the money!",
+      "displayText": "Here, have some money! Oh, thank you! Now I have money. One, two, three, four. Four dollars. Thank you for the money!",
+      "style": "Warm male gift turning into thrilled counting and bright, joyful gratitude.",
+      "actingNotes": "22:35 — Sam hands over crisp bills; Maya beams, counts four one-dollar bills carefully, and calls out 'Thank you!'"
+    },
+    "L05_s42_f0": {
+      "id": "L05_s42_f0",
+      "role": "form_step",
+      "slideIdx": 42,
+      "spoken": "I don't have any money.",
+      "displayText": "I don't have any money.",
+      "style": "Clear, slightly sad model phrasing emphasizing 'any'.",
+      "actingNotes": "22:26 — clean instructional focus highlighting the negative 'don't have any' form."
+    },
+    "L05_s42_f1": {
+      "id": "L05_s42_f1",
+      "role": "form_step",
+      "slideIdx": 42,
+      "spoken": "I have NO money.",
+      "displayText": "I have no money.",
+      "style": "Firm, contrasting phrasing showing the equivalent 'have no' structure.",
+      "actingNotes": "22:29 — stresses 'no' clearly to demonstrate it carries the same meaning as 'don't have any'."
+    },
+    "L05_s42_f2": {
+      "id": "L05_s42_f2",
+      "role": "form_step",
+      "slideIdx": 42,
+      "spoken": "Now I have SOME money! <short pause> Thank you for the money!",
+      "displayText": "Now I have some money! Thank you for the money!",
+      "style": "Bright, happy contrast stress on 'some', ending warmly.",
+      "actingNotes": "22:51 — cheerful resolution contrasting 'some' with 'any' and 'no'."
+    },
+    "L05_s43_i0": {
+      "id": "L05_s43_i0",
+      "role": "intro_item",
+      "slideIdx": 43,
+      "spoken": "Ooh, <short pause> we don't have any food. <short pause> What? <short pause> We don't have any food. <sigh>",
+      "displayText": "Ooh, we don't have any food. What? We don't have any food.",
+      "style": "Frustrated, expressive dialogue between two hungry roommates peering into a bare fridge.",
+      "actingNotes": "23:03 — couple scratches their heads staring into an empty white refrigerator with comical disbelief."
+    },
+    "L05_s43_i1": {
+      "id": "L05_s43_i1",
+      "role": "intro_item",
+      "slideIdx": 43,
+      "spoken": "I don't have any CLOTHES!",
+      "displayText": "I don't have any clothes!",
+      "style": "Startled gasp and dismayed exclamation.",
+      "actingNotes": "23:20 — woman slides open a completely bare closet and turns to camera wide-eyed."
+    },
+    "L05_s43_i2": {
+      "id": "L05_s43_i2",
+      "role": "intro_item",
+      "slideIdx": 43,
+      "spoken": "Oh, <short pause> I don't have any money. <sigh> <short pause> I don't have any money.",
+      "displayText": "Oh, I don't have any money. I don't have any money.",
+      "style": "Deflated, wry disappointment ending with a helpless shrug.",
+      "actingNotes": "23:25 — woman in red sweater opens an empty wallet, frowns sadly, and shrugs both hands out."
+    },
+    "L05_s43_i3": {
+      "id": "L05_s43_i3",
+      "role": "intro_item",
+      "slideIdx": 43,
+      "spoken": "I don't have any food. <sigh> <short pause> No food.",
+      "displayText": "I don't have any food. No food.",
+      "style": "Low, grumpy male sigh closing the fridge in defeat.",
+      "actingNotes": "23:37 — bearded man peers into a mostly bare fridge, leans on the counter, sighs, and shuts the door."
+    },
+    "L05_s43_i4": {
+      "id": "L05_s43_i4",
+      "role": "intro_item",
+      "slideIdx": 43,
+      "spoken": "I don't have any food. <short pause> Oh, wait! <short pause> I have ONE egg.",
+      "displayText": "I don't have any food. Oh, wait! I have one egg.",
+      "style": "Dramatic shock turning into sudden, bright discovery on the single egg.",
+      "actingNotes": "24:03 — fisheye inside-fridge view as a man gasps wide-eyed, then spots a single brown egg pointed out by a red arrow."
+    },
+    "L05_s44_q0": {
+      "id": "L05_s44_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 44,
+      "spoken": "Where's the bike?",
+      "displayText": "Where's the bike?",
+      "style": "Crisp, playful curiosity with a smooth rising inflection.",
+      "actingNotes": "Grid prompt — bright, inviting search voice giving learners space to tap."
+    },
+    "L05_s44_ok0": {
+      "id": "L05_s44_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 44,
+      "spoken": "HERE! <short pause> Bike! <short pause> Good job!",
+      "displayText": "Here! Bike! Good job!",
+      "style": "Enthusiastic, encouraging praise with a bright lift.",
+      "actingNotes": "Grid hit — upbeat celebration nodding warmly on 'Good job!'."
+    },
+    "L05_s44_tap0": {
+      "id": "L05_s44_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 44,
+      "spoken": "That's bike.",
+      "displayText": "That's bike.",
+      "style": "Warm, clear confirmation.",
+      "actingNotes": "Grid tap — crisp, steady word confirmation."
+    },
+    "L05_s44_i0": {
+      "id": "L05_s44_i0",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "bike",
+      "displayText": "bike",
+      "style": "Clean, crisp single-word label.",
+      "actingNotes": "Grid item — neutral, friendly pronunciation."
+    },
+    "L05_s44_q1": {
+      "id": "L05_s44_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 44,
       "spoken": "Where's the boat?",
       "displayText": "Where's the boat?",
-      "style": "Inquisitive review prompt.",
-      "actingNotes": "10:41 — Maya gestures toward the boat option."
+      "style": "Playful, rising search prompt.",
+      "actingNotes": "Grid prompt — light, curious tone inviting action."
     },
-    "L05_s10_ok5": {
-      "id": "L05_s10_ok5",
-      "role": "review_quiz_hit",
-      "slideIdx": 10,
-      "spoken": "Here! <short pause> Boat! <short pause> Good job!",
+    "L05_s44_ok1": {
+      "id": "L05_s44_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 44,
+      "spoken": "HERE! <short pause> Boat! <short pause> Good job!",
       "displayText": "Here! Boat! Good job!",
-      "style": "Affirming confirmation tone.",
-      "actingNotes": "10:45 — Maya smiles and nods."
+      "style": "Cheerful, validating burst of praise.",
+      "actingNotes": "Grid hit — bright confirmation with smiling energy."
     },
-    "L05_s10_tap5": {
-      "id": "L05_s10_tap5",
-      "role": "review_quiz_tap",
-      "slideIdx": 10,
+    "L05_s44_tap1": {
+      "id": "L05_s44_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 44,
       "spoken": "That's boat.",
       "displayText": "That's boat.",
-      "style": "Confirmatory instructional voice.",
-      "actingNotes": "10:49 — Maya confirms the correct choice."
+      "style": "Clear, friendly identification.",
+      "actingNotes": "Grid tap — calm, direct feedback."
     },
-    "L05_s10_i6": {
-      "id": "L05_s10_i6",
-      "role": "review_item",
-      "slideIdx": 10,
-      "spoken": "bicycle or bike",
-      "displayText": "bicycle or bike",
-      "style": "Clear review of bicycle and bike synonyms.",
-      "actingNotes": "10:52 — Maya pedals her hands in small circles."
+    "L05_s44_i1": {
+      "id": "L05_s44_i1",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "boat",
+      "displayText": "boat",
+      "style": "Crisp, clear standalone word.",
+      "actingNotes": "Grid item — clean articulation."
     },
-    "L05_s10_q6": {
-      "id": "L05_s10_q6",
-      "role": "review_quiz_prompt",
-      "slideIdx": 10,
-      "spoken": "Where's the bicycle?",
-      "displayText": "Where's the bicycle?",
-      "style": "Inquisitive review prompt.",
-      "actingNotes": "10:56 — Maya points toward the bicycle option."
+    "L05_s44_q2": {
+      "id": "L05_s44_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 44,
+      "spoken": "Where are the glasses?",
+      "displayText": "Where are the glasses?",
+      "style": "Curious plural prompt with clear rising pitch.",
+      "actingNotes": "Grid prompt — emphasizes 'are' slightly for plural cue."
     },
-    "L05_s10_ok6": {
-      "id": "L05_s10_ok6",
-      "role": "review_quiz_hit",
-      "slideIdx": 10,
-      "spoken": "Here! <short pause> Bicycle! <short pause> Good job!",
-      "displayText": "Here! Bicycle! Good job!",
-      "style": "Enthusiastic affirmation.",
-      "actingNotes": "11:00 — Maya smiles warmly and nods."
+    "L05_s44_ok2": {
+      "id": "L05_s44_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 44,
+      "spoken": "HERE! <short pause> Glasses! <short pause> Good job!",
+      "displayText": "Here! Glasses! Good job!",
+      "style": "Warm, encouraging affirmation.",
+      "actingNotes": "Grid hit — happy confirmation."
     },
-    "L05_s10_tap6": {
-      "id": "L05_s10_tap6",
-      "role": "review_quiz_tap",
-      "slideIdx": 10,
-      "spoken": "That's bicycle.",
-      "displayText": "That's bicycle.",
-      "style": "Confirmatory instructional voice.",
-      "actingNotes": "11:04 — Maya confirms the selection."
+    "L05_s44_tap2": {
+      "id": "L05_s44_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 44,
+      "spoken": "That's glasses.",
+      "displayText": "That's glasses.",
+      "style": "Steady, friendly identification.",
+      "actingNotes": "Grid tap — crisp word reinforcement."
     },
-    "L05_s10_i7": {
-      "id": "L05_s10_i7",
-      "role": "review_item",
-      "slideIdx": 10,
-      "spoken": "houseboat",
-      "displayText": "houseboat",
-      "style": "Clear compound review tone.",
-      "actingNotes": "11:07 — Maya combines roof and boat hand gestures."
+    "L05_s44_i2": {
+      "id": "L05_s44_i2",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "glasses",
+      "displayText": "glasses",
+      "style": "Clear, natural standalone plural.",
+      "actingNotes": "Grid item — bright, clean delivery."
     },
-    "L05_s10_q7": {
-      "id": "L05_s10_q7",
-      "role": "review_quiz_prompt",
-      "slideIdx": 10,
-      "spoken": "Where's the houseboat?",
-      "displayText": "Where's the houseboat?",
-      "style": "Inquisitive review prompt.",
-      "actingNotes": "11:11 — Maya gestures toward the houseboat."
-    },
-    "L05_s10_ok7": {
-      "id": "L05_s10_ok7",
-      "role": "review_quiz_hit",
-      "slideIdx": 10,
-      "spoken": "Here! <short pause> Houseboat! <short pause> Good job!",
-      "displayText": "Here! Houseboat! Good job!",
-      "style": "Affirming confirmation tone.",
-      "actingNotes": "11:15 — Maya smiles and gives a thumbs up."
-    },
-    "L05_s10_tap7": {
-      "id": "L05_s10_tap7",
-      "role": "review_quiz_tap",
-      "slideIdx": 10,
-      "spoken": "That's houseboat.",
-      "displayText": "That's houseboat.",
-      "style": "Confirmatory instructional voice.",
-      "actingNotes": "11:19 — Maya nods approvingly."
-    },
-    "L05_s10_i8": {
-      "id": "L05_s10_i8",
-      "role": "review_item",
-      "slideIdx": 10,
-      "spoken": "boathouse",
-      "displayText": "boathouse",
-      "style": "Clear compound review tone.",
-      "actingNotes": "11:22 — Maya shows the reversed compound gesture."
-    },
-    "L05_s10_q8": {
-      "id": "L05_s10_q8",
-      "role": "review_quiz_prompt",
-      "slideIdx": 10,
+    "L05_s44_q3": {
+      "id": "L05_s44_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 44,
       "spoken": "Where's the boathouse?",
       "displayText": "Where's the boathouse?",
-      "style": "Inquisitive review prompt.",
-      "actingNotes": "11:26 — Maya points toward the boathouse option."
+      "style": "Inquisitive, clear prompt stressing the compound noun.",
+      "actingNotes": "Grid prompt — clear articulation of 'boathouse'."
     },
-    "L05_s10_ok8": {
-      "id": "L05_s10_ok8",
-      "role": "review_quiz_hit",
-      "slideIdx": 10,
-      "spoken": "Here! <short pause> Boathouse! <short pause> Good job!",
+    "L05_s44_ok3": {
+      "id": "L05_s44_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 44,
+      "spoken": "HERE! <short pause> Boathouse! <short pause> Good job!",
       "displayText": "Here! Boathouse! Good job!",
-      "style": "Enthusiastic final confirmation.",
-      "actingNotes": "11:30 — Maya smiles warmly and nods with satisfaction."
+      "style": "Bright, rewarding affirmation.",
+      "actingNotes": "Grid hit — upbeat praise."
     },
-    "L05_s10_tap8": {
-      "id": "L05_s10_tap8",
-      "role": "review_quiz_tap",
-      "slideIdx": 10,
+    "L05_s44_tap3": {
+      "id": "L05_s44_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 44,
       "spoken": "That's boathouse.",
       "displayText": "That's boathouse.",
-      "style": "Final confirmatory instructional voice.",
-      "actingNotes": "11:34 — Maya confirms the final target choice with a bright smile."
+      "style": "Clear, gentle identification.",
+      "actingNotes": "Grid tap — steady confirmation."
+    },
+    "L05_s44_i3": {
+      "id": "L05_s44_i3",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "boathouse",
+      "displayText": "boathouse",
+      "style": "Clean compound-noun pronunciation.",
+      "actingNotes": "Grid item — clear syllable balance."
+    },
+    "L05_s44_q4": {
+      "id": "L05_s44_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 44,
+      "spoken": "Where's the houseboat?",
+      "displayText": "Where's the houseboat?",
+      "style": "Playful, rising search prompt contrasting with boathouse.",
+      "actingNotes": "Grid prompt — stresses 'house' clearly."
+    },
+    "L05_s44_ok4": {
+      "id": "L05_s44_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 44,
+      "spoken": "HERE! <short pause> Houseboat! <short pause> Good job!",
+      "displayText": "Here! Houseboat! Good job!",
+      "style": "Cheerful, affirming praise.",
+      "actingNotes": "Grid hit — warm, encouraging burst."
+    },
+    "L05_s44_tap4": {
+      "id": "L05_s44_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 44,
+      "spoken": "That's houseboat.",
+      "displayText": "That's houseboat.",
+      "style": "Crisp, clear confirmation.",
+      "actingNotes": "Grid tap — friendly feedback."
+    },
+    "L05_s44_i4": {
+      "id": "L05_s44_i4",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "houseboat",
+      "displayText": "houseboat",
+      "style": "Clear, natural pronunciation.",
+      "actingNotes": "Grid item — clean articulation."
+    },
+    "L05_s44_q5": {
+      "id": "L05_s44_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 44,
+      "spoken": "Where are the eggs?",
+      "displayText": "Where are the eggs?",
+      "style": "Light, curious rising question.",
+      "actingNotes": "Grid prompt — crisp plural cue."
+    },
+    "L05_s44_ok5": {
+      "id": "L05_s44_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 44,
+      "spoken": "HERE! <short pause> Eggs! <short pause> Good job!",
+      "displayText": "Here! Eggs! Good job!",
+      "style": "Upbeat, warm praise.",
+      "actingNotes": "Grid hit — bright celebratory tone."
+    },
+    "L05_s44_tap5": {
+      "id": "L05_s44_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 44,
+      "spoken": "That's eggs.",
+      "displayText": "That's eggs.",
+      "style": "Clear, simple confirmation.",
+      "actingNotes": "Grid tap — steady feedback."
+    },
+    "L05_s44_i5": {
+      "id": "L05_s44_i5",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "eggs",
+      "displayText": "eggs",
+      "style": "Crisp plural noun.",
+      "actingNotes": "Grid item — clear final 'z' sound."
+    },
+    "L05_s44_q6": {
+      "id": "L05_s44_q6",
+      "role": "quiz_prompt",
+      "slideIdx": 44,
+      "spoken": "Where are the people?",
+      "displayText": "Where are the people?",
+      "style": "Engaging, curious plural prompt.",
+      "actingNotes": "Grid prompt — bright upward inflection."
+    },
+    "L05_s44_ok6": {
+      "id": "L05_s44_ok6",
+      "role": "quiz_hit",
+      "slideIdx": 44,
+      "spoken": "HERE! <short pause> People! <short pause> Good job!",
+      "displayText": "Here! People! Good job!",
+      "style": "Happy, encouraging affirmation.",
+      "actingNotes": "Grid hit — energetic, smiling praise."
+    },
+    "L05_s44_tap6": {
+      "id": "L05_s44_tap6",
+      "role": "quiz_tap",
+      "slideIdx": 44,
+      "spoken": "That's people.",
+      "displayText": "That's people.",
+      "style": "Friendly, steady identification.",
+      "actingNotes": "Grid tap — direct, warm confirmation."
+    },
+    "L05_s44_i6": {
+      "id": "L05_s44_i6",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "people",
+      "displayText": "people",
+      "style": "Clean, natural word pronunciation.",
+      "actingNotes": "Grid item — smooth, clear delivery."
+    },
+    "L05_s44_q7": {
+      "id": "L05_s44_q7",
+      "role": "quiz_prompt",
+      "slideIdx": 44,
+      "spoken": "Where's the starfish?",
+      "displayText": "Where's the starfish?",
+      "style": "Playful, sparkling curiosity.",
+      "actingNotes": "Grid prompt — light rising inflection."
+    },
+    "L05_s44_ok7": {
+      "id": "L05_s44_ok7",
+      "role": "quiz_hit",
+      "slideIdx": 44,
+      "spoken": "HERE! <short pause> Starfish! <short pause> Good job!",
+      "displayText": "Here! Starfish! Good job!",
+      "style": "Joyful, validating praise.",
+      "actingNotes": "Grid hit — bright, happy completion."
+    },
+    "L05_s44_tap7": {
+      "id": "L05_s44_tap7",
+      "role": "quiz_tap",
+      "slideIdx": 44,
+      "spoken": "That's starfish.",
+      "displayText": "That's starfish.",
+      "style": "Clear, gentle confirmation.",
+      "actingNotes": "Grid tap — crisp compound noun."
+    },
+    "L05_s44_i7": {
+      "id": "L05_s44_i7",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "starfish",
+      "displayText": "starfish",
+      "style": "Clean, upbeat single word.",
+      "actingNotes": "Grid item — clear articulation."
+    },
+    "L05_s45_intro": {
+      "id": "L05_s45_intro",
+      "role": "review_intro",
+      "slideIdx": 45,
+      "spoken": "Four, five. <short pause> Bike, boat, glasses, boathouse, houseboat. <short pause> I have. Sam has. We. <short pause> I don't have a bike. I don't have any money. <short pause> Thank you! <short pause> Bye-bye!",
+      "displayText": "Four, five. Bike, boat, glasses, boathouse, houseboat. I have. Sam has. We. I don't have a bike. I don't have any money. Thank you! Bye-bye!",
+      "style": "Brisk, celebratory recap rhythm building through every lesson item and ending with a warm, cheerful goodbye.",
+      "actingNotes": "24:13 — upbeat review pace leading right into Maya's smiling 'Bye-bye!' wave at the end."
+    },
+    "L05_s45_i0": {
+      "id": "L05_s45_i0",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "four, five",
+      "displayText": "four, five",
+      "style": "Clear, crisp number pair.",
+      "actingNotes": "Review item — clean rhythmic delivery."
+    },
+    "L05_s45_q0": {
+      "id": "L05_s45_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's the four, five?",
+      "displayText": "Where's the four, five?",
+      "style": "Crisp, inquisitive review prompt.",
+      "actingNotes": "Review quiz — bright rising inflection."
+    },
+    "L05_s45_ok0": {
+      "id": "L05_s45_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE! <short pause> Four, five! <short pause> Good job!",
+      "displayText": "Here! Four, five! Good job!",
+      "style": "Warm, encouraging praise.",
+      "actingNotes": "Review hit — cheerful confirmation."
+    },
+    "L05_s45_tap0": {
+      "id": "L05_s45_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's four, five.",
+      "displayText": "That's four, five.",
+      "style": "Clear, steady identification.",
+      "actingNotes": "Review tap — gentle confirmation."
+    },
+    "L05_s45_i1": {
+      "id": "L05_s45_i1",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "bike",
+      "displayText": "bike",
+      "style": "Crisp, natural word.",
+      "actingNotes": "Review item — clean pronunciation."
+    },
+    "L05_s45_q1": {
+      "id": "L05_s45_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's the bike?",
+      "displayText": "Where's the bike?",
+      "style": "Playful rising prompt.",
+      "actingNotes": "Review quiz — direct and inviting."
+    },
+    "L05_s45_ok1": {
+      "id": "L05_s45_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE! <short pause> Bike! <short pause> Good job!",
+      "displayText": "Here! Bike! Good job!",
+      "style": "Upbeat, affirming praise.",
+      "actingNotes": "Review hit — bright smile in voice."
+    },
+    "L05_s45_tap1": {
+      "id": "L05_s45_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's bike.",
+      "displayText": "That's bike.",
+      "style": "Friendly, crisp confirmation.",
+      "actingNotes": "Review tap — clean feedback."
+    },
+    "L05_s45_i2": {
+      "id": "L05_s45_i2",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "boat",
+      "displayText": "boat",
+      "style": "Clear, rounded vowel pronunciation.",
+      "actingNotes": "Review item — crisp ending."
+    },
+    "L05_s45_q2": {
+      "id": "L05_s45_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's the boat?",
+      "displayText": "Where's the boat?",
+      "style": "Curious, rising prompt.",
+      "actingNotes": "Review quiz — clear and engaging."
+    },
+    "L05_s45_ok2": {
+      "id": "L05_s45_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE! <short pause> Boat! <short pause> Good job!",
+      "displayText": "Here! Boat! Good job!",
+      "style": "Cheerful, rewarding feedback.",
+      "actingNotes": "Review hit — warm praise."
+    },
+    "L05_s45_tap2": {
+      "id": "L05_s45_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's boat.",
+      "displayText": "That's boat.",
+      "style": "Steady, clear confirmation.",
+      "actingNotes": "Review tap — direct identification."
+    },
+    "L05_s45_i3": {
+      "id": "L05_s45_i3",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "glasses",
+      "displayText": "glasses",
+      "style": "Clear, bright plural pronunciation.",
+      "actingNotes": "Review item — crisp sibilants."
+    },
+    "L05_s45_q3": {
+      "id": "L05_s45_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where are the glasses?",
+      "displayText": "Where are the glasses?",
+      "style": "Inquisitive, rising plural question.",
+      "actingNotes": "Review quiz — clear plural prompt."
+    },
+    "L05_s45_ok3": {
+      "id": "L05_s45_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE! <short pause> Glasses! <short pause> Good job!",
+      "displayText": "Here! Glasses! Good job!",
+      "style": "Bright, encouraging affirmation.",
+      "actingNotes": "Review hit — enthusiastic praise."
+    },
+    "L05_s45_tap3": {
+      "id": "L05_s45_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's glasses.",
+      "displayText": "That's glasses.",
+      "style": "Warm, simple confirmation.",
+      "actingNotes": "Review tap — friendly identification."
+    },
+    "L05_s45_i4": {
+      "id": "L05_s45_i4",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "boathouse",
+      "displayText": "boathouse",
+      "style": "Clean compound-word delivery.",
+      "actingNotes": "Review item — clear balance on both syllables."
+    },
+    "L05_s45_q4": {
+      "id": "L05_s45_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's the boathouse?",
+      "displayText": "Where's the boathouse?",
+      "style": "Curious, rising search prompt.",
+      "actingNotes": "Review quiz — emphasizes 'boat' slightly."
+    },
+    "L05_s45_ok4": {
+      "id": "L05_s45_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE! <short pause> Boathouse! <short pause> Good job!",
+      "displayText": "Here! Boathouse! Good job!",
+      "style": "Upbeat, approving praise.",
+      "actingNotes": "Review hit — cheerful confirmation."
+    },
+    "L05_s45_tap4": {
+      "id": "L05_s45_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's boathouse.",
+      "displayText": "That's boathouse.",
+      "style": "Crisp, clear confirmation.",
+      "actingNotes": "Review tap — steady feedback."
+    },
+    "L05_s45_i5": {
+      "id": "L05_s45_i5",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "houseboat",
+      "displayText": "houseboat",
+      "style": "Clear compound pronunciation.",
+      "actingNotes": "Review item — clean contrast with boathouse."
+    },
+    "L05_s45_q5": {
+      "id": "L05_s45_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's the houseboat?",
+      "displayText": "Where's the houseboat?",
+      "style": "Playful, rising search prompt.",
+      "actingNotes": "Review quiz — emphasizes 'house' cleanly."
+    },
+    "L05_s45_ok5": {
+      "id": "L05_s45_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE! <short pause> Houseboat! <short pause> Good job!",
+      "displayText": "Here! Houseboat! Good job!",
+      "style": "Bright, rewarding affirmation.",
+      "actingNotes": "Review hit — happy celebration."
+    },
+    "L05_s45_tap5": {
+      "id": "L05_s45_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's houseboat.",
+      "displayText": "That's houseboat.",
+      "style": "Friendly, steady identification.",
+      "actingNotes": "Review tap — clear word label."
+    },
+    "L05_s45_i6": {
+      "id": "L05_s45_i6",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "I have",
+      "displayText": "I have",
+      "style": "Clear, natural two-word phrase.",
+      "actingNotes": "Review item — grounded affirmative."
+    },
+    "L05_s45_q6": {
+      "id": "L05_s45_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's the I have?",
+      "displayText": "Where's the I have?",
+      "style": "Bright, inquisitive prompt.",
+      "actingNotes": "Review quiz — crisp rising question."
+    },
+    "L05_s45_ok6": {
+      "id": "L05_s45_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE! <short pause> I have! <short pause> Good job!",
+      "displayText": "Here! I have! Good job!",
+      "style": "Warm, encouraging praise.",
+      "actingNotes": "Review hit — upbeat affirmation."
+    },
+    "L05_s45_tap6": {
+      "id": "L05_s45_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's I have.",
+      "displayText": "That's I have.",
+      "style": "Clear, direct confirmation.",
+      "actingNotes": "Review tap — steady feedback."
+    },
+    "L05_s45_i7": {
+      "id": "L05_s45_i7",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "Sam has",
+      "displayText": "Sam has",
+      "style": "Clean phrasing highlighting the 's' ending.",
+      "actingNotes": "Review item — clear articulation on 'has'."
+    },
+    "L05_s45_q7": {
+      "id": "L05_s45_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's Sam has?",
+      "displayText": "Where's Sam has?",
+      "style": "Crisp, rising search prompt.",
+      "actingNotes": "Review quiz — clear focus on 'Sam has'."
+    },
+    "L05_s45_ok7": {
+      "id": "L05_s45_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE! <short pause> Sam has! <short pause> Good job!",
+      "displayText": "Here! Sam has! Good job!",
+      "style": "Bright, enthusiastic praise.",
+      "actingNotes": "Review hit — joyful feedback."
+    },
+    "L05_s45_tap7": {
+      "id": "L05_s45_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's Sam has.",
+      "displayText": "That's Sam has.",
+      "style": "Warm, simple identification.",
+      "actingNotes": "Review tap — clear confirmation."
+    },
+    "L05_s45_i8": {
+      "id": "L05_s45_i8",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "we",
+      "displayText": "we",
+      "style": "Warm, inclusive single word.",
+      "actingNotes": "Review item — friendly, bright tone."
+    },
+    "L05_s45_q8": {
+      "id": "L05_s45_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Tap, <short pause> we!",
+      "displayText": "Tap, we!",
+      "style": "Playful, encouraging cue.",
+      "actingNotes": "Review quiz — crisp action prompt."
+    },
+    "L05_s45_ok8": {
+      "id": "L05_s45_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE! <short pause> We! <short pause> Good job!",
+      "displayText": "Here! We! Good job!",
+      "style": "Cheerful, rewarding affirmation.",
+      "actingNotes": "Review hit — bright praise."
+    },
+    "L05_s45_tap8": {
+      "id": "L05_s45_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's we.",
+      "displayText": "That's we.",
+      "style": "Clean, direct confirmation.",
+      "actingNotes": "Review tap — steady feedback."
+    },
+    "L05_s45_i9": {
+      "id": "L05_s45_i9",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "don't have",
+      "displayText": "don't have",
+      "style": "Crisp, natural negative chunk.",
+      "actingNotes": "Review item — clear contraction articulation."
+    },
+    "L05_s45_q9": {
+      "id": "L05_s45_q9",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's the don't have?",
+      "displayText": "Where's the don't have?",
+      "style": "Inquisitive, rising search prompt.",
+      "actingNotes": "Review quiz — clear focus on 'don't have'."
+    },
+    "L05_s45_ok9": {
+      "id": "L05_s45_ok9",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE! <short pause> Don't have! <short pause> Good job!",
+      "displayText": "Here! Don't have! Good job!",
+      "style": "Encouraging, upbeat praise.",
+      "actingNotes": "Review hit — warm celebration."
+    },
+    "L05_s45_tap9": {
+      "id": "L05_s45_tap9",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's don't have.",
+      "displayText": "That's don't have.",
+      "style": "Steady, friendly identification.",
+      "actingNotes": "Review tap — clear confirmation."
+    },
+    "L05_s45_i10": {
+      "id": "L05_s45_i10",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "no money",
+      "displayText": "no money",
+      "style": "Clear, natural two-word phrase.",
+      "actingNotes": "Review item — gentle stress on 'no'."
+    },
+    "L05_s45_q10": {
+      "id": "L05_s45_q10",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Tap, <short pause> no money!",
+      "displayText": "Tap, no money!",
+      "style": "Light, engaging action prompt.",
+      "actingNotes": "Review quiz — crisp cue."
+    },
+    "L05_s45_ok10": {
+      "id": "L05_s45_ok10",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE! <short pause> No money! <short pause> Good job!",
+      "displayText": "Here! No money! Good job!",
+      "style": "Warm, enthusiastic praise.",
+      "actingNotes": "Review hit — cheerful confirmation."
+    },
+    "L05_s45_tap10": {
+      "id": "L05_s45_tap10",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's no money.",
+      "displayText": "That's no money.",
+      "style": "Clean, friendly confirmation.",
+      "actingNotes": "Review tap — direct feedback."
+    },
+    "L05_s45_i11": {
+      "id": "L05_s45_i11",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "thank you",
+      "displayText": "thank you",
+      "style": "Warm, appreciative everyday phrase.",
+      "actingNotes": "Review item — sincere, smiling tone."
+    },
+    "L05_s45_q11": {
+      "id": "L05_s45_q11",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's the thank you?",
+      "displayText": "Where's the thank you?",
+      "style": "Bright, curious search prompt.",
+      "actingNotes": "Review quiz — warm rising inflection."
+    },
+    "L05_s45_ok11": {
+      "id": "L05_s45_ok11",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE! <short pause> Thank you! <short pause> Good job!",
+      "displayText": "Here! Thank you! Good job!",
+      "style": "Joyful, concluding praise.",
+      "actingNotes": "Review hit — celebratory final confirmation."
+    },
+    "L05_s45_tap11": {
+      "id": "L05_s45_tap11",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's thank you.",
+      "displayText": "That's thank you.",
+      "style": "Warm, clear final identification.",
+      "actingNotes": "Review tap — gentle closing feedback."
     }
   }
 }

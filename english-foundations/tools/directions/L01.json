@@ -1,705 +1,1566 @@
 {
   "lessonId": "L01",
   "youtubeId": "IwM7h9QFvas",
-  "model": "gemini-3.5-flash-lite",
-  "fps": 0.2,
-  "directedAt": "2026-12-07T16:11:07Z",
-  "lessonSummary": "Lesson 1 introduces foundational self-introductions, basic nouns like woman, man, dog, cat, phone, computer, car, house, and doghouse, as well as question patterns like 'What is this?' and 'Where is the dog?'.",
+  "model": "gemini-4-hydrogen",
+  "fps": 1.0,
+  "directedAt": "2026-12-07T19:54:15Z",
+  "lessonSummary": "Lesson 1 introduces foundational English greetings, self-introductions with contractions (I'm, what's, where's), the demonstrative pronoun 'this', eight core everyday nouns (man, woman, dog, cat, car, house, phone, computer), the compound noun 'doghouse', and the conjunction 'and' using warm, clear Comprehension-Led TPR pacing.",
   "usageMetadata": {
-    "initial_input_tokens": 38186,
     "input_tokens_by_modality": [
       {
-        "modality": "video",
-        "tokens": 32311
+        "modality": "text",
+        "tokens": 16490
       },
       {
+        "modality": "video",
+        "tokens": 85459
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
         "modality": "text",
-        "tokens": 5875
+        "tokens": 15777
       }
     ],
     "total_cached_tokens": 0,
-    "total_input_tokens": 38186,
-    "total_output_tokens": 6425,
-    "total_thought_tokens": 0,
-    "total_tokens": 44611,
-    "total_tool_use_tokens": 0
+    "total_input_tokens": 101949,
+    "total_output_tokens": 15777,
+    "total_thought_tokens": 2303,
+    "total_tokens": 120029,
+    "total_tool_use_tokens": 0,
+    "initial_input_tokens": 101949
   },
-  "estimatedUsd": 0.02752,
+  "estimatedUsd": 0.28852,
   "clips": {
     "L01_s0_title": {
       "id": "L01_s0_title",
       "role": "title",
       "slideIdx": 0,
-      "spoken": "Hi! <short pause> I'm Maya. <short pause> I am Maya. <short pause> I'm Maya.",
-      "displayText": "Hi! I'm Maya. I am Maya. I'm Maya.",
-      "style": "Warm, welcoming tone with an inviting smile and gentle voice pitch, stretching slightly on 'Maya'.",
-      "actingNotes": "00:04 — waves both hands gently, presses open palm to chest on 'I'm Maya' with a bright smile."
+      "spoken": "Lesson one. <short pause> Hi! <short pause> I'm Maya. <short pause> I'm Maya. <short pause> I'm Maya.",
+      "displayText": "Lesson one. Hi! I'm Maya. I'm Maya. I'm Maya.",
+      "style": "Warm, welcoming, and bright with slow, crystal-clear beginner articulation and gentle rising warmth on the greeting.",
+      "actingNotes": "00:00 — holds up one finger smiling brightly for 'Lesson one', waves warmly on 'Hi', then points thumb to chest and finger to name tag three times with steady rhythm."
     },
-    "L01_s1_i0": {
-      "id": "L01_s1_i0",
-      "role": "intro_item",
+    "L01_s1_f0": {
+      "id": "L01_s1_f0",
+      "role": "form_step",
       "slideIdx": 1,
-      "spoken": "This is Maya. <short pause> Maya is a woman.",
-      "displayText": "This is Maya. Maya is a woman.",
-      "style": "Friendly, encouraging tone, placing clear emphasis on 'Maya' and 'woman'.",
-      "actingNotes": "00:35 — points hand clearly toward Maya on screen while smiling."
+      "spoken": "I am. <short pause> I'm.",
+      "displayText": "I am. I'm.",
+      "style": "Clear and instructional with two distinct syllables on the full form followed by a crisp, snapping contraction.",
+      "actingNotes": "00:16 — speaks slowly as 'I am' appears on screen, then snaps both syllables together as the apostrophe replaces the A in 'I'm'."
     },
-    "L01_s1_i1": {
-      "id": "L01_s1_i1",
-      "role": "intro_item",
+    "L01_s1_f1": {
+      "id": "L01_s1_f1",
+      "role": "form_step",
       "slideIdx": 1,
-      "spoken": "This is Sam. <short pause> Sam is a man.",
-      "displayText": "This is Sam. Sam is a man.",
-      "style": "Clear, informative tone with a welcoming nod toward Sam.",
-      "actingNotes": "00:37 — gestures smoothly toward Sam with open palm."
+      "spoken": "Hi, <short pause> I'm Maya.",
+      "displayText": "Hi, I'm Maya.",
+      "style": "Friendly, natural, and upbeat with an inviting pitch lift on the greeting.",
+      "actingNotes": "00:21 — waves open-handed with a warm smile on 'Hi', then brings thumb to chest on 'I'm Maya'."
     },
     "L01_s2_i0": {
       "id": "L01_s2_i0",
       "role": "contrast_item",
       "slideIdx": 2,
-      "spoken": "What is this? <short pause> What's this? <short pause> This is a dog.",
-      "displayText": "What is this? What's this? This is a dog.",
-      "style": "Playful curiosity with rising pitch on 'What's this?', followed by a decisive drop on 'This is a dog.'",
-      "actingNotes": "01:18 — shrugs shoulders with open palms and raised eyebrows, then points decisively to the dog figure."
+      "spoken": "Hi! <short pause> Hi, I'm Maya.",
+      "displayText": "Hi! Hi, I'm Maya.",
+      "style": "Bright and conversational, looking sideways as if greeting a friend face-to-face.",
+      "actingNotes": "00:26 — turns toward Sam smiling, gives a light wave, and gestures thumb-to-chest toward her name tag."
     },
     "L01_s2_i1": {
       "id": "L01_s2_i1",
       "role": "contrast_item",
       "slideIdx": 2,
-      "spoken": "What's this? <short pause> This is a cat.",
-      "displayText": "What's this? This is a cat.",
-      "style": "Bright, inquiring tone shifting into a warm statement.",
-      "actingNotes": "04:10 — points to the cat figure with a curious smile and tilting head."
+      "spoken": "Hello! <short pause> Hello. <short pause> I'm Sam.",
+      "displayText": "Hello! Hello. I'm Sam.",
+      "style": "Warm, calm, and slightly lower-pitched friendly male greeting tone with steady beginner pacing.",
+      "actingNotes": "00:29 — Sam waves politely, points thumb to his chest name tag on 'I'm Sam', and shakes hands warmly."
     },
     "L01_s3_i0": {
       "id": "L01_s3_i0",
       "role": "intro_item",
       "slideIdx": 3,
-      "spoken": "phone",
-      "displayText": "phone",
-      "style": "Clear, crisp articulation with friendly downward inflection.",
-      "actingNotes": "06:12 — holds up smartphone clearly next to face."
+      "spoken": "I'm Maya, <short pause> and this is Sam.",
+      "displayText": "I'm Maya, and this is Sam.",
+      "style": "Open and hospitable with a clear stress on 'this' while presenting a friend.",
+      "actingNotes": "00:35 — points thumb to chest on 'I'm Maya', then extends an open palm gracefully underneath Sam's name tag."
     },
     "L01_s3_i1": {
       "id": "L01_s3_i1",
       "role": "intro_item",
       "slideIdx": 3,
-      "spoken": "computer",
-      "displayText": "computer",
-      "style": "Warm, enunciated delivery with slight emphasis on the middle syllable.",
-      "actingNotes": "06:58 — holds open laptop toward camera with encouraging smile."
+      "spoken": "I'm Maya, <short pause> and this is Lily. <short pause> This is Lily.",
+      "displayText": "I'm Maya, and this is Lily. This is Lily.",
+      "style": "Affectionate, tender, and gently delighted with a soft smile in the voice.",
+      "actingNotes": "00:41 — holds toddler Lily against a dark backdrop, beaming and pointing softly at her cheek as Lily smiles."
     },
-    "L01_s4_i0": {
-      "id": "L01_s4_i0",
-      "role": "intro_item",
+    "L01_s4_f0": {
+      "id": "L01_s4_f0",
+      "role": "form_step",
       "slideIdx": 4,
-      "spoken": "car",
-      "displayText": "car",
-      "style": "Upbeat and playful tone.",
-      "actingNotes": "04:46 — holds toy car between fingers and points to it."
+      "spoken": "This, <short pause> this, <short pause> this, <short pause> this.",
+      "displayText": "This, this, this, this.",
+      "style": "Rhythmic and deliberate, tapping each beat cleanly with even, instructive inflection.",
+      "actingNotes": "00:51 — points down sequentially at objects spread across the blue tabletop, pausing briefly between each tap."
     },
-    "L01_s4_i1": {
-      "id": "L01_s4_i1",
-      "role": "intro_item",
+    "L01_s4_f1": {
+      "id": "L01_s4_f1",
+      "role": "form_step",
       "slideIdx": 4,
-      "spoken": "house",
-      "displayText": "house",
-      "style": "Welcoming, cozy tone.",
-      "actingNotes": "05:27 — holds miniature house model upright with a gentle smile."
+      "spoken": "Th, <short pause> th, <short pause> this. <short pause> This.",
+      "displayText": "Th, th, this. This.",
+      "style": "Close-up, unhurried phonetic modeling with a gentle voiced vibration before releasing cleanly into the full word.",
+      "actingNotes": "01:04 — extreme close-up on mouth clearly showing tongue tip between teeth to demonstrate the voiced 'th' vibration."
     },
-    "L01_s5_q0": {
-      "id": "L01_s5_q0",
-      "role": "quiz_prompt",
+    "L01_s5_f0": {
+      "id": "L01_s5_f0",
+      "role": "form_step",
       "slideIdx": 5,
-      "spoken": "Where's the dog?",
-      "displayText": "Where's the dog?",
-      "style": "Playfully inquisitive tone with hand shading eyes.",
-      "actingNotes": "08:20 — shades eyes with one hand and looks around searchingly."
+      "spoken": "What is this? <short pause> What's this?",
+      "displayText": "What is this? What's this?",
+      "style": "Curious and puzzled with raised-eyebrow rising intonation on the question.",
+      "actingNotes": "01:18 — holds up a small black tripod leg, tilting head and pointing at it with genuine curiosity."
     },
-    "L01_s5_ok0": {
-      "id": "L01_s5_ok0",
-      "role": "quiz_hit",
+    "L01_s5_f1": {
+      "id": "L01_s5_f1",
+      "role": "form_step",
       "slideIdx": 5,
-      "spoken": "HERE! <short pause> dog! <short pause> Good job!",
-      "displayText": "HERE! dog! Good job!",
-      "style": "Enthusiastic and celebratory tone with strong emphasis on 'HERE'.",
-      "actingNotes": "08:30 — points firmly downward with a bright smile."
+      "spoken": "I am. <short pause> I'm.",
+      "displayText": "I am. I'm.",
+      "style": "Crisp, clear recap tone showing two words merging smoothly into one.",
+      "actingNotes": "01:30 — thumbs to chest while watching 'I am' contract into 'I'm' on screen."
     },
-    "L01_s5_tap0": {
-      "id": "L01_s5_tap0",
-      "role": "quiz_tap",
+    "L01_s5_f2": {
+      "id": "L01_s5_f2",
+      "role": "form_step",
       "slideIdx": 5,
-      "spoken": "That's dog.",
-      "displayText": "That's dog.",
-      "style": "Affirming, gentle instructional tone.",
-      "actingNotes": "08:32 — nods approvingly at the camera."
+      "spoken": "What is. <short pause> What's.",
+      "displayText": "What is. What's.",
+      "style": "Steady, instructive contrast showing the drop of the 'i' into a crisp 's' sound.",
+      "actingNotes": "01:35 — holds the odd object in one hand and spreads the other palm outward in a curious shrug as 'What's' appears."
     },
-    "L01_s5_i0": {
-      "id": "L01_s5_i0",
+    "L01_s5_f3": {
+      "id": "L01_s5_f3",
+      "role": "form_step",
+      "slideIdx": 5,
+      "spoken": "What's this? <short pause> What is this? <short pause> What's THIS?",
+      "displayText": "What's this? What is this? What's this?",
+      "style": "Playfully baffled and expressive, leaning into exaggerated puzzled curiosity on the final repeat.",
+      "actingNotes": "01:39 — turns the mysterious tripod piece over in her hands, squinting and shrugging palms-up with amused confusion."
+    },
+    "L01_s6_i0": {
+      "id": "L01_s6_i0",
       "role": "intro_item",
-      "slideIdx": 5,
-      "spoken": "dog",
-      "displayText": "dog",
-      "style": "Clear, simple vocabulary delivery.",
-      "actingNotes": "03:40 — points directly to the dog figurine."
-    },
-    "L01_s5_q1": {
-      "id": "L01_s5_q1",
-      "role": "quiz_prompt",
-      "slideIdx": 5,
-      "spoken": "Where's the house?",
-      "displayText": "Where's the house?",
-      "style": "Inquisitive tone with searching gesture.",
-      "actingNotes": "08:35 — shades eyes looking around for the house."
-    },
-    "L01_s5_ok1": {
-      "id": "L01_s5_ok1",
-      "role": "quiz_hit",
-      "slideIdx": 5,
-      "spoken": "HERE! <short pause> house! <short pause> Good job!",
-      "displayText": "HERE! house! Good job!",
-      "style": "Upbeat, positive reinforcement.",
-      "actingNotes": "08:38 — points firmly to the house model."
-    },
-    "L01_s5_tap1": {
-      "id": "L01_s5_tap1",
-      "role": "quiz_tap",
-      "slideIdx": 5,
-      "spoken": "That's house.",
-      "displayText": "That's house.",
-      "style": "Warm confirmation.",
-      "actingNotes": "08:39 — nods with a smile."
-    },
-    "L01_s5_i1": {
-      "id": "L01_s5_i1",
-      "role": "intro_item",
-      "slideIdx": 5,
-      "spoken": "house",
-      "displayText": "house",
-      "style": "Clear pronunciation.",
-      "actingNotes": "05:30 — gestures toward the house model."
-    },
-    "L01_s5_q2": {
-      "id": "L01_s5_q2",
-      "role": "quiz_prompt",
-      "slideIdx": 5,
-      "spoken": "Where's the cat?",
-      "displayText": "Where's the cat?",
-      "style": "Playful questioning tone.",
-      "actingNotes": "08:41 — raises eyebrows and looks around."
-    },
-    "L01_s5_ok2": {
-      "id": "L01_s5_ok2",
-      "role": "quiz_hit",
-      "slideIdx": 5,
-      "spoken": "HERE! <short pause> cat! <short pause> Good job!",
-      "displayText": "HERE! cat! Good job!",
-      "style": "Enthusiastic approval.",
-      "actingNotes": "08:44 — points to the cat figure."
-    },
-    "L01_s5_tap2": {
-      "id": "L01_s5_tap2",
-      "role": "quiz_tap",
-      "slideIdx": 5,
-      "spoken": "That's cat.",
-      "displayText": "That's cat.",
-      "style": "Encouraging nod.",
-      "actingNotes": "08:46 — nods gently."
-    },
-    "L01_s5_i2": {
-      "id": "L01_s5_i2",
-      "role": "intro_item",
-      "slideIdx": 5,
-      "spoken": "cat",
-      "displayText": "cat",
-      "style": "Soft, friendly articulation.",
-      "actingNotes": "04:14 — points to the cat toy."
-    },
-    "L01_s5_q3": {
-      "id": "L01_s5_q3",
-      "role": "quiz_prompt",
-      "slideIdx": 5,
-      "spoken": "Where's the car?",
-      "displayText": "Where's the car?",
-      "style": "Curious questioning tone.",
-      "actingNotes": "08:47 — looks searchingly across the table."
-    },
-    "L01_s5_ok3": {
-      "id": "L01_s5_ok3",
-      "role": "quiz_hit",
-      "slideIdx": 5,
-      "spoken": "HERE! <short pause> car! <short pause> Good job!",
-      "displayText": "HERE! car! Good job!",
-      "style": "Cheerful confirmation.",
-      "actingNotes": "08:50 — points to the car."
-    },
-    "L01_s5_tap3": {
-      "id": "L01_s5_tap3",
-      "role": "quiz_tap",
-      "slideIdx": 5,
-      "spoken": "That's car.",
-      "displayText": "That's car.",
-      "style": "Approving tone.",
-      "actingNotes": "08:52 — smiles and nods."
-    },
-    "L01_s5_i3": {
-      "id": "L01_s5_i3",
-      "role": "intro_item",
-      "slideIdx": 5,
-      "spoken": "car",
-      "displayText": "car",
-      "style": "Crisp and clear.",
-      "actingNotes": "04:52 — presents the toy car."
-    },
-    "L01_s5_q4": {
-      "id": "L01_s5_q4",
-      "role": "quiz_prompt",
-      "slideIdx": 5,
-      "spoken": "Where's the phone?",
-      "displayText": "Where's the phone?",
-      "style": "Inquisitive, playful tone.",
-      "actingNotes": "09:08 — tilts head looking for the phone."
-    },
-    "L01_s5_ok4": {
-      "id": "L01_s5_ok4",
-      "role": "quiz_hit",
-      "slideIdx": 5,
-      "spoken": "HERE! <short pause> phone! <short pause> Good job!",
-      "displayText": "HERE! phone! Good job!",
-      "style": "Upbeat encouragement.",
-      "actingNotes": "09:12 — points to the phone."
-    },
-    "L01_s5_tap4": {
-      "id": "L01_s5_tap4",
-      "role": "quiz_tap",
-      "slideIdx": 5,
-      "spoken": "That's phone.",
-      "displayText": "That's phone.",
-      "style": "Warm confirmation.",
-      "actingNotes": "09:14 — nods approvingly."
-    },
-    "L01_s5_i4": {
-      "id": "L01_s5_i4",
-      "role": "intro_item",
-      "slideIdx": 5,
-      "spoken": "phone",
-      "displayText": "phone",
-      "style": "Clear vocabulary presentation.",
-      "actingNotes": "06:18 — shows the phone clearly."
-    },
-    "L01_s5_q5": {
-      "id": "L01_s5_q5",
-      "role": "quiz_prompt",
-      "slideIdx": 5,
-      "spoken": "Where's the computer?",
-      "displayText": "Where's the computer?",
-      "style": "Searching question tone.",
-      "actingNotes": "08:54 — looks toward the laptop."
-    },
-    "L01_s5_ok5": {
-      "id": "L01_s5_ok5",
-      "role": "quiz_hit",
-      "slideIdx": 5,
-      "spoken": "HERE! <short pause> computer! <short pause> Good job!",
-      "displayText": "HERE! computer! Good job!",
-      "style": "Enthusiastic praise.",
-      "actingNotes": "08:56 — points to the computer."
-    },
-    "L01_s5_tap5": {
-      "id": "L01_s5_tap5",
-      "role": "quiz_tap",
-      "slideIdx": 5,
-      "spoken": "That's computer.",
-      "displayText": "That's computer.",
-      "style": "Gentle nod.",
-      "actingNotes": "08:58 — smiles and nods."
-    },
-    "L01_s5_i5": {
-      "id": "L01_s5_i5",
-      "role": "intro_item",
-      "slideIdx": 5,
-      "spoken": "computer",
-      "displayText": "computer",
-      "style": "Clear, deliberate pronunciation.",
-      "actingNotes": "07:02 — points to the laptop."
-    },
-    "L01_s6_left": {
-      "id": "L01_s6_left",
-      "role": "compound_left",
       "slideIdx": 6,
-      "spoken": "Look! <short pause> This is a dog.",
-      "displayText": "Look! This is a dog.",
-      "style": "Excited, engaging tone drawing attention to the object.",
-      "actingNotes": "10:22 — points to the dog graphic with an inviting smile."
+      "spoken": "What's this? <long pause> This is a man.",
+      "displayText": "What's this? This is a man.",
+      "style": "Curious rising pitch on the question, then a bright, reassuring reveal after a clear thinking pause.",
+      "actingNotes": "01:51 — holds up the toy man figure smiling inquisitively, pauses for comprehension, then nods firmly on the answer."
     },
-    "L01_s6_right": {
-      "id": "L01_s6_right",
-      "role": "compound_right",
+    "L01_s6_i1": {
+      "id": "L01_s6_i1",
+      "role": "intro_item",
       "slideIdx": 6,
-      "spoken": "And this is a house.",
-      "displayText": "And this is a house.",
-      "style": "Smooth, connective tone.",
-      "actingNotes": "10:25 — gestures toward the house graphic."
+      "spoken": "Man. <short pause> Man.",
+      "displayText": "Man. Man.",
+      "style": "Clean, grounded single-word repetition with steady downward pitch.",
+      "actingNotes": "02:00 — holds the toy figure steady at shoulder height, articulating 'man' slowly and clearly."
     },
-    "L01_s6_res": {
-      "id": "L01_s6_res",
-      "role": "compound_result",
+    "L01_s6_i2": {
+      "id": "L01_s6_i2",
+      "role": "intro_item",
       "slideIdx": 6,
-      "spoken": "Yes! <short pause> Put them together: <short pause> doghouse!",
-      "displayText": "Yes! Put them together: doghouse!",
-      "style": "Delighted, triumphant tone with heavy emphasis on 'doghouse'.",
-      "actingNotes": "10:31 — brings both hands together excitedly to form the compound word."
+      "spoken": "Man. <short pause> Man.",
+      "displayText": "Man. Man.",
+      "style": "Warm, calm voiceover labeling portrait photos with unhurried spacing.",
+      "actingNotes": "02:09 — spoken cleanly over close-up video portraits of smiling men outdoors and indoors."
     },
     "L01_s7_main": {
       "id": "L01_s7_main",
       "role": "scene",
       "slideIdx": 7,
-      "spoken": "A woman... <short pause> and a cat... <short pause> and a computer! <short pause> Maya and a cat and a computer. <short pause> Wait, what's this? <short pause> A dog and a phone? <short pause> A man and a car?",
-      "displayText": "A woman... and a cat... and a computer! Maya and a cat and a computer. Wait, what's this? A dog and a phone? A man and a car?",
-      "style": "Playful, imaginative storytelling tone with rhythmic pauses between items and rising curiosity on mashup questions.",
-      "actingNotes": "04:04 — points sequentially across items on the table, tilting head in playful confusion on the silly combinations."
+      "spoken": "I'm a man. <short pause> I'm a man.",
+      "displayText": "I'm a man. I'm a man.",
+      "style": "Friendly, confident male voice with a warm smile and clear self-referential stress.",
+      "actingNotes": "02:22 — Sam faces the camera directly and taps both index fingers toward his chest twice on 'I'm a man'."
     },
-    "L01_s8_main": {
-      "id": "L01_s8_main",
-      "role": "scene",
+    "L01_s8_i0": {
+      "id": "L01_s8_i0",
+      "role": "intro_item",
       "slideIdx": 8,
-      "spoken": "Sam is a man. <short pause> Here is a man and a dog and a doghouse and a car! <short pause> Where's the doghouse? <short pause> Here! <short pause> Where's the man? <short pause> Here!",
-      "displayText": "Sam is a man. Here is a man and a dog and a doghouse and a car! Where's the doghouse? Here! Where's the man? Here!",
-      "style": "Fast-paced, energetic review tone with joyful emphasis on 'Here'.",
-      "actingNotes": "09:16 — sweeps palm across the tableau items, pointing quickly to locate each one."
+      "spoken": "What's this? <long pause> This is a woman.",
+      "displayText": "What's this? This is a woman.",
+      "style": "Playful curiosity on the question followed by a bright, clear declarative reveal.",
+      "actingNotes": "02:30 — holds up the toy woman in a red dress, points to her, waits a beat, then smiles broadly on 'This is a woman'."
     },
-    "L01_s9_intro": {
-      "id": "L01_s9_intro",
-      "role": "review_intro",
-      "slideIdx": 9,
-      "spoken": "This is a woman, a man, a dog, a cat, a phone, a computer, a car, a house, a doghouse. <short pause> Hi, I'm Maya! <short pause> What's this? <short pause> Where's the dog? <short pause> Here! <short pause> Bye!",
-      "displayText": "This is a woman, a man, a dog, a cat, a phone, a computer, a car, a house, a doghouse. Hi, I'm Maya! What's this? Where's the dog? Here! Bye!",
-      "style": "Rapid-fire, summary review tone with high energy and an affectionate wave at the end.",
-      "actingNotes": "13:50 — points rapidly through all concepts before giving a warm final wave."
+    "L01_s8_i1": {
+      "id": "L01_s8_i1",
+      "role": "intro_item",
+      "slideIdx": 8,
+      "spoken": "Woman. <short pause> Woman.",
+      "displayText": "Woman. Woman.",
+      "style": "Even, gentle, crystal-clear enunciation of both syllables.",
+      "actingNotes": "02:39 — keeps finger pointing beside the toy figure while nodding subtly on each repetition."
+    },
+    "L01_s8_i2": {
+      "id": "L01_s8_i2",
+      "role": "intro_item",
+      "slideIdx": 8,
+      "spoken": "Woman. <short pause> Woman.",
+      "displayText": "Woman. Woman.",
+      "style": "Calm, pleasant narration matching warm portraits on screen.",
+      "actingNotes": "02:47 — clear off-screen voiceover over smiling portraits of women of different ages."
     },
     "L01_s9_i0": {
       "id": "L01_s9_i0",
-      "role": "review_item",
+      "role": "contrast_item",
       "slideIdx": 9,
-      "spoken": "I, <short pause> I'm, <short pause> woman",
-      "displayText": "I, I'm, woman",
-      "style": "Clear, instructional pacing.",
-      "actingNotes": "03:04 — points to self and then to the woman figurine."
-    },
-    "L01_s9_q0": {
-      "id": "L01_s9_q0",
-      "role": "review_quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's the woman?",
-      "displayText": "Where's the woman?",
-      "style": "Inquisitive question tone.",
-      "actingNotes": "09:00 — gestures inquiringly toward the woman figure."
-    },
-    "L01_s9_ok0": {
-      "id": "L01_s9_ok0",
-      "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "HERE! <short pause> woman! <short pause> Good job!",
-      "displayText": "HERE! woman! Good job!",
-      "style": "Encouraging, upbeat praise.",
-      "actingNotes": "09:05 — points to the woman figure with a smile."
-    },
-    "L01_s9_tap0": {
-      "id": "L01_s9_tap0",
-      "role": "review_quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That's woman.",
-      "displayText": "That's woman.",
-      "style": "Warm confirmation.",
-      "actingNotes": "09:06 — nods approvingly."
+      "spoken": "This is Sam. <short pause> Sam is a man.",
+      "displayText": "This is Sam. Sam is a man.",
+      "style": "Clear, structured presentation tone with gentle emphasis on the contrast noun 'man'.",
+      "actingNotes": "03:17 — Maya extends an open palm toward Sam standing beside her, nodding toward him warmly."
     },
     "L01_s9_i1": {
       "id": "L01_s9_i1",
-      "role": "review_item",
+      "role": "contrast_item",
       "slideIdx": 9,
-      "spoken": "this, <short pause> man",
-      "displayText": "this, man",
-      "style": "Clear, measured pronunciation.",
-      "actingNotes": "02:00 — points to the man figure."
+      "spoken": "This is Maya. <short pause> Maya is a woman. <short pause> I'm a woman.",
+      "displayText": "This is Maya. Maya is a woman. I'm a woman.",
+      "style": "Warm and friendly, shifting smoothly from Sam's introduction of Maya to Maya's self-identification.",
+      "actingNotes": "03:23 — Sam points toward Maya for the first two sentences, then Maya points her thumb to her own chest on 'I'm a woman'."
     },
-    "L01_s9_q1": {
-      "id": "L01_s9_q1",
-      "role": "review_quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's the man?",
-      "displayText": "Where's the man?",
-      "style": "Curious questioning tone.",
-      "actingNotes": "09:15 — gestures toward the man figure."
+    "L01_s10_i0": {
+      "id": "L01_s10_i0",
+      "role": "intro_item",
+      "slideIdx": 10,
+      "spoken": "What's this? <long pause> This is a dog.",
+      "displayText": "What's this? This is a dog.",
+      "style": "Engaging, curious upward inflection followed by an enthusiastic, warm reveal.",
+      "actingNotes": "03:34 — holds up the small toy dog, tilts her head smiling, then nods brightly when naming it."
     },
-    "L01_s9_ok1": {
-      "id": "L01_s9_ok1",
-      "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "HERE! <short pause> man! <short pause> Good job!",
-      "displayText": "HERE! man! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "09:18 — points to the man with a bright smile."
+    "L01_s10_i1": {
+      "id": "L01_s10_i1",
+      "role": "intro_item",
+      "slideIdx": 10,
+      "spoken": "Dog. <short pause> Dog.",
+      "displayText": "Dog. Dog.",
+      "style": "Crisp, resonant vowel clarity on the target noun.",
+      "actingNotes": "03:41 — taps attention back to the toy dog in her hand with clear lip rounding."
     },
-    "L01_s9_tap1": {
-      "id": "L01_s9_tap1",
-      "role": "review_quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That's man.",
-      "displayText": "That's man.",
-      "style": "Gentle confirmation.",
-      "actingNotes": "09:21 — nods approvingly."
+    "L01_s10_i2": {
+      "id": "L01_s10_i2",
+      "role": "intro_item",
+      "slideIdx": 10,
+      "spoken": "Dog. <short pause> Dog.",
+      "displayText": "Dog. Dog.",
+      "style": "Warm, upbeat voiceover pacing alongside playful dog clips.",
+      "actingNotes": "03:48 — steady off-screen label over clips of dogs lounging, running in grass, and looking alert."
     },
-    "L01_s9_i2": {
-      "id": "L01_s9_i2",
-      "role": "review_item",
-      "slideIdx": 9,
-      "spoken": "dog",
-      "displayText": "dog",
-      "style": "Clear and simple.",
-      "actingNotes": "03:44 — points to the dog figure."
+    "L01_s11_i0": {
+      "id": "L01_s11_i0",
+      "role": "intro_item",
+      "slideIdx": 11,
+      "spoken": "Woman.",
+      "displayText": "Woman.",
+      "style": "Calm, steady single-word review prompt.",
+      "actingNotes": "04:04 — overhead table shot as she points cleanly down at the toy woman."
     },
-    "L01_s9_q2": {
-      "id": "L01_s9_q2",
-      "role": "review_quiz_prompt",
-      "slideIdx": 9,
+    "L01_s11_i1": {
+      "id": "L01_s11_i1",
+      "role": "intro_item",
+      "slideIdx": 11,
+      "spoken": "Man.",
+      "displayText": "Man.",
+      "style": "Clear, unhurried review word matching the steady tapping rhythm.",
+      "actingNotes": "04:05 — moves finger across the blue table to touch above the toy man."
+    },
+    "L01_s11_i2": {
+      "id": "L01_s11_i2",
+      "role": "intro_item",
+      "slideIdx": 11,
+      "spoken": "Dog.",
+      "displayText": "Dog.",
+      "style": "Firm, clear closing beat on the three-word review.",
+      "actingNotes": "04:07 — points directly at the toy dog on the left side of the line."
+    },
+    "L01_s12_i0": {
+      "id": "L01_s12_i0",
+      "role": "intro_item",
+      "slideIdx": 12,
+      "spoken": "What's this? <long pause> This is a cat.",
+      "displayText": "What's this? This is a cat.",
+      "style": "Softly curious and charmed, rising on the question and smiling warmly through the reveal.",
+      "actingNotes": "04:10 — holds up a fluffy white toy cat on her palm, pointing gently with a delighted smile."
+    },
+    "L01_s12_i1": {
+      "id": "L01_s12_i1",
+      "role": "intro_item",
+      "slideIdx": 12,
+      "spoken": "Cat. <short pause> Cat.",
+      "displayText": "Cat. Cat.",
+      "style": "Crisp, gentle repetition with clean final 't' articulation.",
+      "actingNotes": "04:18 — holds the plush cat steady and repeats clearly while looking at the camera."
+    },
+    "L01_s12_i2": {
+      "id": "L01_s12_i2",
+      "role": "intro_item",
+      "slideIdx": 12,
+      "spoken": "Cat. <short pause> Cat.",
+      "displayText": "Cat. Cat.",
+      "style": "Soft, pleasant narration over real-life cat clips.",
+      "actingNotes": "04:25 — gentle voiceover paired with clips of a tabby, a ginger kitten in grass, and a lounging gray cat."
+    },
+    "L01_s13_i0": {
+      "id": "L01_s13_i0",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "Dog.",
+      "displayText": "Dog.",
+      "style": "Steady, rhythmic review cadence.",
+      "actingNotes": "04:40 — points at the toy dog first on the blue tabletop."
+    },
+    "L01_s13_i1": {
+      "id": "L01_s13_i1",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "Man.",
+      "displayText": "Man.",
+      "style": "Clear, evenly spaced review beat.",
+      "actingNotes": "04:41 — shifts finger smoothly to point above the toy man."
+    },
+    "L01_s13_i2": {
+      "id": "L01_s13_i2",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "Woman.",
+      "displayText": "Woman.",
+      "style": "Gentle, measured two-syllable review beat.",
+      "actingNotes": "04:42 — points to the toy woman in red next in line."
+    },
+    "L01_s13_i3": {
+      "id": "L01_s13_i3",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "Cat.",
+      "displayText": "Cat.",
+      "style": "Crisp final beat concluding the four-item review.",
+      "actingNotes": "04:44 — taps lightly on the fluffy toy cat on the right."
+    },
+    "L01_s14_i0": {
+      "id": "L01_s14_i0",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "What's this? <long pause> This is a car.",
+      "displayText": "What's this? This is a car.",
+      "style": "Bright and inquisitive, pausing playfully before a crisp, cheerful reveal.",
+      "actingNotes": "04:46 — holds a tiny silver toy car between thumb and finger, smiling and tilting it slightly."
+    },
+    "L01_s14_i1": {
+      "id": "L01_s14_i1",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "Car. <short pause> Car.",
+      "displayText": "Car. Car.",
+      "style": "Clear, open vowel articulation with steady downward inflection.",
+      "actingNotes": "04:54 — displays the toy car prominently at eye level while repeating slowly."
+    },
+    "L01_s14_i2": {
+      "id": "L01_s14_i2",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "Car. <short pause> Car.",
+      "displayText": "Car. Car.",
+      "style": "Neutral, warm off-screen narration matching moving vehicle clips.",
+      "actingNotes": "05:01 — clear voiceover across an animated red car and real sedans driving down roads."
+    },
+    "L01_s15_i0": {
+      "id": "L01_s15_i0",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "Cat.",
+      "displayText": "Cat.",
+      "style": "Crisp, brisk review starting from the right side.",
+      "actingNotes": "05:18 — pats the fluffy cat first in the five-object tabletop lineup."
+    },
+    "L01_s15_i1": {
+      "id": "L01_s15_i1",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "Woman.",
+      "displayText": "Woman.",
+      "style": "Clear, measured review beat.",
+      "actingNotes": "05:20 — points directly above the toy woman."
+    },
+    "L01_s15_i2": {
+      "id": "L01_s15_i2",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "Man.",
+      "displayText": "Man.",
+      "style": "Steady, clear review word.",
+      "actingNotes": "05:22 — moves finger to the toy man."
+    },
+    "L01_s15_i3": {
+      "id": "L01_s15_i3",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "Dog.",
+      "displayText": "Dog.",
+      "style": "Clear, grounded review beat.",
+      "actingNotes": "05:23 — points to the toy dog on the far left."
+    },
+    "L01_s15_i4": {
+      "id": "L01_s15_i4",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "Car.",
+      "displayText": "Car.",
+      "style": "Bright, conclusive final beat of the five-word check.",
+      "actingNotes": "05:25 — lowers finger to point at the small silver car in front."
+    },
+    "L01_s16_i0": {
+      "id": "L01_s16_i0",
+      "role": "intro_item",
+      "slideIdx": 16,
+      "spoken": "What's this? <long pause> This is a house.",
+      "displayText": "What's this? This is a house.",
+      "style": "Warmly inquisitive with a bright lift and gentle stress on 'house'.",
+      "actingNotes": "05:27 — pinches a tiny blue-roofed paper house model in one hand and points to it smiling."
+    },
+    "L01_s16_i1": {
+      "id": "L01_s16_i1",
+      "role": "intro_item",
+      "slideIdx": 16,
+      "spoken": "House. <short pause> House.",
+      "displayText": "House. House.",
+      "style": "Clear, unhurried repetition highlighting the crisp final 's' sound.",
+      "actingNotes": "05:33 — holds the miniature house steady at shoulder height, pronouncing clearly."
+    },
+    "L01_s16_i2": {
+      "id": "L01_s16_i2",
+      "role": "intro_item",
+      "slideIdx": 16,
+      "spoken": "House. <short pause> House.",
+      "displayText": "House. House.",
+      "style": "Calm, steady labeling voiceover over scenic home shots.",
+      "actingNotes": "05:41 — spoken cleanly over photos of a white cottage in flowers, a red winter cabin, and a suburban home."
+    },
+    "L01_s17_i0": {
+      "id": "L01_s17_i0",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "Dog.",
+      "displayText": "Dog.",
+      "style": "Consistent, calm review pacing.",
+      "actingNotes": "05:58 — points to the toy dog on the left."
+    },
+    "L01_s17_i1": {
+      "id": "L01_s17_i1",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "Man.",
+      "displayText": "Man.",
+      "style": "Clear, even review word.",
+      "actingNotes": "05:59 — points to the toy man."
+    },
+    "L01_s17_i2": {
+      "id": "L01_s17_i2",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "Woman.",
+      "displayText": "Woman.",
+      "style": "Measured, clear review word.",
+      "actingNotes": "06:01 — points to the toy woman."
+    },
+    "L01_s17_i3": {
+      "id": "L01_s17_i3",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "Car.",
+      "displayText": "Car.",
+      "style": "Crisp, clear review word.",
+      "actingNotes": "06:02 — points to the silver toy car."
+    },
+    "L01_s17_i4": {
+      "id": "L01_s17_i4",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "House.",
+      "displayText": "House.",
+      "style": "Clear, slightly rising curiosity before the last item.",
+      "actingNotes": "06:04 — touches the roof of the miniature house."
+    },
+    "L01_s17_i5": {
+      "id": "L01_s17_i5",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "Cat.",
+      "displayText": "Cat.",
+      "style": "Crisp final beat closing the six-word review.",
+      "actingNotes": "06:06 — taps the head of the fluffy toy cat."
+    },
+    "L01_s18_i0": {
+      "id": "L01_s18_i0",
+      "role": "intro_item",
+      "slideIdx": 18,
+      "spoken": "What's this? <long pause> This is a phone.",
+      "displayText": "What's this? This is a phone.",
+      "style": "Curious and lively, holding up a real everyday object with a bright, clear reveal.",
+      "actingNotes": "06:08 — turns a smartphone screen toward the camera, points, then lifts it to her ear as she says 'This is a phone'."
+    },
+    "L01_s18_i1": {
+      "id": "L01_s18_i1",
+      "role": "intro_item",
+      "slideIdx": 18,
+      "spoken": "Telephone, <short pause> or phone.",
+      "displayText": "Telephone, or phone.",
+      "style": "Helpful, gentle explanation pacing, slowing neatly on 'telephone' before returning to 'phone'.",
+      "actingNotes": "06:26 — voiceover over a ringing black landline desk phone as a hand lifts the receiver."
+    },
+    "L01_s18_i2": {
+      "id": "L01_s18_i2",
+      "role": "intro_item",
+      "slideIdx": 18,
+      "spoken": "Phone. <short pause> Phone.",
+      "displayText": "Phone. Phone.",
+      "style": "Clear, rounded vowel tone over smartphone clips.",
+      "actingNotes": "06:31 — spoken steadily over close-ups of hands holding smartphones."
+    },
+    "L01_s19_i0": {
+      "id": "L01_s19_i0",
+      "role": "intro_item",
+      "slideIdx": 19,
+      "spoken": "Cat.",
+      "displayText": "Cat.",
+      "style": "Steady, friendly review cadence.",
+      "actingNotes": "06:42 — touches the white toy cat on the right."
+    },
+    "L01_s19_i1": {
+      "id": "L01_s19_i1",
+      "role": "intro_item",
+      "slideIdx": 19,
+      "spoken": "House.",
+      "displayText": "House.",
+      "style": "Clear, unhurried review beat.",
+      "actingNotes": "06:44 — points down to the miniature house."
+    },
+    "L01_s19_i2": {
+      "id": "L01_s19_i2",
+      "role": "intro_item",
+      "slideIdx": 19,
+      "spoken": "Car.",
+      "displayText": "Car.",
+      "style": "Crisp, clear review word.",
+      "actingNotes": "06:45 — points to the toy car."
+    },
+    "L01_s19_i3": {
+      "id": "L01_s19_i3",
+      "role": "intro_item",
+      "slideIdx": 19,
+      "spoken": "Woman.",
+      "displayText": "Woman.",
+      "style": "Even two-syllable review beat.",
+      "actingNotes": "06:47 — points to the toy woman."
+    },
+    "L01_s19_i4": {
+      "id": "L01_s19_i4",
+      "role": "intro_item",
+      "slideIdx": 19,
+      "spoken": "Man.",
+      "displayText": "Man.",
+      "style": "Clear, steady review word.",
+      "actingNotes": "06:49 — points to the toy man."
+    },
+    "L01_s19_i5": {
+      "id": "L01_s19_i5",
+      "role": "intro_item",
+      "slideIdx": 19,
+      "spoken": "Dog.",
+      "displayText": "Dog.",
+      "style": "Grounded, clear review word.",
+      "actingNotes": "06:50 — taps above the toy dog."
+    },
+    "L01_s19_i6": {
+      "id": "L01_s19_i6",
+      "role": "intro_item",
+      "slideIdx": 19,
+      "spoken": "Phone.",
+      "displayText": "Phone.",
+      "style": "Clean final downward beat for the new seventh word.",
+      "actingNotes": "06:52 — taps the screen of the smartphone on the front left."
+    },
+    "L01_s20_i0": {
+      "id": "L01_s20_i0",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "What's this? <long pause> This is a computer.",
+      "displayText": "What's this? This is a computer.",
+      "style": "Bright curiosity while opening the prop, then warm, clear three-syllable articulation on 'computer'.",
+      "actingNotes": "06:55 — holds a sleek dark laptop slightly ajar, swings it open smiling, and points cleanly at it."
+    },
+    "L01_s20_i1": {
+      "id": "L01_s20_i1",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "Computer. <short pause> Computer.",
+      "displayText": "Computer. Computer.",
+      "style": "Clear, rhythmic repetition over typing clips.",
+      "actingNotes": "07:16 — spoken over shots of hands typing on laptops and working at a desktop monitor."
+    },
+    "L01_s20_i2": {
+      "id": "L01_s20_i2",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "I am a computer. <short pause> I am a computer.",
+      "displayText": "I am a computer. I am a computer.",
+      "style": "Playful, flat robotic monotone voice for a lighthearted comedic moment.",
+      "actingNotes": "07:31 — retro beige desktop computer appears with a speech bubble reading 'I am a computer.' in a humorous robot voice."
+    },
+    "L01_s21_i0": {
+      "id": "L01_s21_i0",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "Dog.",
+      "displayText": "Dog.",
+      "style": "Crisp, steady review cadence.",
+      "actingNotes": "07:37 — points to the toy dog."
+    },
+    "L01_s21_i1": {
+      "id": "L01_s21_i1",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "Phone.",
+      "displayText": "Phone.",
+      "style": "Clear, even review word.",
+      "actingNotes": "07:39 — taps the smartphone."
+    },
+    "L01_s21_i2": {
+      "id": "L01_s21_i2",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "Man.",
+      "displayText": "Man.",
+      "style": "Steady, clear review word.",
+      "actingNotes": "07:40 — points to the toy man."
+    },
+    "L01_s21_i3": {
+      "id": "L01_s21_i3",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "Car.",
+      "displayText": "Car.",
+      "style": "Crisp review beat.",
+      "actingNotes": "07:42 — points to the toy car."
+    },
+    "L01_s21_i4": {
+      "id": "L01_s21_i4",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "Woman.",
+      "displayText": "Woman.",
+      "style": "Even, gentle review beat.",
+      "actingNotes": "07:43 — points to the toy woman."
+    },
+    "L01_s21_i5": {
+      "id": "L01_s21_i5",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "House.",
+      "displayText": "House.",
+      "style": "Clear, steady review word.",
+      "actingNotes": "07:45 — points to the miniature house."
+    },
+    "L01_s21_i6": {
+      "id": "L01_s21_i6",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "Cat.",
+      "displayText": "Cat.",
+      "style": "Crisp, clear review word.",
+      "actingNotes": "07:46 — taps the fluffy toy cat."
+    },
+    "L01_s21_i7": {
+      "id": "L01_s21_i7",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "Computer.",
+      "displayText": "Computer.",
+      "style": "Satisfying final beat landing on the newest word.",
+      "actingNotes": "07:48 — taps the lid of the open laptop at the back of the table."
+    },
+    "L01_s22_f0": {
+      "id": "L01_s22_f0",
+      "role": "form_step",
+      "slideIdx": 22,
+      "spoken": "Where is. <short pause> Where's.",
+      "displayText": "Where is. Where's.",
+      "style": "Clear, slightly inquisitive instructional contrast showing two words blending into one.",
+      "actingNotes": "08:04 — smiles brightly as 'Where is' contracts into 'Where's' beside her."
+    },
+    "L01_s22_f1": {
+      "id": "L01_s22_f1",
+      "role": "form_step",
+      "slideIdx": 22,
+      "spoken": "I am. <short pause> I'm.",
+      "displayText": "I am. I'm.",
+      "style": "Crisp, familiar recap rhythm tying contractions together.",
+      "actingNotes": "08:08 — thumb to chest while watching 'I am' merge into 'I'm'."
+    },
+    "L01_s22_f2": {
+      "id": "L01_s22_f2",
+      "role": "form_step",
+      "slideIdx": 22,
+      "spoken": "What is. <short pause> What's.",
+      "displayText": "What is. What's.",
+      "style": "Clear, snappy contrast reinforcing the contraction pattern.",
+      "actingNotes": "08:12 — nods calmly as 'What is' becomes 'What's'."
+    },
+    "L01_s22_f3": {
+      "id": "L01_s22_f3",
+      "role": "form_step",
+      "slideIdx": 22,
+      "spoken": "Where is the dog? <short pause> Where's the DOG?",
+      "displayText": "Where is the dog? Where's the dog?",
+      "style": "Playfully searching and animated with stretched curiosity on the question.",
+      "actingNotes": "08:19 — crouches and peers left and right with palms upturned as if hunting around the room for the missing dog."
+    },
+    "L01_s23_q0": {
+      "id": "L01_s23_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 23,
       "spoken": "Where's the dog?",
       "displayText": "Where's the dog?",
-      "style": "Playful inquiry.",
-      "actingNotes": "08:22 — looks around for the dog."
+      "style": "Warm, inviting question pitch that cues the learner to look and point.",
+      "actingNotes": "08:27 — turns warmly to Sam with upturned hands asking where the dog is."
     },
-    "L01_s9_ok2": {
-      "id": "L01_s9_ok2",
-      "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "HERE! <short pause> dog! <short pause> Good job!",
-      "displayText": "HERE! dog! Good job!",
-      "style": "Upbeat praise.",
-      "actingNotes": "08:32 — points to the dog."
+    "L01_s23_ok0": {
+      "id": "L01_s23_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 23,
+      "spoken": "HERE! <short pause> Dog! <short pause> Good job!",
+      "displayText": "Here! Dog! Good job!",
+      "style": "Bright, encouraging, and celebratory with an enthusiastic lift on 'Here' and warm praise.",
+      "actingNotes": "08:31 — Sam points decisively onto the dog on the table saying 'Here!' and Maya praises warmly."
     },
-    "L01_s9_tap2": {
-      "id": "L01_s9_tap2",
-      "role": "review_quiz_tap",
-      "slideIdx": 9,
+    "L01_s23_tap0": {
+      "id": "L01_s23_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 23,
       "spoken": "That's dog.",
       "displayText": "That's dog.",
-      "style": "Warm nod.",
-      "actingNotes": "08:33 — nods with a smile."
+      "style": "Gentle, neutral corrective confirmation.",
+      "actingNotes": "08:32 — calm feedback identifying the tapped dog item."
     },
-    "L01_s9_i3": {
-      "id": "L01_s9_i3",
-      "role": "review_item",
-      "slideIdx": 9,
-      "spoken": "cat",
-      "displayText": "cat",
-      "style": "Soft, friendly tone.",
-      "actingNotes": "04:18 — points to the cat figure."
+    "L01_s23_i0": {
+      "id": "L01_s23_i0",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "Dog.",
+      "displayText": "Dog.",
+      "style": "Crisp single-word vocabulary confirmation.",
+      "actingNotes": "08:32 — clean audio anchor for the dog tile."
     },
-    "L01_s9_q3": {
-      "id": "L01_s9_q3",
-      "role": "review_quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's the cat?",
-      "displayText": "Where's the cat?",
-      "style": "Inquisitive tone.",
-      "actingNotes": "09:34 — points inquiringly toward the cat."
-    },
-    "L01_s9_ok3": {
-      "id": "L01_s9_ok3",
-      "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "HERE! <short pause> cat! <short pause> Good job!",
-      "displayText": "HERE! cat! Good job!",
-      "style": "Enthusiastic approval.",
-      "actingNotes": "09:37 — points directly to the cat with a smile."
-    },
-    "L01_s9_tap3": {
-      "id": "L01_s9_tap3",
-      "role": "review_quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That's cat.",
-      "displayText": "That's cat.",
-      "style": "Affirming nod.",
-      "actingNotes": "09:38 — nods approvingly."
-    },
-    "L01_s9_i4": {
-      "id": "L01_s9_i4",
-      "role": "review_item",
-      "slideIdx": 9,
-      "spoken": "what, <short pause> what's, <short pause> phone",
-      "displayText": "what, what's, phone",
-      "style": "Clear vocabulary review.",
-      "actingNotes": "06:20 — shows the phone clearly."
-    },
-    "L01_s9_q4": {
-      "id": "L01_s9_q4",
-      "role": "review_quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's the phone?",
-      "displayText": "Where's the phone?",
-      "style": "Curious questioning tone.",
-      "actingNotes": "09:59 — gestures toward the phone."
-    },
-    "L01_s9_ok4": {
-      "id": "L01_s9_ok4",
-      "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "HERE! <short pause> phone! <short pause> Good job!",
-      "displayText": "HERE! phone! Good job!",
-      "style": "Upbeat reinforcement.",
-      "actingNotes": "10:03 — points to the phone with a smile."
-    },
-    "L01_s9_tap4": {
-      "id": "L01_s9_tap4",
-      "role": "review_quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That's phone.",
-      "displayText": "That's phone.",
-      "style": "Gentle confirmation.",
-      "actingNotes": "10:04 — nods approvingly."
-    },
-    "L01_s9_i5": {
-      "id": "L01_s9_i5",
-      "role": "review_item",
-      "slideIdx": 9,
-      "spoken": "where, <short pause> where's, <short pause> computer",
-      "displayText": "where, where's, computer",
-      "style": "Enunciated review pacing.",
-      "actingNotes": "07:08 — points to the computer."
-    },
-    "L01_s9_q5": {
-      "id": "L01_s9_q5",
-      "role": "review_quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's the computer?",
-      "displayText": "Where's the computer?",
-      "style": "Searching question tone.",
-      "actingNotes": "09:43 — gestures toward the computer."
-    },
-    "L01_s9_ok5": {
-      "id": "L01_s9_ok5",
-      "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "HERE! <short pause> computer! <short pause> Good job!",
-      "displayText": "HERE! computer! Good job!",
-      "style": "Enthusiastic praise.",
-      "actingNotes": "09:46 — points to the computer with a bright smile."
-    },
-    "L01_s9_tap5": {
-      "id": "L01_s9_tap5",
-      "role": "review_quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That's computer.",
-      "displayText": "That's computer.",
-      "style": "Warm nod.",
-      "actingNotes": "09:47 — nods gently."
-    },
-    "L01_s9_i6": {
-      "id": "L01_s9_i6",
-      "role": "review_item",
-      "slideIdx": 9,
-      "spoken": "here, <short pause> car",
-      "displayText": "here, car",
-      "style": "Clear, friendly tone.",
-      "actingNotes": "04:55 — shows the toy car."
-    },
-    "L01_s9_q6": {
-      "id": "L01_s9_q6",
-      "role": "review_quiz_prompt",
-      "slideIdx": 9,
-      "spoken": "Where's the car?",
-      "displayText": "Where's the car?",
-      "style": "Inquisitive tone.",
-      "actingNotes": "09:54 — gestures toward the car."
-    },
-    "L01_s9_ok6": {
-      "id": "L01_s9_ok6",
-      "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "HERE! <short pause> car! <short pause> Good job!",
-      "displayText": "HERE! car! Good job!",
-      "style": "Upbeat encouragement.",
-      "actingNotes": "09:57 — points to the car."
-    },
-    "L01_s9_tap6": {
-      "id": "L01_s9_tap6",
-      "role": "review_quiz_tap",
-      "slideIdx": 9,
-      "spoken": "That's car.",
-      "displayText": "That's car.",
-      "style": "Affirming nod.",
-      "actingNotes": "09:58 — nods with a smile."
-    },
-    "L01_s9_i7": {
-      "id": "L01_s9_i7",
-      "role": "review_item",
-      "slideIdx": 9,
-      "spoken": "house",
-      "displayText": "house",
-      "style": "Warm, clear pronunciation.",
-      "actingNotes": "05:35 — holds up the house model."
-    },
-    "L01_s9_q7": {
-      "id": "L01_s9_q7",
-      "role": "review_quiz_prompt",
-      "slideIdx": 9,
+    "L01_s23_q1": {
+      "id": "L01_s23_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 23,
       "spoken": "Where's the house?",
       "displayText": "Where's the house?",
-      "style": "Curious question tone.",
-      "actingNotes": "09:48 — gestures toward the house model."
+      "style": "Friendly, rising quiz question with clear stress on 'house'.",
+      "actingNotes": "08:35 — turns to Sam with a warm smile to ask the next prompt."
     },
-    "L01_s9_ok7": {
-      "id": "L01_s9_ok7",
-      "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "HERE! <short pause> house! <short pause> Good job!",
-      "displayText": "HERE! house! Good job!",
-      "style": "Enthusiastic approval.",
-      "actingNotes": "09:51 — points to the house with a smile."
+    "L01_s23_ok1": {
+      "id": "L01_s23_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 23,
+      "spoken": "HERE! <short pause> House! <short pause> Good job!",
+      "displayText": "Here! House! Good job!",
+      "style": "Upbeat and encouraging praise matching a correct tap.",
+      "actingNotes": "08:38 — Sam touches the roof of the toy house on 'Here!' as Maya affirms cheerfully."
     },
-    "L01_s9_tap7": {
-      "id": "L01_s9_tap7",
-      "role": "review_quiz_tap",
-      "slideIdx": 9,
+    "L01_s23_tap1": {
+      "id": "L01_s23_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 23,
       "spoken": "That's house.",
       "displayText": "That's house.",
-      "style": "Gentle confirmation.",
-      "actingNotes": "09:52 — nods approvingly."
+      "style": "Gentle, informative identification tone.",
+      "actingNotes": "08:39 — calm confirmation when tapping the house."
     },
-    "L01_s9_i8": {
-      "id": "L01_s9_i8",
+    "L01_s23_i1": {
+      "id": "L01_s23_i1",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "House.",
+      "displayText": "House.",
+      "style": "Crisp, clear single-word audio.",
+      "actingNotes": "08:39 — clean word pronunciation for the house tile."
+    },
+    "L01_s23_q2": {
+      "id": "L01_s23_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 23,
+      "spoken": "Where's the cat?",
+      "displayText": "Where's the cat?",
+      "style": "Light, curious rising question pitch.",
+      "actingNotes": "08:41 — asks Sam smoothly, keeping eye contact inviting."
+    },
+    "L01_s23_ok2": {
+      "id": "L01_s23_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 23,
+      "spoken": "HERE! <short pause> Cat! <short pause> Good job!",
+      "displayText": "Here! Cat! Good job!",
+      "style": "Warm, approving excitement on finding the cat.",
+      "actingNotes": "08:44 — Sam taps the plush cat's head on 'Here!' and Maya responds brightly."
+    },
+    "L01_s23_tap2": {
+      "id": "L01_s23_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 23,
+      "spoken": "That's cat.",
+      "displayText": "That's cat.",
+      "style": "Soft, clear corrective label.",
+      "actingNotes": "08:45 — neutral confirmation identifying the cat."
+    },
+    "L01_s23_i2": {
+      "id": "L01_s23_i2",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "Cat.",
+      "displayText": "Cat.",
+      "style": "Crisp single-word anchor.",
+      "actingNotes": "08:45 — clean word audio for the cat tile."
+    },
+    "L01_s23_q3": {
+      "id": "L01_s23_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 23,
+      "spoken": "Where's the car?",
+      "displayText": "Where's the car?",
+      "style": "Playful, inviting question with clear noun stress.",
+      "actingNotes": "08:47 — tilts head warmly waiting for Sam to search."
+    },
+    "L01_s23_ok3": {
+      "id": "L01_s23_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 23,
+      "spoken": "HERE! <short pause> Car! <short pause> Good job!",
+      "displayText": "Here! Car! Good job!",
+      "style": "Cheerful affirmation with bright upward energy.",
+      "actingNotes": "08:51 — Sam thinks a moment, then points onto the silver car on 'Here!'."
+    },
+    "L01_s23_tap3": {
+      "id": "L01_s23_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 23,
+      "spoken": "That's car.",
+      "displayText": "That's car.",
+      "style": "Calm, straightforward identification.",
+      "actingNotes": "08:52 — neutral confirmation for tapping the car."
+    },
+    "L01_s23_i3": {
+      "id": "L01_s23_i3",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "Car.",
+      "displayText": "Car.",
+      "style": "Clear, open single-word audio.",
+      "actingNotes": "08:52 — clean word pronunciation for the car tile."
+    },
+    "L01_s23_q4": {
+      "id": "L01_s23_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 23,
+      "spoken": "Where's the computer?",
+      "displayText": "Where's the computer?",
+      "style": "Warm, inquisitive prompt with crisp three-syllable stress.",
+      "actingNotes": "08:54 — asks Sam smoothly with an encouraging nod."
+    },
+    "L01_s23_ok4": {
+      "id": "L01_s23_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 23,
+      "spoken": "HERE! <short pause> Computer! <short pause> Good job!",
+      "displayText": "Here! Computer! Good job!",
+      "style": "Bright, approving celebration on the correct find.",
+      "actingNotes": "08:57 — Sam taps the laptop lid on 'Here!' and Maya praises warmly."
+    },
+    "L01_s23_tap4": {
+      "id": "L01_s23_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 23,
+      "spoken": "That's computer.",
+      "displayText": "That's computer.",
+      "style": "Calm, clear identification tone.",
+      "actingNotes": "08:58 — gentle confirmation identifying the computer."
+    },
+    "L01_s23_i4": {
+      "id": "L01_s23_i4",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "Computer.",
+      "displayText": "Computer.",
+      "style": "Crisp, clear single-word audio.",
+      "actingNotes": "08:58 — clean word pronunciation for the computer tile."
+    },
+    "L01_s23_q5": {
+      "id": "L01_s23_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 23,
+      "spoken": "Where's the woman?",
+      "displayText": "Where's the woman?",
+      "style": "Gentle, curious prompt with clear focus on 'woman'.",
+      "actingNotes": "09:00 — leans in smiling slightly to cue the next search."
+    },
+    "L01_s23_ok5": {
+      "id": "L01_s23_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 23,
+      "spoken": "HERE! <short pause> Woman! <short pause> Good job!",
+      "displayText": "Here! Woman! Good job!",
+      "style": "Warm, encouraging praise with bright rhythm.",
+      "actingNotes": "09:05 — Sam points to the red-dressed toy woman on 'Here!' as Maya smiles and affirms."
+    },
+    "L01_s23_tap5": {
+      "id": "L01_s23_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 23,
+      "spoken": "That's woman.",
+      "displayText": "That's woman.",
+      "style": "Neutral, helpful identification.",
+      "actingNotes": "09:06 — calm corrective label for tapping the woman."
+    },
+    "L01_s23_i5": {
+      "id": "L01_s23_i5",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "Woman.",
+      "displayText": "Woman.",
+      "style": "Clear, gentle single-word anchor.",
+      "actingNotes": "09:06 — clean word pronunciation for the woman tile."
+    },
+    "L01_s23_q6": {
+      "id": "L01_s23_q6",
+      "role": "quiz_prompt",
+      "slideIdx": 23,
+      "spoken": "Where's the phone?",
+      "displayText": "Where's the phone?",
+      "style": "Curious, friendly quiz prompt.",
+      "actingNotes": "09:08 — asks Sam warmly with relaxed open posture."
+    },
+    "L01_s23_ok6": {
+      "id": "L01_s23_ok6",
+      "role": "quiz_hit",
+      "slideIdx": 23,
+      "spoken": "HERE! <short pause> Phone! <short pause> Good job!",
+      "displayText": "Here! Phone! Good job!",
+      "style": "Bright, positive affirmation with crisp clarity.",
+      "actingNotes": "09:12 — Sam taps the smartphone on 'Here!' and Maya responds encouragingly."
+    },
+    "L01_s23_tap6": {
+      "id": "L01_s23_tap6",
+      "role": "quiz_tap",
+      "slideIdx": 23,
+      "spoken": "That's phone.",
+      "displayText": "That's phone.",
+      "style": "Clear, gentle identification tone.",
+      "actingNotes": "09:13 — neutral confirmation when tapping the phone."
+    },
+    "L01_s23_i6": {
+      "id": "L01_s23_i6",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "Phone.",
+      "displayText": "Phone.",
+      "style": "Crisp single-word audio.",
+      "actingNotes": "09:13 — clean word pronunciation for the phone tile."
+    },
+    "L01_s23_q7": {
+      "id": "L01_s23_q7",
+      "role": "quiz_prompt",
+      "slideIdx": 23,
+      "spoken": "Where's the man?",
+      "displayText": "Where's the man?",
+      "style": "Warm, slightly teasing prompt setting up the final playful twist.",
+      "actingNotes": "09:15 — opens her hands toward Sam smiling playfully."
+    },
+    "L01_s23_ok7": {
+      "id": "L01_s23_ok7",
+      "role": "quiz_hit",
+      "slideIdx": 23,
+      "spoken": "HERE! <short pause> Man! <short pause> Good job!",
+      "displayText": "Here! Man! Good job!",
+      "style": "Enthusiastic praise with warm, bright energy.",
+      "actingNotes": "09:18 — lively celebration confirming the correct 'man' selection."
+    },
+    "L01_s23_tap7": {
+      "id": "L01_s23_tap7",
+      "role": "quiz_tap",
+      "slideIdx": 23,
+      "spoken": "That's man.",
+      "displayText": "That's man.",
+      "style": "Calm, steady identification label.",
+      "actingNotes": "09:18 — neutral feedback when tapping the man tile."
+    },
+    "L01_s23_i7": {
+      "id": "L01_s23_i7",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "Man.",
+      "displayText": "Man.",
+      "style": "Clear, grounded single-word audio.",
+      "actingNotes": "09:18 — clean word pronunciation for the man tile."
+    },
+    "L01_s24_main": {
+      "id": "L01_s24_main",
+      "role": "scene",
+      "slideIdx": 24,
+      "spoken": "Where's the man? <short pause> I'm the man! <chuckle> Right! <short pause> Sam is a man.",
+      "displayText": "Where's the man? I'm the man! Right! Sam is a man.",
+      "style": "Playful, warm banter shifting from Maya's curious question to Sam's proud joke and Maya's amused chuckle.",
+      "actingNotes": "09:15 — Maya asks with palms up, Sam points both thumbs to his chest proudly saying 'I'm the man!', and Maya giggles fondly gesturing toward him."
+    },
+    "L01_s25_left": {
+      "id": "L01_s25_left",
+      "role": "compound_left",
+      "slideIdx": 25,
+      "spoken": "Look! <short pause> This is a dog.",
+      "displayText": "Look! This is a dog.",
+      "style": "Bright, inviting attention cue followed by clear, steady labeling.",
+      "actingNotes": "10:22 — extends flat palm under the dog illustration smiling toward it."
+    },
+    "L01_s25_right": {
+      "id": "L01_s25_right",
+      "role": "compound_right",
+      "slideIdx": 25,
+      "spoken": "And this is a house.",
+      "displayText": "And this is a house.",
+      "style": "Smooth, connected continuation lifting slightly on 'house'.",
+      "actingNotes": "10:26 — keeps open palm gracefully beneath the house illustration."
+    },
+    "L01_s25_res": {
+      "id": "L01_s25_res",
+      "role": "compound_result",
+      "slideIdx": 25,
+      "spoken": "Yes! <short pause> Put them together, <short pause> DOGHOUSE!",
+      "displayText": "Yes! Put them together, doghouse!",
+      "style": "Delighted 'aha!' reveal with cheerful energy landing brightly on the compound word.",
+      "actingNotes": "10:31 — beams excitedly beneath the cartoon dog inside a wooden doghouse, repeating 'doghouse' clearly."
+    },
+    "L01_s26_f0": {
+      "id": "L01_s26_f0",
+      "role": "form_step",
+      "slideIdx": 26,
+      "spoken": "This is a dog, <short pause> and this is a cat.",
+      "displayText": "This is a dog, and this is a cat.",
+      "style": "Balanced, instructive two-part phrasing with a light lift on 'and' to connect both halves.",
+      "actingNotes": "10:42 — raises toy dog in right hand first, then lifts plush cat in left hand on 'and this is a cat'."
+    },
+    "L01_s26_f1": {
+      "id": "L01_s26_f1",
+      "role": "form_step",
+      "slideIdx": 26,
+      "spoken": "A dog and a cat. <short pause> A dog and a cat.",
+      "displayText": "A dog and a cat. A dog and a cat.",
+      "style": "Rhythmic, bouncy contrast stressing 'and' cleanly as the bridge between nouns.",
+      "actingNotes": "10:50 — holds up the dog, highlights 'and' smoothly, then lifts the cat slightly on each repetition."
+    },
+    "L01_s27_i0": {
+      "id": "L01_s27_i0",
+      "role": "intro_item",
+      "slideIdx": 27,
+      "spoken": "A house <short pause> and a car.",
+      "displayText": "A house and a car.",
+      "style": "Clear, paired presentation rhythm with bright clarity on each noun.",
+      "actingNotes": "11:06 — lifts miniature house in right hand, then lifts silver toy car in left hand."
+    },
+    "L01_s27_i1": {
+      "id": "L01_s27_i1",
+      "role": "intro_item",
+      "slideIdx": 27,
+      "spoken": "A phone <short pause> and a computer.",
+      "displayText": "A phone and a computer.",
+      "style": "Even, steady beginner pacing keeping 'and' crisp between objects.",
+      "actingNotes": "11:15 — holds smartphone upright in right hand and open laptop balanced on left palm."
+    },
+    "L01_s27_i2": {
+      "id": "L01_s27_i2",
+      "role": "intro_item",
+      "slideIdx": 27,
+      "spoken": "A man <short pause> and a woman.",
+      "displayText": "A man and a woman.",
+      "style": "Friendly, measured pair delivery with warm facial engagement.",
+      "actingNotes": "11:23 — holds up the toy man in right hand and toy woman in left hand at chest height."
+    },
+    "L01_s28_i0": {
+      "id": "L01_s28_i0",
+      "role": "intro_item",
+      "slideIdx": 28,
+      "spoken": "Lily and a cat.",
+      "displayText": "Lily and a cat.",
+      "style": "Affectionate, cheerful voiceover watching a toddler pet a ginger cat.",
+      "actingNotes": "11:36 — spoken warmly over a sunny backyard clip of little Lily gently petting an orange cat."
+    },
+    "L01_s28_i1": {
+      "id": "L01_s28_i1",
+      "role": "intro_item",
+      "slideIdx": 28,
+      "spoken": "Sam and Lily.",
+      "displayText": "Sam and Lily.",
+      "style": "Joyful, lighthearted voiceover matching outdoor playtime.",
+      "actingNotes": "11:50 — warm narration over a sunny field clip of Sam blowing giant bubbles for Lily."
+    },
+    "L01_s28_i2": {
+      "id": "L01_s28_i2",
+      "role": "intro_item",
+      "slideIdx": 28,
+      "spoken": "Maya and Lily.",
+      "displayText": "Maya and Lily.",
+      "style": "Tender, smiling warmth matching a close-up cuddle.",
+      "actingNotes": "11:58 — gentle voiceover over a sweet clip of Maya smiling as Lily leans in for a kiss."
+    },
+    "L01_s28_i3": {
+      "id": "L01_s28_i3",
+      "role": "intro_item",
+      "slideIdx": 28,
+      "spoken": "Sam and Maya and Lily.",
+      "displayText": "Sam and Maya and Lily.",
+      "style": "Happy, rhythmic three-name flow with warm family pride.",
+      "actingNotes": "12:03 — warm voiceover over a bright outdoor family portrait of all three smiling together."
+    },
+    "L01_s29_i0": {
+      "id": "L01_s29_i0",
+      "role": "intro_item",
+      "slideIdx": 29,
+      "spoken": "A dog and a computer.",
+      "displayText": "A dog and a computer.",
+      "style": "Amused, bright voiceover enjoying a silly visual.",
+      "actingNotes": "12:09 — spoken cheerfully over a clip of a tiny chihuahua pawing at a laptop keyboard."
+    },
+    "L01_s29_i1": {
+      "id": "L01_s29_i1",
+      "role": "intro_item",
+      "slideIdx": 29,
+      "spoken": "A man and a dog.",
+      "displayText": "A man and a dog.",
+      "style": "Warm, relaxed narration over a peaceful beach scene.",
+      "actingNotes": "12:14 — gentle voiceover over a smiling man hugging his dog on a sandy beach."
+    },
+    "L01_s29_i2": {
+      "id": "L01_s29_i2",
+      "role": "intro_item",
+      "slideIdx": 29,
+      "spoken": "A woman and a dog.",
+      "displayText": "A woman and a dog.",
+      "style": "Soft, affectionate tone matching a sweet nose-to-nose moment.",
+      "actingNotes": "12:19 — spoken warmly over a clip of a woman petting a golden retriever outdoors."
+    },
+    "L01_s29_i3": {
+      "id": "L01_s29_i3",
+      "role": "intro_item",
+      "slideIdx": 29,
+      "spoken": "A man and a phone.",
+      "displayText": "A man and a phone.",
+      "style": "Upbeat, lively narration matching an expressive video call.",
+      "actingNotes": "12:29 — cheerful voiceover over a man laughing excitedly while looking at his phone."
+    },
+    "L01_s30_i0": {
+      "id": "L01_s30_i0",
+      "role": "intro_item",
+      "slideIdx": 30,
+      "spoken": "A cat and a computer.",
+      "displayText": "A cat and a computer.",
+      "style": "Light, pleasant cadence over a cozy indoor scene.",
+      "actingNotes": "12:34 — clear voiceover over an orange-and-white cat resting its paws on a laptop."
+    },
+    "L01_s30_i1": {
+      "id": "L01_s30_i1",
+      "role": "intro_item",
+      "slideIdx": 30,
+      "spoken": "A woman and a phone.",
+      "displayText": "A woman and a phone.",
+      "style": "Warm, smiling narration matching a friendly phone chat.",
+      "actingNotes": "12:38 — spoken warmly over a smiling woman talking on her phone on a sofa."
+    },
+    "L01_s30_i2": {
+      "id": "L01_s30_i2",
+      "role": "intro_item",
+      "slideIdx": 30,
+      "spoken": "A man and a house.",
+      "displayText": "A man and a house.",
+      "style": "Clear, grounded narration pacing.",
+      "actingNotes": "12:53 — steady voiceover over a builder in a hard hat looking up at a house frame."
+    },
+    "L01_s30_i3": {
+      "id": "L01_s30_i3",
+      "role": "intro_item",
+      "slideIdx": 30,
+      "spoken": "A dog and a doghouse.",
+      "displayText": "A dog and a doghouse.",
+      "style": "Warm, clear emphasis connecting the two familiar words.",
+      "actingNotes": "12:58 — pleasant voiceover over a beagle wearing an orange bandana inside a wooden doghouse."
+    },
+    "L01_s31_main": {
+      "id": "L01_s31_main",
+      "role": "scene",
+      "slideIdx": 31,
+      "spoken": "A man and a dog <short pause> and a doghouse <short pause> and a car.",
+      "displayText": "A man and a dog and a doghouse and a car.",
+      "style": "Steady, rhythmic four-item chain with clear phrasing pauses so beginners follow every link.",
+      "actingNotes": "12:42 — smooth, clear multi-noun chain delivery building comprehension across four linked nouns."
+    },
+    "L01_s32_main": {
+      "id": "L01_s32_main",
+      "role": "scene",
+      "slideIdx": 32,
+      "spoken": "A woman and a cat <short pause> and a computer.",
+      "displayText": "A woman and a cat and a computer.",
+      "style": "Light, amused three-item chain matching a cute kitten interrupting work.",
+      "actingNotes": "13:22 — spoken with warm amusement over a clip of a woman gently lifting a white kitten off her keyboard."
+    },
+    "L01_s33_main": {
+      "id": "L01_s33_main",
+      "role": "scene",
+      "slideIdx": 33,
+      "spoken": "Hey! <short pause> Where's Lily? <long pause> Hey! <short pause> Where's Lily? <short pause> Bye! <short pause> Bye-bye!",
+      "displayText": "Hey! Where's Lily? Hey! Where's Lily? Bye! Bye-bye!",
+      "style": "Playful hide-and-seek excitement peaking brightly on 'Hey!', then warm, gentle farewell waves.",
+      "actingNotes": "13:36 — toddler Lily toddles toward the camera giggling as Maya calls 'Hey! Where's Lily?' twice, followed by Maya and Sam waving 'Bye-bye!' at 13:51."
+    },
+    "L01_s34_intro": {
+      "id": "L01_s34_intro",
+      "role": "review_intro",
+      "slideIdx": 34,
+      "spoken": "I'm, <short pause> what's, <short pause> where's. <long pause> Man, woman, dog, cat, car, house, phone, computer, doghouse. <short pause> Bye!",
+      "displayText": "I'm, what's, where's. Man, woman, dog, cat, car, house, phone, computer, doghouse. Bye!",
+      "style": "Crisp, upbeat lesson wrap-up pacing through contractions, core nouns, and a bright farewell.",
+      "actingNotes": "13:51 — crisp summary recitation reviewing all contractions and nine nouns before a cheerful goodbye."
+    },
+    "L01_s34_i0": {
+      "id": "L01_s34_i0",
       "role": "review_item",
-      "slideIdx": 9,
-      "spoken": "doghouse",
-      "displayText": "doghouse",
-      "style": "Enthusiastic, compound-word emphasis.",
-      "actingNotes": "10:35 — points to the doghouse graphic."
+      "slideIdx": 34,
+      "spoken": "Man.",
+      "displayText": "Man.",
+      "style": "Clear, steady review tile pronunciation.",
+      "actingNotes": "04:05 — clean, firm review articulation for 'man'."
     },
-    "L01_s9_q8": {
-      "id": "L01_s9_q8",
+    "L01_s34_q0": {
+      "id": "L01_s34_q0",
       "role": "review_quiz_prompt",
-      "slideIdx": 9,
+      "slideIdx": 34,
+      "spoken": "Where's the man?",
+      "displayText": "Where's the man?",
+      "style": "Crisp, inviting review quiz question.",
+      "actingNotes": "09:15 — friendly rising question inflection cueing tap."
+    },
+    "L01_s34_ok0": {
+      "id": "L01_s34_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 34,
+      "spoken": "HERE! <short pause> Man! <short pause> Good job!",
+      "displayText": "Here! Man! Good job!",
+      "style": "Bright, encouraging confirmation praise.",
+      "actingNotes": "09:18 — joyful praise on correct selection."
+    },
+    "L01_s34_tap0": {
+      "id": "L01_s34_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 34,
+      "spoken": "That's man.",
+      "displayText": "That's man.",
+      "style": "Calm, gentle identification cue.",
+      "actingNotes": "09:18 — steady corrective label for 'man'."
+    },
+    "L01_s34_i1": {
+      "id": "L01_s34_i1",
+      "role": "review_item",
+      "slideIdx": 34,
+      "spoken": "Woman.",
+      "displayText": "Woman.",
+      "style": "Clear two-syllable review tile pronunciation.",
+      "actingNotes": "04:04 — clean, gentle articulation for 'woman'."
+    },
+    "L01_s34_q1": {
+      "id": "L01_s34_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 34,
+      "spoken": "Where's the woman?",
+      "displayText": "Where's the woman?",
+      "style": "Crisp, inviting review quiz prompt.",
+      "actingNotes": "09:00 — warm rising question cueing search."
+    },
+    "L01_s34_ok1": {
+      "id": "L01_s34_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 34,
+      "spoken": "HERE! <short pause> Woman! <short pause> Good job!",
+      "displayText": "Here! Woman! Good job!",
+      "style": "Upbeat, warm praise on correct find.",
+      "actingNotes": "09:05 — enthusiastic confirmation for finding 'woman'."
+    },
+    "L01_s34_tap1": {
+      "id": "L01_s34_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 34,
+      "spoken": "That's woman.",
+      "displayText": "That's woman.",
+      "style": "Calm, neutral identification cue.",
+      "actingNotes": "09:06 — steady corrective label for 'woman'."
+    },
+    "L01_s34_i2": {
+      "id": "L01_s34_i2",
+      "role": "review_item",
+      "slideIdx": 34,
+      "spoken": "Dog.",
+      "displayText": "Dog.",
+      "style": "Clear, resonant review tile pronunciation.",
+      "actingNotes": "04:07 — crisp single-word delivery for 'dog'."
+    },
+    "L01_s34_q2": {
+      "id": "L01_s34_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 34,
+      "spoken": "Where's the dog?",
+      "displayText": "Where's the dog?",
+      "style": "Curious, friendly review quiz prompt.",
+      "actingNotes": "08:27 — inviting question inflection for 'dog'."
+    },
+    "L01_s34_ok2": {
+      "id": "L01_s34_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 34,
+      "spoken": "HERE! <short pause> Dog! <short pause> Good job!",
+      "displayText": "Here! Dog! Good job!",
+      "style": "Bright, encouraging celebration on hit.",
+      "actingNotes": "08:32 — upbeat praise confirming 'dog'."
+    },
+    "L01_s34_tap2": {
+      "id": "L01_s34_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 34,
+      "spoken": "That's dog.",
+      "displayText": "That's dog.",
+      "style": "Gentle, neutral identification cue.",
+      "actingNotes": "08:32 — calm corrective label for 'dog'."
+    },
+    "L01_s34_i3": {
+      "id": "L01_s34_i3",
+      "role": "review_item",
+      "slideIdx": 34,
+      "spoken": "Cat.",
+      "displayText": "Cat.",
+      "style": "Crisp, clean review tile pronunciation.",
+      "actingNotes": "04:44 — bright single-word delivery for 'cat'."
+    },
+    "L01_s34_q3": {
+      "id": "L01_s34_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 34,
+      "spoken": "Where's the cat?",
+      "displayText": "Where's the cat?",
+      "style": "Friendly, rising review quiz prompt.",
+      "actingNotes": "08:41 — light inquisitive prompt for 'cat'."
+    },
+    "L01_s34_ok3": {
+      "id": "L01_s34_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 34,
+      "spoken": "HERE! <short pause> Cat! <short pause> Good job!",
+      "displayText": "Here! Cat! Good job!",
+      "style": "Cheerful, warm affirmation on hit.",
+      "actingNotes": "08:45 — positive praise confirming 'cat'."
+    },
+    "L01_s34_tap3": {
+      "id": "L01_s34_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 34,
+      "spoken": "That's cat.",
+      "displayText": "That's cat.",
+      "style": "Calm, straightforward identification cue.",
+      "actingNotes": "08:45 — steady corrective label for 'cat'."
+    },
+    "L01_s34_i4": {
+      "id": "L01_s34_i4",
+      "role": "review_item",
+      "slideIdx": 34,
+      "spoken": "Car.",
+      "displayText": "Car.",
+      "style": "Clear, open review tile pronunciation.",
+      "actingNotes": "05:25 — crisp single-word delivery for 'car'."
+    },
+    "L01_s34_q4": {
+      "id": "L01_s34_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 34,
+      "spoken": "Where's the car?",
+      "displayText": "Where's the car?",
+      "style": "Warm, inquisitive review quiz prompt.",
+      "actingNotes": "08:47 — friendly rising question for 'car'."
+    },
+    "L01_s34_ok4": {
+      "id": "L01_s34_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 34,
+      "spoken": "HERE! <short pause> Car! <short pause> Good job!",
+      "displayText": "Here! Car! Good job!",
+      "style": "Upbeat, approving praise on hit.",
+      "actingNotes": "08:52 — bright praise confirming 'car'."
+    },
+    "L01_s34_tap4": {
+      "id": "L01_s34_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 34,
+      "spoken": "That's car.",
+      "displayText": "That's car.",
+      "style": "Neutral, helpful identification cue.",
+      "actingNotes": "08:52 — calm corrective label for 'car'."
+    },
+    "L01_s34_i5": {
+      "id": "L01_s34_i5",
+      "role": "review_item",
+      "slideIdx": 34,
+      "spoken": "House.",
+      "displayText": "House.",
+      "style": "Clear, steady review tile pronunciation.",
+      "actingNotes": "06:04 — crisp single-word delivery for 'house'."
+    },
+    "L01_s34_q5": {
+      "id": "L01_s34_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 34,
+      "spoken": "Where's the house?",
+      "displayText": "Where's the house?",
+      "style": "Friendly, inviting review quiz prompt.",
+      "actingNotes": "08:35 — warm rising prompt for 'house'."
+    },
+    "L01_s34_ok5": {
+      "id": "L01_s34_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 34,
+      "spoken": "HERE! <short pause> House! <short pause> Good job!",
+      "displayText": "Here! House! Good job!",
+      "style": "Bright, cheerful affirmation on hit.",
+      "actingNotes": "08:39 — enthusiastic praise confirming 'house'."
+    },
+    "L01_s34_tap5": {
+      "id": "L01_s34_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 34,
+      "spoken": "That's house.",
+      "displayText": "That's house.",
+      "style": "Calm, gentle identification cue.",
+      "actingNotes": "08:39 — neutral corrective label for 'house'."
+    },
+    "L01_s34_i6": {
+      "id": "L01_s34_i6",
+      "role": "review_item",
+      "slideIdx": 34,
+      "spoken": "Phone.",
+      "displayText": "Phone.",
+      "style": "Clear, rounded review tile pronunciation.",
+      "actingNotes": "06:52 — crisp single-word delivery for 'phone'."
+    },
+    "L01_s34_q6": {
+      "id": "L01_s34_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 34,
+      "spoken": "Where's the phone?",
+      "displayText": "Where's the phone?",
+      "style": "Curious, friendly review quiz prompt.",
+      "actingNotes": "09:08 — inviting question inflection for 'phone'."
+    },
+    "L01_s34_ok6": {
+      "id": "L01_s34_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 34,
+      "spoken": "HERE! <short pause> Phone! <short pause> Good job!",
+      "displayText": "Here! Phone! Good job!",
+      "style": "Warm, encouraging praise on hit.",
+      "actingNotes": "09:13 — upbeat praise confirming 'phone'."
+    },
+    "L01_s34_tap6": {
+      "id": "L01_s34_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 34,
+      "spoken": "That's phone.",
+      "displayText": "That's phone.",
+      "style": "Clear, neutral identification cue.",
+      "actingNotes": "09:13 — calm corrective label for 'phone'."
+    },
+    "L01_s34_i7": {
+      "id": "L01_s34_i7",
+      "role": "review_item",
+      "slideIdx": 34,
+      "spoken": "Computer.",
+      "displayText": "Computer.",
+      "style": "Crisp three-syllable review tile pronunciation.",
+      "actingNotes": "07:48 — clear, steady delivery for 'computer'."
+    },
+    "L01_s34_q7": {
+      "id": "L01_s34_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 34,
+      "spoken": "Where's the computer?",
+      "displayText": "Where's the computer?",
+      "style": "Warm, inquisitive review quiz prompt.",
+      "actingNotes": "08:54 — rising prompt cueing 'computer'."
+    },
+    "L01_s34_ok7": {
+      "id": "L01_s34_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 34,
+      "spoken": "HERE! <short pause> Computer! <short pause> Good job!",
+      "displayText": "Here! Computer! Good job!",
+      "style": "Bright, positive affirmation on hit.",
+      "actingNotes": "08:57 — warm praise confirming 'computer'."
+    },
+    "L01_s34_tap7": {
+      "id": "L01_s34_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 34,
+      "spoken": "That's computer.",
+      "displayText": "That's computer.",
+      "style": "Calm, straightforward identification cue.",
+      "actingNotes": "08:58 — neutral corrective label for 'computer'."
+    },
+    "L01_s34_i8": {
+      "id": "L01_s34_i8",
+      "role": "review_item",
+      "slideIdx": 34,
+      "spoken": "Doghouse.",
+      "displayText": "Doghouse.",
+      "style": "Clear compound-noun review tile pronunciation.",
+      "actingNotes": "10:35 — balanced emphasis across both halves of 'doghouse'."
+    },
+    "L01_s34_q8": {
+      "id": "L01_s34_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 34,
       "spoken": "Where's the doghouse?",
       "displayText": "Where's the doghouse?",
-      "style": "Inquisitive tone.",
-      "actingNotes": "09:27 — gestures inquiringly."
+      "style": "Curious, friendly review quiz prompt.",
+      "actingNotes": "10:35 — warm rising prompt cueing 'doghouse'."
     },
-    "L01_s9_ok8": {
-      "id": "L01_s9_ok8",
+    "L01_s34_ok8": {
+      "id": "L01_s34_ok8",
       "role": "review_quiz_hit",
-      "slideIdx": 9,
-      "spoken": "HERE! <short pause> doghouse! <short pause> Good job!",
-      "displayText": "HERE! doghouse! Good job!",
-      "style": "Delighted praise.",
-      "actingNotes": "09:31 — points to the doghouse with a bright smile."
+      "slideIdx": 34,
+      "spoken": "HERE! <short pause> Doghouse! <short pause> Good job!",
+      "displayText": "Here! Doghouse! Good job!",
+      "style": "Cheerful, celebratory praise on hit.",
+      "actingNotes": "10:35 — bright encouragement confirming 'doghouse'."
     },
-    "L01_s9_tap8": {
-      "id": "L01_s9_tap8",
+    "L01_s34_tap8": {
+      "id": "L01_s34_tap8",
       "role": "review_quiz_tap",
-      "slideIdx": 9,
+      "slideIdx": 34,
       "spoken": "That's doghouse.",
       "displayText": "That's doghouse.",
-      "style": "Warm nod.",
-      "actingNotes": "09:32 — nods gently."
+      "style": "Calm, gentle identification cue.",
+      "actingNotes": "10:35 — steady corrective label for 'doghouse'."
     }
   }
 }

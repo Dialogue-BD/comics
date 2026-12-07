@@ -1,7 +1,7 @@
 {
   "photos": {
     "fish": {
-      "title": "\u91d1\u9b5a\u5742",
+      "title": "金魚坂",
       "creator": "merec0",
       "license": "by",
       "source": "flickr",
@@ -429,7 +429,7 @@
     },
     "cup": {
       "title": "Bucharest mug (Unsplash)",
-      "creator": "Alexandru STAVRIC\u0102 alexandru_stavrica",
+      "creator": "Alexandru STAVRICĂ alexandru_stavrica",
       "license": "CC0",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3ABucharest_mug_%28Unsplash%29.jpg"
@@ -463,8 +463,8 @@
       "url": "https://commons.wikimedia.org/wiki/File%3ASmiling_woman_holding_a_cup_of_beer.jpg"
     },
     "guy": {
-      "title": "Street portrait of a smiling man with glasses, S\u00e3o Paulo",
-      "creator": "Wilfredo Rodr\u00edguez (Wilfredor)",
+      "title": "Street portrait of a smiling man with glasses, São Paulo",
+      "creator": "Wilfredo Rodríguez (Wilfredor)",
       "license": "CC0",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3AStreet_portrait_of_a_smiling_man_with_glasses%2C_S%C3%A3o_Paulo.jpg"
@@ -499,7 +499,7 @@
     },
     "car_seat": {
       "title": "1970 AMC Rebel \"The Machine\" muscle car in RWB at 2021 Potomac Ramblers meet 11of14",
-      "creator": "CZmarlin \u2014 Christopher Ziemnowicz, a photo credit would be appreciated if thi...",
+      "creator": "CZmarlin — Christopher Ziemnowicz, a photo credit would be appreciated if thi...",
       "license": "CC0",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3A1970_AMC_Rebel_%22The_Machine%22_muscle_car_in_RWB_at_2021_Potomac_Ramblers_meet_11of14.jpg"
@@ -513,7 +513,7 @@
     },
     "color_yellow": {
       "title": "Lemon",
-      "creator": "Andr\u00e9 Karwath aka Aka",
+      "creator": "André Karwath aka Aka",
       "license": "CC BY-SA 2.5",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3ALemon.jpg"
@@ -828,7 +828,7 @@
     },
     "snow": {
       "title": "Snow covered tree branches, Quebec City (00123 01)",
-      "creator": "Wilfredo Rodr\u00edguez (Wilfredor)",
+      "creator": "Wilfredo Rodríguez (Wilfredor)",
       "license": "CC0",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3ASnow_covered_tree_branches%2C_Quebec_City_%2800123_01%29.jpg"
@@ -975,14 +975,14 @@
     },
     "teacup": {
       "title": "Teacup and saucer",
-      "creator": "H\u00f6chster Porzellan-Manufaktur",
+      "creator": "Höchster Porzellan-Manufaktur",
       "license": "CC0",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3ATeacup_and_saucer_MET_SF2007_243_9ab.jpg"
     },
     "greenhouse": {
       "title": "Botanical Garden V.L. Komarov Botanical Institute",
-      "creator": "User:\u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440 \u0418\u0432\u0430\u043d\u043e\u0432",
+      "creator": "User:Владимир Иванов",
       "license": "Public domain",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3ABotanical_Garden_V.L._Komarov_Botanical_Institute.jpg"
@@ -1031,7 +1031,7 @@
     },
     "coffee_maker": {
       "title": "Coffee maker 2024",
-      "creator": "Roderick Su\u00f1az Sumalinog",
+      "creator": "Roderick Suñaz Sumalinog",
       "license": "CC0",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3ACoffee_maker_2024.jpg"
@@ -1045,7 +1045,7 @@
     },
     "semi_truck": {
       "title": "Bakersfield, (CA) Truck Peterbilt at Flying J Travel Plaza (en2016) (4)",
-      "creator": "Pierre Andr\u00e9 Leclercq",
+      "creator": "Pierre André Leclercq",
       "license": "CC BY-SA 4.0",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3ABakersfield%2C_%28CA%29_Truck_Peterbilt_at_Flying_J_Travel_Plaza_%28en2016%29_%284%29.JPG"
@@ -1114,14 +1114,14 @@
       "url": "https://commons.wikimedia.org/wiki/File%3AMan_playing_a_fighting_game_2023-09-08.jpg"
     },
     "player": {
-      "title": "Alg\u00e9rie - Arm\u00e9nie - 20140531 - Yacine Brahimi (Alg) face \u00e0 Taron Voskanyan (Arm)",
-      "creator": "Cl\u00e9ment Bucco-Lechat",
+      "title": "Algérie - Arménie - 20140531 - Yacine Brahimi (Alg) face à Taron Voskanyan (Arm)",
+      "creator": "Clément Bucco-Lechat",
       "license": "CC BY-SA 4.0",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3AAlg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Yacine_Brahimi_%28Alg%29_face_%C3%A0_Taron_Voskanyan_%28Arm%29.jpg"
     },
     "biker": {
-      "title": "Cycliste \u00e0 place d'Italie-Paris crop",
+      "title": "Cycliste à place d'Italie-Paris crop",
       "creator": "This photo was taken by Roman Bonnefoy ( Romanceor [parlons-en] ) . Feel free...",
       "license": "CC BY-SA 4.0",
       "source": "wikimedia",
@@ -1437,7 +1437,7 @@
     },
     "city": {
       "title": "Hong Kong skyscrapers in a night of typhoon",
-      "creator": "Wilfredo Rodr\u00edguez (Wilfredor)",
+      "creator": "Wilfredo Rodríguez (Wilfredor)",
       "license": "CC0",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3AHong_Kong_skyscrapers_in_a_night_of_typhoon.jpg"
@@ -1451,7 +1451,7 @@
     },
     "sign": {
       "title": "Efremov - 2026 - 5.19.2 road sign on Slovak Uprising street",
-      "creator": "\u042e\u0440\u0438\u0439 \u0414.\u041a.",
+      "creator": "Юрий Д.К.",
       "license": "CC BY 4.0",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3AEfremov_-_2026_-_5.19.2_road_sign_on_Slovak_Uprising_street.jpg"
@@ -1514,7 +1514,7 @@
     },
     "kimchi": {
       "title": "Baechu kimchi",
-      "creator": "\ucd5c\uad11\ubaa8",
+      "creator": "최광모",
       "license": "CC BY-SA 4.0",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3ABaechu_kimchi.jpg"
@@ -1605,7 +1605,7 @@
     },
     "goat": {
       "title": "Hausziege 04",
-      "creator": "Kuebi = Armin K\u00fcbelbeck",
+      "creator": "Kuebi = Armin Kübelbeck",
       "license": "CC BY-SA 3.0",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3AHausziege_04.jpg"
@@ -1710,7 +1710,7 @@
     },
     "sunglasses": {
       "title": "Oerol 2017 sunglasses, Oude Pekela (2020) 01",
-      "creator": "Donald Trung Quoc Don (Ch\u1eef H\u00e1n: \u5fb5\u570b\u55ae) - Wikimedia Commons - \u00a9 CC BY-SA 4.0 Int...",
+      "creator": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Int...",
       "license": "CC BY-SA 4.0",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3AOerol_2017_sunglasses%2C_Oude_Pekela_%282020%29_01.jpg"
@@ -1737,15 +1737,15 @@
       "url": "https://commons.wikimedia.org/wiki/File%3AFulton_Center_skylight_%2891420%29.jpg"
     },
     "volleyball": {
-      "title": "Brasil vence a Fran\u00e7a no v\u00f4lei masculino 1037987-15.08.2016 ffz-6369",
-      "creator": "Fernando Fraz\u00e3o/Ag\u00eancia Brasil",
+      "title": "Brasil vence a França no vôlei masculino 1037987-15.08.2016 ffz-6369",
+      "creator": "Fernando Frazão/Agência Brasil",
       "license": "CC BY 3.0 br",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3ABrasil_vence_a_Fran%C3%A7a_no_v%C3%B4lei_masculino_1037987-15.08.2016_ffz-6369.jpg"
     },
     "hockey": {
       "title": "Ice hockey stick and puck 20181220",
-      "creator": "Santeri Viinam\u00e4ki",
+      "creator": "Santeri Viinamäki",
       "license": "CC BY-SA 4.0",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3AIce_hockey_stick_and_puck_20181220.jpg"
@@ -1835,7 +1835,7 @@
       "url": "https://commons.wikimedia.org/wiki/File%3AA_fishing_net_in_Brandon_Creek_-_geograph.org.uk_-_921094.jpg"
     },
     "school": {
-      "title": "\u0428\u043a\u043e\u043b\u0430 \u21162 \u0433. \u041a\u0440\u0430\u0441\u043d\u043e\u0442\u0443\u0440\u044c\u0438\u043d\u0441\u043a\u0430",
+      "title": "Школа №2 г. Краснотурьинска",
       "creator": "S. Kleinmichel",
       "license": "CC BY 4.0",
       "source": "wikimedia",
@@ -1871,7 +1871,7 @@
     },
     "bag": {
       "title": "Albert Heijn paper shopping bag (2019) 03",
-      "creator": "Donald Trung Quoc Don (Ch\u1eef H\u00e1n: \u5fb5\u570b\u55ae) - Wikimedia Commons . ( Want to use this...",
+      "creator": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons . ( Want to use this...",
       "license": "CC BY-SA 4.0",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3AAlbert_Heijn_paper_shopping_bag_%282019%29_03.jpg"
@@ -2102,7 +2102,7 @@
     },
     "fruit": {
       "title": "Fruit Platter- Seasonal Fruits",
-      "creator": "\u0631\u0648\u062a\u0627\u0646\u0627",
+      "creator": "روتانا",
       "license": "CC BY 4.0",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3AFruit_Platter-_Seasonal_Fruits.jpg"
@@ -2234,8 +2234,8 @@
       "url": "https://commons.wikimedia.org/wiki/File%3AVH-SUF_Taking_Off.jpg"
     },
     "train": {
-      "title": "\u041f\u043e\u0435\u0437\u0434 \u043d\u0430 \u0444\u043e\u043d\u0435 \u0433\u043e\u0440\u044b \u0428\u0430\u0442\u0440\u0438\u0449\u0435. \u0412\u043e\u0440\u043e\u043d\u0435\u0436\u0441\u043a\u0430\u044f \u043e\u0431\u043b\u0430\u0441\u0442\u044c",
-      "creator": "\u0410\u043b\u0435\u043a\u0441\u0435\u0439 \u0417\u0430\u0434\u043e\u043d\u0441\u043a\u0438\u0439",
+      "title": "Поезд на фоне горы Шатрище. Воронежская область",
+      "creator": "Алексей Задонский",
       "license": "CC BY-SA 4.0",
       "source": "wikimedia",
       "url": "https://commons.wikimedia.org/wiki/File%3A%D0%9F%D0%BE%D0%B5%D0%B7%D0%B4_%D0%BD%D0%B0_%D1%84%D0%BE%D0%BD%D0%B5_%D0%B3%D0%BE%D1%80%D1%8B_%D0%A8%D0%B0%D1%82%D1%80%D0%B8%D1%89%D0%B5._%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C.jpg"
@@ -2311,7 +2311,7 @@
       "url": "https://commons.wikimedia.org/wiki/File%3AA_beatiful_woman_holding_a_newborn_baby.jpg"
     },
     "mouse": {
-      "title": "\u041c\u044b\u0448\u044c 2",
+      "title": "Мышь 2",
       "creator": "George Shuklin ( talk )",
       "license": "CC BY-SA 1.0",
       "source": "wikimedia",
@@ -2434,6 +2434,244 @@
       "creator": "Dialogue Curriculum (Pillow photographic composite)",
       "license": "CC BY-SA 4.0",
       "source": "composite",
+      "url": ""
+    },
+    "dollar_1": {
+      "title": "File:United States one dollar bill, obverse.jpg",
+      "creator": "",
+      "license": "Public domain",
+      "source": "wikimedia",
+      "url": "https://commons.wikimedia.org/wiki/File:United_States_one_dollar_bill,_obverse.jpg"
+    },
+    "dollar_5": {
+      "title": "File:Five Bill Obverse 2005 Series.jpg",
+      "creator": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Bo121-&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Bo121- (page does not exist)\">Bo121-</a>",
+      "license": "Public domain",
+      "source": "wikimedia",
+      "url": "https://commons.wikimedia.org/wiki/File:Five_Bill_Obverse_2005_Series.jpg"
+    },
+    "washington_statue": {
+      "title": "File:George Washington statue outside Federal Hall.jpg",
+      "creator": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Arrieve&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Arrieve (page does not exist)\">Kathleen Gulley</a>",
+      "license": "CC BY-SA 4.0",
+      "source": "wikimedia",
+      "url": "https://commons.wikimedia.org/wiki/File:George_Washington_statue_outside_Federal_Hall.jpg"
+    },
+    "lincoln_memorial": {
+      "title": "File:Statue of Abraham Lincoln, Lincoln Memorial (2024)-L1005507.jpg",
+      "creator": "<bdi><a href=\"https://www.wikidata.org/wiki/Q57175365\" class=\"extiw\" title=\"d:Q57175365\"><span title=\"German-American photographer, Wikipedian, and Executive Director of the Wiki Education Foundation\"",
+      "license": "CC BY-SA 4.0",
+      "source": "wikimedia",
+      "url": "https://commons.wikimedia.org/wiki/File:Statue_of_Abraham_Lincoln,_Lincoln_Memorial_(2024)-L1005507.jpg"
+    },
+    "mlk_memorial": {
+      "title": "File:Martin Luther King Jr. float at the 57th Presidential Inauguration 130121-Z-QU230-310.jpg",
+      "creator": "Tech. Sgt. Eric Miller",
+      "license": "Public domain",
+      "source": "wikimedia",
+      "url": "https://commons.wikimedia.org/wiki/File:Martin_Luther_King_Jr._float_at_the_57th_Presidential_Inauguration_130121-Z-QU230-310.jpg"
+    },
+    "superhero": {
+      "title": "a generic superhero man flying through a blue sky, blue suit and flowing red cape, fist forward, heroic, NO emblem or symbol on the chest",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "man_cape": {
+      "title": "an ordinary smiling man in jeans and a t-shirt standing in a park with a red blanket tied around his neck as a pretend cape, hands on hips, a little silly, seen from a short distance",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "superhero_kid": {
+      "title": "a happy little boy wearing a red cape and t-shirt running with one arm up, pretending to fly like a superhero in a back garden, no logos",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "zebra": {
+      "title": "a single adult zebra standing side-on in African savanna grass",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "baby_zebra": {
+      "title": "a cute baby zebra foal standing next to its mother on the savanna, the foal is the focus",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "baby_girl": {
+      "title": "a smiling baby girl about eight months old sitting on a white blanket, wearing a pink outfit and a small pink headband",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "birdhouse": {
+      "title": "a small painted wooden birdhouse hanging on a tree branch in a garden, a little bird at the round hole",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "clothes_men": {
+      "title": "a neat clothes rack in a shop with men's shirts, jackets and trousers hanging, menswear only",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "clothes_women": {
+      "title": "a neat clothes rack in a shop with women's blouses, dresses and skirts hanging, womenswear only",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "clothes_kids": {
+      "title": "small colourful children's t-shirts, shorts and dresses laid out flat on a white table",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "clothes_girls": {
+      "title": "a rack of little girls' clothes: pink and purple dresses and skirts on small hangers",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "clothes_boys": {
+      "title": "a rack of little boys' clothes: blue and green t-shirts, shorts and a small jacket on small hangers",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "baby_clothes": {
+      "title": "tiny baby clothes laid out flat: a onesie, little socks, a soft hat and tiny trousers in pastel colours",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "dog_clothes": {
+      "title": "a happy small dog wearing a knitted red sweater, sitting on a floor",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "bird_food": {
+      "title": "a small bowl of mixed bird seed on a garden table, a few seeds scattered",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "horse_food": {
+      "title": "a brown horse eating a pile of hay at a stable",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "cat_food": {
+      "title": "a cat bowl full of wet cat food on a kitchen floor, an open unbranded tin beside it",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "dog_food": {
+      "title": "a metal dog bowl full of dry dog food kibble on a kitchen floor",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "baby_food": {
+      "title": "a small bowl of orange mashed baby food with a soft baby spoon, next to a baby bib on a high-chair tray",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "star_celebrity": {
+      "title": "a glamorous woman in a long yellow gown smiling and posing on a red carpet, many camera flashes in the background, not a real celebrity",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "empty_glass": {
+      "title": "an empty clear drinking glass on a kitchen table, obviously empty, no water",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "empty_plate": {
+      "title": "an empty clean blue plate on a table with a fork beside it, no food at all",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "empty_wallet": {
+      "title": "hands holding open an empty brown leather wallet, no money inside",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "empty_fridge": {
+      "title": "an open kitchen refrigerator that is completely empty inside, bright fridge light, clean empty shelves",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "empty_closet": {
+      "title": "an open wardrobe closet with only empty clothes hangers on the rail, no clothes",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "girl": {
+      "title": "a cheerful eight-year-old girl with long dark hair in a yellow t-shirt, standing in a sunny park, waist-up portrait, looking at the camera",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "girl_alt1": {
+      "title": "a happy seven-year-old girl with curly hair and a green dress, standing in a garden, waist-up portrait, looking at the camera",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "boy_alt1": {
+      "title": "a smiling eight-year-old boy with short black hair in a red t-shirt, in a sunny park, waist-up portrait, looking at the camera",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "boy_alt2": {
+      "title": "a grinning seven-year-old boy with curly brown hair in a green hoodie, in a school playground, waist-up portrait, looking at the camera",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
       "url": ""
     }
   },
