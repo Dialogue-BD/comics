@@ -826,7 +826,7 @@
       let spoken = cleanLabelForSpeech(entry.label, STUDENT_PROFILE);
       if (slide.type === 'contrast' && entry.cue) {
         const cueWord = stripParensAndCues(entry.cue, STUDENT_PROFILE);
-        if (cueWord && spoken && !spoken.toLowerCase().includes(cueWord.toLowerCase())) {
+        if (cueWord && spoken && !/^[\d\s·]+$|·/.test(cueWord) && !spoken.toLowerCase().includes(cueWord.toLowerCase())) {
           spoken = /[.!?]$/.test(cueWord) ? `${cueWord} ${spoken}` : `${cueWord}. ${spoken}`;
         }
       }
@@ -1060,6 +1060,30 @@
     emitState();
   }
 
+  function formStepSpeech(step) {
+    const end = t => (/[.!?…]$/.test(t) ? t : `${t}.`);
+    if (step.say) return interp(step.say, STUDENT_PROFILE);
+    if (step.from && step.to) return `${end(interp(step.from, STUDENT_PROFILE))} ${end(interp(step.to, STUDENT_PROFILE))}`;
+    return end(interp(step.text || '', STUDENT_PROFILE));
+  }
+
+  async function runForm(slide, myRunId) {
+    const steps = slide.steps || [];
+    coachState.statusTag = slide.heading ? interp(slide.heading, STUDENT_PROFILE) : 'Grammar Board';
+    emitState();
+    for (let k = 0; k < steps.length; k += 1) {
+      if (myRunId !== runCounter) return;
+      if (steps.length >= 2 && currentHooks.onHighlight) currentHooks.onHighlight([k]);
+      await speakClip(slideClipId(currentLesson, currentSlideIdx, `f${k}`), normalizeForSpeech(formStepSpeech(steps[k])), myRunId);
+      if (!(await waitMs(520, myRunId))) return;
+    }
+    if (myRunId !== runCounter) return;
+    if (steps.length >= 2 && currentHooks.onHighlight) currentHooks.onHighlight([]);
+    coachState.readyToContinue = true;
+    coachState.statusTag = 'Tap any line to hear again';
+    emitState();
+  }
+
   async function runStorybook(slide, myRunId) {
     const lines = slide.lines || [];
     coachState.statusTag = slide.bookTitle ? `Story · ${interp(slide.bookTitle, STUDENT_PROFILE)}` : 'Storybook Read-Aloud';
@@ -1118,6 +1142,11 @@
 
     if (type === 'matrix') {
       await runMatrix(slide, myRunId);
+      return;
+    }
+
+    if (type === 'form') {
+      await runForm(slide, myRunId);
       return;
     }
 
@@ -1281,6 +1310,15 @@
     if (!currentSlide) return;
     const myRunId = ++runCounter;
     cancelSpeechOnly();
+
+    if (currentSlide.type === 'form') {
+      const step = (currentSlide.steps || [])[idx];
+      if (!step) return;
+      if (currentHooks.onHighlight) currentHooks.onHighlight([idx]);
+      coachState.statusTag = 'Listening';
+      await speakClip(slideClipId(currentLesson, currentSlideIdx, `f${idx}`), normalizeForSpeech(formStepSpeech(step)), myRunId);
+      return;
+    }
 
     if (currentSlide.type === 'matrix') {
       const rows = currentSlide.rows || [];

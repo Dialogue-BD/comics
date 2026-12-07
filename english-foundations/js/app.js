@@ -1247,10 +1247,11 @@
     } else if (
       ((slide.type === 'grid' || slide.type === 'contrast' || slide.type === 'review') && (slide.items || slide.panels)) ||
       (slide.type === 'intro' && (slide.items || []).length >= 2) ||
-      (slide.type === 'matrix' && (slide.rows || []).length >= 2)
+      (slide.type === 'matrix' && (slide.rows || []).length >= 2) ||
+      (slide.type === 'form' && (slide.steps || []).length >= 2)
     ) {
       hasRemote = true;
-      const list = slide.type === 'matrix' ? slide.rows : (slide.items || slide.panels);
+      const list = slide.type === 'matrix' ? slide.rows : (slide.type === 'form' ? slide.steps : (slide.items || slide.panels));
       list.forEach((it, idx) => {
         const b = document.createElement('button');
         b.type = 'button';
@@ -1258,7 +1259,9 @@
         const isHi = state.highlighted.includes(idx);
         b.setAttribute('aria-pressed', String(isHi));
         let txt;
-        if (slide.type === 'matrix') {
+        if (slide.type === 'form') {
+          txt = EFZ.RENDER.interp(it.to || it.text || it.from || `Line ${idx + 1}`, state.profile);
+        } else if (slide.type === 'matrix') {
           const c0 = it && it[0];
           const raw = (c0 && typeof c0 === 'object') ? (c0.text || '') : String(c0 || '');
           txt = raw ? EFZ.RENDER.interp(raw, state.profile) : `Row ${idx + 1}`;
@@ -2263,7 +2266,7 @@
       } else if (/^[1-9]$/.test(e.key) && state.appMode === 'teacher') {
         const idx = parseInt(e.key, 10) - 1;
         const sl = getCurrentSlides()[state.slideIdx];
-        const list = (sl && sl.type === 'matrix') ? sl.rows : (sl && (sl.items || sl.panels));
+        const list = (sl && sl.type === 'matrix') ? sl.rows : (sl && sl.type === 'form') ? sl.steps : (sl && (sl.items || sl.panels));
         const minLen = (sl && sl.type === 'intro') ? 2 : 1;
         if (list && list.length >= minLen && idx < list.length) {
           toggleHighlight(idx);

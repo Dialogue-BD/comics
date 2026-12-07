@@ -14,7 +14,7 @@ function makeMockElement(tag, ns) {
     tagName: tag,
     namespaceURI: ns || 'http://www.w3.org/1999/xhtml',
     dataset: Object.create(null),
-    style: Object.create(null),
+    style: Object.assign(Object.create(null), { setProperty(k, v) { this[k] = v; } }),
     classList: {
       add() {}, remove() {}, toggle() {}
     },
@@ -119,7 +119,7 @@ function countVisuals(node) {
 
 const VALID_TYPES = new Set([
   'title', 'intro', 'contrast', 'compound', 'grid',
-  'scene', 'matrix', 'tpr', 'storybook', 'review'
+  'scene', 'matrix', 'tpr', 'storybook', 'review', 'form'
 ]);
 
 const missingArt = [];
@@ -171,7 +171,7 @@ for (const lesson of EFZ.LESSONS) {
       highlighted: [0],
       activeLine: 0
     }, {});
-    if (slide.type !== 'matrix' || (slide.rows && slide.rows.some(r => r.some(c => c && c.art)))) {
+    if ((slide.type !== 'matrix' && slide.type !== 'form') || (slide.type === 'form' && slide.art) || (slide.rows && slide.rows.some(r => r.some(c => c && c.art)))) {
       assert.ok(countVisuals(rendered) >= 1, `${lesson.id} slide ${idx + 1} (${slide.type}) rendered 0 visuals`);
     }
   });

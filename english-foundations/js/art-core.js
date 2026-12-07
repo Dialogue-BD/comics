@@ -100,8 +100,37 @@
     return Object.assign({}, spec);
   }
 
+  // Photos for one art spec: [photo] when it resolves directly; for a count with no dedicated
+  // count photo, N photos (distinct reel shots where the key has a reel, else the base photo repeated).
+  function photoList(spec) {
+    if (!EFZ.MEDIA) return null;
+    const direct = EFZ.MEDIA.resolvePhoto(spec);
+    if (direct) return [direct];
+    const s = normalizeSpec(spec);
+    const n = Math.min(Number(s.count) || 0, 6);
+    if (n < 2 || s.key === 'mashup') return null;
+    const base = EFZ.MEDIA.resolvePhoto(Object.assign({}, s, { count: 0, pointer: null }));
+    if (!base) return null;
+    // Prefer hand-picked look-alikes (boy_alt1, boy_alt2…), then reel shots, then the base photo again.
+    const P = EFZ.MEDIA.PHOTOS || {};
+    const alts = [];
+    for (let i = 1; P[base.photoKey + '_alt' + i]; i++) alts.push(EFZ.MEDIA.resolvePhoto(base.photoKey + '_alt' + i));
+    const reel = !alts.length && EFZ.MEDIA.REELS && (EFZ.MEDIA.REELS[s.key] || EFZ.MEDIA.REELS[base.photoKey]);
+    const shots = alts.length ? alts : (reel && Array.isArray(reel.shots) && !s.sameShot
+      ? reel.shots.map(sh => ({ src: EFZ.MEDIA.getSrc(sh.src), alt: sh.alt, pos: sh.pos || '50% 50%' }))
+      : []);
+    const out = [];
+    for (let i = 0; i < n; i++) out.push(i === 0 ? base : (shots[i - 1] || base));
+    return out;
+  }
+
   function has(spec) {
-    if (EFZ.MEDIA && EFZ.MEDIA.resolvePhoto(spec)) return true;
+    if (photoList(spec)) return true;
+    const s0 = normalizeSpec(spec);
+    if (s0.key === 'mashup' && s0.relation !== 'riding' && Array.isArray(s0.items) && s0.items.length) {
+      // Every item of a photo mashup must have a photo (or a drawing) of its own.
+      return s0.items.every(it => has(it));
+    }
     const s = normalizeSpec(spec);
     if (s.key && s.key.startsWith('flag:')) return Boolean(REGISTRY['flag'] || REGISTRY[s.key]);
     if (s.key === 'mashup') return Boolean(REGISTRY['mashup']);
@@ -449,14 +478,31 @@
     if (EFZ.MEDIA && typeof document !== 'undefined' && document.createElement) {
       if (s.key === 'mashup' && s.relation !== 'riding') {
         const rawItems = Array.isArray(s.items) && s.items.length ? s.items : ['cat', 'dog'];
-        const resolvedItems = rawItems.map(it => EFZ.MEDIA.resolvePhoto(it));
-        if (resolvedItems.length && resolvedItems.every(Boolean)) {
-          return renderPhotoMashup(s, resolvedItems, o);
+        // A key that repeats ("two boys and one fish" → boy, boy, fish) gets a different photo each time.
+        const seenKeys = Object.create(null);
+        const lists = rawItems.map(it => {
+          const k = typeof it === 'string' ? it : (it && !it.count ? it.key : null);
+          if (!k) return photoList(it);
+          const nth = seenKeys[k] = (seenKeys[k] || 0) + 1;
+          if (nth === 1) return photoList(it);
+          const many = photoList(Object.assign({}, typeof it === 'string' ? { key: it } : it, { count: nth }));
+          return many ? [many[nth - 1]] : photoList(it);
+        });
+        if (lists.length && lists.every(Boolean)) {
+          return renderPhotoMashup(s, [].concat(...lists), o);
         }
       }
       const photo = EFZ.MEDIA.resolvePhoto(spec);
       if (photo) {
         return renderPhoto(photo, o, spec);
+      }
+      // Counting ("two men", "three eggs") with no dedicated count photo: N real photos side by side.
+      if (Number(s.count) > 1 && s.key !== 'mashup') {
+        const many = photoList(s);
+        if (many) {
+          return renderPhotoMashup(Object.assign({}, s, { alt: s.alt || (many.length + ' × ' + many[0].alt) }), many,
+            Object.assign({}, o, { className: ((o.className || '') + ' efz-photo-count').trim() }));
+        }
       }
     }
     return renderSvg(spec, o);

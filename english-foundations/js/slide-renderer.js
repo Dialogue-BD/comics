@@ -28,6 +28,177 @@
     return EFZ.ART.render(spec, o);
   }
 
+  // ── Grammar board ("form" slides): tokenised from → to lines ─────────────────
+  const FORM_NEG = new Set(['not', 'no', "n't"]);
+
+  function formWords(str) {
+    return String(str || '').trim().split(/\s+/).filter(Boolean);
+  }
+
+  function normWord(w) {
+    return String(w || '').toLowerCase().replace(/[^a-z0-9']/g, '');
+  }
+
+  function contractionSplit(fromWords, toWords) {
+    // "What is this?" → "What's this?": one to-word with an apostrophe replaces two from-words.
+    if (fromWords.length !== toWords.length + 1) return null;
+    for (let i = 0; i < toWords.length; i += 1) {
+      const t = normWord(toWords[i]);
+      const f = normWord(fromWords[i]);
+      if (t === f) continue;
+      if (!t.includes("'")) return null;
+      const merged = (normWord(fromWords[i]) + normWord(fromWords[i + 1])).replace(/'/g, '');
+      const target = t.replace(/'/g, '');
+      const dropped = [];
+      let j = 0;
+      for (let k = 0; k < merged.length; k += 1) {
+        if (j < target.length && merged[k] === target[j]) j += 1;
+        else dropped.push(k - normWord(fromWords[i]).replace(/'/g, '').length);
+      }
+      if (j !== target.length) return null;
+      return { index: i, dropped: dropped.filter(n => n >= 0) };
+    }
+    return null;
+  }
+
+  function tok(text, cls) {
+    return h('span', 'form-tok' + (cls ? ' ' + cls : ''), text);
+  }
+
+  function starLine(text, cls) {
+    // Explicit marking: *word* is highlighted; not / n't words are always red.
+    const line = h('div', cls);
+    formWords(text).forEach(w => {
+      const starred = /^\*.*\*[?.!,]*$/.test(w);
+      const bare = w.replace(/\*/g, '');
+      const n = normWord(bare);
+      const neg = FORM_NEG.has(n.replace(/[?.!,]$/, '')) || /n't$/.test(n);
+      line.appendChild(tok(bare, starred ? (neg ? 'tk-neg' : 'tk-b') + (cls.includes('form-to') ? ' tk-new' : '') : ''));
+    });
+    return line;
+  }
+
+  function wordDiffPair(a, b) {
+    // Single words: man → men, baby → babies, house → houses. Highlight what changes.
+    const fromLine = h('div', 'form-line form-from');
+    const toLine = h('div', 'form-line form-to');
+    let p = 0;
+    while (p < a.length && p < b.length && a[p] === b[p]) p += 1;
+    let q = 0;
+    while (q < a.length - p && q < b.length - p && a[a.length - 1 - q] === b[b.length - 1 - q]) q += 1;
+    const part = (word, cls) => {
+      const span = h('span', 'form-tok');
+      const mid = word.slice(p, word.length - q);
+      span.appendChild(h('span', '', word.slice(0, p)));
+      if (mid) span.appendChild(h('span', cls, mid));
+      span.appendChild(h('span', '', word.slice(word.length - q)));
+      return span;
+    };
+    fromLine.appendChild(part(a, 'tk-a'));
+    if (a === b) {
+      toLine.appendChild(tok(b, 'tk-q'));
+    } else {
+      toLine.appendChild(part(b, 'tk-b tk-suffix'));
+    }
+    return { fromLine, toLine, kind: a === b ? 'same' : 'word' };
+  }
+
+  function renderFormPair(from, to) {
+    if (/\*/.test(from) || /\*/.test(to)) {
+      return { fromLine: starLine(from, 'form-line form-from'), toLine: starLine(to, 'form-line form-to'), kind: 'marked' };
+    }
+    const fromLine = h('div', 'form-line form-from');
+    const toLine = h('div', 'form-line form-to');
+    const fw = formWords(from);
+    const tw = formWords(to);
+    if (fw.length === 1 && tw.length === 1 && !/'/.test(tw[0])) {
+      return wordDiffPair(fw[0], tw[0]);
+    }
+    const c = contractionSplit(fw, tw);
+
+    if (c) {
+      fw.forEach((w, i) => {
+        if (i === c.index + 1) {
+          const span = h('span', 'form-tok tk-b');
+          // letters that drop out are struck through
+          let letterIdx = 0;
+          for (const ch of w) {
+            const isLetter = /[A-Za-z0-9']/.test(ch);
+            const drop = isLetter && c.dropped.includes(letterIdx);
+            span.appendChild(h('span', drop ? 'tk-drop' : '', ch));
+            if (isLetter) letterIdx += 1;
+          }
+          fromLine.appendChild(span);
+        } else {
+          fromLine.appendChild(tok(w, i === c.index ? 'tk-a' : ''));
+        }
+      });
+      tw.forEach((w, i) => {
+        if (i === c.index) {
+          const span = h('span', 'form-tok tk-contracted');
+          for (const ch of w) span.appendChild(h('span', ch === "'" || ch === '’' ? 'tk-apos' : '', ch));
+          toLine.appendChild(span);
+        } else {
+          toLine.appendChild(tok(w));
+        }
+      });
+      return { fromLine, toLine, kind: 'contract' };
+    }
+
+    // Word order / insertion: colour words that moved, mark words that are new.
+    const used = new Array(fw.length).fill(false);
+    const map = tw.map(w => {
+      const n = normWord(w);
+      for (let i = 0; i < fw.length; i += 1) {
+        if (!used[i] && normWord(fw[i]) === n) { used[i] = true; return i; }
+      }
+      return -1;
+    });
+    const kept = map.filter(i => i >= 0);
+    const moved = new Set();
+    kept.forEach((fi, k) => {
+      const rank = kept.slice().sort((a, b) => a - b).indexOf(fi);
+      if (rank !== k) moved.add(fi);
+    });
+    const palette = ['tk-a', 'tk-b', 'tk-c'];
+    const colourOf = new Map();
+    Array.from(moved).sort((a, b) => a - b).forEach((fi, n) => colourOf.set(fi, palette[n % palette.length]));
+
+    fw.forEach((w, i) => fromLine.appendChild(tok(w, colourOf.get(i) || '')));
+    tw.forEach((w, i) => {
+      const fi = map[i];
+      if (fi >= 0) {
+        const qMark = /\?$/.test(w) && !/\?$/.test(fw[fi]);
+        if (qMark) {
+          const span = tok(w.replace(/\?$/, ''), (colourOf.get(fi) || '') + (colourOf.has(fi) ? ' tk-moved' : ''));
+          toLine.appendChild(span);
+          toLine.appendChild(tok('?', 'tk-q'));
+        } else {
+          toLine.appendChild(tok(w, colourOf.has(fi) ? colourOf.get(fi) + ' tk-moved' : ''));
+        }
+      } else {
+        const bare = w.replace(/[?.!,]$/, '');
+        const punct = w.slice(bare.length);
+        toLine.appendChild(tok(bare, FORM_NEG.has(normWord(bare)) ? 'tk-neg tk-new' : 'tk-ins tk-new'));
+        if (punct) toLine.appendChild(tok(punct, punct === '?' ? 'tk-q' : ''));
+      }
+    });
+    return { fromLine, toLine, kind: 'order' };
+  }
+
+  function renderEmphLine(text, emph) {
+    const line = h('div', 'form-line form-single');
+    const marks = (emph || []).map(normWord);
+    formWords(text).forEach(w => {
+      const n = normWord(w);
+      const cls = marks.includes(n) ? (FORM_NEG.has(n) || /n't$/.test(n) ? 'tk-neg' : 'tk-ins') : '';
+      line.appendChild(tok(w, cls));
+    });
+    return line;
+  }
+
+  EFZ.FORM = { renderFormPair, renderEmphLine, contractionSplit, formWords };
+
   function renderSlide(slide, lesson, state, callbacks) {
     const profile = state.profile || { name: 'Teacher', gender: 'woman' };
     const showCaptions = Boolean(state.captions) || Boolean(slide.alwaysShowText);
@@ -206,6 +377,35 @@
       if (slide.label) {
         wrap.appendChild(h('div', 'slide-caption-pill large' + (showCaptions ? ' visible' : ''), interp(slide.label, profile)));
       }
+      body.appendChild(wrap);
+    } else if (slide.type === 'form') {
+      const wrap = h('div', 'form-stage' + (slide.art ? ' has-art' : ''));
+      if (slide.art) {
+        const artBox = h('div', 'form-art');
+        artBox.appendChild(makeArt(slide.art, { noZoomBtn: true }));
+        wrap.appendChild(artBox);
+      }
+      const board = h('div', 'form-board' + (highlighted.length ? ' has-spotlight' : ''));
+      if (slide.heading) board.appendChild(h('h3', 'form-heading', interp(slide.heading, profile)));
+      (slide.steps || []).forEach((step, sIdx) => {
+        const row = h('button', 'form-row' + (highlighted.includes(sIdx) ? ' is-highlighted' : ''));
+        row.type = 'button';
+        row.style.setProperty('--form-delay', `${0.35 + sIdx * 0.55}s`);
+        row.addEventListener('click', () => cb.onToggleHighlight && cb.onToggleHighlight(sIdx));
+        if (step.from && step.to) {
+          const pair = renderFormPair(interp(step.from, profile), interp(step.to, profile));
+          row.classList.add('form-kind-' + pair.kind);
+          row.appendChild(pair.fromLine);
+          row.appendChild(h('span', 'form-arrow', '→'));
+          row.appendChild(pair.toLine);
+        } else {
+          row.classList.add('form-kind-single');
+          row.appendChild(renderEmphLine(interp(step.text || '', profile), step.emph));
+        }
+        if (step.note) row.appendChild(h('span', 'form-note', interp(step.note, profile)));
+        board.appendChild(row);
+      });
+      wrap.appendChild(board);
       body.appendChild(wrap);
     } else if (slide.type === 'matrix') {
       const wrap = h('div', 'matrix-stage');
@@ -394,6 +594,16 @@
         if (wordEl) {
           wordEl.classList.toggle('visible', showCaptions || isHi);
         }
+      });
+      return true;
+    }
+
+    if (slide.type === 'form') {
+      const board = root.querySelector('.form-board');
+      if (!board) return false;
+      board.classList.toggle('has-spotlight', highlighted.length > 0);
+      board.querySelectorAll('button.form-row').forEach((rowEl, rIdx) => {
+        rowEl.classList.toggle('is-highlighted', highlighted.includes(rIdx));
       });
       return true;
     }

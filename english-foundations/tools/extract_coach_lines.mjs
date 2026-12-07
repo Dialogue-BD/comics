@@ -241,6 +241,13 @@ function buildWherePrompt(label) {
   return `Where's the ${word}?`;
 }
 
+function formStepSpeech(step, interpFn) {
+  const end = t => (/[.!?…]$/.test(t) ? t : `${t}.`);
+  if (step.say) return interpFn(step.say);
+  if (step.from && step.to) return `${end(interpFn(step.from))} ${end(interpFn(step.to))}`;
+  return end(interpFn(step.text || ''));
+}
+
 function defaultStyleForRole(role, slideType, beat) {
   switch (role) {
     case 'title':
@@ -264,6 +271,8 @@ function defaultStyleForRole(role, slideType, beat) {
     case 'quiz_tap':
     case 'review_quiz_tap':
       return 'Gentle, matter-of-fact identification — zero disappointment, helping the learner connect what they tapped.';
+    case 'form_step':
+      return 'Clear, deliberate grammar-board teacher voice: say the first form, a short pause, then the changed form with gentle stress on the word that moved, dropped letters, or the new word; questions rise naturally.';
     case 'matrix_row':
       return 'Steady, rhythmic pattern-showcase reading with clean pauses between each column so the grammar pattern feels effortless.';
     case 'story_line':
@@ -393,7 +402,7 @@ for (const L of EFZ.LESSONS) {
         let spoken = cleanLabelForSpeech(entry.label);
         if (type === 'contrast' && entry.cue) {
           const cueWord = sanitizeSpeechSymbols(expandSlashes(stripParensAndCues(entry.cue)));
-          if (cueWord && spoken && !spoken.toLowerCase().includes(cueWord.toLowerCase())) {
+          if (cueWord && spoken && !/^[\d\s·]+$|·/.test(cueWord) && !spoken.toLowerCase().includes(cueWord.toLowerCase())) {
             spoken = /[.!?]$/.test(cueWord) ? `${cueWord} ${spoken}` : `${cueWord}. ${spoken}`;
           }
         }
@@ -462,6 +471,14 @@ for (const L of EFZ.LESSONS) {
         }).filter(Boolean);
         const line = sanitizeSpeechSymbols(pieces.map(p => (/[.!?…]$/.test(p) ? p : `${p}.`)).join(' '));
         if (line) addClip(`r${r}`, 'matrix_row', line, line);
+      });
+      return;
+    }
+
+    if (type === 'form') {
+      (slide.steps || []).forEach((step, k) => {
+        const line = sanitizeSpeechSymbols(formStepSpeech(step, interp));
+        if (line) addClip(`f${k}`, 'form_step', line, line);
       });
       return;
     }

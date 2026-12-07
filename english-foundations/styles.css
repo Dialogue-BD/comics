@@ -3638,3 +3638,62 @@ body.mode-student .stage-brand-bezel {
   .coach-tools-group .btn,
   .coach-nav-group .btn { flex: 1 1 auto; justify-content: center; min-height: 44px; }
 }
+
+/* ── Grammar board (form slides): Beth-style chalkboard form changes ───────── */
+.form-stage { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; gap: 22px; }
+.form-stage.has-art .form-art { flex: 0 0 30%; max-width: 30%; aspect-ratio: 1 / 1; border-radius: var(--r-md); overflow: hidden; box-shadow: var(--sh-sm); }
+.form-board {
+  flex: 1 1 auto; max-width: 980px; display: flex; flex-direction: column; gap: 10px;
+  padding: 22px 26px; border-radius: var(--r-lg);
+  background: radial-gradient(120% 140% at 20% 0%, #1d4a2e 0%, #12341f 55%, #0c2716 100%);
+  box-shadow: inset 0 0 0 6px #6b4f2a, inset 0 0 0 9px #8a6a3d, var(--sh-md);
+  color: #F7F3E6;
+}
+.form-heading { margin: 0 0 4px; text-align: center; font-family: var(--font-display); font-size: 1.35rem; color: #F0E6CD; letter-spacing: 0.01em; }
+button.form-row {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 16px;
+  width: 100%; padding: 10px 14px; border-radius: var(--r-sm);
+  background: rgba(255, 255, 255, 0.04); border: 1px dashed rgba(240, 230, 205, 0.22);
+  color: inherit; cursor: pointer; font: inherit; text-align: center;
+  transition: background 0.16s ease, opacity 0.18s ease, border-color 0.16s ease;
+}
+button.form-row:hover { border-color: rgba(240, 230, 205, 0.55); }
+.form-row.is-highlighted { background: rgba(240, 230, 205, 0.14); border-style: solid; border-color: #F0E6CD; }
+.form-board.has-spotlight .form-row:not(.is-highlighted) { opacity: 0.38; }
+.form-line { display: inline-flex; flex-wrap: wrap; gap: 0.32em; align-items: baseline; font-family: var(--font-display); font-size: clamp(1.4rem, 3.1vw, 2.5rem); line-height: 1.15; }
+.form-from { opacity: 0.92; }
+.form-arrow { font-size: clamp(1.2rem, 2.4vw, 2rem); color: #F0E6CD; opacity: 0; animation: formFadeIn 0.35s ease forwards; animation-delay: var(--form-delay, 0.4s); }
+.form-to, .form-single { opacity: 0; animation: formRise 0.5s cubic-bezier(.2,.9,.3,1.25) forwards; animation-delay: calc(var(--form-delay, 0.4s) + 0.25s); }
+.form-kind-single .form-single { animation-delay: var(--form-delay, 0.4s); }
+.form-tok { display: inline-block; }
+.form-tok.tk-a { color: #FF9EC4; }            /* subject: pink (Beth's board colours) */
+.form-tok.tk-b { color: #8EC9FF; }            /* verb: blue */
+.form-tok.tk-c { color: #FFD27A; }
+.form-tok.tk-q { color: #8BE39B; font-weight: 700; }
+.form-tok.tk-ins { color: #8BE39B; font-weight: 700; }
+.form-tok.tk-neg { color: #FF7A6B; font-weight: 700; }
+.form-tok .tk-drop { color: #FF7A6B; text-decoration: line-through; text-decoration-thickness: 3px; }
+.form-tok .tk-apos { color: #FFD27A; font-weight: 800; display: inline-block; animation: formPop 0.5s ease both; animation-delay: calc(var(--form-delay, 0.4s) + 0.55s); }
+.form-to .tk-moved { animation: formHop 0.6s ease both; animation-delay: calc(var(--form-delay, 0.4s) + 0.35s); }
+.form-to .tk-new { animation: formPop 0.5s ease both; animation-delay: calc(var(--form-delay, 0.4s) + 0.5s); }
+.form-note { flex-basis: 100%; font-family: var(--font-ui); font-size: 0.9rem; color: rgba(240, 230, 205, 0.72); }
+@keyframes formFadeIn { to { opacity: 1; } }
+@keyframes formRise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes formHop { 0% { transform: translateY(0); } 40% { transform: translateY(-14px); } 100% { transform: none; } }
+@keyframes formPop { 0% { transform: scale(0.4); opacity: 0; } 70% { transform: scale(1.25); opacity: 1; } 100% { transform: none; opacity: 1; } }
+@media (max-width: 700px) {
+  .form-stage { flex-direction: column; gap: 12px; }
+  .form-stage.has-art .form-art { max-width: 46%; flex-basis: auto; }
+  .form-board { padding: 14px 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .form-arrow, .form-to, .form-single, .form-tok .tk-apos, .form-to .tk-moved, .form-to .tk-new { animation: none; opacity: 1; }
+}
+.form-tok .tk-a { color: #FF9EC4; font-weight: 700; }
+.form-tok .tk-b { color: #8EC9FF; font-weight: 700; }
+.form-to .tk-suffix { display: inline-block; animation: formPop 0.5s ease both; animation-delay: calc(var(--form-delay, 0.4s) + 0.5s); }
+
+/* Counting photos ("two men", "three eggs"): N photos fill the frame as tall strips */
+.efz-photo-count .efz-mashup-grid { gap: 4px; align-items: stretch; align-content: stretch; }
+.efz-photo-count .efz-mashup-tile { aspect-ratio: auto; height: 100%; min-height: 0; }
+.efz-photo-count .efz-mashup-tile .efz-photo { width: 100%; height: 100%; object-fit: cover; }

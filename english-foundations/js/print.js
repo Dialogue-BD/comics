@@ -44,6 +44,7 @@
       review: 'Review Mosaic',
       tpr: 'TPR Action',
       matrix: 'Matrix Chart',
+      form: 'Grammar Board',
       storybook: 'Storybook Page'
     };
 
@@ -146,6 +147,16 @@
         }))
       };
       ctrlParts.push('Click row to highlight');
+    } else if (type === 'form') {
+      plan.titleLine = slide.heading ? interp(slide.heading, profile) : '';
+      plan.matrix = {
+        headers: ['Say', 'Then change it to'],
+        rows: (slide.steps || []).map(st => (st.from && st.to)
+          ? [{ text: interp(st.from, profile) }, { text: interp(st.to, profile) }]
+          : [{ text: interp(st.text || '', profile) }, { text: st.note ? interp(st.note, profile) : '' }])
+      };
+      if (slide.art) plan.thumbs = [{ photo: safeResolve(slide.art), label: '', wide: false }];
+      ctrlParts.push('Click a line to spotlight it · keys 1-9');
     } else if (type === 'storybook') {
       plan.titleLine = slide.bookTitle ? interp(slide.bookTitle, profile) : '';
       plan.storyLines = (slide.lines || []).map(ln => interp(ln, profile));
