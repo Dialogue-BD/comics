@@ -155,10 +155,10 @@
       title: "Hi, I'm {teacher}!",
       originalTitle: "Hi, I'm Maya! - Comprehension Led English Lesson 1",
       duration: '14 min',
-      focus: 'First words from zero: I/I’m, this, what/what’s, where/where’s, here, 8 nouns + doghouse',
-      props: ['Your phone', 'This laptop (computer)', 'Yourself & smiling gestures'],
+      focus: 'Contractions from day one (I am → I’m, What is → What’s, Where is → Where’s), th [ð], 8 nouns with 3 photos each, and, doghouse',
+      props: ['Your phone', 'This laptop (computer)', 'A toy or photo of a dog and a cat'],
       newWords: [
-        'I', "I'm", 'this', 'what', "what's", 'where', "where's", 'here',
+        'hi', 'hello', 'I', "I'm", 'this', 'what', "what's", 'where', "where's", 'here', 'and', 'bye',
         'man', 'woman', 'dog', 'cat', 'phone', 'computer', 'car', 'house', 'doghouse'
       ]
     },
@@ -170,10 +170,10 @@
       title: 'Photo of a Baby',
       originalTitle: 'Photo of a Baby - Easy English Lesson 2',
       duration: '21 min',
-      focus: 'Negation (not), distance (that/that’s), who/or/of, people & animals, photo',
-      props: ['Phone & laptop (contrast this vs that)', 'Optional: a photo on your phone'],
+      focus: 'Statement → question (This is → Is this?, Sam is → Is Sam?, I am → Am I?), not, yes/no, that/that’s, who, or, of, ph = f',
+      props: ['Phone & laptop (contrast this vs that)', 'A one-dollar bill', 'A photo on your phone'],
       newWords: [
-        'not', 'that', "that's", 'who', 'or', 'of',
+        'not', 'yes', 'no', 'that', "that's", 'who', 'or', 'of',
         'girl', 'boy', 'baby', 'bird', 'horse', 'fish', 'photo'
       ]
     },
@@ -185,11 +185,11 @@
       title: 'Plurals and People',
       originalTitle: 'Plurals and People - Easy English Lesson 3',
       duration: '22 min',
-      focus: 'Plural demonstratives (these/those/are), irregular plurals (men/women/people), kids & classroom objects',
-      props: ['A water bottle or glass of water', 'A book', 'Students in the room (people!)'],
+      focus: '15 plural pairs (man → men, baby → babies, fish → fish), person → people, who’s, this/that/these/those, 1 is · 2+ are, a glass of water',
+      props: ['A glass of water', 'A book', 'A five-dollar bill', 'Classroom things near and far'],
       newWords: [
-        'these', 'those', 'are', 'men', 'women',
-        'person', 'people', 'kid', 'kids', 'water', 'book', 'glass'
+        'these', 'those', 'are', 'men', 'women', "who's",
+        'person', 'people', 'kid', 'kids', 'water', 'book', 'glass', 'zebra', 'for'
       ]
     },
     {
@@ -200,10 +200,10 @@
       title: 'Money and Clothes',
       originalTitle: 'Money and Clothes - Easy English Lesson 4',
       duration: '20 min',
-      focus: 'Counting 1–3, mass nouns (money/food/clothes), round things & starfish compound',
-      props: ['A small bill or 1–3 coins (money)', 'Your own shirt/jacket (clothes)'],
+      focus: 'Counting 1–3, th [θ]/[ð], money/food/clothes (no “a”), a/an, Is this…? Are these…?, starfish, for: food for cats → cat food',
+      props: ['Three one-dollar bills or taka notes', 'A ball, a rock, eggs, a paper star', 'Some clothes and some food'],
       newWords: [
-        'one', 'two', 'three', 'money', 'food', 'clothes', 'ball', 'rock', 'egg', 'star', 'starfish'
+        'one', 'two', 'three', 'dollar', 'money', 'food', 'clothes', 'ball', 'rock', 'egg', 'an', 'star', 'starfish'
       ]
     },
     {
@@ -215,9 +215,9 @@
       originalTitle: 'Now I have glasses! - Easy English Lesson 5',
       duration: '25 min',
       focus: 'Numbers 4–5, we/we’re, have/has, do/don’t/does/doesn’t/any, vehicles & boathouse/houseboat',
-      props: ['Pocket glasses (or hand-circle gesture)', 'Phone & keys/coins for have / don’t have'],
+      props: ['Glasses (to wear) and a drinking glass', 'An empty wallet and four notes', 'A toy or paper fish'],
       newWords: [
-        'four', 'five', 'we', "we're", 'have', 'has', 'do', "don't", 'does', "doesn't", 'any',
+        'four', 'five', 'we', "we're", 'have', 'has', 'do', "don't", 'does', "doesn't", 'any', 'now', 'thank you',
         'boat', 'bicycle', 'bike', 'glasses', 'houseboat', 'boathouse', 'this one'
       ]
     },

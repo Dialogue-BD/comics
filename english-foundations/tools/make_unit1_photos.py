@@ -1,0 +1,177 @@
+#!/usr/bin/env python3
+"""Make the new Unit 1 photos for the Dec 2026 English-with-Beth rebuild.
+
+Two sources:
+  commons  real US money and monuments, fetched from Wikimedia Commons (free licences, credited)
+  gemini   everything else, generated with Gemini image generation (Nano Banana)
+
+Writes media/photos/<key>.webp (640x480, like the other photos) and records each source in
+media/CREDITS.json. Skips photos that already exist unless --force. Placeholder grey squares
+(under 2 KB) count as missing.
+
+  python3 tools/make_unit1_photos.py              # all missing photos
+  python3 tools/make_unit1_photos.py --only zebra,baby_zebra --force
+"""
+import argparse, base64, io, json, os, sys, time, urllib.parse, urllib.request
+from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
+
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parent.parent
+PHOTOS = ROOT / "media" / "photos"
+CREDITS = ROOT / "media" / "CREDITS.json"
+UA = "DialogueCurriculumPhotos/1.0 (educational, non-commercial)"
+IMAGE_MODEL = "gemini-nano-banana-2.1"
+
+# key: (alt, source, query_or_prompt, pos)
+STYLE = ("Photorealistic, bright, simple classroom flashcard photo. One clear subject, centred, easy to "
+         "recognise at a glance, plain uncluttered background, soft natural light. Friendly and wholesome. "
+         "No text, no letters, no logos, no watermark, no brand names. ")
+SPECS = {
+  'dollar_1': ('A US one-dollar bill with George Washington', 'commons', 'United States one dollar bill obverse', '50% 50%'),
+  'dollar_5': ('A US five-dollar bill with Abraham Lincoln', 'commons', 'US five dollar bill obverse Lincoln', '50% 50%'),
+  'washington_statue': ('Statue of George Washington', 'commons', 'George Washington statue Federal Hall', '50% 30%'),
+  'lincoln_memorial': ('The Abraham Lincoln statue at the Lincoln Memorial', 'commons', 'Lincoln Memorial statue Abraham Lincoln seated', '50% 35%'),
+  'mlk_memorial': ('The Martin Luther King Jr. Memorial statue', 'commons', 'Martin Luther King Jr. Memorial Stone of Hope', '50% 35%'),
+  'superhero': ('A flying superhero in a blue suit and red cape', 'gemini', 'a generic superhero man flying through a blue sky, blue suit and flowing red cape, fist forward, heroic, NO emblem or symbol on the chest', '50% 40%'),
+  'man_cape': ('An ordinary man wearing a red blanket as a cape', 'gemini', 'an ordinary smiling man in jeans and a t-shirt standing in a park with a red blanket tied around his neck as a pretend cape, hands on hips, a little silly, seen from a short distance', '50% 35%'),
+  'superhero_kid': ('A little boy in a red cape pretending to fly', 'gemini', 'a happy little boy wearing a red cape and t-shirt running with one arm up, pretending to fly like a superhero in a back garden, no logos', '50% 35%'),
+  'zebra': ('A zebra standing in the grass', 'gemini', 'a single adult zebra standing side-on in African savanna grass', '50% 50%'),
+  'baby_zebra': ('A baby zebra foal', 'gemini', 'a cute baby zebra foal standing next to its mother on the savanna, the foal is the focus', '50% 50%'),
+  'baby_girl': ('A baby girl in a pink outfit', 'gemini', 'a smiling baby girl about eight months old sitting on a white blanket, wearing a pink outfit and a small pink headband', '50% 40%'),
+  'birdhouse': ('A wooden birdhouse on a tree', 'gemini', 'a small painted wooden birdhouse hanging on a tree branch in a garden, a little bird at the round hole', '50% 50%'),
+  'clothes_men': ("A rack of men's clothes", 'gemini', "a neat clothes rack in a shop with men's shirts, jackets and trousers hanging, menswear only", '50% 50%'),
+  'clothes_women': ("A rack of women's clothes", 'gemini', "a neat clothes rack in a shop with women's blouses, dresses and skirts hanging, womenswear only", '50% 50%'),
+  'clothes_kids': ("Kids' clothes", 'gemini', "small colourful children's t-shirts, shorts and dresses laid out flat on a white table", '50% 50%'),
+  'clothes_girls': ("Girls' clothes", 'gemini', "a rack of little girls' clothes: pink and purple dresses and skirts on small hangers", '50% 50%'),
+  'clothes_boys': ("Boys' clothes", 'gemini', "a rack of little boys' clothes: blue and green t-shirts, shorts and a small jacket on small hangers", '50% 50%'),
+  'baby_clothes': ('Baby clothes', 'gemini', 'tiny baby clothes laid out flat: a onesie, little socks, a soft hat and tiny trousers in pastel colours', '50% 50%'),
+  'dog_clothes': ('A dog wearing a sweater', 'gemini', 'a happy small dog wearing a knitted red sweater, sitting on a floor', '50% 45%'),
+  'bird_food': ('A bowl of bird seed', 'gemini', 'a small bowl of mixed bird seed on a garden table, a few seeds scattered', '50% 50%'),
+  'horse_food': ('A horse eating hay', 'gemini', 'a brown horse eating a pile of hay at a stable', '50% 45%'),
+  'cat_food': ('A bowl of cat food', 'gemini', 'a cat bowl full of wet cat food on a kitchen floor, an open unbranded tin beside it', '50% 50%'),
+  'dog_food': ('A bowl of dry dog food', 'gemini', 'a metal dog bowl full of dry dog food kibble on a kitchen floor', '50% 50%'),
+  'baby_food': ('Baby food in a small bowl with a spoon', 'gemini', 'a small bowl of orange mashed baby food with a soft baby spoon, next to a baby bib on a high-chair tray', '50% 50%'),
+  'star_celebrity': ('A movie star on a red carpet', 'gemini', 'a glamorous woman in a long yellow gown smiling and posing on a red carpet, many camera flashes in the background, not a real celebrity', '50% 30%'),
+  'empty_glass': ('An empty drinking glass', 'gemini', 'an empty clear drinking glass on a kitchen table, obviously empty, no water', '50% 50%'),
+  'empty_plate': ('An empty plate', 'gemini', 'an empty clean blue plate on a table with a fork beside it, no food at all', '50% 50%'),
+  'empty_wallet': ('An empty open wallet', 'gemini', 'hands holding open an empty brown leather wallet, no money inside', '50% 50%'),
+  'empty_fridge': ('An empty fridge', 'gemini', 'an open kitchen refrigerator that is completely empty inside, bright fridge light, clean empty shelves', '50% 50%'),
+  'empty_closet': ('An empty closet', 'gemini', 'an open wardrobe closet with only empty clothes hangers on the rail, no clothes', '50% 50%'),
+}
+SPECS.update({
+  'girl': ('A young girl smiling', 'gemini', 'a cheerful eight-year-old girl with long dark hair in a yellow t-shirt, standing in a sunny park, waist-up portrait, looking at the camera', '50% 30%'),
+  'girl_alt1': ('Another young girl smiling', 'gemini', 'a happy seven-year-old girl with curly hair and a green dress, standing in a garden, waist-up portrait, looking at the camera', '50% 30%'),
+  'boy_alt1': ('Another young boy smiling', 'gemini', 'a smiling eight-year-old boy with short black hair in a red t-shirt, in a sunny park, waist-up portrait, looking at the camera', '50% 30%'),
+  'boy_alt2': ('A third young boy smiling', 'gemini', 'a grinning seven-year-old boy with curly brown hair in a green hoodie, in a school playground, waist-up portrait, looking at the camera', '50% 30%'),
+})
+
+
+def load_key():
+    k = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
+    if not k and (Path.home() / ".gemini_key").exists():
+        k = (Path.home() / ".gemini_key").read_text().strip()
+    return k
+
+
+def save_webp(raw: bytes, key: str):
+    im = Image.open(io.BytesIO(raw)).convert("RGB")
+    tw, th = 640, 480
+    scale = max(tw / im.width, th / im.height)
+    im = im.resize((round(im.width * scale), round(im.height * scale)), Image.LANCZOS)
+    l, t = (im.width - tw) // 2, (im.height - th) // 2
+    im.crop((l, t, l + tw, t + th)).save(PHOTOS / f"{key}.webp", "WEBP", quality=84)
+
+
+def http_json(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read())
+
+
+def commons(key, query):
+    q = urllib.parse.urlencode({
+        "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+        "gsrsearch": f"{query} filetype:bitmap", "gsrlimit": 8,
+        "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1280,
+    })
+    data = http_json("https://commons.wikimedia.org/w/api.php?" + q)
+    pages = sorted((data.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+    for p in pages:
+        ii = (p.get("imageinfo") or [{}])[0]
+        meta = ii.get("extmetadata") or {}
+        lic = (meta.get("LicenseShortName") or {}).get("value", "")
+        if ii.get("width", 0) < 500 or not ii.get("thumburl"):
+            continue
+        req = urllib.request.Request(ii["thumburl"], headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            save_webp(r.read(), key)
+        artist = (meta.get("Artist") or {}).get("value", "")
+        return {"title": p.get("title", ""), "creator": artist[:200], "license": lic,
+                "source": "wikimedia", "url": ii.get("descriptionurl", "")}
+    raise RuntimeError(f"no usable Commons image for {query!r}")
+
+
+def gemini(key, prompt, client):
+    full = STYLE + "Subject: " + prompt + "."
+    last = None
+    for attempt in range(3):
+        try:
+            it = client.interactions.create(
+                model=IMAGE_MODEL, input=full,
+                response_format={"type": "image", "mime_type": "image/jpeg", "aspect_ratio": "4:3"},
+            )
+            save_webp(base64.b64decode(it.output_image.data), key)
+            return {"title": prompt, "creator": f"Generated with Gemini ({IMAGE_MODEL})", "license": "generated",
+                    "source": "gemini", "url": ""}
+        except Exception as e:  # retry transient errors
+            last = e
+            time.sleep(4 * (attempt + 1))
+    raise RuntimeError(f"Gemini image failed for {key}: {last}")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", help="comma-separated keys")
+    ap.add_argument("--force", action="store_true")
+    ap.add_argument("--workers", type=int, default=4)
+    args = ap.parse_args()
+    keys = [k for k in (args.only.split(",") if args.only else SPECS)]
+    todo = [k for k in keys if args.force or not (PHOTOS / f"{k}.webp").exists()
+            or (PHOTOS / f"{k}.webp").stat().st_size < 2048]
+    if not todo:
+        print("All Unit 1 photos already exist."); return
+    client = None
+    if any(SPECS[k][1] == "gemini" for k in todo):
+        api_key = load_key()
+        if not api_key:
+            sys.exit("Set GEMINI_API_KEY first.")
+        from google import genai
+        client = genai.Client(api_key=api_key)
+    credits = json.loads(CREDITS.read_text()) if CREDITS.exists() else {}
+    credits.setdefault("photos", {})
+
+    def one(k):
+        alt, src, q, _pos = SPECS[k]
+        info = commons(k, q) if src == "commons" else gemini(k, q, client)
+        return k, info
+
+    print(f"Making {len(todo)} photos: {', '.join(todo)}")
+    failed = []
+    with ThreadPoolExecutor(max_workers=args.workers) as ex:
+        for fut in [ex.submit(one, k) for k in todo]:
+            try:
+                k, info = fut.result()
+                credits["photos"][k] = info
+                print(f"  ✓ {k}  ({info['source']}: {info['title'][:70]})")
+            except Exception as e:
+                failed.append(str(e)); print(f"  ✗ {e}")
+    CREDITS.write_text(json.dumps(credits, indent=2, ensure_ascii=False) + "\n")
+    print(f"Done: {len(todo) - len(failed)} made, {len(failed)} failed.")
+    if failed:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
