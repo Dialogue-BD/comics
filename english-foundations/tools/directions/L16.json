@@ -1,0 +1,777 @@
+{
+  "lessonId": "L16",
+  "youtubeId": "Yr2GEfkjU1k",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:13:37Z",
+  "lessonSummary": "Lesson 16 focuses on weather elements like rain, snow, and ice, seasonal gear such as raincoats and snowshoes, cold and warm treats like ice cream and iced coffee, and unique activities like fishing and ice fishing.",
+  "usageMetadata": {
+    "initial_input_tokens": 60238,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 54396
+      },
+      {
+        "modality": "text",
+        "tokens": 5842
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 60238,
+    "total_output_tokens": 6554,
+    "total_thought_tokens": 0,
+    "total_tokens": 66792,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03446,
+  "clips": {
+    "L16_s0_title": {
+      "id": "L16_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! I am Maya. Today: RAIN, SNOW, and ICE!",
+      "displayText": "Hi! I'm Maya. Today: RAIN, SNOW, and ICE!",
+      "style": "Speak with a bright, welcoming tone and cheerful energy, fluttering fingers downward for rain and drifting palms for snow.",
+      "actingNotes": "00:00 — teacher smiles warmly at camera, fluttering fingers downwards on rain and gesturing across for snow and ice."
+    },
+    "L16_s1_i0": {
+      "id": "L16_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "Water from up here, IT'S RAINING!",
+      "displayText": "Water from up here, IT'S RAINING!",
+      "style": "Deliver with an energetic, descriptive tone, making finger rain gestures.",
+      "actingNotes": "00:37 — teacher flutters fingers downwards over video clip of rainfall."
+    },
+    "L16_s1_i1": {
+      "id": "L16_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "White and very cold, IT'S SNOWING!",
+      "displayText": "White and very cold, IT'S SNOWING!",
+      "style": "Speak softly with a chilly shiver in the voice.",
+      "actingNotes": "03:40 — teacher shivers slightly with hands crossed over chest while snowflakes drift on screen."
+    },
+    "L16_s1_i2": {
+      "id": "L16_s1_i2",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "Hard, cold water, COLD ICE!",
+      "displayText": "Hard, cold water, COLD ICE!",
+      "style": "Use a firm, crisp tone with a slight knock gesture.",
+      "actingNotes": "08:14 — teacher taps knuckles together firmly over ice cubes clip."
+    },
+    "L16_s2_left": {
+      "id": "L16_s2_left",
+      "role": "compound_left",
+      "slideIdx": 2,
+      "spoken": "Look! Rain or snow.",
+      "displayText": "Look! Rain or snow.",
+      "style": "Speak with curious, engaging inflection, pointing to the word parts.",
+      "actingNotes": "02:08 — teacher points to screen where compound word parts appear."
+    },
+    "L16_s2_right": {
+      "id": "L16_s2_right",
+      "role": "compound_right",
+      "slideIdx": 2,
+      "spoken": "And coat, man, shoes.",
+      "displayText": "And coat, man, shoes.",
+      "style": "Speak clearly and steadily, building anticipation for the compound.",
+      "actingNotes": "06:11 — teacher smiles, nodding as second word parts are shown."
+    },
+    "L16_s2_res": {
+      "id": "L16_s2_res",
+      "role": "compound_result",
+      "slideIdx": 2,
+      "spoken": "Yes! Put them together: raincoat, snowman, snowshoes!",
+      "displayText": "Yes! Put them together: raincoat, snowman, snowshoes!",
+      "style": "Deliver with an enthusiastic, triumphant tone.",
+      "actingNotes": "06:40 — teacher claps hands happily as combined compound words appear."
+    },
+    "L16_s3_q0": {
+      "id": "L16_s3_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the raincoat?",
+      "displayText": "Where's the raincoat?",
+      "style": "Ask with a playful, rising question inflection and head tilt.",
+      "actingNotes": "02:03 — teacher tilts head with curious smile, gazing toward screen."
+    },
+    "L16_s3_ok0": {
+      "id": "L16_s3_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! raincoat! Good job!",
+      "displayText": "HERE! raincoat! Good job!",
+      "style": "Speak with bright, encouraging energy and emphasis on here.",
+      "actingNotes": "02:09 — teacher nods firmly and points directly at the red raincoat image."
+    },
+    "L16_s3_tap0": {
+      "id": "L16_s3_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's raincoat.",
+      "displayText": "That's raincoat.",
+      "style": "Affirm in a warm, approving voice.",
+      "actingNotes": "02:11 — teacher smiles brightly, keeping eye contact."
+    },
+    "L16_s3_i0": {
+      "id": "L16_s3_i0",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "raincoat",
+      "displayText": "raincoat",
+      "style": "Speak clearly and naturally.",
+      "actingNotes": "02:12 — teacher models pronunciation clearly."
+    },
+    "L16_s3_q1": {
+      "id": "L16_s3_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the snowman?",
+      "displayText": "Where's the snowman?",
+      "style": "Ask with rising curiosity.",
+      "actingNotes": "06:10 — teacher raises eyebrows with an engaging smile."
+    },
+    "L16_s3_ok1": {
+      "id": "L16_s3_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! snowman! Good job!",
+      "displayText": "HERE! snowman! Good job!",
+      "style": "Deliver with an enthusiastic nod and praise.",
+      "actingNotes": "06:15 — teacher points to screen with a wide smile."
+    },
+    "L16_s3_tap1": {
+      "id": "L16_s3_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's snowman.",
+      "displayText": "That's snowman.",
+      "style": "Speak in a calm, confirming tone.",
+      "actingNotes": "06:16 — teacher nods gently."
+    },
+    "L16_s3_i1": {
+      "id": "L16_s3_i1",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "snowman",
+      "displayText": "snowman",
+      "style": "Pronounce clearly with a warm smile.",
+      "actingNotes": "06:17 — teacher models vocabulary."
+    },
+    "L16_s3_q2": {
+      "id": "L16_s3_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where are the snowshoes?",
+      "displayText": "Where are the snowshoes?",
+      "style": "Ask with an inquiring, friendly tone.",
+      "actingNotes": "06:30 — teacher gestures toward the snowshoes image."
+    },
+    "L16_s3_ok2": {
+      "id": "L16_s3_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! snowshoes! Good job!",
+      "displayText": "HERE! snowshoes! Good job!",
+      "style": "Speak with upbeat positive reinforcement.",
+      "actingNotes": "06:42 — teacher points firmly and beams."
+    },
+    "L16_s3_tap2": {
+      "id": "L16_s3_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's snowshoes.",
+      "displayText": "That's snowshoes.",
+      "style": "Confirm smoothly.",
+      "actingNotes": "06:47 — teacher smiles approvingly."
+    },
+    "L16_s3_i2": {
+      "id": "L16_s3_i2",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "snowshoes",
+      "displayText": "snowshoes",
+      "style": "Model clearly.",
+      "actingNotes": "06:48 — teacher enunciates distinctly."
+    },
+    "L16_s3_q3": {
+      "id": "L16_s3_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the ice cream?",
+      "displayText": "Where's the ice cream?",
+      "style": "Ask with playful, sweet intonation.",
+      "actingNotes": "11:36 — teacher tilts head, smiling warmly."
+    },
+    "L16_s3_ok3": {
+      "id": "L16_s3_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! ice cream! Good job!",
+      "displayText": "HERE! ice cream! Good job!",
+      "style": "Speak with enthusiastic approval.",
+      "actingNotes": "11:38 — teacher points to the ice cream scoop."
+    },
+    "L16_s3_tap3": {
+      "id": "L16_s3_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's ice cream.",
+      "displayText": "That's ice cream.",
+      "style": "Confirm in a friendly tone.",
+      "actingNotes": "11:40 — teacher nods happily."
+    },
+    "L16_s3_i3": {
+      "id": "L16_s3_i3",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "ice cream",
+      "displayText": "ice cream",
+      "style": "Model clearly with a smile.",
+      "actingNotes": "11:41 — teacher enunciates clearly."
+    },
+    "L16_s3_q4": {
+      "id": "L16_s3_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the iced coffee?",
+      "displayText": "Where's the iced coffee?",
+      "style": "Ask with curious rising inflection.",
+      "actingNotes": "10:10 — teacher gestures toward coffee cup on screen."
+    },
+    "L16_s3_ok4": {
+      "id": "L16_s3_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! iced coffee! Good job!",
+      "displayText": "HERE! iced coffee! Good job!",
+      "style": "Deliver with upbeat praise.",
+      "actingNotes": "10:12 — teacher points and smiles warmly."
+    },
+    "L16_s3_tap4": {
+      "id": "L16_s3_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's iced coffee.",
+      "displayText": "That's iced coffee.",
+      "style": "Confirm smoothly.",
+      "actingNotes": "10:15 — teacher nods with approval."
+    },
+    "L16_s3_i4": {
+      "id": "L16_s3_i4",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "iced coffee",
+      "displayText": "iced coffee",
+      "style": "Model clearly.",
+      "actingNotes": "10:16 — teacher pronounces clearly."
+    },
+    "L16_s3_q5": {
+      "id": "L16_s3_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the ice water?",
+      "displayText": "Where's the ice water?",
+      "style": "Ask with a friendly, inviting tone.",
+      "actingNotes": "09:30 — teacher gestures toward ice water glass."
+    },
+    "L16_s3_ok5": {
+      "id": "L16_s3_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! ice water! Good job!",
+      "displayText": "HERE! ice water! Good job!",
+      "style": "Speak with enthusiastic reinforcement.",
+      "actingNotes": "09:35 — teacher points firmly to glass."
+    },
+    "L16_s3_tap5": {
+      "id": "L16_s3_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's ice water.",
+      "displayText": "That's ice water.",
+      "style": "Confirm with a smile.",
+      "actingNotes": "09:36 — teacher nods."
+    },
+    "L16_s3_i5": {
+      "id": "L16_s3_i5",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "ice water",
+      "displayText": "ice water",
+      "style": "Model pronunciation.",
+      "actingNotes": "09:37 — teacher speaks clearly."
+    },
+    "L16_s4_i0": {
+      "id": "L16_s4_i0",
+      "role": "contrast_item",
+      "slideIdx": 4,
+      "spoken": "It is hot, but it's NOT a dog! hot dog",
+      "displayText": "It is hot, but it's NOT a dog! hot dog",
+      "style": "Deliver with humorous emphasis on NOT a dog, chuckling warmly.",
+      "actingNotes": "19:00 — teacher shakes head playfully with a smile on hot dog slide."
+    },
+    "L16_s4_i1": {
+      "id": "L16_s4_i1",
+      "role": "contrast_item",
+      "slideIdx": 4,
+      "spoken": "fishing",
+      "displayText": "fishing",
+      "style": "Cast imaginary fishing rod with energetic delivery.",
+      "actingNotes": "02:40 — teacher mimics casting a fishing line overhead."
+    },
+    "L16_s4_i2": {
+      "id": "L16_s4_i2",
+      "role": "contrast_item",
+      "slideIdx": 4,
+      "spoken": "ice fishing",
+      "displayText": "ice fishing",
+      "style": "Speak with a chilly shiver combined with a fishing gesture.",
+      "actingNotes": "13:30 — teacher shivers slightly while mimicking fishing on ice."
+    },
+    "L16_s5_intro": {
+      "id": "L16_s5_intro",
+      "role": "review_intro",
+      "slideIdx": 5,
+      "spoken": "Rain, snow, ice, It's raining, It's snowing, raincoat, snowman, snowshoes, hot dog, ice cream, iced coffee, ice water, fishing, ice fishing! Bye!",
+      "displayText": "Rain, snow, ice, It's raining, It's snowing, raincoat, snowman, snowshoes, hot dog, ice cream, iced coffee, ice water, fishing, ice fishing! Bye!",
+      "style": "Review rapidly with high energy and a final cheerful wave.",
+      "actingNotes": "23:06 — teacher reviews all icons briskly with hand gestures and waves goodbye."
+    },
+    "L16_s5_i0": {
+      "id": "L16_s5_i0",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "rain or It's raining",
+      "displayText": "rain or It's raining",
+      "style": "Review with finger flutter gesture.",
+      "actingNotes": "23:07 — teacher points to rain icon."
+    },
+    "L16_s5_q0": {
+      "id": "L16_s5_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the rain?",
+      "displayText": "Where's the rain?",
+      "style": "Ask with engaging review tone.",
+      "actingNotes": "23:08 — teacher points inquiringly."
+    },
+    "L16_s5_ok0": {
+      "id": "L16_s5_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! rain! Good job!",
+      "displayText": "HERE! rain! Good job!",
+      "style": "Praise with upbeat enthusiasm.",
+      "actingNotes": "23:09 — teacher nods and smiles."
+    },
+    "L16_s5_tap0": {
+      "id": "L16_s5_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's rain.",
+      "displayText": "That's rain.",
+      "style": "Confirm smoothly.",
+      "actingNotes": "23:10 — teacher nods."
+    },
+    "L16_s5_i1": {
+      "id": "L16_s5_i1",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "snow or It's snowing",
+      "displayText": "snow or It's snowing",
+      "style": "Review with soft drifting hand motion.",
+      "actingNotes": "23:11 — teacher points to snow icon."
+    },
+    "L16_s5_q1": {
+      "id": "L16_s5_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the snow?",
+      "displayText": "Where's the snow?",
+      "style": "Ask with engaging tone.",
+      "actingNotes": "23:12 — teacher gestures to snow icon."
+    },
+    "L16_s5_ok1": {
+      "id": "L16_s5_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! snow! Good job!",
+      "displayText": "HERE! snow! Good job!",
+      "style": "Deliver enthusiastic praise.",
+      "actingNotes": "23:13 — teacher nods affirmatively."
+    },
+    "L16_s5_tap1": {
+      "id": "L16_s5_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's snow.",
+      "displayText": "That's snow.",
+      "style": "Confirm warmly.",
+      "actingNotes": "23:14 — teacher smiles."
+    },
+    "L16_s5_i2": {
+      "id": "L16_s5_i2",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "ice",
+      "displayText": "ice",
+      "style": "Review ice clearly.",
+      "actingNotes": "23:21 — teacher points to ice icon."
+    },
+    "L16_s5_q2": {
+      "id": "L16_s5_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the ice?",
+      "displayText": "Where's the ice?",
+      "style": "Ask with friendly inquiry.",
+      "actingNotes": "23:22 — teacher gestures to ice."
+    },
+    "L16_s5_ok2": {
+      "id": "L16_s5_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! ice! Good job!",
+      "displayText": "HERE! ice! Good job!",
+      "style": "Praise with enthusiasm.",
+      "actingNotes": "23:23 — teacher nods with a smile."
+    },
+    "L16_s5_tap2": {
+      "id": "L16_s5_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's ice.",
+      "displayText": "That's ice.",
+      "style": "Confirm smoothly.",
+      "actingNotes": "23:24 — teacher nods."
+    },
+    "L16_s5_i3": {
+      "id": "L16_s5_i3",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "raincoat",
+      "displayText": "raincoat",
+      "style": "Review raincoat.",
+      "actingNotes": "23:10 — teacher points to raincoat icon."
+    },
+    "L16_s5_q3": {
+      "id": "L16_s5_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the raincoat?",
+      "displayText": "Where's the raincoat?",
+      "style": "Ask clearly.",
+      "actingNotes": "23:10 — teacher points inquiringly."
+    },
+    "L16_s5_ok3": {
+      "id": "L16_s5_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! raincoat! Good job!",
+      "displayText": "HERE! raincoat! Good job!",
+      "style": "Praise enthusiastically.",
+      "actingNotes": "23:10 — teacher nods and smiles."
+    },
+    "L16_s5_tap3": {
+      "id": "L16_s5_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's raincoat.",
+      "displayText": "That's raincoat.",
+      "style": "Confirm warmly.",
+      "actingNotes": "23:10 — teacher nods."
+    },
+    "L16_s5_i4": {
+      "id": "L16_s5_i4",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "snowman",
+      "displayText": "snowman",
+      "style": "Review snowman.",
+      "actingNotes": "23:13 — teacher points to snowman icon."
+    },
+    "L16_s5_q4": {
+      "id": "L16_s5_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the snowman?",
+      "displayText": "Where's the snowman?",
+      "style": "Ask clearly.",
+      "actingNotes": "23:13 — teacher gestures to icon."
+    },
+    "L16_s5_ok4": {
+      "id": "L16_s5_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! snowman! Good job!",
+      "displayText": "HERE! snowman! Good job!",
+      "style": "Praise warmly.",
+      "actingNotes": "23:13 — teacher nods with approval."
+    },
+    "L16_s5_tap4": {
+      "id": "L16_s5_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's snowman.",
+      "displayText": "That's snowman.",
+      "style": "Confirm smoothly.",
+      "actingNotes": "23:13 — teacher smiles."
+    },
+    "L16_s5_i5": {
+      "id": "L16_s5_i5",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "snowshoes",
+      "displayText": "snowshoes",
+      "style": "Review snowshoes.",
+      "actingNotes": "23:16 — teacher points to snowshoes icon."
+    },
+    "L16_s5_q5": {
+      "id": "L16_s5_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where are the snowshoes?",
+      "displayText": "Where are the snowshoes?",
+      "style": "Ask clearly.",
+      "actingNotes": "23:16 — teacher gestures inquiringly."
+    },
+    "L16_s5_ok5": {
+      "id": "L16_s5_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! snowshoes! Good job!",
+      "displayText": "HERE! snowshoes! Good job!",
+      "style": "Praise enthusiastically.",
+      "actingNotes": "23:16 — teacher nods happily."
+    },
+    "L16_s5_tap5": {
+      "id": "L16_s5_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's snowshoes.",
+      "displayText": "That's snowshoes.",
+      "style": "Confirm warmly.",
+      "actingNotes": "23:16 — teacher nods."
+    },
+    "L16_s5_i6": {
+      "id": "L16_s5_i6",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "hot dog",
+      "displayText": "hot dog",
+      "style": "Review hot dog.",
+      "actingNotes": "23:28 — teacher points to hot dog icon."
+    },
+    "L16_s5_q6": {
+      "id": "L16_s5_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the hot dog?",
+      "displayText": "Where's the hot dog?",
+      "style": "Ask clearly.",
+      "actingNotes": "23:28 — teacher gestures to icon."
+    },
+    "L16_s5_ok6": {
+      "id": "L16_s5_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! hot dog! Good job!",
+      "displayText": "HERE! hot dog! Good job!",
+      "style": "Praise enthusiastically.",
+      "actingNotes": "23:28 — teacher nods and smiles."
+    },
+    "L16_s5_tap6": {
+      "id": "L16_s5_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's hot dog.",
+      "displayText": "That's hot dog.",
+      "style": "Confirm smoothly.",
+      "actingNotes": "23:28 — teacher nods."
+    },
+    "L16_s5_i7": {
+      "id": "L16_s5_i7",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "ice cream",
+      "displayText": "ice cream",
+      "style": "Review ice cream.",
+      "actingNotes": "23:23 — teacher points to ice cream icon."
+    },
+    "L16_s5_q7": {
+      "id": "L16_s5_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the ice cream?",
+      "displayText": "Where's the ice cream?",
+      "style": "Ask clearly.",
+      "actingNotes": "23:23 — teacher gestures inquiringly."
+    },
+    "L16_s5_ok7": {
+      "id": "L16_s5_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! ice cream! Good job!",
+      "displayText": "HERE! ice cream! Good job!",
+      "style": "Praise warmly.",
+      "actingNotes": "23:23 — teacher nods happily."
+    },
+    "L16_s5_tap7": {
+      "id": "L16_s5_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's ice cream.",
+      "displayText": "That's ice cream.",
+      "style": "Confirm smoothly.",
+      "actingNotes": "23:23 — teacher smiles."
+    },
+    "L16_s5_i8": {
+      "id": "L16_s5_i8",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "iced coffee",
+      "displayText": "iced coffee",
+      "style": "Review iced coffee.",
+      "actingNotes": "23:25 — teacher points to iced coffee icon."
+    },
+    "L16_s5_q8": {
+      "id": "L16_s5_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the iced coffee?",
+      "displayText": "Where's the iced coffee?",
+      "style": "Ask clearly.",
+      "actingNotes": "23:25 — teacher gestures to icon."
+    },
+    "L16_s5_ok8": {
+      "id": "L16_s5_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! iced coffee! Good job!",
+      "displayText": "HERE! iced coffee! Good job!",
+      "style": "Praise enthusiastically.",
+      "actingNotes": "23:25 — teacher nods with a smile."
+    },
+    "L16_s5_tap8": {
+      "id": "L16_s5_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's iced coffee.",
+      "displayText": "That's iced coffee.",
+      "style": "Confirm warmly.",
+      "actingNotes": "23:25 — teacher nods."
+    },
+    "L16_s5_i9": {
+      "id": "L16_s5_i9",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "ice water",
+      "displayText": "ice water",
+      "style": "Review ice water.",
+      "actingNotes": "23:21 — teacher points to ice water icon."
+    },
+    "L16_s5_q9": {
+      "id": "L16_s5_q9",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the ice water?",
+      "displayText": "Where's the ice water?",
+      "style": "Ask clearly.",
+      "actingNotes": "23:21 — teacher gestures inquiringly."
+    },
+    "L16_s5_ok9": {
+      "id": "L16_s5_ok9",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! ice water! Good job!",
+      "displayText": "HERE! ice water! Good job!",
+      "style": "Praise enthusiastically.",
+      "actingNotes": "23:21 — teacher nods and smiles."
+    },
+    "L16_s5_tap9": {
+      "id": "L16_s5_tap9",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's ice water.",
+      "displayText": "That's ice water.",
+      "style": "Confirm smoothly.",
+      "actingNotes": "23:21 — teacher nods."
+    },
+    "L16_s5_i10": {
+      "id": "L16_s5_i10",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "fishing",
+      "displayText": "fishing",
+      "style": "Review fishing with rod gesture.",
+      "actingNotes": "23:20 — teacher points to fishing icon."
+    },
+    "L16_s5_q10": {
+      "id": "L16_s5_q10",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Find: fishing!",
+      "displayText": "Find: fishing!",
+      "style": "Ask with lively tone.",
+      "actingNotes": "23:20 — teacher gestures inquiringly."
+    },
+    "L16_s5_ok10": {
+      "id": "L16_s5_ok10",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! fishing! Good job!",
+      "displayText": "HERE! fishing! Good job!",
+      "style": "Praise enthusiastically.",
+      "actingNotes": "23:20 — teacher nods and smiles."
+    },
+    "L16_s5_tap10": {
+      "id": "L16_s5_tap10",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's fishing.",
+      "displayText": "That's fishing.",
+      "style": "Confirm smoothly.",
+      "actingNotes": "23:20 — teacher nods."
+    },
+    "L16_s5_i11": {
+      "id": "L16_s5_i11",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "ice fishing",
+      "displayText": "ice fishing",
+      "style": "Review ice fishing.",
+      "actingNotes": "23:20 — teacher points to ice fishing icon."
+    },
+    "L16_s5_q11": {
+      "id": "L16_s5_q11",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Find: ice fishing!",
+      "displayText": "Find: ice fishing!",
+      "style": "Ask with lively tone.",
+      "actingNotes": "23:20 — teacher gestures inquiringly."
+    },
+    "L16_s5_ok11": {
+      "id": "L16_s5_ok11",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! ice fishing! Good job!",
+      "displayText": "HERE! ice fishing! Good job!",
+      "style": "Praise enthusiastically.",
+      "actingNotes": "23:20 — teacher nods and smiles."
+    },
+    "L16_s5_tap11": {
+      "id": "L16_s5_tap11",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's ice fishing.",
+      "displayText": "That's ice fishing.",
+      "style": "Confirm smoothly.",
+      "actingNotes": "23:20 — teacher waves goodbye with a bright smile."
+    }
+  }
+}

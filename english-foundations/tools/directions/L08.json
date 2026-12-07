@@ -1,0 +1,633 @@
+{
+  "lessonId": "L08",
+  "youtubeId": "s-BxgWlLnUo",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:12:53Z",
+  "lessonSummary": "Lesson 8 covers key descriptive adjectives including big, large, small, old, new, red, blue, and black, along with the phrase 'is called'.",
+  "usageMetadata": {
+    "initial_input_tokens": 64974,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 60035
+      },
+      {
+        "modality": "text",
+        "tokens": 4939
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 64974,
+    "total_output_tokens": 5326,
+    "total_thought_tokens": 0,
+    "total_tokens": 70300,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03281,
+  "clips": {
+    "L08_s0_title": {
+      "id": "L08_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! I am Maya. <short pause> Today: BIG, LARGE, SMALL, OLD, NEW, RED, BLUE, BLACK!",
+      "displayText": "Hi! I am Maya. Today: BIG, LARGE, SMALL, OLD, NEW, RED, BLUE, BLACK!",
+      "style": "Warm, welcoming, and high-energy introduction with animated hand gestures.",
+      "actingNotes": "00:18 — Maya smiles warmly, stretching arms wide on big and pinching fingers for small."
+    },
+    "L08_s1_i0": {
+      "id": "L08_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "a BIG or LARGE house",
+      "displayText": "a big or large house",
+      "style": "Enthusiastic, descriptive tone emphasizing scale with open arm gestures.",
+      "actingNotes": "00:30 — Maya extends arms open wide to illustrate size."
+    },
+    "L08_s1_i1": {
+      "id": "L08_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "a SMALL house",
+      "displayText": "a small house",
+      "style": "Soft, playful voice with fingers pinched close together.",
+      "actingNotes": "00:40 — Maya pinches thumb and index finger close to show tiny scale."
+    },
+    "L08_s2_i0": {
+      "id": "L08_s2_i0",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "an OLD car",
+      "displayText": "an old car",
+      "style": "Slower pace with a thoughtful, weathered tone.",
+      "actingNotes": "07:15 — Maya gestures sideways with a gentle slump to indicate age."
+    },
+    "L08_s2_i1": {
+      "id": "L08_s2_i1",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "a NEW car",
+      "displayText": "a new car",
+      "style": "Bright, snappy delivery with a cheerful smile.",
+      "actingNotes": "07:16 — Maya brightens posture and snaps fingers lightly on new."
+    },
+    "L08_s3_i0": {
+      "id": "L08_s3_i0",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "RED",
+      "displayText": "RED",
+      "style": "Vibrant and punchy with clear articulation.",
+      "actingNotes": "10:45 — Maya presents an open palm with warm eye contact."
+    },
+    "L08_s3_i1": {
+      "id": "L08_s3_i1",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "BLUE",
+      "displayText": "BLUE",
+      "style": "Smooth, gentle voice with welcoming inflection.",
+      "actingNotes": "10:47 — Maya points outward toward the color sample."
+    },
+    "L08_s3_i2": {
+      "id": "L08_s3_i2",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "BLACK",
+      "displayText": "BLACK",
+      "style": "Firm, crisp tone with a confident smile.",
+      "actingNotes": "10:50 — Maya nods firmly on the word."
+    },
+    "L08_s4_i0": {
+      "id": "L08_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "This is CALLED a mermaid.",
+      "displayText": "This is called a mermaid.",
+      "style": "Curious, inviting tone with a slight pause before the term.",
+      "actingNotes": "22:20 — Maya points to the picture with a bright smile."
+    },
+    "L08_s4_i1": {
+      "id": "L08_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "This is called a doghouse.",
+      "displayText": "This is called a doghouse.",
+      "style": "Clear, instructive voice with friendly emphasis.",
+      "actingNotes": "05:45 — Maya cups hands slightly near mouth while speaking."
+    },
+    "L08_s5_q0": {
+      "id": "L08_s5_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the BIG red ball?",
+      "displayText": "Where is the big red ball?",
+      "style": "Engaging, inquisitive pitch rising on the question.",
+      "actingNotes": "01:50 — Maya tilts head with curious curiosity."
+    },
+    "L08_s5_ok0": {
+      "id": "L08_s5_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> BIG red ball! <short pause> Good job!",
+      "displayText": "HERE! Big red ball! Good job!",
+      "style": "Cheering and celebratory tone with high energy.",
+      "actingNotes": "01:51 — Maya claps hands enthusiastically."
+    },
+    "L08_s5_tap0": {
+      "id": "L08_s5_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is the BIG red ball.",
+      "displayText": "That is the big red ball.",
+      "style": "Affirming and clear instructional voice.",
+      "actingNotes": "01:52 — Maya points directly at the screen tile."
+    },
+    "L08_s5_i0": {
+      "id": "L08_s5_i0",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "big red ball",
+      "displayText": "big red ball",
+      "style": "Warm, descriptive pace.",
+      "actingNotes": "01:53 — Maya smiles and nods at the camera."
+    },
+    "L08_s5_q1": {
+      "id": "L08_s5_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the SMALL blue ball?",
+      "displayText": "Where is the small blue ball?",
+      "style": "Inquisitive, playful tone.",
+      "actingNotes": "02:22 — Maya gestures toward the screen with a smile."
+    },
+    "L08_s5_ok1": {
+      "id": "L08_s5_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> SMALL blue ball! <short pause> Good job!",
+      "displayText": "HERE! Small blue ball! Good job!",
+      "style": "Excited and encouraging praise.",
+      "actingNotes": "02:23 — Maya gives a double thumbs-up."
+    },
+    "L08_s5_tap1": {
+      "id": "L08_s5_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is the SMALL blue ball.",
+      "displayText": "That is the small blue ball.",
+      "style": "Clear, affirming statement.",
+      "actingNotes": "02:24 — Maya touches the screen graphic."
+    },
+    "L08_s5_i1": {
+      "id": "L08_s5_i1",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "small blue ball",
+      "displayText": "small blue ball",
+      "style": "Gentle, descriptive tone.",
+      "actingNotes": "02:25 — Maya pinches fingers slightly."
+    },
+    "L08_s5_q2": {
+      "id": "L08_s5_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the BLACK cat?",
+      "displayText": "Where is the black cat?",
+      "style": "Curious, searching tone.",
+      "actingNotes": "03:30 — Maya looks back and forth playfully."
+    },
+    "L08_s5_ok2": {
+      "id": "L08_s5_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> BLACK cat! <short pause> Good job!",
+      "displayText": "HERE! Black cat! Good job!",
+      "style": "Joyful confirmation.",
+      "actingNotes": "03:31 — Maya beams with approval."
+    },
+    "L08_s5_tap2": {
+      "id": "L08_s5_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is the BLACK cat.",
+      "displayText": "That is the black cat.",
+      "style": "Direct instructional voice.",
+      "actingNotes": "03:32 — Maya points to the picture."
+    },
+    "L08_s5_i2": {
+      "id": "L08_s5_i2",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "black cat",
+      "displayText": "black cat",
+      "style": "Smooth and clear.",
+      "actingNotes": "03:33 — Maya nods affirmatively."
+    },
+    "L08_s5_q3": {
+      "id": "L08_s5_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the OLD red book?",
+      "displayText": "Where is the old red book?",
+      "style": "Inquisitive, wondering tone.",
+      "actingNotes": "06:48 — Maya tilts head quizzically."
+    },
+    "L08_s5_ok3": {
+      "id": "L08_s5_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> OLD red book! <short pause> Good job!",
+      "displayText": "HERE! Old red book! Good job!",
+      "style": "Enthusiastic and celebratory.",
+      "actingNotes": "06:49 — Maya smiles brightly and claps."
+    },
+    "L08_s5_tap3": {
+      "id": "L08_s5_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is the OLD red book.",
+      "displayText": "That is the old red book.",
+      "style": "Clear, instructional statement.",
+      "actingNotes": "06:50 — Maya points to the book graphic."
+    },
+    "L08_s5_i3": {
+      "id": "L08_s5_i3",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "old red book",
+      "displayText": "old red book",
+      "style": "Warm, descriptive tone.",
+      "actingNotes": "06:51 — Maya holds hands together gently."
+    },
+    "L08_s5_q4": {
+      "id": "L08_s5_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the NEW blue phone?",
+      "displayText": "Where is the new blue phone?",
+      "style": "Bright, curious query.",
+      "actingNotes": "07:25 — Maya gestures toward the phone image."
+    },
+    "L08_s5_ok4": {
+      "id": "L08_s5_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> NEW blue phone! <short pause> Good job!",
+      "displayText": "HERE! New blue phone! Good job!",
+      "style": "Excited praise.",
+      "actingNotes": "07:26 — Maya cheers with a big smile."
+    },
+    "L08_s5_tap4": {
+      "id": "L08_s5_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is the NEW blue phone.",
+      "displayText": "That is the new blue phone.",
+      "style": "Clear, affirming statement.",
+      "actingNotes": "07:27 — Maya taps screen area."
+    },
+    "L08_s5_i4": {
+      "id": "L08_s5_i4",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "new blue phone",
+      "displayText": "new blue phone",
+      "style": "Crisp and clear pronunciation.",
+      "actingNotes": "07:28 — Maya nods with satisfaction."
+    },
+    "L08_s5_q5": {
+      "id": "L08_s5_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the mermaid?",
+      "displayText": "Where is the mermaid?",
+      "style": "Playful, searching query.",
+      "actingNotes": "22:20 — Maya scans the screen curiously."
+    },
+    "L08_s5_ok5": {
+      "id": "L08_s5_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> Mermaid! <short pause> Good job!",
+      "displayText": "HERE! Mermaid! Good job!",
+      "style": "Delighted confirmation.",
+      "actingNotes": "22:21 — Maya smiles and points firmly."
+    },
+    "L08_s5_tap5": {
+      "id": "L08_s5_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is the mermaid.",
+      "displayText": "That is the mermaid.",
+      "style": "Clear, instructional voice.",
+      "actingNotes": "22:22 — Maya touches the image."
+    },
+    "L08_s5_i5": {
+      "id": "L08_s5_i5",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "mermaid",
+      "displayText": "mermaid",
+      "style": "Warm and friendly tone.",
+      "actingNotes": "22:23 — Maya nods happily."
+    },
+    "L08_s6_intro": {
+      "id": "L08_s6_intro",
+      "role": "review_intro",
+      "slideIdx": 6,
+      "spoken": "Big, large, small, old, new, red, blue, black, is called, mermaid! <short pause> Bye!",
+      "displayText": "Big, large, small, old, new, red, blue, black, is called, mermaid! Bye!",
+      "style": "Rapid, energetic spiral review concluding with a cheerful goodbye.",
+      "actingNotes": "25:50 — Maya waves happily as the review wraps up."
+    },
+    "L08_s6_i0": {
+      "id": "L08_s6_i0",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "big or large",
+      "displayText": "big or large",
+      "style": "Clear, descriptive presentation.",
+      "actingNotes": "16:55 — Maya opens arms wide."
+    },
+    "L08_s6_q0": {
+      "id": "L08_s6_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Find: BIG!",
+      "displayText": "Find: big!",
+      "style": "Encouraging, active prompt voice.",
+      "actingNotes": "16:56 — Maya points to the review tile."
+    },
+    "L08_s6_ok0": {
+      "id": "L08_s6_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> BIG! <short pause> Good job!",
+      "displayText": "HERE! Big! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "16:57 — Maya claps with a smile."
+    },
+    "L08_s6_tap0": {
+      "id": "L08_s6_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is BIG.",
+      "displayText": "That is big.",
+      "style": "Clear affirmation.",
+      "actingNotes": "16:58 — Maya nods at the correct selection."
+    },
+    "L08_s6_i1": {
+      "id": "L08_s6_i1",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "small",
+      "displayText": "small",
+      "style": "Soft, gentle tone.",
+      "actingNotes": "17:05 — Maya pinches fingers together."
+    },
+    "L08_s6_q1": {
+      "id": "L08_s6_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Find: SMALL!",
+      "displayText": "Find: small!",
+      "style": "Playful, inviting prompt.",
+      "actingNotes": "17:06 — Maya gestures to the screen."
+    },
+    "L08_s6_ok1": {
+      "id": "L08_s6_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> SMALL! <short pause> Good job!",
+      "displayText": "HERE! Small! Good job!",
+      "style": "Warm, encouraging praise.",
+      "actingNotes": "17:07 — Maya beams approval."
+    },
+    "L08_s6_tap1": {
+      "id": "L08_s6_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is SMALL.",
+      "displayText": "That is small.",
+      "style": "Clear instructional statement.",
+      "actingNotes": "17:08 — Maya touches the tile."
+    },
+    "L08_s6_i2": {
+      "id": "L08_s6_i2",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "old",
+      "displayText": "old",
+      "style": "Thoughtful, measured tone.",
+      "actingNotes": "17:15 — Maya gestures sideways."
+    },
+    "L08_s6_q2": {
+      "id": "L08_s6_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Find: OLD!",
+      "displayText": "Find: old!",
+      "style": "Curious query voice.",
+      "actingNotes": "17:16 — Maya tilts head toward option."
+    },
+    "L08_s6_ok2": {
+      "id": "L08_s6_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> OLD! <short pause> Good job!",
+      "displayText": "HERE! Old! Good job!",
+      "style": "Enthusiastic confirmation.",
+      "actingNotes": "17:17 — Maya claps lightly."
+    },
+    "L08_s6_tap2": {
+      "id": "L08_s6_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is OLD.",
+      "displayText": "That is old.",
+      "style": "Clear, affirming statement.",
+      "actingNotes": "17:18 — Maya points to selection."
+    },
+    "L08_s6_i3": {
+      "id": "L08_s6_i3",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "new",
+      "displayText": "new",
+      "style": "Bright and snappy.",
+      "actingNotes": "17:20 — Maya smiles brightly."
+    },
+    "L08_s6_q3": {
+      "id": "L08_s6_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Find: NEW!",
+      "displayText": "Find: new!",
+      "style": "Energetic prompt tone.",
+      "actingNotes": "17:21 — Maya gestures briskly."
+    },
+    "L08_s6_ok3": {
+      "id": "L08_s6_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> NEW! <short pause> Good job!",
+      "displayText": "HERE! New! Good job!",
+      "style": "Joyful praise.",
+      "actingNotes": "17:22 — Maya gives a thumbs-up."
+    },
+    "L08_s6_tap3": {
+      "id": "L08_s6_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is NEW.",
+      "displayText": "That is new.",
+      "style": "Clear affirmation.",
+      "actingNotes": "17:23 — Maya nods."
+    },
+    "L08_s6_i4": {
+      "id": "L08_s6_i4",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "red",
+      "displayText": "red",
+      "style": "Vibrant and clear.",
+      "actingNotes": "17:25 — Maya displays an open palm."
+    },
+    "L08_s6_q4": {
+      "id": "L08_s6_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is the RED?",
+      "displayText": "Where is the red?",
+      "style": "Inquisitive prompt.",
+      "actingNotes": "17:26 — Maya tilts head inquiringly."
+    },
+    "L08_s6_ok4": {
+      "id": "L08_s6_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> RED! <short pause> Good job!",
+      "displayText": "HERE! Red! Good job!",
+      "style": "Enthusiastic confirmation.",
+      "actingNotes": "17:27 — Maya smiles broadly."
+    },
+    "L08_s6_tap4": {
+      "id": "L08_s6_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is RED.",
+      "displayText": "That is red.",
+      "style": "Clear instruction.",
+      "actingNotes": "17:28 — Maya points to the red tile."
+    },
+    "L08_s6_i5": {
+      "id": "L08_s6_i5",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "blue",
+      "displayText": "blue",
+      "style": "Smooth, gentle voice.",
+      "actingNotes": "17:30 — Maya gestures outward."
+    },
+    "L08_s6_q5": {
+      "id": "L08_s6_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is the BLUE?",
+      "displayText": "Where is the blue?",
+      "style": "Curious inquiry.",
+      "actingNotes": "17:31 — Maya looks toward screen."
+    },
+    "L08_s6_ok5": {
+      "id": "L08_s6_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> BLUE! <short pause> Good job!",
+      "displayText": "HERE! Blue! Good job!",
+      "style": "Cheerful praise.",
+      "actingNotes": "17:32 — Maya claps once."
+    },
+    "L08_s6_tap5": {
+      "id": "L08_s6_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is BLUE.",
+      "displayText": "That is blue.",
+      "style": "Clear affirmation.",
+      "actingNotes": "17:33 — Maya nods affirmatively."
+    },
+    "L08_s6_i6": {
+      "id": "L08_s6_i6",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "black",
+      "displayText": "black",
+      "style": "Firm, clear pronunciation.",
+      "actingNotes": "17:35 — Maya maintains a confident posture."
+    },
+    "L08_s6_q6": {
+      "id": "L08_s6_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is the BLACK?",
+      "displayText": "Where is the black?",
+      "style": "Inquisitive prompt.",
+      "actingNotes": "17:36 — Maya gestures to the black items."
+    },
+    "L08_s6_ok6": {
+      "id": "L08_s6_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> BLACK! <short pause> Good job!",
+      "displayText": "HERE! Black! Good job!",
+      "style": "Enthusiastic confirmation.",
+      "actingNotes": "17:37 — Maya smiles warmly."
+    },
+    "L08_s6_tap6": {
+      "id": "L08_s6_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is BLACK.",
+      "displayText": "That is black.",
+      "style": "Clear instruction.",
+      "actingNotes": "17:38 — Maya points to the screen."
+    },
+    "L08_s6_i7": {
+      "id": "L08_s6_i7",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "is called, mermaid",
+      "displayText": "is called, mermaid",
+      "style": "Friendly, instructional tone.",
+      "actingNotes": "22:20 — Maya cups hands gently near mouth."
+    },
+    "L08_s6_q7": {
+      "id": "L08_s6_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is the mermaid?",
+      "displayText": "Where is the mermaid?",
+      "style": "Playful prompt.",
+      "actingNotes": "22:21 — Maya gestures inquiringly."
+    },
+    "L08_s6_ok7": {
+      "id": "L08_s6_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> Mermaid! <short pause> Good job!",
+      "displayText": "HERE! Mermaid! Good job!",
+      "style": "Delighted confirmation.",
+      "actingNotes": "22:22 — Maya gives a bright smile and nod."
+    },
+    "L08_s6_tap7": {
+      "id": "L08_s6_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is the mermaid.",
+      "displayText": "That is the mermaid.",
+      "style": "Clear affirmation.",
+      "actingNotes": "22:23 — Maya points directly at the target."
+    }
+  }
+}

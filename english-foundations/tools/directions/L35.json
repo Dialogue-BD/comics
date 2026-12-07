@@ -1,0 +1,579 @@
+{
+  "lessonId": "L35",
+  "youtubeId": "pCJa1hXB84Q",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:15:32Z",
+  "lessonSummary": "Lesson 35 covers giving, taking, gifts and presents, birthdays, taking out food, giving and taking rides, and celebrating the birth of baby Leo.",
+  "usageMetadata": {
+    "initial_input_tokens": 60967,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 4780
+      },
+      {
+        "modality": "video",
+        "tokens": 56187
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 60967,
+    "total_output_tokens": 5408,
+    "total_thought_tokens": 0,
+    "total_tokens": 66375,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03181,
+  "clips": {
+    "L35_s0_title": {
+      "id": "L35_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! GIVE! <short pause> Now take it back: TAKE! <short pause> Today: GIFT, PRESENT, BIRTHDAY, GIVE, TAKE, and baby Leo arrives!",
+      "displayText": "Hi! GIVE! Now take it back: TAKE! Today: GIFT, PRESENT, BIRTHDAY, GIVE, TAKE, and baby Leo arrives!",
+      "style": "Warm and inviting tone with enthusiastic emphasis on GIVE and TAKE, welcoming learners to Lesson 35.",
+      "actingNotes": "00:00 — Maya opens with a welcoming smile, gesturing outward for GIVE and pulling back for TAKE."
+    },
+    "L35_s1_i0": {
+      "id": "L35_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "GIVE. <short pause> Sam GIVES a gift or present to Lily!",
+      "displayText": "GIVE. Sam GIVES a gift or present to Lily!",
+      "style": "Friendly, narrative tone with a rising pitch on GIVE and warmth when introducing gift and present.",
+      "actingNotes": "00:10 — Maya gestures outward, demonstrating the action of giving a gift."
+    },
+    "L35_s1_i1": {
+      "id": "L35_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "TAKE. <short pause> Lily TAKES the gift or present!",
+      "displayText": "TAKE. Lily TAKES the gift or present!",
+      "style": "Clear, instructive voice with gentle emphasis on TAKE as the counterpart to give.",
+      "actingNotes": "00:11 — Maya pulls her hands back inward, illustrating the action of taking."
+    },
+    "L35_s1_i2": {
+      "id": "L35_s1_i2",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "Happy birthday!",
+      "displayText": "Happy birthday!",
+      "style": "Joyful and celebratory tone with a bright, cheerful cadence.",
+      "actingNotes": "00:14 — Maya smiles brightly, celebrating the birthday context."
+    },
+    "L35_s2_main": {
+      "id": "L35_s2_main",
+      "role": "scene",
+      "slideIdx": 2,
+      "spoken": "Remember Lesson 12? <short pause> Maya was pregnant! <short pause> Now look, Baby Leo is HERE! <short pause> Maya GIVES BIRTH! <short pause> Give birth! <short pause> A baby is born! <short pause> Look at Sam and Maya, they love baby Leo so much!",
+      "displayText": "Remember Lesson 12? Maya was pregnant! Now look, Baby Leo is HERE! Maya GIVES BIRTH! Give birth! A baby is born! Look at Sam and Maya, they love baby Leo so much!",
+      "style": "Tender and excited storytelling voice, dropping into a warm, gentle register for the newborn baby segment.",
+      "actingNotes": "01:39 — Maya cradles her arms warmly with a glowing smile to celebrate baby Leo's arrival."
+    },
+    "L35_s3_i0": {
+      "id": "L35_s3_i0",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "take out or takeout food",
+      "displayText": "take out or takeout food",
+      "style": "Informative and clear instructional tone, emphasizing the action of taking food out.",
+      "actingNotes": "13:00 — Maya demonstrates pulling items out of a container."
+    },
+    "L35_s3_i1": {
+      "id": "L35_s3_i1",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "GIVE A RIDE, <short pause> TAKE A RIDE. <short pause> Sam gives a ride; <short pause> Lily takes a ride!",
+      "displayText": "GIVE A RIDE, TAKE A RIDE. Sam gives a ride; Lily takes a ride!",
+      "style": "Upbeat and contrasting tone, clearly separating giving a ride versus taking a ride.",
+      "actingNotes": "20:35 — Maya shifts gestures between driving and riding."
+    },
+    "L35_s4_main": {
+      "id": "L35_s4_main",
+      "role": "tpr",
+      "slideIdx": 4,
+      "spoken": "Give! <short pause> Take! <short pause> Give me the pen... <short pause> now take the pen! <short pause> Who wants takeout food? <short pause> Me!",
+      "displayText": "Give! Take! Give me the pen... now take the pen! Who wants takeout food? Me!",
+      "style": "Playful and interactive TPR voice, encouraging students to participate along in real time.",
+      "actingNotes": "06:38 — Maya acts out handing a pen back and forth, smiling playfully."
+    },
+    "L35_s5_q0": {
+      "id": "L35_s5_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the gift?",
+      "displayText": "Where's the gift?",
+      "style": "Curious, inviting quiz prompt with a high rising inflection on the question.",
+      "actingNotes": "15:30 — Maya tilts her head with inquisitive curiosity."
+    },
+    "L35_s5_ok0": {
+      "id": "L35_s5_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> gift! <short pause> Good job!",
+      "displayText": "Here! gift! Good job!",
+      "style": "Encouraging and celebratory tone, praising the correct answer.",
+      "actingNotes": "15:45 — Maya smiles warmly and gives an approving nod."
+    },
+    "L35_s5_tap0": {
+      "id": "L35_s5_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's gift.",
+      "displayText": "That's gift.",
+      "style": "Affirming and clear instructional tone.",
+      "actingNotes": "15:55 — Maya points toward the designated gift item."
+    },
+    "L35_s5_i0": {
+      "id": "L35_s5_i0",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "gift or present",
+      "displayText": "gift or present",
+      "style": "Gentle, clear vocabulary reinforcement voice.",
+      "actingNotes": "16:00 — Maya presents both terms clearly."
+    },
+    "L35_s5_q1": {
+      "id": "L35_s5_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the birthday?",
+      "displayText": "Where's the birthday?",
+      "style": "Inquisitive and engaging quiz prompt tone.",
+      "actingNotes": "16:05 — Maya gestures toward the screen with rising intonation."
+    },
+    "L35_s5_ok1": {
+      "id": "L35_s5_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> birthday! <short pause> Good job!",
+      "displayText": "Here! birthday! Good job!",
+      "style": "Bright, enthusiastic praise.",
+      "actingNotes": "16:10 — Maya claps hands gently in celebration."
+    },
+    "L35_s5_tap1": {
+      "id": "L35_s5_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's birthday.",
+      "displayText": "That's birthday.",
+      "style": "Clear, affirming declarative tone.",
+      "actingNotes": "16:15 — Maya confirms the correct birthday selection."
+    },
+    "L35_s5_i1": {
+      "id": "L35_s5_i1",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "birthday",
+      "displayText": "birthday",
+      "style": "Warm and celebratory voice.",
+      "actingNotes": "16:20 — Maya smiles warmly while pronouncing birthday."
+    },
+    "L35_s5_q2": {
+      "id": "L35_s5_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Find: take out!",
+      "displayText": "Find: take out!",
+      "style": "Engaging challenge tone with clear phrasing.",
+      "actingNotes": "17:30 — Maya gestures outward to prompt action."
+    },
+    "L35_s5_ok2": {
+      "id": "L35_s5_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> take out! <short pause> Good job!",
+      "displayText": "Here! take out! Good job!",
+      "style": "Enthusiastic and rewarding affirmation.",
+      "actingNotes": "17:35 — Maya gives a thumbs-up gesture."
+    },
+    "L35_s5_tap2": {
+      "id": "L35_s5_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's take out.",
+      "displayText": "That's take out.",
+      "style": "Clear, reassuring instructional voice.",
+      "actingNotes": "17:40 — Maya points to the take out item."
+    },
+    "L35_s5_i2": {
+      "id": "L35_s5_i2",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "take out or takeout food",
+      "displayText": "take out or takeout food",
+      "style": "Smooth and informative pronunciation guide.",
+      "actingNotes": "17:45 — Maya contrasts the phrase options clearly."
+    },
+    "L35_s5_q3": {
+      "id": "L35_s5_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Find: give a ride!",
+      "displayText": "Find: give a ride!",
+      "style": "Playful challenge tone inviting student participation.",
+      "actingNotes": "21:15 — Maya arches her eyebrows with curious anticipation."
+    },
+    "L35_s5_ok3": {
+      "id": "L35_s5_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> give a ride! <short pause> Good job!",
+      "displayText": "Here! give a ride! Good job!",
+      "style": "Upbeat, positive reinforcement.",
+      "actingNotes": "21:20 — Maya smiles brightly and nods."
+    },
+    "L35_s5_tap3": {
+      "id": "L35_s5_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's give a ride.",
+      "displayText": "That's give a ride.",
+      "style": "Clear, steady declarative tone.",
+      "actingNotes": "21:25 — Maya points cleanly to the correct picture."
+    },
+    "L35_s5_i3": {
+      "id": "L35_s5_i3",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "give a ride or take a ride",
+      "displayText": "give a ride or take a ride",
+      "style": "Balanced, descriptive instructional voice.",
+      "actingNotes": "21:30 — Maya compares both ride phrases."
+    },
+    "L35_s5_q4": {
+      "id": "L35_s5_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Find: give birth!",
+      "displayText": "Find: give birth!",
+      "style": "Gentle, inquiring quiz tone.",
+      "actingNotes": "19:40 — Maya speaks with a tender, soft curiosity."
+    },
+    "L35_s5_ok4": {
+      "id": "L35_s5_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> give birth! <short pause> Good job!",
+      "displayText": "Here! give birth! Good job!",
+      "style": "Warm, supportive praise.",
+      "actingNotes": "19:45 — Maya beams with a proud smile."
+    },
+    "L35_s5_tap4": {
+      "id": "L35_s5_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's give birth.",
+      "displayText": "That's give birth.",
+      "style": "Soft, affirmative declarative voice.",
+      "actingNotes": "19:50 — Maya points gently to the scene."
+    },
+    "L35_s5_i4": {
+      "id": "L35_s5_i4",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "give birth",
+      "displayText": "give birth",
+      "style": "Tender and calm pronunciation tone.",
+      "actingNotes": "19:55 — Maya speaks softly and reassuringly."
+    },
+    "L35_s5_q5": {
+      "id": "L35_s5_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Find: give & take!",
+      "displayText": "Find: give & take!",
+      "style": "Enthusiastic and energetic quiz prompt.",
+      "actingNotes": "03:50 — Maya alternates hand motions for give and take."
+    },
+    "L35_s5_ok5": {
+      "id": "L35_s5_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> give & take! <short pause> Good job!",
+      "displayText": "Here! give & take! Good job!",
+      "style": "Cheerful and encouraging validation.",
+      "actingNotes": "03:55 — Maya smiles warmly and nods."
+    },
+    "L35_s5_tap5": {
+      "id": "L35_s5_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's give & take.",
+      "displayText": "That's give & take.",
+      "style": "Clear, steady instructional tone.",
+      "actingNotes": "04:00 — Maya points directly to the action."
+    },
+    "L35_s5_i5": {
+      "id": "L35_s5_i5",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "give & take",
+      "displayText": "give & take",
+      "style": "Upbeat vocabulary review voice.",
+      "actingNotes": "04:05 — Maya concludes the matching segment smoothly."
+    },
+    "L35_s6_intro": {
+      "id": "L35_s6_intro",
+      "role": "review_intro",
+      "slideIdx": 6,
+      "spoken": "Gift, <short pause> present, <short pause> birthday, <short pause> give, <short pause> take, <short pause> give birth, <short pause> take out, <short pause> takeout food, <short pause> take a ride, <short pause> give a ride! <short pause> Bye!",
+      "displayText": "Gift, present, birthday, give, take, give birth, take out, takeout food, take a ride, give a ride! Bye!",
+      "style": "Brisk, cheerful review cadence with an affectionate goodbye wave at the end.",
+      "actingNotes": "23:35 — Maya reviews the vocabulary list clearly and waves goodbye with a bright smile."
+    },
+    "L35_s6_i0": {
+      "id": "L35_s6_i0",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "gift or present",
+      "displayText": "gift or present",
+      "style": "Friendly review voice, clear and distinct.",
+      "actingNotes": "23:40 — Maya gestures to the gift graphic."
+    },
+    "L35_s6_q0": {
+      "id": "L35_s6_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the gift?",
+      "displayText": "Where's the gift?",
+      "style": "Inquisitive review prompt with rising intonation.",
+      "actingNotes": "23:42 — Maya smiles inquiringly."
+    },
+    "L35_s6_ok0": {
+      "id": "L35_s6_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! <short pause> gift! <short pause> Good job!",
+      "displayText": "Here! gift! Good job!",
+      "style": "Enthusiastic and warm validation.",
+      "actingNotes": "23:43 — Maya nods approvingly."
+    },
+    "L35_s6_tap0": {
+      "id": "L35_s6_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's gift.",
+      "displayText": "That's gift.",
+      "style": "Clear declarative statement.",
+      "actingNotes": "23:44 — Maya confirms the selection."
+    },
+    "L35_s6_i1": {
+      "id": "L35_s6_i1",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "birthday",
+      "displayText": "birthday",
+      "style": "Bright and cheerful review tone.",
+      "actingNotes": "23:45 — Maya highlights the birthday vocabulary."
+    },
+    "L35_s6_q1": {
+      "id": "L35_s6_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the birthday?",
+      "displayText": "Where's the birthday?",
+      "style": "Curious review prompt.",
+      "actingNotes": "23:46 — Maya prompts the learner with an inviting smile."
+    },
+    "L35_s6_ok1": {
+      "id": "L35_s6_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! <short pause> birthday! <short pause> Good job!",
+      "displayText": "Here! birthday! Good job!",
+      "style": "Supportive and upbeat praise.",
+      "actingNotes": "23:47 — Maya gives a thumbs up."
+    },
+    "L35_s6_tap1": {
+      "id": "L35_s6_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's birthday.",
+      "displayText": "That's birthday.",
+      "style": "Steady instructional tone.",
+      "actingNotes": "23:48 — Maya points toward the birthday image."
+    },
+    "L35_s6_i2": {
+      "id": "L35_s6_i2",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "give",
+      "displayText": "give",
+      "style": "Clear, concise action word pronunciation.",
+      "actingNotes": "23:49 — Maya demonstrates a giving motion."
+    },
+    "L35_s6_q2": {
+      "id": "L35_s6_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Find: give!",
+      "displayText": "Find: give!",
+      "style": "Engaging challenge tone.",
+      "actingNotes": "23:50 — Maya invites the student to spot 'give'."
+    },
+    "L35_s6_ok2": {
+      "id": "L35_s6_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! <short pause> give! <short pause> Good job!",
+      "displayText": "Here! give! Good job!",
+      "style": "Enthusiastic confirmation.",
+      "actingNotes": "23:51 — Maya smiles and nods."
+    },
+    "L35_s6_tap2": {
+      "id": "L35_s6_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's give.",
+      "displayText": "That's give.",
+      "style": "Clear declarative affirmation.",
+      "actingNotes": "23:52 — Maya points directly to the image."
+    },
+    "L35_s6_i3": {
+      "id": "L35_s6_i3",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "take",
+      "displayText": "take",
+      "style": "Crisp, distinct action word pronunciation.",
+      "actingNotes": "23:53 — Maya demonstrates a taking motion."
+    },
+    "L35_s6_q3": {
+      "id": "L35_s6_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Find: take!",
+      "displayText": "Find: take!",
+      "style": "Playful challenge tone.",
+      "actingNotes": "23:54 — Maya gestures invitingly."
+    },
+    "L35_s6_ok3": {
+      "id": "L35_s6_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! <short pause> take! <short pause> Good job!",
+      "displayText": "Here! take! Good job!",
+      "style": "Warm and rewarding praise.",
+      "actingNotes": "23:55 — Maya beams positively."
+    },
+    "L35_s6_tap3": {
+      "id": "L35_s6_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's take.",
+      "displayText": "That's take.",
+      "style": "Steady instructional tone.",
+      "actingNotes": "23:56 — Maya confirms the correct choice."
+    },
+    "L35_s6_i4": {
+      "id": "L35_s6_i4",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "give birth",
+      "displayText": "give birth",
+      "style": "Soft, tender review voice.",
+      "actingNotes": "23:57 — Maya speaks with gentle warmth."
+    },
+    "L35_s6_q4": {
+      "id": "L35_s6_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Find: give birth!",
+      "displayText": "Find: give birth!",
+      "style": "Gentle, inquiring prompt.",
+      "actingNotes": "23:58 — Maya looks encouragingly at the viewer."
+    },
+    "L35_s6_ok4": {
+      "id": "L35_s6_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! <short pause> give birth! <short pause> Good job!",
+      "displayText": "Here! give birth! Good job!",
+      "style": "Warm, supportive validation.",
+      "actingNotes": "23:59 — Maya smiles softly and nods."
+    },
+    "L35_s6_tap4": {
+      "id": "L35_s6_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's give birth.",
+      "displayText": "That's give birth.",
+      "style": "Quiet, reassuring declaration.",
+      "actingNotes": "24:00 — Maya points gently to the scene."
+    },
+    "L35_s6_i5": {
+      "id": "L35_s6_i5",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "take out or takeout food",
+      "displayText": "take out or takeout food",
+      "style": "Smooth and clear review phrasing.",
+      "actingNotes": "24:01 — Maya highlights the takeout concept."
+    },
+    "L35_s6_q5": {
+      "id": "L35_s6_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Find: take out!",
+      "displayText": "Find: take out!",
+      "style": "Upbeat quiz prompt.",
+      "actingNotes": "24:02 — Maya gestures toward the takeout image."
+    },
+    "L35_s6_ok5": {
+      "id": "L35_s6_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! <short pause> take out! <short pause> Good job!",
+      "displayText": "Here! take out! Good job!",
+      "style": "Enthusiastic and positive reinforcement.",
+      "actingNotes": "24:03 — Maya gives an encouraging smile."
+    },
+    "L35_s6_tap5": {
+      "id": "L35_s6_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's take out.",
+      "displayText": "That's take out.",
+      "style": "Clear, steady confirmation.",
+      "actingNotes": "24:04 — Maya points directly to the takeout bag."
+    },
+    "L35_s6_i6": {
+      "id": "L35_s6_i6",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "give a ride or take a ride",
+      "displayText": "give a ride or take a ride",
+      "style": "Balanced and descriptive review voice.",
+      "actingNotes": "24:05 — Maya summarizes the ride phrases."
+    },
+    "L35_s6_q6": {
+      "id": "L35_s6_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Find: give a ride!",
+      "displayText": "Find: give a ride!",
+      "style": "Engaging final quiz prompt.",
+      "actingNotes": "24:10 — Maya smiles with eager curiosity."
+    },
+    "L35_s6_ok6": {
+      "id": "L35_s6_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! <short pause> give a ride! <short pause> Good job!",
+      "displayText": "Here! give a ride! Good job!",
+      "style": "Bright, celebratory closing praise.",
+      "actingNotes": "24:15 — Maya claps gently in final celebration."
+    },
+    "L35_s6_tap6": {
+      "id": "L35_s6_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's give a ride.",
+      "displayText": "That's give a ride.",
+      "style": "Warm, affirmative closing statement.",
+      "actingNotes": "24:16 — Maya points cleanly to conclude the lesson."
+    }
+  }
+}

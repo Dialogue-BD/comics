@@ -1,0 +1,633 @@
+{
+  "lessonId": "L34.1",
+  "youtubeId": "2I2WIJd8VUk",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:15:30Z",
+  "lessonSummary": "In this lesson, Coach Maya guides absolute beginners through 7 essential food groups including bread, rice, fruit, vegetables, cheese, cakes, and burgers.",
+  "usageMetadata": {
+    "initial_input_tokens": 44512,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 4953
+      },
+      {
+        "modality": "video",
+        "tokens": 39559
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 44512,
+    "total_output_tokens": 5420,
+    "total_thought_tokens": 0,
+    "total_tokens": 49932,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.0269,
+  "clips": {
+    "L34_1_s0_title": {
+      "id": "L34_1_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! <short pause> Today: ALL kinds of FOOD! <short pause> Bread, rice, fruit, veggies, cheese, cakes, burgers, and vegetarian!",
+      "displayText": "Hi! Today: ALL kinds of FOOD! Bread, rice, fruit, veggies, cheese, cakes, burgers, and vegetarian!",
+      "style": "Warm, welcoming, and high-energy with a playful smile and tummy-rubbing gesture on food.",
+      "actingNotes": "00:00 — Maya rubs stomach warmly smiling, inviting learners into the food vocabulary lesson."
+    },
+    "L34_1_s1_i0": {
+      "id": "L34_1_s1_i0",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "bread",
+      "displayText": "bread",
+      "style": "Clear, slow, inviting pronunciation with a soft slicing motion.",
+      "actingNotes": "00:19 — Teacher introduces bread with a warm, encouraging tone."
+    },
+    "L34_1_s1_i1": {
+      "id": "L34_1_s1_i1",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "rice",
+      "displayText": "rice",
+      "style": "Bright, crisp voice with a slight upward lift.",
+      "actingNotes": "01:30 — Teacher introduces rice with a friendly bowl-scooping gesture."
+    },
+    "L34_1_s1_i2": {
+      "id": "L34_1_s1_i2",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "cheese",
+      "displayText": "cheese",
+      "style": "Playful and elongated on the sibilant sound.",
+      "actingNotes": "08:28 — Teacher introduces cheese with a nibbling motion."
+    },
+    "L34_1_s2_i0": {
+      "id": "L34_1_s2_i0",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "fruit",
+      "displayText": "fruit",
+      "style": "Upbeat and sweet tone of voice.",
+      "actingNotes": "04:57 — Teacher introduces fruit with a bright smile."
+    },
+    "L34_1_s2_i1": {
+      "id": "L34_1_s2_i1",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "vegetables or veggies",
+      "displayText": "vegetables or veggies",
+      "style": "Crisp and energetic, emphasizing healthy freshness.",
+      "actingNotes": "06:06 — Teacher introduces vegetables with a crunchy hand gesture."
+    },
+    "L34_1_s3_i0": {
+      "id": "L34_1_s3_i0",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "hamburger or burger",
+      "displayText": "hamburger or burger",
+      "style": "Fun and hearty tone with hands holding an imaginary burger.",
+      "actingNotes": "10:20 — Teacher introduces hamburger with a big cheerful grin."
+    },
+    "L34_1_s3_i1": {
+      "id": "L34_1_s3_i1",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "cheeseburger",
+      "displayText": "cheeseburger",
+      "style": "Enthusiastic and stacked tone.",
+      "actingNotes": "11:40 — Teacher introduces cheeseburger with playful emphasis."
+    },
+    "L34_1_s3_i2": {
+      "id": "L34_1_s3_i2",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "sandwich",
+      "displayText": "sandwich",
+      "style": "Friendly and clear beginner pacing.",
+      "actingNotes": "12:45 — Teacher introduces sandwich clearly."
+    },
+    "L34_1_s3_i3": {
+      "id": "L34_1_s3_i3",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "vegetarian",
+      "displayText": "vegetarian",
+      "style": "Clear, deliberate pronunciation with a positive nod.",
+      "actingNotes": "07:10 — Teacher introduces vegetarian with arms crossed happily."
+    },
+    "L34_1_s4_q0": {
+      "id": "L34_1_s4_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the cake?",
+      "displayText": "Where's the cake?",
+      "style": "Curious rising inflection inviting the learner to search.",
+      "actingNotes": "14:12 — Teacher tilts head with playful curiosity."
+    },
+    "L34_1_s4_ok0": {
+      "id": "L34_1_s4_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> cake! <short pause> Good job!",
+      "displayText": "HERE! cake! Good job!",
+      "style": "Bright celebratory tone with strong stress on HERE.",
+      "actingNotes": "14:15 — Teacher points with a proud, enthusiastic smile."
+    },
+    "L34_1_s4_tap0": {
+      "id": "L34_1_s4_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's cake.",
+      "displayText": "That's cake.",
+      "style": "Affirming and gentle confirmation.",
+      "actingNotes": "14:18 — Teacher nods approvingly."
+    },
+    "L34_1_s4_i0": {
+      "id": "L34_1_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "cake",
+      "displayText": "cake",
+      "style": "Sweet and clear beginner pronunciation.",
+      "actingNotes": "14:13 — Teacher introduces cake clearly."
+    },
+    "L34_1_s4_q1": {
+      "id": "L34_1_s4_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the cheesecake?",
+      "displayText": "Where's the cheesecake?",
+      "style": "Curious rising inflection.",
+      "actingNotes": "14:58 — Teacher invites the learner to find cheesecake."
+    },
+    "L34_1_s4_ok1": {
+      "id": "L34_1_s4_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> cheesecake! <short pause> Good job!",
+      "displayText": "HERE! cheesecake! Good job!",
+      "style": "Bright celebratory tone.",
+      "actingNotes": "15:02 — Teacher points out cheesecake proudly."
+    },
+    "L34_1_s4_tap1": {
+      "id": "L34_1_s4_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's cheesecake.",
+      "displayText": "That's cheesecake.",
+      "style": "Affirming tone.",
+      "actingNotes": "15:05 — Teacher nods affirmatively."
+    },
+    "L34_1_s4_i1": {
+      "id": "L34_1_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "cheesecake",
+      "displayText": "cheesecake",
+      "style": "Smooth and appetizing tone.",
+      "actingNotes": "15:04 — Teacher presents cheesecake."
+    },
+    "L34_1_s4_q2": {
+      "id": "L34_1_s4_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the cupcake?",
+      "displayText": "Where's the cupcake?",
+      "style": "Playful and curious voice.",
+      "actingNotes": "15:13 — Teacher asks with an inquiring tilt."
+    },
+    "L34_1_s4_ok2": {
+      "id": "L34_1_s4_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> cupcake! <short pause> Good job!",
+      "displayText": "HERE! cupcake! Good job!",
+      "style": "Cheerful and encouraging.",
+      "actingNotes": "15:16 — Teacher points to the cupcake."
+    },
+    "L34_1_s4_tap2": {
+      "id": "L34_1_s4_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's cupcake.",
+      "displayText": "That's cupcake.",
+      "style": "Affirming confirmation.",
+      "actingNotes": "15:18 — Teacher confirms selection."
+    },
+    "L34_1_s4_i2": {
+      "id": "L34_1_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "cupcake",
+      "displayText": "cupcake",
+      "style": "Small and cute vocal pitch.",
+      "actingNotes": "15:15 — Teacher introduces cupcake."
+    },
+    "L34_1_s4_q3": {
+      "id": "L34_1_s4_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the rice cake?",
+      "displayText": "Where's the rice cake?",
+      "style": "Curious rising inflection.",
+      "actingNotes": "15:40 — Teacher prompts learner to find rice cake."
+    },
+    "L34_1_s4_ok3": {
+      "id": "L34_1_s4_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> rice cake! <short pause> Good job!",
+      "displayText": "HERE! rice cake! Good job!",
+      "style": "Bright celebratory tone.",
+      "actingNotes": "15:43 — Teacher points to rice cake."
+    },
+    "L34_1_s4_tap3": {
+      "id": "L34_1_s4_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's rice cake.",
+      "displayText": "That's rice cake.",
+      "style": "Affirming voice.",
+      "actingNotes": "15:45 — Teacher confirms rice cake."
+    },
+    "L34_1_s4_i3": {
+      "id": "L34_1_s4_i3",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "rice cake",
+      "displayText": "rice cake",
+      "style": "Crisp and clear pronunciation.",
+      "actingNotes": "15:42 — Teacher introduces rice cake."
+    },
+    "L34_1_s4_q4": {
+      "id": "L34_1_s4_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the fruitcake?",
+      "displayText": "Where's the fruitcake?",
+      "style": "Curious questioning tone.",
+      "actingNotes": "14:53 — Teacher asks about fruitcake."
+    },
+    "L34_1_s4_ok4": {
+      "id": "L34_1_s4_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> fruitcake! <short pause> Good job!",
+      "displayText": "HERE! fruitcake! Good job!",
+      "style": "Enthusiastic and bright.",
+      "actingNotes": "14:55 — Teacher reveals fruitcake."
+    },
+    "L34_1_s4_tap4": {
+      "id": "L34_1_s4_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's fruitcake.",
+      "displayText": "That's fruitcake.",
+      "style": "Affirming tone.",
+      "actingNotes": "14:57 — Teacher confirms fruitcake."
+    },
+    "L34_1_s4_i4": {
+      "id": "L34_1_s4_i4",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "fruitcake",
+      "displayText": "fruitcake",
+      "style": "Colorful and descriptive voice.",
+      "actingNotes": "14:54 — Teacher presents fruitcake."
+    },
+    "L34_1_s4_q5": {
+      "id": "L34_1_s4_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the sandwich?",
+      "displayText": "Where's the sandwich?",
+      "style": "Curious rising inflection.",
+      "actingNotes": "12:48 — Teacher asks about sandwich."
+    },
+    "L34_1_s4_ok5": {
+      "id": "L34_1_s4_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> sandwich! <short pause> Good job!",
+      "displayText": "HERE! sandwich! Good job!",
+      "style": "Bright celebratory tone.",
+      "actingNotes": "12:51 — Teacher points to sandwich."
+    },
+    "L34_1_s4_tap5": {
+      "id": "L34_1_s4_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's sandwich.",
+      "displayText": "That's sandwich.",
+      "style": "Affirming tone.",
+      "actingNotes": "12:53 — Teacher confirms sandwich."
+    },
+    "L34_1_s4_i5": {
+      "id": "L34_1_s4_i5",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "sandwich",
+      "displayText": "sandwich",
+      "style": "Clear beginner articulation.",
+      "actingNotes": "12:50 — Teacher introduces sandwich."
+    },
+    "L34_1_s5_intro": {
+      "id": "L34_1_s5_intro",
+      "role": "review_intro",
+      "slideIdx": 5,
+      "spoken": "Great progress! Tap any picture below to hear it again, or try Quick Practice.",
+      "displayText": "Great progress! Tap any picture below to hear it again, or try Quick Practice.",
+      "style": "Encouraging, supportive wrap-up tone.",
+      "actingNotes": "16:55 — Teacher smiles warmly, encouraging review."
+    },
+    "L34_1_s5_i0": {
+      "id": "L34_1_s5_i0",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "bread",
+      "displayText": "bread",
+      "style": "Clear and warm review pronunciation.",
+      "actingNotes": "13:48 — Teacher reviews bread."
+    },
+    "L34_1_s5_q0": {
+      "id": "L34_1_s5_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the bread?",
+      "displayText": "Where's the bread?",
+      "style": "Playful quiz prompt with rising inflection.",
+      "actingNotes": "13:49 — Teacher prompts for bread."
+    },
+    "L34_1_s5_ok0": {
+      "id": "L34_1_s5_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> bread! <short pause> Good job!",
+      "displayText": "HERE! bread! Good job!",
+      "style": "Enthusiastic and encouraging.",
+      "actingNotes": "13:51 — Teacher celebrates correct choice."
+    },
+    "L34_1_s5_tap0": {
+      "id": "L34_1_s5_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's bread.",
+      "displayText": "That's bread.",
+      "style": "Affirming tone.",
+      "actingNotes": "13:53 — Teacher confirms bread."
+    },
+    "L34_1_s5_i1": {
+      "id": "L34_1_s5_i1",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "rice",
+      "displayText": "rice",
+      "style": "Clear and bright review.",
+      "actingNotes": "13:38 — Teacher reviews rice."
+    },
+    "L34_1_s5_q1": {
+      "id": "L34_1_s5_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the rice?",
+      "displayText": "Where's the rice?",
+      "style": "Curious rising inflection.",
+      "actingNotes": "13:39 — Teacher prompts for rice."
+    },
+    "L34_1_s5_ok1": {
+      "id": "L34_1_s5_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> rice! <short pause> Good job!",
+      "displayText": "HERE! rice! Good job!",
+      "style": "Enthusiastic celebratory voice.",
+      "actingNotes": "13:41 — Teacher celebrates correct choice."
+    },
+    "L34_1_s5_tap1": {
+      "id": "L34_1_s5_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's rice.",
+      "displayText": "That's rice.",
+      "style": "Affirming tone.",
+      "actingNotes": "13:43 — Teacher confirms rice."
+    },
+    "L34_1_s5_i2": {
+      "id": "L34_1_s5_i2",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "fruit",
+      "displayText": "fruit",
+      "style": "Sweet and upbeat review.",
+      "actingNotes": "14:04 — Teacher reviews fruit."
+    },
+    "L34_1_s5_q2": {
+      "id": "L34_1_s5_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the fruit?",
+      "displayText": "Where's the fruit?",
+      "style": "Curious questioning tone.",
+      "actingNotes": "14:05 — Teacher prompts for fruit."
+    },
+    "L34_1_s5_ok2": {
+      "id": "L34_1_s5_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> fruit! <short pause> Good job!",
+      "displayText": "HERE! fruit! Good job!",
+      "style": "Enthusiastic encouragement.",
+      "actingNotes": "14:07 — Teacher celebrates correct choice."
+    },
+    "L34_1_s5_tap2": {
+      "id": "L34_1_s5_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's fruit.",
+      "displayText": "That's fruit.",
+      "style": "Affirming tone.",
+      "actingNotes": "14:09 — Teacher confirms fruit."
+    },
+    "L34_1_s5_i3": {
+      "id": "L34_1_s5_i3",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "vegetables, veggies, vegetarian",
+      "displayText": "vegetables, veggies, vegetarian",
+      "style": "Crisp, fresh review of produce.",
+      "actingNotes": "13:29 — Teacher reviews vegetables."
+    },
+    "L34_1_s5_q3": {
+      "id": "L34_1_s5_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where are the vegetables?",
+      "displayText": "Where are the vegetables?",
+      "style": "Curious rising inflection.",
+      "actingNotes": "13:30 — Teacher prompts for vegetables."
+    },
+    "L34_1_s5_ok3": {
+      "id": "L34_1_s5_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> vegetables! <short pause> Good job!",
+      "displayText": "HERE! vegetables! Good job!",
+      "style": "Enthusiastic and bright.",
+      "actingNotes": "13:32 — Teacher celebrates correct choice."
+    },
+    "L34_1_s5_tap3": {
+      "id": "L34_1_s5_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's vegetables.",
+      "displayText": "That's vegetables.",
+      "style": "Affirming tone.",
+      "actingNotes": "13:34 — Teacher confirms vegetables."
+    },
+    "L34_1_s5_i4": {
+      "id": "L34_1_s5_i4",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "cheese",
+      "displayText": "cheese",
+      "style": "Warm and playful review.",
+      "actingNotes": "13:43 — Teacher reviews cheese."
+    },
+    "L34_1_s5_q4": {
+      "id": "L34_1_s5_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the cheese?",
+      "displayText": "Where's the cheese?",
+      "style": "Curious questioning tone.",
+      "actingNotes": "13:44 — Teacher prompts for cheese."
+    },
+    "L34_1_s5_ok4": {
+      "id": "L34_1_s5_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> cheese! <short pause> Good job!",
+      "displayText": "HERE! cheese! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "13:46 — Teacher celebrates correct choice."
+    },
+    "L34_1_s5_tap4": {
+      "id": "L34_1_s5_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's cheese.",
+      "displayText": "That's cheese.",
+      "style": "Affirming confirmation.",
+      "actingNotes": "13:47 — Teacher confirms cheese."
+    },
+    "L34_1_s5_i5": {
+      "id": "L34_1_s5_i5",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "hamburger, burger, cheeseburger",
+      "displayText": "hamburger, burger, cheeseburger",
+      "style": "Hearty and fun review voice.",
+      "actingNotes": "11:50 — Teacher reviews burger words."
+    },
+    "L34_1_s5_q5": {
+      "id": "L34_1_s5_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the hamburger?",
+      "displayText": "Where's the hamburger?",
+      "style": "Curious rising inflection.",
+      "actingNotes": "11:51 — Teacher prompts for hamburger."
+    },
+    "L34_1_s5_ok5": {
+      "id": "L34_1_s5_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> hamburger! <short pause> Good job!",
+      "displayText": "HERE! hamburger! Good job!",
+      "style": "Enthusiastic celebratory voice.",
+      "actingNotes": "11:53 — Teacher celebrates correct choice."
+    },
+    "L34_1_s5_tap5": {
+      "id": "L34_1_s5_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's hamburger.",
+      "displayText": "That's hamburger.",
+      "style": "Affirming tone.",
+      "actingNotes": "11:55 — Teacher confirms hamburger."
+    },
+    "L34_1_s5_i6": {
+      "id": "L34_1_s5_i6",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "sandwich",
+      "displayText": "sandwich",
+      "style": "Clear beginner review.",
+      "actingNotes": "13:54 — Teacher reviews sandwich."
+    },
+    "L34_1_s5_q6": {
+      "id": "L34_1_s5_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the sandwich?",
+      "displayText": "Where's the sandwich?",
+      "style": "Curious questioning tone.",
+      "actingNotes": "13:55 — Teacher prompts for sandwich."
+    },
+    "L34_1_s5_ok6": {
+      "id": "L34_1_s5_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> sandwich! <short pause> Good job!",
+      "displayText": "HERE! sandwich! Good job!",
+      "style": "Enthusiastic encouragement.",
+      "actingNotes": "13:57 — Teacher celebrates correct choice."
+    },
+    "L34_1_s5_tap6": {
+      "id": "L34_1_s5_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's sandwich.",
+      "displayText": "That's sandwich.",
+      "style": "Affirming tone.",
+      "actingNotes": "13:59 — Teacher confirms sandwich."
+    },
+    "L34_1_s5_i7": {
+      "id": "L34_1_s5_i7",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "cake, cheesecake, cupcake, rice cake, fruitcake",
+      "displayText": "cake, cheesecake, cupcake, rice cake, fruitcake",
+      "style": "Sweet and varied cake review.",
+      "actingNotes": "16:05 — Teacher reviews all cake types."
+    },
+    "L34_1_s5_q7": {
+      "id": "L34_1_s5_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the cake?",
+      "displayText": "Where's the cake?",
+      "style": "Curious rising inflection.",
+      "actingNotes": "16:06 — Teacher prompts for cake."
+    },
+    "L34_1_s5_ok7": {
+      "id": "L34_1_s5_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> cake! <short pause> Good job!",
+      "displayText": "HERE! cake! Good job!",
+      "style": "Enthusiastic celebratory praise.",
+      "actingNotes": "16:08 — Teacher celebrates final correct choice."
+    },
+    "L34_1_s5_tap7": {
+      "id": "L34_1_s5_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's cake.",
+      "displayText": "That's cake.",
+      "style": "Warm final affirming tone.",
+      "actingNotes": "16:10 — Teacher confirms cake and waves goodbye."
+    }
+  }
+}

@@ -1,0 +1,948 @@
+{
+  "lessonId": "L10",
+  "youtubeId": "633kdTFRzV8",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:13:16Z",
+  "lessonSummary": "Lesson 10 introduces everyday vocabulary including lady, guy, colors white, yellow, black and white, clothing like dress, nature like tree and flower, furniture like table, chair, seat, and compounds like treehouse, car seat, coffee table, along with prepositions in and on.",
+  "usageMetadata": {
+    "initial_input_tokens": 66081,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 59016
+      },
+      {
+        "modality": "text",
+        "tokens": 7065
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 66081,
+    "total_output_tokens": 8683,
+    "total_thought_tokens": 0,
+    "total_tokens": 74764,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.04153,
+  "clips": {
+    "L10_s0_title": {
+      "id": "L10_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! <short pause> I am Maya. <short pause> Today: <short pause> girls in white dresses, <short pause> white and yellow, <short pause> IN and ON, <short pause> and a treehouse!",
+      "displayText": "Hi! I'm Maya. Today: girls in white dresses, white and yellow, IN and ON, and a treehouse!",
+      "style": "Warm, welcoming, and energetic tone with a bright smile, placing gentle emphasis on prepositions IN and ON.",
+      "actingNotes": "00:00 — Coach Maya smiles warmly at the camera, placing one hand in a fist and the other on top of the table to illustrate IN and ON."
+    },
+    "L10_s1_i0": {
+      "id": "L10_s1_i0",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "A woman, <short pause> a LADY!",
+      "displayText": "A woman, a LADY!",
+      "style": "Friendly and inviting voice tone, gesturing clearly toward a woman on screen.",
+      "actingNotes": "00:35 — Maya gestures gracefully toward the woman on screen while introducing the word lady."
+    },
+    "L10_s1_i1": {
+      "id": "L10_s1_i1",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "A man, <short pause> a GUY! <short pause> A nice guy!",
+      "displayText": "A man, a GUY! A nice guy!",
+      "style": "Enthusiastic and upbeat tone, nodding warmly.",
+      "actingNotes": "00:55 — Maya nods and points toward the man on screen with an encouraging smile."
+    },
+    "L10_s2_i0": {
+      "id": "L10_s2_i0",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "WHITE! <short pause> Like milk!",
+      "displayText": "WHITE! Like milk!",
+      "style": "Bright, clear, and crisp emphasis on the color name.",
+      "actingNotes": "03:00 — Maya points to white items on screen with lively curiosity."
+    },
+    "L10_s2_i1": {
+      "id": "L10_s2_i1",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "YELLOW! <short pause> Like a star!",
+      "displayText": "YELLOW! Like a star!",
+      "style": "Warm and cheerful tone with a rising inflection.",
+      "actingNotes": "07:50 — Maya points upward with a bright smile when introducing yellow."
+    },
+    "L10_s2_i2": {
+      "id": "L10_s2_i2",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "BLACK AND WHITE! <short pause> Look at white paper and black shoes in our room.",
+      "displayText": "BLACK AND WHITE! Look at white paper and black shoes in our room.",
+      "style": "Balanced, descriptive, and measured pace.",
+      "actingNotes": "05:35 — Maya gestures to contrast black and white objects in the setting."
+    },
+    "L10_s3_i0": {
+      "id": "L10_s3_i0",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "A DRESS! <short pause> A white dress! <short pause> Girls in white dresses!",
+      "displayText": "A DRESS! A white dress! Girls in white dresses!",
+      "style": "Playful and descriptive tone, tracing a flowing outline in the air.",
+      "actingNotes": "01:50 — Maya traces the shape of a dress with her hand, smiling broadly."
+    },
+    "L10_s3_i1": {
+      "id": "L10_s3_i1",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "A TREE!",
+      "displayText": "A TREE!",
+      "style": "Grounded, resonant tone with stretched vowel energy.",
+      "actingNotes": "12:42 — Maya stretches her arms wide like branches to depict a tree."
+    },
+    "L10_s3_i2": {
+      "id": "L10_s3_i2",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "A FLOWER! <short pause> A yellow flower, <short pause> a red flower!",
+      "displayText": "A FLOWER! A yellow flower, a red flower!",
+      "style": "Delicate and cheerful tone, cupping fingers into a blooming shape.",
+      "actingNotes": "09:10 — Maya cups her fingers together to mimic a blossoming flower."
+    },
+    "L10_s4_i0": {
+      "id": "L10_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "This is a TABLE!",
+      "displayText": "This is a TABLE!",
+      "style": "Firm, confident voice tapping gently on the desk.",
+      "actingNotes": "17:23 — Maya taps the real classroom table next to her with clear pronunciation."
+    },
+    "L10_s4_i1": {
+      "id": "L10_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "This is a CHAIR!",
+      "displayText": "This is a CHAIR!",
+      "style": "Upbeat and clear instructional tone.",
+      "actingNotes": "14:32 — Maya points directly to a chair with an inviting nod."
+    },
+    "L10_s4_i2": {
+      "id": "L10_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "And this is a SEAT! <short pause> A seat on a bus or in a car!",
+      "displayText": "And this is a SEAT! A seat on a bus or in a car!",
+      "style": "Comfortable and explanatory tone, sitting down slightly.",
+      "actingNotes": "16:05 — Maya shifts posture slightly to indicate sitting in a seat."
+    },
+    "L10_s5_i0": {
+      "id": "L10_s5_i0",
+      "role": "contrast_item",
+      "slideIdx": 5,
+      "spoken": "The ball is IN the box.",
+      "displayText": "The ball is IN the box.",
+      "style": "Clear and deliberate emphasis on the preposition IN.",
+      "actingNotes": "18:40 — Maya cups one hand and drops an imaginary object inside."
+    },
+    "L10_s5_i1": {
+      "id": "L10_s5_i1",
+      "role": "contrast_item",
+      "slideIdx": 5,
+      "spoken": "The ball is ON the table.",
+      "displayText": "The ball is ON the table.",
+      "style": "Firm, flat-hand gesture showing surface placement.",
+      "actingNotes": "18:43 — Maya places her flat palm horizontally over the table surface."
+    },
+    "L10_s5_i2": {
+      "id": "L10_s5_i2",
+      "role": "contrast_item",
+      "slideIdx": 5,
+      "spoken": "A girl IN a white dress!",
+      "displayText": "A girl IN a white dress!",
+      "style": "Enthusiastic descriptive tone linking noun and preposition.",
+      "actingNotes": "05:14 — Maya points to an image of a girl wearing a white dress."
+    },
+    "L10_s6_left": {
+      "id": "L10_s6_left",
+      "role": "compound_left",
+      "slideIdx": 6,
+      "spoken": "Look! <short pause> This is a tree.",
+      "displayText": "Look! This is a tree.",
+      "style": "Engaging, curious tone drawing attention to the visual element.",
+      "actingNotes": "12:40 — Maya points upward with a welcoming smile."
+    },
+    "L10_s6_right": {
+      "id": "L10_s6_right",
+      "role": "compound_right",
+      "slideIdx": 6,
+      "spoken": "And this is a house.",
+      "displayText": "And this is a house.",
+      "style": "Friendly and clear instructional pacing.",
+      "actingNotes": "13:58 — Maya outlines a roof shape above her head with her hands."
+    },
+    "L10_s6_res": {
+      "id": "L10_s6_res",
+      "role": "compound_result",
+      "slideIdx": 6,
+      "spoken": "Yes! <short pause> Put them together: <short pause> treehouse!",
+      "displayText": "Yes! Put them together: treehouse!",
+      "style": "Excited, triumphant tone combining both words into one compound.",
+      "actingNotes": "14:03 — Maya claps her hands together joyfully on 'treehouse'."
+    },
+    "L10_s7_left": {
+      "id": "L10_s7_left",
+      "role": "compound_left",
+      "slideIdx": 7,
+      "spoken": "Look! <short pause> This is coffee.",
+      "displayText": "Look! This is coffee.",
+      "style": "Inviting tone with gentle curiosity.",
+      "actingNotes": "18:00 — Maya gestures toward a coffee cup graphic."
+    },
+    "L10_s7_right": {
+      "id": "L10_s7_right",
+      "role": "compound_right",
+      "slideIdx": 7,
+      "spoken": "And this is a table.",
+      "displayText": "And this is a table.",
+      "style": "Clear, steady voice pointing to the table surface.",
+      "actingNotes": "18:04 — Maya mimes a flat table surface with her hands."
+    },
+    "L10_s7_res": {
+      "id": "L10_s7_res",
+      "role": "compound_result",
+      "slideIdx": 7,
+      "spoken": "Yes! <short pause> Put them together: <short pause> coffee table!",
+      "displayText": "Yes! Put them together: coffee table!",
+      "style": "Delighted and encouraging tone.",
+      "actingNotes": "18:08 — Maya brings her hands together to complete the compound word."
+    },
+    "L10_s8_q0": {
+      "id": "L10_s8_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 8,
+      "spoken": "Where is the white dress?",
+      "displayText": "Where's the white dress?",
+      "style": "Curious and rising inflection inviting student interaction.",
+      "actingNotes": "03:51 — Maya tilts her head with an inquiring smile, gesturing open-palmed."
+    },
+    "L10_s8_ok0": {
+      "id": "L10_s8_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 8,
+      "spoken": "HERE! <short pause> White dress! <short pause> Good job!",
+      "displayText": "Here! white dress! Good job!",
+      "style": "Praising and energetic tone with enthusiastic emphasis on HERE.",
+      "actingNotes": "03:55 — Maya points decisively to the correct visual tile with a wide grin."
+    },
+    "L10_s8_tap0": {
+      "id": "L10_s8_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 8,
+      "spoken": "That is white dress.",
+      "displayText": "That's white dress.",
+      "style": "Warm, affirming instructional statement.",
+      "actingNotes": "03:58 — Maya nods approvingly at the camera."
+    },
+    "L10_s8_i0": {
+      "id": "L10_s8_i0",
+      "role": "intro_item",
+      "slideIdx": 8,
+      "spoken": "white dress",
+      "displayText": "white dress",
+      "style": "Clear and steady repetition.",
+      "actingNotes": "03:59 — Maya points clearly to the white dress image."
+    },
+    "L10_s8_q1": {
+      "id": "L10_s8_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 8,
+      "spoken": "Where is the treehouse?",
+      "displayText": "Where's the treehouse?",
+      "style": "Playful and questioning tone.",
+      "actingNotes": "14:05 — Maya raises her eyebrows with engaging curiosity."
+    },
+    "L10_s8_ok1": {
+      "id": "L10_s8_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 8,
+      "spoken": "HERE! <short pause> Treehouse! <short pause> Good job!",
+      "displayText": "Here! treehouse! Good job!",
+      "style": "Upbeat and celebratory tone.",
+      "actingNotes": "14:09 — Maya taps the treehouse image triumphantly."
+    },
+    "L10_s8_tap1": {
+      "id": "L10_s8_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 8,
+      "spoken": "That is treehouse.",
+      "displayText": "That's treehouse.",
+      "style": "Affirming and encouraging statement.",
+      "actingNotes": "14:12 — Maya gives a gentle nod of confirmation."
+    },
+    "L10_s8_i1": {
+      "id": "L10_s8_i1",
+      "role": "intro_item",
+      "slideIdx": 8,
+      "spoken": "treehouse",
+      "displayText": "treehouse",
+      "style": "Clear, crisp pronunciation.",
+      "actingNotes": "14:15 — Maya points directly to the treehouse graphic."
+    },
+    "L10_s8_q2": {
+      "id": "L10_s8_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 8,
+      "spoken": "Where is the car seat?",
+      "displayText": "Where's the car seat?",
+      "style": "Inquiring tone with friendly warmth.",
+      "actingNotes": "17:10 — Maya gestures toward the car seat image with an open hand."
+    },
+    "L10_s8_ok2": {
+      "id": "L10_s8_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 8,
+      "spoken": "HERE! <short pause> Car seat! <short pause> Good job!",
+      "displayText": "Here! car seat! Good job!",
+      "style": "Excited and encouraging praise.",
+      "actingNotes": "17:13 — Maya taps the car seat tile with an energetic smile."
+    },
+    "L10_s8_tap2": {
+      "id": "L10_s8_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 8,
+      "spoken": "That is car seat.",
+      "displayText": "That's car seat.",
+      "style": "Calm, affirming tone.",
+      "actingNotes": "17:15 — Maya nods approvingly."
+    },
+    "L10_s8_i2": {
+      "id": "L10_s8_i2",
+      "role": "intro_item",
+      "slideIdx": 8,
+      "spoken": "car seat",
+      "displayText": "car seat",
+      "style": "Clear and steady repetition.",
+      "actingNotes": "17:18 — Maya points clearly to the car seat."
+    },
+    "L10_s8_q3": {
+      "id": "L10_s8_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 8,
+      "spoken": "Where is the coffee table?",
+      "displayText": "Where's the coffee table?",
+      "style": "Curious and engaging pitch curve.",
+      "actingNotes": "18:10 — Maya points inquiringly toward the coffee table image."
+    },
+    "L10_s8_ok3": {
+      "id": "L10_s8_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 8,
+      "spoken": "HERE! <short pause> Coffee table! <short pause> Good job!",
+      "displayText": "Here! coffee table! Good job!",
+      "style": "Upbeat and celebratory tone.",
+      "actingNotes": "18:12 — Maya taps the coffee table tile with enthusiasm."
+    },
+    "L10_s8_tap3": {
+      "id": "L10_s8_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 8,
+      "spoken": "That is coffee table.",
+      "displayText": "That's coffee table.",
+      "style": "Affirming instructional tone.",
+      "actingNotes": "18:14 — Maya nods with a warm smile."
+    },
+    "L10_s8_i3": {
+      "id": "L10_s8_i3",
+      "role": "intro_item",
+      "slideIdx": 8,
+      "spoken": "coffee table",
+      "displayText": "coffee table",
+      "style": "Clear, steady pronunciation.",
+      "actingNotes": "18:16 — Maya points directly to the coffee table graphic."
+    },
+    "L10_s8_q4": {
+      "id": "L10_s8_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 8,
+      "spoken": "Where is the yellow flower?",
+      "displayText": "Where's the yellow flower?",
+      "style": "Playful and questioning voice tone.",
+      "actingNotes": "09:12 — Maya tilts her head toward the flower image."
+    },
+    "L10_s8_ok4": {
+      "id": "L10_s8_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 8,
+      "spoken": "HERE! <short pause> Yellow flower! <short pause> Good job!",
+      "displayText": "Here! yellow flower! Good job!",
+      "style": "Enthusiastic and joyful praise.",
+      "actingNotes": "09:15 — Maya points directly to the yellow flower with a bright smile."
+    },
+    "L10_s8_tap4": {
+      "id": "L10_s8_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 8,
+      "spoken": "That is yellow flower.",
+      "displayText": "That's yellow flower.",
+      "style": "Warm, affirming statement.",
+      "actingNotes": "09:18 — Maya nods approvingly."
+    },
+    "L10_s8_i4": {
+      "id": "L10_s8_i4",
+      "role": "intro_item",
+      "slideIdx": 8,
+      "spoken": "yellow flower",
+      "displayText": "yellow flower",
+      "style": "Clear, steady pronunciation.",
+      "actingNotes": "09:20 — Maya gestures to the yellow flower graphic."
+    },
+    "L10_s8_q5": {
+      "id": "L10_s8_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 8,
+      "spoken": "Where is the chair?",
+      "displayText": "Where's the chair?",
+      "style": "Inquiring tone with friendly curiosity.",
+      "actingNotes": "14:35 — Maya gestures toward the chair illustration."
+    },
+    "L10_s8_ok5": {
+      "id": "L10_s8_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 8,
+      "spoken": "HERE! <short pause> Chair! <short pause> Good job!",
+      "displayText": "Here! chair! Good job!",
+      "style": "Upbeat and encouraging praise.",
+      "actingNotes": "14:38 — Maya taps the chair image with an encouraging nod."
+    },
+    "L10_s8_tap5": {
+      "id": "L10_s8_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 8,
+      "spoken": "That is chair.",
+      "displayText": "That's chair.",
+      "style": "Affirming instructional tone.",
+      "actingNotes": "14:40 — Maya nods with a smile."
+    },
+    "L10_s8_i5": {
+      "id": "L10_s8_i5",
+      "role": "intro_item",
+      "slideIdx": 8,
+      "spoken": "chair",
+      "displayText": "chair",
+      "style": "Clear, steady pronunciation.",
+      "actingNotes": "14:42 — Maya points directly to the chair."
+    },
+    "L10_s9_intro": {
+      "id": "L10_s9_intro",
+      "role": "review_intro",
+      "slideIdx": 9,
+      "spoken": "Lady, <short pause> guy, <short pause> white, <short pause> yellow, <short pause> black and white, <short pause> dress, <short pause> tree, <short pause> flower, <short pause> table, <short pause> chair, <short pause> seat, <short pause> treehouse, <short pause> car seat, <short pause> coffee table, <short pause> in, <short pause> on. <short pause> Bye!",
+      "displayText": "Lady, guy, white, yellow, black & white, dress, tree, flower, table, chair, seat, treehouse, car seat, coffee table, in, on. Bye!",
+      "style": "Lively, rhythmic summary pace, ending with a warm, cheerful farewell.",
+      "actingNotes": "25:25 — Maya reviews all key vocabulary brightly and waves goodbye with a big smile."
+    },
+    "L10_s9_i0": {
+      "id": "L10_s9_i0",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "lady",
+      "displayText": "lady",
+      "style": "Clear, brisk review pace.",
+      "actingNotes": "00:50 — Maya points to the lady icon in the review grid."
+    },
+    "L10_s9_q0": {
+      "id": "L10_s9_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the lady?",
+      "displayText": "Where's the lady?",
+      "style": "Quick, engaging prompt tone.",
+      "actingNotes": "00:52 — Maya tilts her head toward the lady tile."
+    },
+    "L10_s9_ok0": {
+      "id": "L10_s9_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "HERE! <short pause> Lady! <short pause> Good job!",
+      "displayText": "Here! lady! Good job!",
+      "style": "Enthusiastic and affirming praise.",
+      "actingNotes": "00:54 — Maya taps the lady tile with a smile."
+    },
+    "L10_s9_tap0": {
+      "id": "L10_s9_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is lady.",
+      "displayText": "That's lady.",
+      "style": "Warm confirmation.",
+      "actingNotes": "00:56 — Maya nods approvingly."
+    },
+    "L10_s9_i1": {
+      "id": "L10_s9_i1",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "guy",
+      "displayText": "guy",
+      "style": "Clear, steady review pronunciation.",
+      "actingNotes": "01:00 — Maya points to the guy tile."
+    },
+    "L10_s9_q1": {
+      "id": "L10_s9_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the guy?",
+      "displayText": "Where's the guy?",
+      "style": "Inquiring review prompt.",
+      "actingNotes": "01:02 — Maya gestures toward the guy icon."
+    },
+    "L10_s9_ok1": {
+      "id": "L10_s9_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "HERE! <short pause> Guy! <short pause> Good job!",
+      "displayText": "Here! guy! Good job!",
+      "style": "Upbeat and celebratory praise.",
+      "actingNotes": "01:04 — Maya taps the guy tile."
+    },
+    "L10_s9_tap1": {
+      "id": "L10_s9_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is guy.",
+      "displayText": "That's guy.",
+      "style": "Affirming statement.",
+      "actingNotes": "01:06 — Maya nods with a smile."
+    },
+    "L10_s9_i2": {
+      "id": "L10_s9_i2",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "white",
+      "displayText": "white",
+      "style": "Crisp and bright color review.",
+      "actingNotes": "03:02 — Maya points to the white color sample."
+    },
+    "L10_s9_q2": {
+      "id": "L10_s9_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the white?",
+      "displayText": "Where's the white?",
+      "style": "Curious review prompt.",
+      "actingNotes": "03:05 — Maya gestures toward the white tile."
+    },
+    "L10_s9_ok2": {
+      "id": "L10_s9_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "HERE! <short pause> White! <short pause> Good job!",
+      "displayText": "Here! white! Good job!",
+      "style": "Enthusiastic affirmation.",
+      "actingNotes": "03:08 — Maya taps the white tile."
+    },
+    "L10_s9_tap2": {
+      "id": "L10_s9_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is white.",
+      "displayText": "That's white.",
+      "style": "Warm, encouraging confirmation.",
+      "actingNotes": "03:10 — Maya nods approvingly."
+    },
+    "L10_s9_i3": {
+      "id": "L10_s9_i3",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "yellow",
+      "displayText": "yellow",
+      "style": "Bright, cheerful tone.",
+      "actingNotes": "07:47 — Maya points to the yellow tile."
+    },
+    "L10_s9_q3": {
+      "id": "L10_s9_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the yellow?",
+      "displayText": "Where's the yellow?",
+      "style": "Inquiring prompt tone.",
+      "actingNotes": "07:50 — Maya gestures toward the yellow icon."
+    },
+    "L10_s9_ok3": {
+      "id": "L10_s9_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "HERE! <short pause> Yellow! <short pause> Good job!",
+      "displayText": "Here! yellow! Good job!",
+      "style": "Upbeat praise.",
+      "actingNotes": "07:52 — Maya taps the yellow tile."
+    },
+    "L10_s9_tap3": {
+      "id": "L10_s9_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is yellow.",
+      "displayText": "That's yellow.",
+      "style": "Affirming confirmation.",
+      "actingNotes": "07:55 — Maya nods with a smile."
+    },
+    "L10_s9_i4": {
+      "id": "L10_s9_i4",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "black and white",
+      "displayText": "black & white",
+      "style": "Clear and steady pace.",
+      "actingNotes": "05:35 — Maya points to the black and white tile."
+    },
+    "L10_s9_q4": {
+      "id": "L10_s9_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the black and white?",
+      "displayText": "Where's the black & white?",
+      "style": "Inquiring review prompt.",
+      "actingNotes": "05:38 — Maya gestures toward the icon."
+    },
+    "L10_s9_ok4": {
+      "id": "L10_s9_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "HERE! <short pause> Black and white! <short pause> Good job!",
+      "displayText": "Here! black & white! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "05:40 — Maya taps the tile."
+    },
+    "L10_s9_tap4": {
+      "id": "L10_s9_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is black and white.",
+      "displayText": "That's black & white.",
+      "style": "Affirming confirmation.",
+      "actingNotes": "05:43 — Maya nods approvingly."
+    },
+    "L10_s9_i5": {
+      "id": "L10_s9_i5",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "dress",
+      "displayText": "dress",
+      "style": "Clear, steady pronunciation.",
+      "actingNotes": "01:55 — Maya points to the dress icon."
+    },
+    "L10_s9_q5": {
+      "id": "L10_s9_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the dress?",
+      "displayText": "Where's the dress?",
+      "style": "Inquiring prompt tone.",
+      "actingNotes": "01:58 — Maya gestures toward the dress tile."
+    },
+    "L10_s9_ok5": {
+      "id": "L10_s9_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "HERE! <short pause> Dress! <short pause> Good job!",
+      "displayText": "Here! dress! Good job!",
+      "style": "Upbeat praise.",
+      "actingNotes": "02:00 — Maya taps the dress tile."
+    },
+    "L10_s9_tap5": {
+      "id": "L10_s9_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is dress.",
+      "displayText": "That's dress.",
+      "style": "Warm confirmation.",
+      "actingNotes": "02:02 — Maya nods with a smile."
+    },
+    "L10_s9_i6": {
+      "id": "L10_s9_i6",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "tree",
+      "displayText": "tree",
+      "style": "Grounded, clear voice.",
+      "actingNotes": "12:45 — Maya points to the tree icon."
+    },
+    "L10_s9_q6": {
+      "id": "L10_s9_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the tree?",
+      "displayText": "Where's the tree?",
+      "style": "Curious review prompt.",
+      "actingNotes": "12:48 — Maya gestures toward the tree tile."
+    },
+    "L10_s9_ok6": {
+      "id": "L10_s9_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "HERE! <short pause> Tree! <short pause> Good job!",
+      "displayText": "Here! tree! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "12:50 — Maya taps the tree tile."
+    },
+    "L10_s9_tap6": {
+      "id": "L10_s9_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is tree.",
+      "displayText": "That's tree.",
+      "style": "Affirming confirmation.",
+      "actingNotes": "12:52 — Maya nods approvingly."
+    },
+    "L10_s9_i7": {
+      "id": "L10_s9_i7",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "flower",
+      "displayText": "flower",
+      "style": "Delicate and clear tone.",
+      "actingNotes": "09:14 — Maya points to the flower icon."
+    },
+    "L10_s9_q7": {
+      "id": "L10_s9_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the flower?",
+      "displayText": "Where's the flower?",
+      "style": "Inquiring prompt tone.",
+      "actingNotes": "09:16 — Maya gestures toward the flower tile."
+    },
+    "L10_s9_ok7": {
+      "id": "L10_s9_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "HERE! <short pause> Flower! <short pause> Good job!",
+      "displayText": "Here! flower! Good job!",
+      "style": "Upbeat praise.",
+      "actingNotes": "09:18 — Maya taps the flower tile."
+    },
+    "L10_s9_tap7": {
+      "id": "L10_s9_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is flower.",
+      "displayText": "That's flower.",
+      "style": "Warm confirmation.",
+      "actingNotes": "09:20 — Maya nods with a smile."
+    },
+    "L10_s9_i8": {
+      "id": "L10_s9_i8",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "table",
+      "displayText": "table",
+      "style": "Firm, steady voice.",
+      "actingNotes": "17:25 — Maya points to the table icon."
+    },
+    "L10_s9_q8": {
+      "id": "L10_s9_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the table?",
+      "displayText": "Where's the table?",
+      "style": "Inquiring prompt tone.",
+      "actingNotes": "17:28 — Maya gestures toward the table tile."
+    },
+    "L10_s9_ok8": {
+      "id": "L10_s9_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "HERE! <short pause> Table! <short pause> Good job!",
+      "displayText": "Here! table! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "17:30 — Maya taps the table tile."
+    },
+    "L10_s9_tap8": {
+      "id": "L10_s9_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is table.",
+      "displayText": "That's table.",
+      "style": "Affirming confirmation.",
+      "actingNotes": "17:32 — Maya nods approvingly."
+    },
+    "L10_s9_i9": {
+      "id": "L10_s9_i9",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "chair or seat",
+      "displayText": "chair or seat",
+      "style": "Clear and steady pace.",
+      "actingNotes": "14:35 — Maya points to the chair/seat icon."
+    },
+    "L10_s9_q9": {
+      "id": "L10_s9_q9",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the chair?",
+      "displayText": "Where's the chair?",
+      "style": "Inquiring prompt tone.",
+      "actingNotes": "14:38 — Maya gestures toward the chair tile."
+    },
+    "L10_s9_ok9": {
+      "id": "L10_s9_ok9",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "HERE! <short pause> Chair! <short pause> Good job!",
+      "displayText": "Here! chair! Good job!",
+      "style": "Upbeat praise.",
+      "actingNotes": "14:40 — Maya taps the chair tile."
+    },
+    "L10_s9_tap9": {
+      "id": "L10_s9_tap9",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is chair.",
+      "displayText": "That's chair.",
+      "style": "Warm confirmation.",
+      "actingNotes": "14:42 — Maya nods with a smile."
+    },
+    "L10_s9_i10": {
+      "id": "L10_s9_i10",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "treehouse",
+      "displayText": "treehouse",
+      "style": "Clear compound pronunciation.",
+      "actingNotes": "14:10 — Maya points to the treehouse icon."
+    },
+    "L10_s9_q10": {
+      "id": "L10_s9_q10",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the treehouse?",
+      "displayText": "Where's the treehouse?",
+      "style": "Inquiring prompt tone.",
+      "actingNotes": "14:13 — Maya gestures toward the treehouse tile."
+    },
+    "L10_s9_ok10": {
+      "id": "L10_s9_ok10",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "HERE! <short pause> Treehouse! <short pause> Good job!",
+      "displayText": "Here! treehouse! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "14:16 — Maya taps the treehouse tile."
+    },
+    "L10_s9_tap10": {
+      "id": "L10_s9_tap10",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is treehouse.",
+      "displayText": "That's treehouse.",
+      "style": "Affirming confirmation.",
+      "actingNotes": "14:18 — Maya nods approvingly."
+    },
+    "L10_s9_i11": {
+      "id": "L10_s9_i11",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "car seat",
+      "displayText": "car seat",
+      "style": "Clear compound pronunciation.",
+      "actingNotes": "17:15 — Maya points to the car seat icon."
+    },
+    "L10_s9_q11": {
+      "id": "L10_s9_q11",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the car seat?",
+      "displayText": "Where's the car seat?",
+      "style": "Inquiring prompt tone.",
+      "actingNotes": "17:18 — Maya gestures toward the car seat tile."
+    },
+    "L10_s9_ok11": {
+      "id": "L10_s9_ok11",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "HERE! <short pause> Car seat! <short pause> Good job!",
+      "displayText": "Here! car seat! Good job!",
+      "style": "Upbeat praise.",
+      "actingNotes": "17:20 — Maya taps the car seat tile."
+    },
+    "L10_s9_tap11": {
+      "id": "L10_s9_tap11",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is car seat.",
+      "displayText": "That's car seat.",
+      "style": "Warm confirmation.",
+      "actingNotes": "17:22 — Maya nods with a smile."
+    },
+    "L10_s9_i12": {
+      "id": "L10_s9_i12",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "coffee table",
+      "displayText": "coffee table",
+      "style": "Clear compound pronunciation.",
+      "actingNotes": "18:12 — Maya points to the coffee table icon."
+    },
+    "L10_s9_q12": {
+      "id": "L10_s9_q12",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the coffee table?",
+      "displayText": "Where's the coffee table?",
+      "style": "Inquiring prompt tone.",
+      "actingNotes": "18:15 — Maya gestures toward the coffee table tile."
+    },
+    "L10_s9_ok12": {
+      "id": "L10_s9_ok12",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "HERE! <short pause> Coffee table! <short pause> Good job!",
+      "displayText": "Here! coffee table! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "18:18 — Maya taps the coffee table tile."
+    },
+    "L10_s9_tap12": {
+      "id": "L10_s9_tap12",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is coffee table.",
+      "displayText": "That's coffee table.",
+      "style": "Affirming confirmation.",
+      "actingNotes": "18:20 — Maya nods approvingly."
+    },
+    "L10_s9_i13": {
+      "id": "L10_s9_i13",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "in, on",
+      "displayText": "in, on",
+      "style": "Clear, contrasting preposition emphasis.",
+      "actingNotes": "18:48 — Maya gestures with fist (in) and flat hand (on)."
+    },
+    "L10_s9_q13": {
+      "id": "L10_s9_q13",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Tap: <short pause> IN!",
+      "displayText": "Tap: in!",
+      "style": "Energetic and encouraging prompt.",
+      "actingNotes": "18:52 — Maya points to the 'in' icon with a lively smile."
+    },
+    "L10_s9_ok13": {
+      "id": "L10_s9_ok13",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "HERE! <short pause> In! <short pause> Good job!",
+      "displayText": "Here! in! Good job!",
+      "style": "Upbeat celebratory praise.",
+      "actingNotes": "18:55 — Maya taps the 'in' tile triumphantly."
+    },
+    "L10_s9_tap13": {
+      "id": "L10_s9_tap13",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is in.",
+      "displayText": "That's in.",
+      "style": "Warm concluding confirmation.",
+      "actingNotes": "18:58 — Maya nods with a final encouraging smile."
+    }
+  }
+}

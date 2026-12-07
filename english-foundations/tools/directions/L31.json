@@ -1,0 +1,588 @@
+{
+  "lessonId": "L31",
+  "youtubeId": "rueuUuKjdWs",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:15:00Z",
+  "lessonSummary": "Lesson 31 covers foundational everyday places and tasks including see, place, work, church, school, home, schoolwork, and homework.",
+  "usageMetadata": {
+    "initial_input_tokens": 61687,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 57072
+      },
+      {
+        "modality": "text",
+        "tokens": 4615
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 61687,
+    "total_output_tokens": 4926,
+    "total_thought_tokens": 0,
+    "total_tokens": 66613,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03082,
+  "clips": {
+    "L31_s0_title": {
+      "id": "L31_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! I SEE you! Today: PLACES we go, WORK, SCHOOL, CHURCH, HOME, plus schoolwork and homework!",
+      "displayText": "Hi! I see you! Today: Places we go, work, school, church, home, plus schoolwork and homework!",
+      "style": "Warm, welcoming tone with bright, inviting pitch on greetings and clear emphasis on vocabulary words.",
+      "actingNotes": "00:00 — Maya smiles warmly, gestures outward from eyes with two fingers on 'SEE', and introduces lesson topics with friendly energy."
+    },
+    "L31_s1_i0": {
+      "id": "L31_s1_i0",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "work",
+      "displayText": "work",
+      "style": "Clear, steady voice with professional intonation.",
+      "actingNotes": "00:09 — Maya points to the word on screen with a calm, inviting expression."
+    },
+    "L31_s1_i1": {
+      "id": "L31_s1_i1",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "school",
+      "displayText": "school",
+      "style": "Friendly and distinct pronunciation.",
+      "actingNotes": "00:12 — Maya gestures toward the vocabulary list."
+    },
+    "L31_s2_i0": {
+      "id": "L31_s2_i0",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "church",
+      "displayText": "church",
+      "style": "Warm and clear articulation.",
+      "actingNotes": "00:11 — Maya nods gently while highlighting the word church."
+    },
+    "L31_s2_i1": {
+      "id": "L31_s2_i1",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "home",
+      "displayText": "home",
+      "style": "Cozy, relaxed tone.",
+      "actingNotes": "00:13 — Maya smiles warmly on 'home'."
+    },
+    "L31_s3_left": {
+      "id": "L31_s3_left",
+      "role": "compound_left",
+      "slideIdx": 3,
+      "spoken": "Look! school or home.",
+      "displayText": "Look! School or home.",
+      "style": "Curious and engaging pitch curve with an encouraging tone.",
+      "actingNotes": "01:05 — Maya points toward the slide with an inquiring facial expression."
+    },
+    "L31_s3_right": {
+      "id": "L31_s3_right",
+      "role": "compound_right",
+      "slideIdx": 3,
+      "spoken": "And This is a work.",
+      "displayText": "And this is a work.",
+      "style": "Instructive and clear tone.",
+      "actingNotes": "01:10 — Maya gestures to illustrate workplace concepts."
+    },
+    "L31_s3_res": {
+      "id": "L31_s3_res",
+      "role": "compound_result",
+      "slideIdx": 3,
+      "spoken": "Yes! Put them together: schoolwork. homework.!",
+      "displayText": "Yes! Put them together: schoolwork, homework!",
+      "style": "Enthusiastic and celebratory tone with high energy.",
+      "actingNotes": "02:18 — Maya claps lightly and beams with encouragement."
+    },
+    "L31_s4_q0": {
+      "id": "L31_s4_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the work?",
+      "displayText": "Where's the work?",
+      "style": "Playful, questioning inflection with rising pitch.",
+      "actingNotes": "13:10 — Maya tilts her head with curious engagement."
+    },
+    "L31_s4_ok0": {
+      "id": "L31_s4_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! work! Good job!",
+      "displayText": "Here! Work! Good job!",
+      "style": "Bright, rewarding tone with joyful emphasis on success.",
+      "actingNotes": "13:15 — Maya points firmly to the screen with a proud smile."
+    },
+    "L31_s4_tap0": {
+      "id": "L31_s4_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's work.",
+      "displayText": "That's work.",
+      "style": "Affirming and clear statement.",
+      "actingNotes": "13:18 — Maya nods approvingly."
+    },
+    "L31_s4_i0": {
+      "id": "L31_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "work",
+      "displayText": "work",
+      "style": "Crisp vocabulary presentation tone.",
+      "actingNotes": "13:10 — Maya highlights the target word clearly."
+    },
+    "L31_s4_q1": {
+      "id": "L31_s4_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the school?",
+      "displayText": "Where's the school?",
+      "style": "Inquiring tone with rising inflection.",
+      "actingNotes": "15:15 — Maya glances toward the school imagery with curiosity."
+    },
+    "L31_s4_ok1": {
+      "id": "L31_s4_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! school! Good job!",
+      "displayText": "Here! School! Good job!",
+      "style": "Enthusiastic confirmation tone.",
+      "actingNotes": "15:20 — Maya beams and points directly to the screen."
+    },
+    "L31_s4_tap1": {
+      "id": "L31_s4_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's school.",
+      "displayText": "That's school.",
+      "style": "Calm, confirmatory tone.",
+      "actingNotes": "15:22 — Maya nods with a smile."
+    },
+    "L31_s4_i1": {
+      "id": "L31_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "school",
+      "displayText": "school",
+      "style": "Clear pedagogical pronunciation.",
+      "actingNotes": "15:15 — Maya articulates the word clearly."
+    },
+    "L31_s4_q2": {
+      "id": "L31_s4_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the church?",
+      "displayText": "Where's the church?",
+      "style": "Friendly inquiry with rising curiosity.",
+      "actingNotes": "11:30 — Maya gestures toward church imagery."
+    },
+    "L31_s4_ok2": {
+      "id": "L31_s4_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! church! Good job!",
+      "displayText": "Here! Church! Good job!",
+      "style": "Upbeat praise tone.",
+      "actingNotes": "11:35 — Maya smiles warmly in validation."
+    },
+    "L31_s4_tap2": {
+      "id": "L31_s4_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's church.",
+      "displayText": "That's church.",
+      "style": "Calm affirmation.",
+      "actingNotes": "11:37 — Maya nods gently."
+    },
+    "L31_s4_i2": {
+      "id": "L31_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "church",
+      "displayText": "church",
+      "style": "Clear instructional tone.",
+      "actingNotes": "11:30 — Maya speaks with precise articulation."
+    },
+    "L31_s4_q3": {
+      "id": "L31_s4_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the home?",
+      "displayText": "Where's the home?",
+      "style": "Cozy, questioning tone.",
+      "actingNotes": "17:31 — Maya smiles with gentle curiosity."
+    },
+    "L31_s4_ok3": {
+      "id": "L31_s4_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! home! Good job!",
+      "displayText": "Here! Home! Good job!",
+      "style": "Warm, encouraging praise.",
+      "actingNotes": "17:35 — Maya nods proudly."
+    },
+    "L31_s4_tap3": {
+      "id": "L31_s4_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's home.",
+      "displayText": "That's home.",
+      "style": "Soft, welcoming affirmation.",
+      "actingNotes": "17:38 — Maya smiles warmly."
+    },
+    "L31_s4_i3": {
+      "id": "L31_s4_i3",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "home",
+      "displayText": "home",
+      "style": "Relaxed, clear tone.",
+      "actingNotes": "17:31 — Maya articulates clearly."
+    },
+    "L31_s4_q4": {
+      "id": "L31_s4_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the schoolwork?",
+      "displayText": "Where's the schoolwork?",
+      "style": "Engaged and playful question tone.",
+      "actingNotes": "16:40 — Maya points to the screen inquiringly."
+    },
+    "L31_s4_ok4": {
+      "id": "L31_s4_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! schoolwork! Good job!",
+      "displayText": "Here! Schoolwork! Good job!",
+      "style": "Enthusiastic and celebratory praise.",
+      "actingNotes": "16:45 — Maya smiles brightly and nods."
+    },
+    "L31_s4_tap4": {
+      "id": "L31_s4_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's schoolwork.",
+      "displayText": "That's schoolwork.",
+      "style": "Clear, reassuring confirmation.",
+      "actingNotes": "16:48 — Maya nods approvingly."
+    },
+    "L31_s4_i4": {
+      "id": "L31_s4_i4",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "schoolwork or homework",
+      "displayText": "Schoolwork or homework",
+      "style": "Instructive, contrasting pitch between terms.",
+      "actingNotes": "16:40 — Maya contrasts the two concepts clearly."
+    },
+    "L31_s4_q5": {
+      "id": "L31_s4_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Find: coloring book!",
+      "displayText": "Find: Coloring book!",
+      "style": "Playful, energetic challenge tone.",
+      "actingNotes": "04:05 — Maya points expectantly toward the screen."
+    },
+    "L31_s4_ok5": {
+      "id": "L31_s4_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! coloring book! Good job!",
+      "displayText": "Here! Coloring book! Good job!",
+      "style": "Delighted, rewarding praise.",
+      "actingNotes": "04:10 — Maya beams with encouragement."
+    },
+    "L31_s4_tap5": {
+      "id": "L31_s4_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's coloring book.",
+      "displayText": "That's coloring book.",
+      "style": "Friendly confirmation.",
+      "actingNotes": "04:13 — Maya nods gently."
+    },
+    "L31_s4_i5": {
+      "id": "L31_s4_i5",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "coloring book",
+      "displayText": "Coloring book",
+      "style": "Clear, engaging instructional tone.",
+      "actingNotes": "04:05 — Maya pronounces the vocabulary term distinctly."
+    },
+    "L31_s5_main": {
+      "id": "L31_s5_main",
+      "role": "tpr",
+      "slideIdx": 5,
+      "spoken": "Do you SEE my phone? Yes! Do you SEE schoolwork on your desk? Yes! And after school... go HOME and do homework! Bye, see you!",
+      "displayText": "Do you see my phone? Yes! Do you see schoolwork on your desk? Yes! And after school... go home and do homework! Bye, see you!",
+      "style": "Conversational, highly engaging TPR tone with warm gestures and natural pauses.",
+      "actingNotes": "16:30 — Maya interacts directly with the viewer, pointing to her eyes on 'SEE' and waving cheerfully at the end."
+    },
+    "L31_s6_intro": {
+      "id": "L31_s6_intro",
+      "role": "review_intro",
+      "slideIdx": 6,
+      "spoken": "See, place, work, church, school, home, schoolwork, homework! Bye, see you!",
+      "displayText": "See, place, work, church, school, home, schoolwork, homework! Bye, see you!",
+      "style": "Upbeat, summary review tone with brisk, cheerful pacing.",
+      "actingNotes": "24:00 — Maya reviews all target vocabulary with lively gestures and a parting wave."
+    },
+    "L31_s6_i0": {
+      "id": "L31_s6_i0",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "see",
+      "displayText": "see",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "24:13 — Maya points to her eyes."
+    },
+    "L31_s6_q0": {
+      "id": "L31_s6_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the see?",
+      "displayText": "Where's the see?",
+      "style": "Playful quiz prompt with rising pitch.",
+      "actingNotes": "24:13 — Maya smiles inquiringly."
+    },
+    "L31_s6_ok0": {
+      "id": "L31_s6_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! see! Good job!",
+      "displayText": "Here! See! Good job!",
+      "style": "Enthusiastic validation.",
+      "actingNotes": "24:13 — Maya nods encouragingly."
+    },
+    "L31_s6_tap0": {
+      "id": "L31_s6_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's see.",
+      "displayText": "That's see.",
+      "style": "Affirming tone.",
+      "actingNotes": "24:13 — Maya confirms with a nod."
+    },
+    "L31_s6_i1": {
+      "id": "L31_s6_i1",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "place",
+      "displayText": "place",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "24:16 — Maya gestures to the surroundings."
+    },
+    "L31_s6_q1": {
+      "id": "L31_s6_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the place?",
+      "displayText": "Where's the place?",
+      "style": "Inquiring quiz tone.",
+      "actingNotes": "24:16 — Maya raises her eyebrows playfully."
+    },
+    "L31_s6_ok1": {
+      "id": "L31_s6_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! place! Good job!",
+      "displayText": "Here! Place! Good job!",
+      "style": "Upbeat praise.",
+      "actingNotes": "24:16 — Maya beams with approval."
+    },
+    "L31_s6_tap1": {
+      "id": "L31_s6_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's place.",
+      "displayText": "That's place.",
+      "style": "Calm confirmation.",
+      "actingNotes": "24:16 — Maya nods gently."
+    },
+    "L31_s6_i2": {
+      "id": "L31_s6_i2",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "work",
+      "displayText": "work",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "24:17 — Maya points to the work icon."
+    },
+    "L31_s6_q2": {
+      "id": "L31_s6_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the work?",
+      "displayText": "Where's the work?",
+      "style": "Curious quiz prompt.",
+      "actingNotes": "24:17 — Maya smiles engagingly."
+    },
+    "L31_s6_ok2": {
+      "id": "L31_s6_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! work! Good job!",
+      "displayText": "Here! Work! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "24:17 — Maya nods approvingly."
+    },
+    "L31_s6_tap2": {
+      "id": "L31_s6_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's work.",
+      "displayText": "That's work.",
+      "style": "Affirming confirmation.",
+      "actingNotes": "24:17 — Maya confirms with a smile."
+    },
+    "L31_s6_i3": {
+      "id": "L31_s6_i3",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "church",
+      "displayText": "church",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "24:20 — Maya points to the church icon."
+    },
+    "L31_s6_q3": {
+      "id": "L31_s6_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the church?",
+      "displayText": "Where's the church?",
+      "style": "Friendly quiz tone.",
+      "actingNotes": "24:20 — Maya looks inquiringly at the viewer."
+    },
+    "L31_s6_ok3": {
+      "id": "L31_s6_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! church! Good job!",
+      "displayText": "Here! Church! Good job!",
+      "style": "Warm, encouraging praise.",
+      "actingNotes": "24:20 — Maya smiles and nods."
+    },
+    "L31_s6_tap3": {
+      "id": "L31_s6_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's church.",
+      "displayText": "That's church.",
+      "style": "Calm confirmation.",
+      "actingNotes": "24:20 — Maya nods gently."
+    },
+    "L31_s6_i4": {
+      "id": "L31_s6_i4",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "school",
+      "displayText": "school",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "24:19 — Maya points to the school icon."
+    },
+    "L31_s6_q4": {
+      "id": "L31_s6_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the school?",
+      "displayText": "Where's the school?",
+      "style": "Inquiring quiz tone.",
+      "actingNotes": "24:19 — Maya smiles with playful curiosity."
+    },
+    "L31_s6_ok4": {
+      "id": "L31_s6_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! school! Good job!",
+      "displayText": "Here! School! Good job!",
+      "style": "Enthusiastic validation.",
+      "actingNotes": "24:19 — Maya beams with encouragement."
+    },
+    "L31_s6_tap4": {
+      "id": "L31_s6_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's school.",
+      "displayText": "That's school.",
+      "style": "Affirming confirmation.",
+      "actingNotes": "24:19 — Maya nods approvingly."
+    },
+    "L31_s6_i5": {
+      "id": "L31_s6_i5",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "home",
+      "displayText": "home",
+      "style": "Warm review pronunciation.",
+      "actingNotes": "24:22 — Maya points to the home icon."
+    },
+    "L31_s6_q5": {
+      "id": "L31_s6_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the home?",
+      "displayText": "Where's the home?",
+      "style": "Cozy, questioning tone.",
+      "actingNotes": "24:22 — Maya smiles warmly."
+    },
+    "L31_s6_ok5": {
+      "id": "L31_s6_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! home! Good job!",
+      "displayText": "Here! Home! Good job!",
+      "style": "Joyful praise.",
+      "actingNotes": "24:22 — Maya nods proudly."
+    },
+    "L31_s6_tap5": {
+      "id": "L31_s6_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's home.",
+      "displayText": "That's home.",
+      "style": "Soft confirmation.",
+      "actingNotes": "24:22 — Maya smiles gently."
+    },
+    "L31_s6_i6": {
+      "id": "L31_s6_i6",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "schoolwork or homework",
+      "displayText": "Schoolwork or homework",
+      "style": "Clear, instructive review tone.",
+      "actingNotes": "24:25 — Maya highlights final task words."
+    },
+    "L31_s6_q6": {
+      "id": "L31_s6_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the schoolwork?",
+      "displayText": "Where's the schoolwork?",
+      "style": "Playful final quiz prompt.",
+      "actingNotes": "24:25 — Maya points to the screen eagerly."
+    },
+    "L31_s6_ok6": {
+      "id": "L31_s6_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! schoolwork! Good job!",
+      "displayText": "Here! Schoolwork! Good job!",
+      "style": "Enthusiastic final celebration.",
+      "actingNotes": "24:30 — Maya smiles broadly and nods."
+    },
+    "L31_s6_tap6": {
+      "id": "L31_s6_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's schoolwork.",
+      "displayText": "That's schoolwork.",
+      "style": "Final confirming affirmation.",
+      "actingNotes": "24:35 — Maya gives a final approving nod and wave."
+    }
+  }
+}

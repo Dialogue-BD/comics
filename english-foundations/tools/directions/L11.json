@@ -1,0 +1,615 @@
+{
+  "lessonId": "L11",
+  "youtubeId": "zyy6f0OKiks",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:13:10Z",
+  "lessonSummary": "Lesson 11 focuses on container and action vocabulary including box, basket, shoebox, basketball, put, putting, drinking, taxi, and Texas, taught through TPR and interactive comprehension checks by Coach Maya.",
+  "usageMetadata": {
+    "initial_input_tokens": 57324,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 4836
+      },
+      {
+        "modality": "video",
+        "tokens": 52488
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 57324,
+    "total_output_tokens": 5251,
+    "total_thought_tokens": 0,
+    "total_tokens": 62575,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03032,
+  "clips": {
+    "L11_s0_title": {
+      "id": "L11_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! I am Maya. Remember IN and ON? <short pause> Today: PUT it in the box or basket!",
+      "displayText": "Hi! I'm Maya. Remember IN and ON? Today: PUT it in the box or basket!",
+      "style": "Warm, inviting pitch curve with friendly curiosity and upbeat pacing as Maya introduces the lesson.",
+      "actingNotes": "00:00 — Maya smiles brightly, welcoming the viewer with a gentle wave and lively voice."
+    },
+    "L11_s1_i0": {
+      "id": "L11_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "a box",
+      "displayText": "a box",
+      "style": "Clear, slightly emphasized on box with a friendly flat-to-rising tone.",
+      "actingNotes": "00:15 — Traces a square box in the air with both index fingers."
+    },
+    "L11_s1_i1": {
+      "id": "L11_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "a basket",
+      "displayText": "a basket",
+      "style": "Warm, rounded tone with a soft bounce on basket.",
+      "actingNotes": "00:20 — Arcs hands overhead like a basket handle."
+    },
+    "L11_s2_main": {
+      "id": "L11_s2_main",
+      "role": "tpr",
+      "slideIdx": 2,
+      "spoken": "Look! I PUT my pen IN the bag. <short pause> I am PUTTING my pen on the table! <short pause> And now... <short pause> I am DRINKING water! <whispers> Drinking!",
+      "displayText": "Look! I PUT my pen IN the bag. I'm PUTTING my pen on the table! And now... I'm DRINKING water! Drinking!",
+      "style": "Enthusiastic narrative pace with distinct contrast stress on PUT, PUTTING, and DRINKING.",
+      "actingNotes": "00:45 — Maya mimes placing a pen into a bag, moving it to the table, and sipping from an imaginary cup."
+    },
+    "L11_s3_left": {
+      "id": "L11_s3_left",
+      "role": "compound_left",
+      "slideIdx": 3,
+      "spoken": "Look! This is a shoe.",
+      "displayText": "Look! This is a shoe.",
+      "style": "Bright and engaging with a rising inflection on shoe.",
+      "actingNotes": "01:10 — Points at a picture of a shoe with an encouraging smile."
+    },
+    "L11_s3_right": {
+      "id": "L11_s3_right",
+      "role": "compound_right",
+      "slideIdx": 3,
+      "spoken": "And this is a box.",
+      "displayText": "And this is a box.",
+      "style": "Friendly and steady, leading naturally into the compound word reveal.",
+      "actingNotes": "01:15 — Gestures smoothly to the box illustration."
+    },
+    "L11_s3_res": {
+      "id": "L11_s3_res",
+      "role": "compound_result",
+      "slideIdx": 3,
+      "spoken": "Yes! Put them together: shoebox!",
+      "displayText": "Yes! Put them together: shoebox!",
+      "style": "Excited, triumphant tone with lively emphasis on shoebox.",
+      "actingNotes": "01:20 — Claps hands together playfully on 'together'."
+    },
+    "L11_s4_left": {
+      "id": "L11_s4_left",
+      "role": "compound_left",
+      "slideIdx": 4,
+      "spoken": "Look! This is a basket.",
+      "displayText": "Look! This is a basket.",
+      "style": "Warm and inviting tone with clear enunciation.",
+      "actingNotes": "01:40 — Points to a basket graphic with a welcoming nod."
+    },
+    "L11_s4_right": {
+      "id": "L11_s4_right",
+      "role": "compound_right",
+      "slideIdx": 4,
+      "spoken": "And this is a ball.",
+      "displayText": "And this is a ball.",
+      "style": "Upbeat and clear, building anticipation.",
+      "actingNotes": "01:45 — Gestures to the ball image."
+    },
+    "L11_s4_res": {
+      "id": "L11_s4_res",
+      "role": "compound_result",
+      "slideIdx": 4,
+      "spoken": "Yes! Put them together: basketball!",
+      "displayText": "Yes! Put them together: basketball!",
+      "style": "Enthusiastic and energetic, with punchy stress on basketball.",
+      "actingNotes": "01:50 — Mimes shooting a basketball hoop with a joyful grin."
+    },
+    "L11_s5_i0": {
+      "id": "L11_s5_i0",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "taxi",
+      "displayText": "taxi",
+      "style": "Crisp, bright tone with a welcoming rise.",
+      "actingNotes": "02:15 — Waves hand outward to mime hailing a cab."
+    },
+    "L11_s5_i1": {
+      "id": "L11_s5_i1",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "Texas",
+      "displayText": "Texas",
+      "style": "Warm, resonant tone emphasizing the regional proper noun.",
+      "actingNotes": "02:22 — Draws a wide circle in the air to represent Texas."
+    },
+    "L11_s6_q0": {
+      "id": "L11_s6_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is the box?",
+      "displayText": "Where's the box?",
+      "style": "Playful, inquisitive pitch curve inviting learner participation.",
+      "actingNotes": "02:40 — Tilts head with a curious expression, looking at the grid."
+    },
+    "L11_s6_ok0": {
+      "id": "L11_s6_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! box! Good job!",
+      "displayText": "Here! box! Good job!",
+      "style": "High-energy, celebratory praise with strong emphasis on HERE.",
+      "actingNotes": "02:43 — Points firmly at the correct box image with an encouraging smile."
+    },
+    "L11_s6_tap0": {
+      "id": "L11_s6_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is box.",
+      "displayText": "That's box.",
+      "style": "Affirming and gentle confirmation tone.",
+      "actingNotes": "02:45 — Nods approvingly at the camera."
+    },
+    "L11_s6_i0": {
+      "id": "L11_s6_i0",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "box",
+      "displayText": "box",
+      "style": "Clean, distinct vocabulary reinforcement.",
+      "actingNotes": "02:47 — Taps the screen location gently."
+    },
+    "L11_s6_q1": {
+      "id": "L11_s6_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is the basket?",
+      "displayText": "Where's the basket?",
+      "style": "Inquisitive and warm prompt tone.",
+      "actingNotes": "02:50 — Gestures openly toward the options."
+    },
+    "L11_s6_ok1": {
+      "id": "L11_s6_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! basket! Good job!",
+      "displayText": "Here! basket! Good job!",
+      "style": "Enthusiastic and joyful affirmation.",
+      "actingNotes": "02:53 — Points directly to the basket with a broad smile."
+    },
+    "L11_s6_tap1": {
+      "id": "L11_s6_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is basket.",
+      "displayText": "That's basket.",
+      "style": "Encouraging and calm validation.",
+      "actingNotes": "02:55 — Nods with a gentle chuckle."
+    },
+    "L11_s6_i1": {
+      "id": "L11_s6_i1",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "basket",
+      "displayText": "basket",
+      "style": "Clear, slow pronunciation for beginner clarity.",
+      "actingNotes": "02:57 — Holds open hand towards the basket icon."
+    },
+    "L11_s6_q2": {
+      "id": "L11_s6_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is the shoebox?",
+      "displayText": "Where's the shoebox?",
+      "style": "Curious, rising inflection keeping learners engaged.",
+      "actingNotes": "03:00 — Tilts head with playful curiosity."
+    },
+    "L11_s6_ok2": {
+      "id": "L11_s6_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! shoebox! Good job!",
+      "displayText": "Here! shoebox! Good job!",
+      "style": "Upbeat praise with strong emphasis on HERE.",
+      "actingNotes": "03:03 — Points eagerly at the shoebox image."
+    },
+    "L11_s6_tap2": {
+      "id": "L11_s6_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is shoebox.",
+      "displayText": "That's shoebox.",
+      "style": "Warm, affirming tone.",
+      "actingNotes": "03:05 — Gives a thumbs-up gesture."
+    },
+    "L11_s6_i2": {
+      "id": "L11_s6_i2",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "shoebox",
+      "displayText": "shoebox",
+      "style": "Crisp compound word enunciation.",
+      "actingNotes": "03:07 — Taps lightly near the word label."
+    },
+    "L11_s6_q3": {
+      "id": "L11_s6_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is the basketball?",
+      "displayText": "Where's the basketball?",
+      "style": "Playful and questioning prompt.",
+      "actingNotes": "03:10 — Mimes a quick dribbling motion with one hand."
+    },
+    "L11_s6_ok3": {
+      "id": "L11_s6_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! basketball! Good job!",
+      "displayText": "Here! basketball! Good job!",
+      "style": "High-energy celebration of correct answer.",
+      "actingNotes": "03:13 — Points directly to the basketball graphic."
+    },
+    "L11_s6_tap3": {
+      "id": "L11_s6_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is basketball.",
+      "displayText": "That's basketball.",
+      "style": "Friendly, confirming tone.",
+      "actingNotes": "03:15 — Nods with a bright smile."
+    },
+    "L11_s6_i3": {
+      "id": "L11_s6_i3",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "basketball",
+      "displayText": "basketball",
+      "style": "Clear, energetic vocabulary focus.",
+      "actingNotes": "03:17 — Gestures towards the basketball display."
+    },
+    "L11_s6_q4": {
+      "id": "L11_s6_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is the taxi?",
+      "displayText": "Where's the taxi?",
+      "style": "Inquisitive, friendly prompt.",
+      "actingNotes": "03:20 — Mimics hailing a taxi briefly."
+    },
+    "L11_s6_ok4": {
+      "id": "L11_s6_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! taxi! Good job!",
+      "displayText": "Here! taxi! Good job!",
+      "style": "Enthusiastic and joyful praise.",
+      "actingNotes": "03:23 — Points clearly to the taxi icon."
+    },
+    "L11_s6_tap4": {
+      "id": "L11_s6_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is taxi.",
+      "displayText": "That's taxi.",
+      "style": "Warm confirmation.",
+      "actingNotes": "03:25 — Nods approvingly."
+    },
+    "L11_s6_i4": {
+      "id": "L11_s6_i4",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "taxi",
+      "displayText": "taxi",
+      "style": "Crisp enunciation.",
+      "actingNotes": "03:27 — Touches screen near the taxi."
+    },
+    "L11_s6_q5": {
+      "id": "L11_s6_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is Texas?",
+      "displayText": "Where is Texas?",
+      "style": "Curious, welcoming pitch curve.",
+      "actingNotes": "03:30 — Gestures broadly toward the map illustration."
+    },
+    "L11_s6_ok5": {
+      "id": "L11_s6_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! Texas! Good job!",
+      "displayText": "Here! Texas! Good job!",
+      "style": "Celebratory, warm praise.",
+      "actingNotes": "03:33 — Points firmly to Texas with a big smile."
+    },
+    "L11_s6_tap5": {
+      "id": "L11_s6_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is Texas.",
+      "displayText": "That's Texas.",
+      "style": "Affirming and calm tone.",
+      "actingNotes": "03:35 — Nods gently."
+    },
+    "L11_s6_i5": {
+      "id": "L11_s6_i5",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "Texas",
+      "displayText": "Texas",
+      "style": "Clear, warm pronunciation.",
+      "actingNotes": "03:37 — Holds hand out towards the graphic."
+    },
+    "L11_s7_intro": {
+      "id": "L11_s7_intro",
+      "role": "review_intro",
+      "slideIdx": 7,
+      "spoken": "Box, basket, shoebox, basketball, put, putting, drinking, taxi, Texas. <short pause> Bye!",
+      "displayText": "Box, basket, shoebox, basketball, put, putting, drinking, taxi, Texas. Bye!",
+      "style": "Upbeat, summary review pacing with a warm, cheerful sign-off.",
+      "actingNotes": "03:45 — Waves goodbye enthusiastically with a bright smile."
+    },
+    "L11_s7_i0": {
+      "id": "L11_s7_i0",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "box, put, putting",
+      "displayText": "box, put, putting",
+      "style": "Clear, structured review tone.",
+      "actingNotes": "03:50 — Points to the review icons sequentially."
+    },
+    "L11_s7_q0": {
+      "id": "L11_s7_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where is the box?",
+      "displayText": "Where's the box?",
+      "style": "Playful review prompt with rising inflection.",
+      "actingNotes": "03:53 — Tilts head inquiringly."
+    },
+    "L11_s7_ok0": {
+      "id": "L11_s7_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! box! Good job!",
+      "displayText": "Here! box! Good job!",
+      "style": "High-energy praise for review.",
+      "actingNotes": "03:55 — Points directly to the box."
+    },
+    "L11_s7_tap0": {
+      "id": "L11_s7_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is box.",
+      "displayText": "That's box.",
+      "style": "Affirming confirmation.",
+      "actingNotes": "03:57 — Nods happily."
+    },
+    "L11_s7_i1": {
+      "id": "L11_s7_i1",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "basket",
+      "displayText": "basket",
+      "style": "Clear review vocabulary word.",
+      "actingNotes": "04:00 — Gestures to the basket."
+    },
+    "L11_s7_q1": {
+      "id": "L11_s7_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where is the basket?",
+      "displayText": "Where's the basket?",
+      "style": "Friendly review inquiry.",
+      "actingNotes": "04:03 — Looks expectantly at the screen."
+    },
+    "L11_s7_ok1": {
+      "id": "L11_s7_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! basket! Good job!",
+      "displayText": "Here! basket! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "04:05 — Points to the basket."
+    },
+    "L11_s7_tap1": {
+      "id": "L11_s7_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is basket.",
+      "displayText": "That's basket.",
+      "style": "Warm validation.",
+      "actingNotes": "04:07 — Gives a approving nod."
+    },
+    "L11_s7_i2": {
+      "id": "L11_s7_i2",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "shoebox",
+      "displayText": "shoebox",
+      "style": "Crisp review pronunciation.",
+      "actingNotes": "04:10 — Points to shoebox."
+    },
+    "L11_s7_q2": {
+      "id": "L11_s7_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where is the shoebox?",
+      "displayText": "Where's the shoebox?",
+      "style": "Inquisitive review prompt.",
+      "actingNotes": "04:13 — Tilts head with curiosity."
+    },
+    "L11_s7_ok2": {
+      "id": "L11_s7_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! shoebox! Good job!",
+      "displayText": "Here! shoebox! Good job!",
+      "style": "Joyful affirmation.",
+      "actingNotes": "04:15 — Points firmly to shoebox."
+    },
+    "L11_s7_tap2": {
+      "id": "L11_s7_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is shoebox.",
+      "displayText": "That's shoebox.",
+      "style": "Friendly confirmation.",
+      "actingNotes": "04:17 — Nods warmly."
+    },
+    "L11_s7_i3": {
+      "id": "L11_s7_i3",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "basketball",
+      "displayText": "basketball",
+      "style": "Energetic review word.",
+      "actingNotes": "04:20 — Gestures to basketball."
+    },
+    "L11_s7_q3": {
+      "id": "L11_s7_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where is the basketball?",
+      "displayText": "Where's the basketball?",
+      "style": "Playful review inquiry.",
+      "actingNotes": "04:23 — Mimes a quick shot."
+    },
+    "L11_s7_ok3": {
+      "id": "L11_s7_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! basketball! Good job!",
+      "displayText": "Here! basketball! Good job!",
+      "style": "High-energy praise.",
+      "actingNotes": "04:25 — Points to basketball."
+    },
+    "L11_s7_tap3": {
+      "id": "L11_s7_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is basketball.",
+      "displayText": "That's basketball.",
+      "style": "Affirming tone.",
+      "actingNotes": "04:27 — Smiles broadly."
+    },
+    "L11_s7_i4": {
+      "id": "L11_s7_i4",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "drinking",
+      "displayText": "drinking",
+      "style": "Warm action verb review.",
+      "actingNotes": "04:30 — Mimes sipping from a cup."
+    },
+    "L11_s7_q4": {
+      "id": "L11_s7_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Find: drinking!",
+      "displayText": "Find: drinking!",
+      "style": "Inquisitive review prompt.",
+      "actingNotes": "04:33 — Gestures invitingly."
+    },
+    "L11_s7_ok4": {
+      "id": "L11_s7_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! drinking! Good job!",
+      "displayText": "Here! drinking! Good job!",
+      "style": "Enthusiastic celebration.",
+      "actingNotes": "04:35 — Points to the drinking icon."
+    },
+    "L11_s7_tap4": {
+      "id": "L11_s7_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is drinking.",
+      "displayText": "That's drinking.",
+      "style": "Warm confirmation.",
+      "actingNotes": "04:37 — Nods happily."
+    },
+    "L11_s7_i5": {
+      "id": "L11_s7_i5",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "taxi",
+      "displayText": "taxi",
+      "style": "Crisp vocabulary review.",
+      "actingNotes": "04:40 — Points to taxi."
+    },
+    "L11_s7_q5": {
+      "id": "L11_s7_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where is the taxi?",
+      "displayText": "Where's the taxi?",
+      "style": "Friendly review prompt.",
+      "actingNotes": "04:43 — Mimics hailing a cab."
+    },
+    "L11_s7_ok5": {
+      "id": "L11_s7_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! taxi! Good job!",
+      "displayText": "Here! taxi! Good job!",
+      "style": "Joyful praise.",
+      "actingNotes": "04:45 — Points to taxi."
+    },
+    "L11_s7_tap5": {
+      "id": "L11_s7_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is taxi.",
+      "displayText": "That's taxi.",
+      "style": "Affirming confirmation.",
+      "actingNotes": "04:47 — Nods approvingly."
+    },
+    "L11_s7_i6": {
+      "id": "L11_s7_i6",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "Texas",
+      "displayText": "Texas",
+      "style": "Warm proper noun review.",
+      "actingNotes": "04:50 — Gestures to Texas."
+    },
+    "L11_s7_q6": {
+      "id": "L11_s7_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where is Texas?",
+      "displayText": "Where is Texas?",
+      "style": "Inquisitive review tone.",
+      "actingNotes": "04:53 — Looks toward the map."
+    },
+    "L11_s7_ok6": {
+      "id": "L11_s7_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! Texas! Good job!",
+      "displayText": "Here! Texas! Good job!",
+      "style": "Enthusiastic final praise.",
+      "actingNotes": "04:55 — Points to Texas with a big smile."
+    },
+    "L11_s7_tap6": {
+      "id": "L11_s7_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is Texas.",
+      "displayText": "That's Texas.",
+      "style": "Warm, concluding validation.",
+      "actingNotes": "04:58 — Waves goodbye cheerfully as the lesson closes."
+    }
+  }
+}

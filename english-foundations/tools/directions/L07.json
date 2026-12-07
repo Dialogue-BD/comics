@@ -1,0 +1,606 @@
+{
+  "lessonId": "L07",
+  "youtubeId": "2xSecbDcf3M",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:12:51Z",
+  "lessonSummary": "Lesson 7 covers everyday nouns and categories including cup, coffee, cup of coffee, drink, animal, thing, movie, and mermaid, taught throughTPR gestures and interactive quizzes.",
+  "usageMetadata": {
+    "initial_input_tokens": 40715,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 4850
+      },
+      {
+        "modality": "video",
+        "tokens": 35865
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 40715,
+    "total_output_tokens": 5191,
+    "total_thought_tokens": 0,
+    "total_tokens": 45906,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.02519,
+  "clips": {
+    "L07_s0_title": {
+      "id": "L07_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! I am Maya. <short pause> Today: a cup of coffee, a drink, animals, things, a movie, and a mermaid!",
+      "displayText": "Hi! I am Maya. Today: a cup of coffee, a drink, animals, things, a movie, and a mermaid!",
+      "style": "Warm, bright introductory tone with an inviting smile and a gentle upward inflection.",
+      "actingNotes": "00:17 — Maya waves cheerfully to the camera while smiling brightly and introducing Lesson 7."
+    },
+    "L07_s1_left": {
+      "id": "L07_s1_left",
+      "role": "compound_left",
+      "slideIdx": 1,
+      "spoken": "Look! This is a cup.",
+      "displayText": "Look! This is a cup.",
+      "style": "Enthusiastic teaching voice, raising pitch on 'Look!' and emphasizing 'cup'.",
+      "actingNotes": "03:30 — Maya holds up a small red cup, pointing directly at it with an inviting expression."
+    },
+    "L07_s1_right": {
+      "id": "L07_s1_right",
+      "role": "compound_right",
+      "slideIdx": 1,
+      "spoken": "And this is a coffee.",
+      "displayText": "And this is a coffee.",
+      "style": "Smooth, warm transition tone, lingering warmly on 'coffee'.",
+      "actingNotes": "01:40 — Maya smiles as she gestures toward the French press filled with dark coffee."
+    },
+    "L07_s1_res": {
+      "id": "L07_s1_res",
+      "role": "compound_result",
+      "slideIdx": 1,
+      "spoken": "Yes! <chuckle> Put them together: a cup of coffee!",
+      "displayText": "Yes! Put them together: a cup of coffee!",
+      "style": "Upbeat, energetic combination prompt with a delighted chuckle.",
+      "actingNotes": "04:30 — Maya beams brightly, bringing her hands together to show the combination."
+    },
+    "L07_s2_i0": {
+      "id": "L07_s2_i0",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "Coffee and water are drinks.",
+      "displayText": "Coffee and water are drinks.",
+      "style": "Clear, informative pace with a gentle nod.",
+      "actingNotes": "02:58 — Maya takes a sip from her mug, demonstrating the action of drinking."
+    },
+    "L07_s2_i1": {
+      "id": "L07_s2_i1",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "Eggs and food.",
+      "displayText": "Eggs and food.",
+      "style": "Casual, explanatory tone contrasting drink with food.",
+      "actingNotes": "04:58 — Maya points toward the table showing food items."
+    },
+    "L07_s3_i0": {
+      "id": "L07_s3_i0",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "A dog is an ANIMAL.",
+      "displayText": "A dog is an animal.",
+      "style": "Warm, declarative cadence with stress on 'animal'.",
+      "actingNotes": "07:08 — Maya opens her palm upward toward the illustration of animals."
+    },
+    "L07_s3_i1": {
+      "id": "L07_s3_i1",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "A phone is a THING.",
+      "displayText": "A phone is a thing.",
+      "style": "Crisp categorization tone with emphasis on 'thing'.",
+      "actingNotes": "07:50 — Maya points to the phone graphic on screen."
+    },
+    "L07_s4_i0": {
+      "id": "L07_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "movie",
+      "displayText": "movie",
+      "style": "Playful, cinematic pitch curve stretching the vowel slightly.",
+      "actingNotes": "05:40 — Maya gestures toward the image of a movie theater with popcorn."
+    },
+    "L07_s4_i1": {
+      "id": "L07_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "mermaid",
+      "displayText": "mermaid",
+      "style": "Delighted, musical curiosity tone.",
+      "actingNotes": "14:36 — Maya smiles widely while introducing the mermaid concept."
+    },
+    "L07_s5_main": {
+      "id": "L07_s5_main",
+      "role": "scene",
+      "slideIdx": 5,
+      "spoken": "Wait, what is THAT?! <short pause> Is that a cat... or a fish? Haha! Not a mermaid, a mer-CAT! Cat plus fish! A silly animal!",
+      "displayText": "Wait, what is THAT?! Is that a cat... or a fish? Haha! Not a mermaid, a mer-CAT! Cat plus fish! A silly animal!",
+      "style": "Playful, humorous tone with exaggerated curiosity, a light laugh, and bouncy energy.",
+      "actingNotes": "15:15 — Maya widens her eyes in mock surprise and chuckles playfully at the silly combination."
+    },
+    "L07_s6_q0": {
+      "id": "L07_s6_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the cup?",
+      "displayText": "Where's the cup?",
+      "style": "Interactive quiz prompt with a high rising inflection.",
+      "actingNotes": "03:31 — Maya holds up the red cup, tilting her head with engaging curiosity."
+    },
+    "L07_s6_ok0": {
+      "id": "L07_s6_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! cup! Good job!",
+      "displayText": "HERE! cup! Good job!",
+      "style": "Enthusiastic reinforcement tone with strong stress on 'HERE'.",
+      "actingNotes": "03:35 — Maya points directly at the cup with an encouraging smile."
+    },
+    "L07_s6_tap0": {
+      "id": "L07_s6_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's cup.",
+      "displayText": "That's cup.",
+      "style": "Affirming, clear statement pace.",
+      "actingNotes": "03:36 — Maya nods approvingly at the camera."
+    },
+    "L07_s6_i0": {
+      "id": "L07_s6_i0",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "cup",
+      "displayText": "cup",
+      "style": "Clear, standalone vocabulary delivery.",
+      "actingNotes": "03:37 — Maya holds the cup steady in her palm."
+    },
+    "L07_s6_q1": {
+      "id": "L07_s6_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the cup of coffee?",
+      "displayText": "Where's the cup of coffee?",
+      "style": "Engaging quiz prompt with an upbeat, questioning pitch curve.",
+      "actingNotes": "04:32 — Maya points to the cup of coffee with a warm smile."
+    },
+    "L07_s6_ok1": {
+      "id": "L07_s6_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! cup of coffee! Good job!",
+      "displayText": "HERE! cup of coffee! Good job!",
+      "style": "Bright, celebratory tone praising the correct answer.",
+      "actingNotes": "04:35 — Maya beams and gives a thumbs-up gesture."
+    },
+    "L07_s6_tap1": {
+      "id": "L07_s6_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's cup of coffee.",
+      "displayText": "That's cup of coffee.",
+      "style": "Satisfied, affirming tone.",
+      "actingNotes": "04:38 — Maya nods gently while holding her mug."
+    },
+    "L07_s6_i1": {
+      "id": "L07_s6_i1",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "cup of coffee",
+      "displayText": "cup of coffee",
+      "style": "Warm, resonant vocabulary repetition.",
+      "actingNotes": "04:40 — Maya presents the cup of coffee clearly."
+    },
+    "L07_s6_q2": {
+      "id": "L07_s6_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the animal?",
+      "displayText": "Where's the animal?",
+      "style": "Inquiring quiz prompt with a bright rising tone.",
+      "actingNotes": "07:10 — Maya gestures toward the animal group collage."
+    },
+    "L07_s6_ok2": {
+      "id": "L07_s6_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! animal! Good job!",
+      "displayText": "HERE! animal! Good job!",
+      "style": "Upbeat, energetic praise.",
+      "actingNotes": "07:20 — Maya points to the animals with an approving nod."
+    },
+    "L07_s6_tap2": {
+      "id": "L07_s6_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's animal.",
+      "displayText": "That's animal.",
+      "style": "Clear, affirming statement.",
+      "actingNotes": "07:22 — Maya smiles warmly."
+    },
+    "L07_s6_i2": {
+      "id": "L07_s6_i2",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "animal",
+      "displayText": "animal",
+      "style": "Friendly vocabulary highlight.",
+      "actingNotes": "07:24 — Maya gestures broadly to the animal illustrations."
+    },
+    "L07_s6_q3": {
+      "id": "L07_s6_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Find: thing!",
+      "displayText": "Find: thing!",
+      "style": "Playful challenge prompt with crisp emphasis.",
+      "actingNotes": "08:04 — Maya points to the array of everyday objects."
+    },
+    "L07_s6_ok3": {
+      "id": "L07_s6_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! thing! Good job!",
+      "displayText": "HERE! thing! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "08:06 — Maya nods energetically and smiles."
+    },
+    "L07_s6_tap3": {
+      "id": "L07_s6_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's thing.",
+      "displayText": "That's thing.",
+      "style": "Calm, affirming tone.",
+      "actingNotes": "08:08 — Maya gestures to the screen."
+    },
+    "L07_s6_i3": {
+      "id": "L07_s6_i3",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "thing",
+      "displayText": "thing",
+      "style": "Clear vocabulary delivery.",
+      "actingNotes": "08:10 — Maya holds an open palm out."
+    },
+    "L07_s6_q4": {
+      "id": "L07_s6_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the movie?",
+      "displayText": "Where's the movie?",
+      "style": "Curious quiz prompt with an inviting pitch.",
+      "actingNotes": "05:37 — Maya points toward the movie scene graphic."
+    },
+    "L07_s6_ok4": {
+      "id": "L07_s6_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! movie! Good job!",
+      "displayText": "HERE! movie! Good job!",
+      "style": "Bright, encouraging praise.",
+      "actingNotes": "05:40 — Maya smiles warmly and nods."
+    },
+    "L07_s6_tap4": {
+      "id": "L07_s6_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's movie.",
+      "displayText": "That's movie.",
+      "style": "Affirming statement.",
+      "actingNotes": "05:42 — Maya gestures toward the screen."
+    },
+    "L07_s6_i4": {
+      "id": "L07_s6_i4",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "movie",
+      "displayText": "movie",
+      "style": "Playful vocabulary presentation.",
+      "actingNotes": "05:45 — Maya highlights the movie graphic."
+    },
+    "L07_s6_q5": {
+      "id": "L07_s6_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the mermaid?",
+      "displayText": "Where's the mermaid?",
+      "style": "Delighted quiz prompt with a rising melodic tone.",
+      "actingNotes": "14:18 — Maya points playfully toward the mermaid illustration."
+    },
+    "L07_s6_ok5": {
+      "id": "L07_s6_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! mermaid! Good job!",
+      "displayText": "HERE! mermaid! Good job!",
+      "style": "Enthusiastic, cheerful reinforcement.",
+      "actingNotes": "14:35 — Maya beams and claps lightly."
+    },
+    "L07_s6_tap5": {
+      "id": "L07_s6_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's mermaid.",
+      "displayText": "That's mermaid.",
+      "style": "Affirming tone.",
+      "actingNotes": "14:44 — Maya nods approvingly."
+    },
+    "L07_s6_i5": {
+      "id": "L07_s6_i5",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "mermaid",
+      "displayText": "mermaid",
+      "style": "Warm vocabulary highlight.",
+      "actingNotes": "14:46 — Maya gestures gracefully."
+    },
+    "L07_s7_intro": {
+      "id": "L07_s7_intro",
+      "role": "review_intro",
+      "slideIdx": 7,
+      "spoken": "Cup, coffee, cup of coffee, drink, animal, thing, movie, mermaid. Bye!",
+      "displayText": "Cup, coffee, cup of coffee, drink, animal, thing, movie, mermaid. Bye!",
+      "style": "Rapid, upbeat review pace ending with a warm, cheerful farewell.",
+      "actingNotes": "15:25 — Maya waves goodbye with a bright, friendly smile as the lesson concludes."
+    },
+    "L07_s7_i0": {
+      "id": "L07_s7_i0",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "cup",
+      "displayText": "cup",
+      "style": "Clear, crisp review word.",
+      "actingNotes": "03:34 — Maya holds up the cup."
+    },
+    "L07_s7_q0": {
+      "id": "L07_s7_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where's the cup?",
+      "displayText": "Where's the cup?",
+      "style": "Engaging review quiz prompt.",
+      "actingNotes": "03:31 — Maya gestures to the cup."
+    },
+    "L07_s7_ok0": {
+      "id": "L07_s7_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! cup! Good job!",
+      "displayText": "HERE! cup! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "03:35 — Maya smiles and nods."
+    },
+    "L07_s7_tap0": {
+      "id": "L07_s7_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That's cup.",
+      "displayText": "That's cup.",
+      "style": "Affirming statement.",
+      "actingNotes": "03:36 — Maya points to the cup."
+    },
+    "L07_s7_i1": {
+      "id": "L07_s7_i1",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "coffee or cup of coffee",
+      "displayText": "coffee or cup of coffee",
+      "style": "Smooth, clear review presentation.",
+      "actingNotes": "04:30 — Maya holds her mug."
+    },
+    "L07_s7_q1": {
+      "id": "L07_s7_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where's the coffee?",
+      "displayText": "Where's the coffee?",
+      "style": "Inquiring review prompt.",
+      "actingNotes": "04:32 — Maya points to the coffee."
+    },
+    "L07_s7_ok1": {
+      "id": "L07_s7_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! coffee! Good job!",
+      "displayText": "HERE! coffee! Good job!",
+      "style": "Bright reinforcement.",
+      "actingNotes": "04:35 — Maya smiles warmly."
+    },
+    "L07_s7_tap1": {
+      "id": "L07_s7_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That's coffee.",
+      "displayText": "That's coffee.",
+      "style": "Affirming tone.",
+      "actingNotes": "04:38 — Maya nods."
+    },
+    "L07_s7_i2": {
+      "id": "L07_s7_i2",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "drink",
+      "displayText": "drink",
+      "style": "Clear review word.",
+      "actingNotes": "02:40 — Maya mimes drinking."
+    },
+    "L07_s7_q2": {
+      "id": "L07_s7_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Find: drink!",
+      "displayText": "Find: drink!",
+      "style": "Playful challenge prompt.",
+      "actingNotes": "02:41 — Maya points to the screen."
+    },
+    "L07_s7_ok2": {
+      "id": "L07_s7_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! drink! Good job!",
+      "displayText": "HERE! drink! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "02:50 — Maya smiles and nods."
+    },
+    "L07_s7_tap2": {
+      "id": "L07_s7_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That's drink.",
+      "displayText": "That's drink.",
+      "style": "Affirming statement.",
+      "actingNotes": "02:52 — Maya gestures to the drink."
+    },
+    "L07_s7_i3": {
+      "id": "L07_s7_i3",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "animal",
+      "displayText": "animal",
+      "style": "Warm review word.",
+      "actingNotes": "07:03 — Maya points to animals."
+    },
+    "L07_s7_q3": {
+      "id": "L07_s7_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where's the animal?",
+      "displayText": "Where's the animal?",
+      "style": "Curious review prompt.",
+      "actingNotes": "07:10 — Maya gestures to the animals."
+    },
+    "L07_s7_ok3": {
+      "id": "L07_s7_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! animal! Good job!",
+      "displayText": "HERE! animal! Good job!",
+      "style": "Bright reinforcement.",
+      "actingNotes": "07:20 — Maya smiles warmly."
+    },
+    "L07_s7_tap3": {
+      "id": "L07_s7_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That's animal.",
+      "displayText": "That's animal.",
+      "style": "Affirming tone.",
+      "actingNotes": "07:22 — Maya nods."
+    },
+    "L07_s7_i4": {
+      "id": "L07_s7_i4",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "thing",
+      "displayText": "thing",
+      "style": "Clear review word.",
+      "actingNotes": "08:05 — Maya gestures to objects."
+    },
+    "L07_s7_q4": {
+      "id": "L07_s7_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Find: thing!",
+      "displayText": "Find: thing!",
+      "style": "Playful challenge prompt.",
+      "actingNotes": "08:06 — Maya points to the screen."
+    },
+    "L07_s7_ok4": {
+      "id": "L07_s7_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! thing! Good job!",
+      "displayText": "HERE! thing! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "08:08 — Maya smiles and nods."
+    },
+    "L07_s7_tap4": {
+      "id": "L07_s7_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That's thing.",
+      "displayText": "That's thing.",
+      "style": "Affirming statement.",
+      "actingNotes": "08:10 — Maya gestures to the object."
+    },
+    "L07_s7_i5": {
+      "id": "L07_s7_i5",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "movie",
+      "displayText": "movie",
+      "style": "Playful review word.",
+      "actingNotes": "05:38 — Maya points to the movie graphic."
+    },
+    "L07_s7_q5": {
+      "id": "L07_s7_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where's the movie?",
+      "displayText": "Where's the movie?",
+      "style": "Engaging review prompt.",
+      "actingNotes": "05:37 — Maya gestures to the screen."
+    },
+    "L07_s7_ok5": {
+      "id": "L07_s7_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! movie! Good job!",
+      "displayText": "HERE! movie! Good job!",
+      "style": "Bright reinforcement.",
+      "actingNotes": "05:40 — Maya smiles warmly."
+    },
+    "L07_s7_tap5": {
+      "id": "L07_s7_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That's movie.",
+      "displayText": "That's movie.",
+      "style": "Affirming tone.",
+      "actingNotes": "05:42 — Maya nods."
+    },
+    "L07_s7_i6": {
+      "id": "L07_s7_i6",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "mermaid",
+      "displayText": "mermaid",
+      "style": "Delighted review word.",
+      "actingNotes": "14:36 — Maya gestures to the mermaid."
+    },
+    "L07_s7_q6": {
+      "id": "L07_s7_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where's the mermaid?",
+      "displayText": "Where's the mermaid?",
+      "style": "Curious review prompt.",
+      "actingNotes": "14:18 — Maya points to the screen."
+    },
+    "L07_s7_ok6": {
+      "id": "L07_s7_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! mermaid! Good job!",
+      "displayText": "HERE! mermaid! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "14:35 — Maya beams and nods."
+    },
+    "L07_s7_tap6": {
+      "id": "L07_s7_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That's mermaid.",
+      "displayText": "That's mermaid.",
+      "style": "Affirming statement.",
+      "actingNotes": "14:44 — Maya smiles warmly."
+    }
+  }
+}

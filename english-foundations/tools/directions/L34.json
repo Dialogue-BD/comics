@@ -1,0 +1,633 @@
+{
+  "lessonId": "L34",
+  "youtubeId": "Z4YbFleYylE",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:15:17Z",
+  "lessonSummary": "Lesson 34 covers object pronouns including him, her, us, and them, along with vocabulary for stuff, trash, garbage, either, and neither.",
+  "usageMetadata": {
+    "initial_input_tokens": 49380,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 44348
+      },
+      {
+        "modality": "text",
+        "tokens": 5032
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 49380,
+    "total_output_tokens": 5441,
+    "total_thought_tokens": 0,
+    "total_tokens": 54821,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.02842,
+  "clips": {
+    "L34_s0_title": {
+      "id": "L34_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! Today: STUFF, TRASH, GARBAGE, and HER, HIM, US, THEM, EITHER, NEITHER!",
+      "displayText": "Hi! Today: STUFF, TRASH, GARBAGE, and HER, HIM, US, THEM, EITHER, NEITHER!",
+      "style": "Bright, welcoming voice with energetic tone and clear vocal emphasis on key words.",
+      "actingNotes": "00:00 — Maya smiles warmly, arms open invitingly, gesturing outward as she introduces the lesson title."
+    },
+    "L34_s1_r0": {
+      "id": "L34_s1_r0",
+      "role": "matrix_row",
+      "slideIdx": 1,
+      "spoken": "he. HIM. Look at Sam. I see HIM!",
+      "displayText": "he. HIM. Look at Sam. I see HIM!",
+      "style": "Clear, direct voice with a friendly inflection on the pronoun and object name.",
+      "actingNotes": "00:09 — Maya tilts her head slightly, pointing to the text on screen with a warm smile."
+    },
+    "L34_s1_r1": {
+      "id": "L34_s1_r1",
+      "role": "matrix_row",
+      "slideIdx": 1,
+      "spoken": "she. HER. Look at Maya. I see HER!",
+      "displayText": "she. HER. Look at Maya. I see HER!",
+      "style": "Upbeat, encouraging tone with crisp articulation on the pronoun.",
+      "actingNotes": "00:10 — Maya gestures gently toward the text appearing on screen, keeping eye contact with the camera."
+    },
+    "L34_s1_r2": {
+      "id": "L34_s1_r2",
+      "role": "matrix_row",
+      "slideIdx": 1,
+      "spoken": "we. US. Maya sees US! For US!",
+      "displayText": "we. US. Maya sees US! For US!",
+      "style": "Enthusiastic and inclusive tone, drawing the listener in.",
+      "actingNotes": "00:11 — Maya brings her hands closer to her chest to emphasize the collective pronoun 'us'."
+    },
+    "L34_s1_r3": {
+      "id": "L34_s1_r3",
+      "role": "matrix_row",
+      "slideIdx": 1,
+      "spoken": "they. THEM. I see Lily & Leo. I see THEM!",
+      "displayText": "they. THEM. I see Lily and Leo. I see THEM!",
+      "style": "Warm, conversational voice with a playful upward lilt on the final word.",
+      "actingNotes": "00:12 — Maya gestures outward to indicate a group, smiling brightly."
+    },
+    "L34_s2_i0": {
+      "id": "L34_s2_i0",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "stuff",
+      "displayText": "stuff",
+      "style": "Casual, descriptive tone with a light, curious emphasis.",
+      "actingNotes": "00:15 — Maya glances to the side where new vocabulary words appear on screen."
+    },
+    "L34_s2_i1": {
+      "id": "L34_s2_i1",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "trash or garbage",
+      "displayText": "trash or garbage",
+      "style": "Slightly playful, pinched tone to contrast with tidy words.",
+      "actingNotes": "00:17 — Maya gestures downward as if pointing to a bin."
+    },
+    "L34_s3_i0": {
+      "id": "L34_s3_i0",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "Tea or coffee? EITHER one is good!",
+      "displayText": "Tea or coffee? EITHER one is good!",
+      "style": "Upbeat, cheerful voice with bright rising inflection on the choice.",
+      "actingNotes": "01:24 — Maya opens her palms happily, demonstrating a positive choice."
+    },
+    "L34_s3_i1": {
+      "id": "L34_s3_i1",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "Not this, not that. NEITHER!",
+      "displayText": "Not this, not that. NEITHER!",
+      "style": "Slightly dismissive, humorous tone with firm closure on the final word.",
+      "actingNotes": "01:25 — Maya shakes her head and crosses her hands flat down to show rejection."
+    },
+    "L34_s4_main": {
+      "id": "L34_s4_main",
+      "role": "tpr",
+      "slideIdx": 4,
+      "spoken": "Where is Sam? Look at HIM! Where is Maya? Look at HER! Where are our pens and books? All our STUFF!",
+      "displayText": "Where is Sam? Look at HIM! Where is Maya? Look at HER! Where are our pens and books? All our STUFF!",
+      "style": "Engaging, inquisitive teacher voice with clear rhythmic pauses.",
+      "actingNotes": "01:28 — Maya uses her hands to frame questions and emphasize pronouns clearly."
+    },
+    "L34_s5_q0": {
+      "id": "L34_s5_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the her?",
+      "displayText": "Where's the her?",
+      "style": "Inquisitive, playful quiz prompt tone with rising inflection.",
+      "actingNotes": "02:00 — Maya tilts her head with an expectant, smiling expression."
+    },
+    "L34_s5_ok0": {
+      "id": "L34_s5_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! her! Good job!",
+      "displayText": "Here! her! Good job!",
+      "style": "Enthusiastic reinforcement voice, celebrating the correct answer.",
+      "actingNotes": "02:01 — Maya nods approvingly with a bright smile."
+    },
+    "L34_s5_tap0": {
+      "id": "L34_s5_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's her.",
+      "displayText": "That's her.",
+      "style": "Affirming, clear statement tone.",
+      "actingNotes": "02:02 — Maya gestures toward the picture card."
+    },
+    "L34_s5_i0": {
+      "id": "L34_s5_i0",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "her",
+      "displayText": "her",
+      "style": "Clear, isolated target word pronunciation.",
+      "actingNotes": "02:03 — Maya enunciates the word distinctly."
+    },
+    "L34_s5_q1": {
+      "id": "L34_s5_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the him?",
+      "displayText": "Where's the him?",
+      "style": "Curious quiz prompt tone with a rising pitch.",
+      "actingNotes": "02:05 — Maya points toward the quiz area playfully."
+    },
+    "L34_s5_ok1": {
+      "id": "L34_s5_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! him! Good job!",
+      "displayText": "Here! him! Good job!",
+      "style": "Upbeat, praising voice.",
+      "actingNotes": "02:06 — Maya claps hands lightly in praise."
+    },
+    "L34_s5_tap1": {
+      "id": "L34_s5_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's him.",
+      "displayText": "That's him.",
+      "style": "Clear, affirming statement.",
+      "actingNotes": "02:07 — Maya gestures clearly to the correct option."
+    },
+    "L34_s5_i1": {
+      "id": "L34_s5_i1",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "him",
+      "displayText": "him",
+      "style": "Precise target word pronunciation.",
+      "actingNotes": "02:08 — Maya smiles while pronouncing the word."
+    },
+    "L34_s5_q2": {
+      "id": "L34_s5_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where are the us?",
+      "displayText": "Where are the us?",
+      "style": "Inquisitive question tone.",
+      "actingNotes": "02:10 — Maya raises her eyebrows in playful curiosity."
+    },
+    "L34_s5_ok2": {
+      "id": "L34_s5_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! us! Good job!",
+      "displayText": "Here! us! Good job!",
+      "style": "Encouraging, bright praise voice.",
+      "actingNotes": "02:11 — Maya smiles warmly at the camera."
+    },
+    "L34_s5_tap2": {
+      "id": "L34_s5_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's us.",
+      "displayText": "That's us.",
+      "style": "Affirming tone.",
+      "actingNotes": "02:12 — Maya nods affirmatively."
+    },
+    "L34_s5_i2": {
+      "id": "L34_s5_i2",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "us",
+      "displayText": "us",
+      "style": "Clear, friendly pronunciation.",
+      "actingNotes": "02:13 — Maya enunciates the pronoun cleanly."
+    },
+    "L34_s5_q3": {
+      "id": "L34_s5_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the them?",
+      "displayText": "Where's the them?",
+      "style": "Curious quiz prompt tone.",
+      "actingNotes": "02:15 — Maya gestures toward the screen options."
+    },
+    "L34_s5_ok3": {
+      "id": "L34_s5_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! them! Good job!",
+      "displayText": "Here! them! Good job!",
+      "style": "Cheerful reinforcement voice.",
+      "actingNotes": "02:16 — Maya gives a thumbs up gesture."
+    },
+    "L34_s5_tap3": {
+      "id": "L34_s5_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's them.",
+      "displayText": "That's them.",
+      "style": "Clear confirming tone.",
+      "actingNotes": "02:17 — Maya points to the correct picture."
+    },
+    "L34_s5_i3": {
+      "id": "L34_s5_i3",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "them",
+      "displayText": "them",
+      "style": "Precise target word pronunciation.",
+      "actingNotes": "02:18 — Maya smiles warmly."
+    },
+    "L34_s5_q4": {
+      "id": "L34_s5_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the stuff?",
+      "displayText": "Where's the stuff?",
+      "style": "Inquisitive quiz prompt tone.",
+      "actingNotes": "02:20 — Maya tilts her head in question."
+    },
+    "L34_s5_ok4": {
+      "id": "L34_s5_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! stuff! Good job!",
+      "displayText": "Here! stuff! Good job!",
+      "style": "Enthusiastic praising voice.",
+      "actingNotes": "02:21 — Maya nods encouragingly."
+    },
+    "L34_s5_tap4": {
+      "id": "L34_s5_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's stuff.",
+      "displayText": "That's stuff.",
+      "style": "Affirming statement tone.",
+      "actingNotes": "02:22 — Maya gestures to the objects."
+    },
+    "L34_s5_i4": {
+      "id": "L34_s5_i4",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "stuff",
+      "displayText": "stuff",
+      "style": "Clear target word articulation.",
+      "actingNotes": "02:23 — Maya smiles brightly."
+    },
+    "L34_s5_q5": {
+      "id": "L34_s5_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the trash?",
+      "displayText": "Where's the trash?",
+      "style": "Playfully curious quiz prompt tone.",
+      "actingNotes": "02:25 — Maya points downward toward an imaginary bin."
+    },
+    "L34_s5_ok5": {
+      "id": "L34_s5_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! trash! Good job!",
+      "displayText": "Here! trash! Good job!",
+      "style": "Upbeat praise voice.",
+      "actingNotes": "02:26 — Maya gives an approving nod."
+    },
+    "L34_s5_tap5": {
+      "id": "L34_s5_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's trash.",
+      "displayText": "That's trash.",
+      "style": "Clear confirming tone.",
+      "actingNotes": "02:27 — Maya gestures to the card."
+    },
+    "L34_s5_i5": {
+      "id": "L34_s5_i5",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "trash or garbage",
+      "displayText": "trash or garbage",
+      "style": "Precise vocabulary presentation voice.",
+      "actingNotes": "02:28 — Maya enunciates clearly with a smile."
+    },
+    "L34_s6_intro": {
+      "id": "L34_s6_intro",
+      "role": "review_intro",
+      "slideIdx": 6,
+      "spoken": "Her, him, us, them, either, neither, stuff, trash, garbage! Bye!",
+      "displayText": "Her, him, us, them, either, neither, stuff, trash, garbage! Bye!",
+      "style": "Energetic, joyful review tone with a warm goodbye sign-off.",
+      "actingNotes": "03:30 — Maya gestures energetically through the review words and waves goodbye."
+    },
+    "L34_s6_i0": {
+      "id": "L34_s6_i0",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "her",
+      "displayText": "her",
+      "style": "Clear, isolated review word pronunciation.",
+      "actingNotes": "03:32 — Maya smiles as the review item appears."
+    },
+    "L34_s6_q0": {
+      "id": "L34_s6_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the her?",
+      "displayText": "Where's the her?",
+      "style": "Inquisitive review quiz prompt.",
+      "actingNotes": "03:33 — Maya points to the review tile."
+    },
+    "L34_s6_ok0": {
+      "id": "L34_s6_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! her! Good job!",
+      "displayText": "Here! her! Good job!",
+      "style": "Enthusiastic praising tone.",
+      "actingNotes": "03:34 — Maya nods happily."
+    },
+    "L34_s6_tap0": {
+      "id": "L34_s6_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's her.",
+      "displayText": "That's her.",
+      "style": "Affirming confirmation.",
+      "actingNotes": "03:35 — Maya gestures to the card."
+    },
+    "L34_s6_i1": {
+      "id": "L34_s6_i1",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "him",
+      "displayText": "him",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "03:36 — Maya smiles brightly."
+    },
+    "L34_s6_q1": {
+      "id": "L34_s6_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the him?",
+      "displayText": "Where's the him?",
+      "style": "Curious review quiz prompt.",
+      "actingNotes": "03:37 — Maya tilts her head inquiringly."
+    },
+    "L34_s6_ok1": {
+      "id": "L34_s6_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! him! Good job!",
+      "displayText": "Here! him! Good job!",
+      "style": "Upbeat praise voice.",
+      "actingNotes": "03:38 — Maya gives a warm nod."
+    },
+    "L34_s6_tap1": {
+      "id": "L34_s6_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's him.",
+      "displayText": "That's him.",
+      "style": "Clear confirming tone.",
+      "actingNotes": "03:39 — Maya points to the picture."
+    },
+    "L34_s6_i2": {
+      "id": "L34_s6_i2",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "us",
+      "displayText": "us",
+      "style": "Friendly review pronunciation.",
+      "actingNotes": "03:40 — Maya smiles warmly."
+    },
+    "L34_s6_q2": {
+      "id": "L34_s6_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where are the us?",
+      "displayText": "Where are the us?",
+      "style": "Inquisitive quiz prompt.",
+      "actingNotes": "03:41 — Maya raises eyebrows playfully."
+    },
+    "L34_s6_ok2": {
+      "id": "L34_s6_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! us! Good job!",
+      "displayText": "Here! us! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "03:42 — Maya nods encouragingly."
+    },
+    "L34_s6_tap2": {
+      "id": "L34_s6_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's us.",
+      "displayText": "That's us.",
+      "style": "Affirming statement.",
+      "actingNotes": "03:43 — Maya gestures to the card."
+    },
+    "L34_s6_i3": {
+      "id": "L34_s6_i3",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "them",
+      "displayText": "them",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "03:44 — Maya smiles brightly."
+    },
+    "L34_s6_q3": {
+      "id": "L34_s6_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the them?",
+      "displayText": "Where's the them?",
+      "style": "Curious review prompt.",
+      "actingNotes": "03:45 — Maya points toward the options."
+    },
+    "L34_s6_ok3": {
+      "id": "L34_s6_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! them! Good job!",
+      "displayText": "Here! them! Good job!",
+      "style": "Cheerful praise voice.",
+      "actingNotes": "03:46 — Maya gives an approving nod."
+    },
+    "L34_s6_tap3": {
+      "id": "L34_s6_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's them.",
+      "displayText": "That's them.",
+      "style": "Clear confirming tone.",
+      "actingNotes": "03:47 — Maya gestures to the correct picture."
+    },
+    "L34_s6_i4": {
+      "id": "L34_s6_i4",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "either",
+      "displayText": "either",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "03:48 — Maya opens palms casually."
+    },
+    "L34_s6_q4": {
+      "id": "L34_s6_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the either?",
+      "displayText": "Where's the either?",
+      "style": "Inquisitive quiz prompt.",
+      "actingNotes": "03:49 — Maya tilts her head inquiringly."
+    },
+    "L34_s6_ok4": {
+      "id": "L34_s6_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! either! Good job!",
+      "displayText": "Here! either! Good job!",
+      "style": "Upbeat praise voice.",
+      "actingNotes": "03:50 — Maya nods encouragingly."
+    },
+    "L34_s6_tap4": {
+      "id": "L34_s6_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's either.",
+      "displayText": "That's either.",
+      "style": "Affirming confirmation.",
+      "actingNotes": "03:51 — Maya points to the card."
+    },
+    "L34_s6_i5": {
+      "id": "L34_s6_i5",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "neither",
+      "displayText": "neither",
+      "style": "Clear review pronunciation with a playful shake.",
+      "actingNotes": "03:52 — Maya shakes her head slightly."
+    },
+    "L34_s6_q5": {
+      "id": "L34_s6_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the neither?",
+      "displayText": "Where's the neither?",
+      "style": "Curious review prompt.",
+      "actingNotes": "03:53 — Maya raises eyebrows inquiringly."
+    },
+    "L34_s6_ok5": {
+      "id": "L34_s6_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! neither! Good job!",
+      "displayText": "Here! neither! Good job!",
+      "style": "Cheerful reinforcement voice.",
+      "actingNotes": "03:54 — Maya nods approvingly."
+    },
+    "L34_s6_tap5": {
+      "id": "L34_s6_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's neither.",
+      "displayText": "That's neither.",
+      "style": "Clear confirming tone.",
+      "actingNotes": "03:55 — Maya points to the correct picture."
+    },
+    "L34_s6_i6": {
+      "id": "L34_s6_i6",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "stuff",
+      "displayText": "stuff",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "03:56 — Maya smiles brightly."
+    },
+    "L34_s6_q6": {
+      "id": "L34_s6_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the stuff?",
+      "displayText": "Where's the stuff?",
+      "style": "Inquisitive quiz prompt.",
+      "actingNotes": "03:57 — Maya tilts her head with a smile."
+    },
+    "L34_s6_ok6": {
+      "id": "L34_s6_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! stuff! Good job!",
+      "displayText": "Here! stuff! Good job!",
+      "style": "Enthusiastic praise voice.",
+      "actingNotes": "03:58 — Maya nods encouragingly."
+    },
+    "L34_s6_tap6": {
+      "id": "L34_s6_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's stuff.",
+      "displayText": "That's stuff.",
+      "style": "Affirming statement.",
+      "actingNotes": "03:59 — Maya gestures to the card."
+    },
+    "L34_s6_i7": {
+      "id": "L34_s6_i7",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "trash or garbage",
+      "displayText": "trash or garbage",
+      "style": "Clear review vocabulary pronunciation.",
+      "actingNotes": "04:00 — Maya enunciates clearly."
+    },
+    "L34_s6_q7": {
+      "id": "L34_s6_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the trash?",
+      "displayText": "Where's the trash?",
+      "style": "Playful final quiz prompt.",
+      "actingNotes": "04:01 — Maya points downward with a smile."
+    },
+    "L34_s6_ok7": {
+      "id": "L34_s6_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! trash! Good job!",
+      "displayText": "Here! trash! Good job!",
+      "style": "Upbeat final praise voice.",
+      "actingNotes": "04:02 — Maya nods happily."
+    },
+    "L34_s6_tap7": {
+      "id": "L34_s6_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's trash.",
+      "displayText": "That's trash.",
+      "style": "Warm, final confirming tone.",
+      "actingNotes": "04:03 — Maya gives a final approving nod and wave."
+    }
+  }
+}

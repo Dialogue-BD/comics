@@ -1,0 +1,579 @@
+{
+  "lessonId": "L29.1",
+  "youtubeId": "QYfJD3iQnHo",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:14:50Z",
+  "lessonSummary": "Coach Maya guides beginners through sports vocabulary including volleyball, hockey, baseball, golf, tennis, tennis shoes, and net with interactive drills.",
+  "usageMetadata": {
+    "initial_input_tokens": 21800,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 17209
+      },
+      {
+        "modality": "text",
+        "tokens": 4591
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 21800,
+    "total_output_tokens": 5110,
+    "total_thought_tokens": 0,
+    "total_tokens": 26910,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.01931,
+  "clips": {
+    "L29_1_s0_title": {
+      "id": "L29_1_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! <short pause> 7 minutes of sports! <short pause> Volleyball, hockey, ice hockey, baseball, golf, tennis, net, and tennis shoes!",
+      "displayText": "Hi! 7 minutes of sports! Volleyball, hockey, ice hockey, baseball, golf, tennis, net, and tennis shoes!",
+      "style": "Bright, enthusiastic, and welcoming tone with clear enunciations and high energy to hook beginners.",
+      "actingNotes": "00:00 — smiles warmly at camera, mimics throwing a ball with an upbeat, welcoming pitch."
+    },
+    "L29_1_s1_i0": {
+      "id": "L29_1_s1_i0",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "volleyball",
+      "displayText": "volleyball",
+      "style": "Energetic and descriptive, emphasizing the first syllable with a slightly rising pitch.",
+      "actingNotes": "00:03 — mimes bumping a volleyball overhead with both hands."
+    },
+    "L29_1_s1_i1": {
+      "id": "L29_1_s1_i1",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "hockey <short pause> or ice hockey",
+      "displayText": "hockey or ice hockey",
+      "style": "Playful and rhythmic, contrasting the two terms with a clear, steady pace.",
+      "actingNotes": "00:55 — holds a stick low, sweeping left and right to mime hockey."
+    },
+    "L29_1_s1_i2": {
+      "id": "L29_1_s1_i2",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "baseball",
+      "displayText": "baseball",
+      "style": "Punchy and exciting with a strong emphasis on the first syllable.",
+      "actingNotes": "01:03 — mimes holding a bat over the shoulder and swinging forward."
+    },
+    "L29_1_s2_i0": {
+      "id": "L29_1_s2_i0",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "golf. <short pause> golfer. <short pause> golfing.",
+      "displayText": "golf. golfer. golfing.",
+      "style": "Clear, deliberate pronunciation with a steady downward rhythm on each related word form.",
+      "actingNotes": "05:25 — mimes putting gently downward toward the floor."
+    },
+    "L29_1_s2_i1": {
+      "id": "L29_1_s2_i1",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "tennis",
+      "displayText": "tennis",
+      "style": "Bouncy and upbeat, with crisp articulation of both syllables.",
+      "actingNotes": "02:56 — mimes swinging a tennis racket with a forehand motion."
+    },
+    "L29_1_s2_i2": {
+      "id": "L29_1_s2_i2",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "tennis shoes",
+      "displayText": "tennis shoes",
+      "style": "Friendly, conversational tone with emphasis on shoes.",
+      "actingNotes": "03:45 — points down toward real sneakers or shoes."
+    },
+    "L29_1_s2_i3": {
+      "id": "L29_1_s2_i3",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "net",
+      "displayText": "net",
+      "style": "Short, crisp, and focused, emphasizing the final consonant.",
+      "actingNotes": "04:15 — crosses fingers like a mesh pattern to illustrate a net."
+    },
+    "L29_1_s3_q0": {
+      "id": "L29_1_s3_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the volleyball?",
+      "displayText": "Where's the volleyball?",
+      "style": "Inquisitive and playful with a rising inflection at the end.",
+      "actingNotes": "02:43 — tilts head with curious expression, gesturing toward the grid."
+    },
+    "L29_1_s3_ok0": {
+      "id": "L29_1_s3_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! <short pause> volleyball! <short pause> Good job!",
+      "displayText": "HERE! volleyball! Good job!",
+      "style": "Triumphant and encouraging, with strong stress on HERE and an approving tone.",
+      "actingNotes": "02:44 — points excitedly at the correct grid tile with a bright smile."
+    },
+    "L29_1_s3_tap0": {
+      "id": "L29_1_s3_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's volleyball.",
+      "displayText": "That's volleyball.",
+      "style": "Affirming and clear, confirming the correct answer with satisfaction.",
+      "actingNotes": "02:44 — nods approvingly at the highlighted tile."
+    },
+    "L29_1_s3_i0": {
+      "id": "L29_1_s3_i0",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "volleyball",
+      "displayText": "volleyball",
+      "style": "Clear and steady single-word confirmation.",
+      "actingNotes": "02:45 — points directly at the icon."
+    },
+    "L29_1_s3_q1": {
+      "id": "L29_1_s3_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the ice hockey?",
+      "displayText": "Where's the ice hockey?",
+      "style": "Playful and curious, raising pitch on ice hockey.",
+      "actingNotes": "02:49 — tilts head inquiringly toward the ice hockey tile."
+    },
+    "L29_1_s3_ok1": {
+      "id": "L29_1_s3_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! <short pause> ice hockey! <short pause> Good job!",
+      "displayText": "HERE! ice hockey! Good job!",
+      "style": "Enthusiastic and upbeat, emphasizing HERE.",
+      "actingNotes": "02:50 — taps the correct tile with a big smile."
+    },
+    "L29_1_s3_tap1": {
+      "id": "L29_1_s3_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's ice hockey.",
+      "displayText": "That's ice hockey.",
+      "style": "Reassuring and instructional tone.",
+      "actingNotes": "02:51 — nods gently."
+    },
+    "L29_1_s3_i1": {
+      "id": "L29_1_s3_i1",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "ice hockey",
+      "displayText": "ice hockey",
+      "style": "Clear and focused pronunciation.",
+      "actingNotes": "02:52 — points to the ice hockey image."
+    },
+    "L29_1_s3_q2": {
+      "id": "L29_1_s3_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the baseball?",
+      "displayText": "Where's the baseball?",
+      "style": "Inquisitive and engaging tone.",
+      "actingNotes": "02:38 — gestures toward the baseball option."
+    },
+    "L29_1_s3_ok2": {
+      "id": "L29_1_s3_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! <short pause> baseball! <short pause> Good job!",
+      "displayText": "HERE! baseball! Good job!",
+      "style": "Warm, celebrating tone with strong stress on HERE.",
+      "actingNotes": "02:40 — points enthusiastically at the correct option."
+    },
+    "L29_1_s3_tap2": {
+      "id": "L29_1_s3_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's baseball.",
+      "displayText": "That's baseball.",
+      "style": "Affirming and steady voice.",
+      "actingNotes": "02:41 — nods with a smile."
+    },
+    "L29_1_s3_i2": {
+      "id": "L29_1_s3_i2",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "baseball",
+      "displayText": "baseball",
+      "style": "Crisp, clear vocabulary repetition.",
+      "actingNotes": "02:42 — points to the baseball icon."
+    },
+    "L29_1_s3_q3": {
+      "id": "L29_1_s3_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the golf?",
+      "displayText": "Where's the golf?",
+      "style": "Curious and upbeat questioning tone.",
+      "actingNotes": "06:30 — gestures toward the golf option."
+    },
+    "L29_1_s3_ok3": {
+      "id": "L29_1_s3_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! <short pause> golf! <short pause> Good job!",
+      "displayText": "HERE! golf! Good job!",
+      "style": "Excited and encouraging, emphasizing HERE.",
+      "actingNotes": "06:31 — taps the correct tile with approval."
+    },
+    "L29_1_s3_tap3": {
+      "id": "L29_1_s3_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's golf.",
+      "displayText": "That's golf.",
+      "style": "Calm and confirming tone.",
+      "actingNotes": "06:32 — nods gently."
+    },
+    "L29_1_s3_i3": {
+      "id": "L29_1_s3_i3",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "golf, <short pause> golfer, <short pause> golfing",
+      "displayText": "golf, golfer, golfing",
+      "style": "Rhythmic and educational, highlighting word variations.",
+      "actingNotes": "06:33 — points to the golf icons sequentially."
+    },
+    "L29_1_s3_q4": {
+      "id": "L29_1_s3_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the tennis?",
+      "displayText": "Where's the tennis?",
+      "style": "Playful questioning with rising inflection.",
+      "actingNotes": "06:45 — gestures toward the tennis option."
+    },
+    "L29_1_s3_ok4": {
+      "id": "L29_1_s3_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! <short pause> tennis! <short pause> Good job!",
+      "displayText": "HERE! tennis! Good job!",
+      "style": "Upbeat and supportive with emphasis on HERE.",
+      "actingNotes": "06:46 — points brightly at the correct tile."
+    },
+    "L29_1_s3_tap4": {
+      "id": "L29_1_s3_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's tennis.",
+      "displayText": "That's tennis.",
+      "style": "Affirming and friendly confirmation.",
+      "actingNotes": "06:47 — nods with a smile."
+    },
+    "L29_1_s3_i4": {
+      "id": "L29_1_s3_i4",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "tennis",
+      "displayText": "tennis",
+      "style": "Clear single-word pronunciation.",
+      "actingNotes": "06:48 — points to the tennis image."
+    },
+    "L29_1_s3_q5": {
+      "id": "L29_1_s3_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where are the tennis shoes?",
+      "displayText": "Where are the tennis shoes?",
+      "style": "Curious and engaging tone.",
+      "actingNotes": "06:52 — gestures toward the tennis shoes."
+    },
+    "L29_1_s3_ok5": {
+      "id": "L29_1_s3_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! <short pause> tennis shoes! <short pause> Good job!",
+      "displayText": "HERE! tennis shoes! Good job!",
+      "style": "Enthusiastic and rewarding, emphasizing HERE.",
+      "actingNotes": "06:54 — taps the correct tile excitedly."
+    },
+    "L29_1_s3_tap5": {
+      "id": "L29_1_s3_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's tennis shoes.",
+      "displayText": "That's tennis shoes.",
+      "style": "Clear and confirming tone.",
+      "actingNotes": "06:55 — nods approvingly."
+    },
+    "L29_1_s3_i5": {
+      "id": "L29_1_s3_i5",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "tennis shoes",
+      "displayText": "tennis shoes",
+      "style": "Friendly, instructional repetition.",
+      "actingNotes": "06:56 — points to the shoes."
+    },
+    "L29_1_s4_intro": {
+      "id": "L29_1_s4_intro",
+      "role": "review_intro",
+      "slideIdx": 4,
+      "spoken": "Volleyball, hockey, ice hockey, baseball, golf, tennis, tennis shoes, net, golfer, golfing! <short pause> Bye!",
+      "displayText": "Volleyball, hockey, ice hockey, baseball, golf, tennis, tennis shoes, net, golfer, golfing! Bye!",
+      "style": "Fast-paced, high-energy wrap-up review leading into a warm goodbye.",
+      "actingNotes": "07:20 — smiles brightly, waves goodbye with cheerful energy."
+    },
+    "L29_1_s4_i0": {
+      "id": "L29_1_s4_i0",
+      "role": "review_item",
+      "slideIdx": 4,
+      "spoken": "volleyball",
+      "displayText": "volleyball",
+      "style": "Upbeat and clear.",
+      "actingNotes": "06:09 — points to the volleyball icon."
+    },
+    "L29_1_s4_q0": {
+      "id": "L29_1_s4_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the volleyball?",
+      "displayText": "Where's the volleyball?",
+      "style": "Inquisitive and playful tone.",
+      "actingNotes": "06:30 — gestures toward the volleyball option."
+    },
+    "L29_1_s4_ok0": {
+      "id": "L29_1_s4_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> volleyball! <short pause> Good job!",
+      "displayText": "HERE! volleyball! Good job!",
+      "style": "Enthusiastic and affirming.",
+      "actingNotes": "06:31 — taps the volleyball tile."
+    },
+    "L29_1_s4_tap0": {
+      "id": "L29_1_s4_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's volleyball.",
+      "displayText": "That's volleyball.",
+      "style": "Friendly confirmation.",
+      "actingNotes": "06:32 — nods with a smile."
+    },
+    "L29_1_s4_i1": {
+      "id": "L29_1_s4_i1",
+      "role": "review_item",
+      "slideIdx": 4,
+      "spoken": "hockey or ice hockey",
+      "displayText": "hockey or ice hockey",
+      "style": "Clear and steady pronunciation.",
+      "actingNotes": "06:15 — points to the hockey icon."
+    },
+    "L29_1_s4_q1": {
+      "id": "L29_1_s4_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the hockey?",
+      "displayText": "Where's the hockey?",
+      "style": "Curious questioning tone.",
+      "actingNotes": "06:46 — gestures toward the hockey option."
+    },
+    "L29_1_s4_ok1": {
+      "id": "L29_1_s4_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> hockey! <short pause> Good job!",
+      "displayText": "HERE! hockey! Good job!",
+      "style": "Upbeat and supportive.",
+      "actingNotes": "06:48 — taps the hockey tile."
+    },
+    "L29_1_s4_tap1": {
+      "id": "L29_1_s4_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's hockey.",
+      "displayText": "That's hockey.",
+      "style": "Steady confirming voice.",
+      "actingNotes": "06:49 — nods approvingly."
+    },
+    "L29_1_s4_i2": {
+      "id": "L29_1_s4_i2",
+      "role": "review_item",
+      "slideIdx": 4,
+      "spoken": "baseball",
+      "displayText": "baseball",
+      "style": "Punchy and clear.",
+      "actingNotes": "06:30 — points to the baseball icon."
+    },
+    "L29_1_s4_q2": {
+      "id": "L29_1_s4_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the baseball?",
+      "displayText": "Where's the baseball?",
+      "style": "Inquisitive and engaging.",
+      "actingNotes": "06:31 — gestures to baseball."
+    },
+    "L29_1_s4_ok2": {
+      "id": "L29_1_s4_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> baseball! <short pause> Good job!",
+      "displayText": "HERE! baseball! Good job!",
+      "style": "Enthusiastic and rewarding.",
+      "actingNotes": "06:33 — taps baseball tile."
+    },
+    "L29_1_s4_tap2": {
+      "id": "L29_1_s4_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's baseball.",
+      "displayText": "That's baseball.",
+      "style": "Friendly confirmation.",
+      "actingNotes": "06:34 — nods gently."
+    },
+    "L29_1_s4_i3": {
+      "id": "L29_1_s4_i3",
+      "role": "review_item",
+      "slideIdx": 4,
+      "spoken": "golf, <short pause> golfer, <short pause> golfing",
+      "displayText": "golf, golfer, golfing",
+      "style": "Rhythmic educational repetition.",
+      "actingNotes": "06:20 — points to golf icons."
+    },
+    "L29_1_s4_q3": {
+      "id": "L29_1_s4_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the golf?",
+      "displayText": "Where's the golf?",
+      "style": "Curious tone.",
+      "actingNotes": "07:05 — gestures to golf."
+    },
+    "L29_1_s4_ok3": {
+      "id": "L29_1_s4_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> golf! <short pause> Good job!",
+      "displayText": "HERE! golf! Good job!",
+      "style": "Upbeat and supportive.",
+      "actingNotes": "07:07 — taps golf tile."
+    },
+    "L29_1_s4_tap3": {
+      "id": "L29_1_s4_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's golf.",
+      "displayText": "That's golf.",
+      "style": "Steady confirming voice.",
+      "actingNotes": "07:08 — nods approvingly."
+    },
+    "L29_1_s4_i4": {
+      "id": "L29_1_s4_i4",
+      "role": "review_item",
+      "slideIdx": 4,
+      "spoken": "tennis",
+      "displayText": "tennis",
+      "style": "Bouncy and clear.",
+      "actingNotes": "06:18 — points to tennis icon."
+    },
+    "L29_1_s4_q4": {
+      "id": "L29_1_s4_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the tennis?",
+      "displayText": "Where's the tennis?",
+      "style": "Inquisitive tone.",
+      "actingNotes": "07:00 — gestures to tennis."
+    },
+    "L29_1_s4_ok4": {
+      "id": "L29_1_s4_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> tennis! <short pause> Good job!",
+      "displayText": "HERE! tennis! Good job!",
+      "style": "Enthusiastic and rewarding.",
+      "actingNotes": "07:01 — taps tennis tile."
+    },
+    "L29_1_s4_tap4": {
+      "id": "L29_1_s4_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's tennis.",
+      "displayText": "That's tennis.",
+      "style": "Friendly confirmation.",
+      "actingNotes": "07:02 — nods gently."
+    },
+    "L29_1_s4_i5": {
+      "id": "L29_1_s4_i5",
+      "role": "review_item",
+      "slideIdx": 4,
+      "spoken": "tennis shoes",
+      "displayText": "tennis shoes",
+      "style": "Friendly conversational tone.",
+      "actingNotes": "06:23 — points to tennis shoes."
+    },
+    "L29_1_s4_q5": {
+      "id": "L29_1_s4_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where are the tennis shoes?",
+      "displayText": "Where are the tennis shoes?",
+      "style": "Curious questioning tone.",
+      "actingNotes": "06:53 — gestures to tennis shoes."
+    },
+    "L29_1_s4_ok5": {
+      "id": "L29_1_s4_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> tennis shoes! <short pause> Good job!",
+      "displayText": "HERE! tennis shoes! Good job!",
+      "style": "Enthusiastic affirmation.",
+      "actingNotes": "06:55 — taps tennis shoes tile."
+    },
+    "L29_1_s4_tap5": {
+      "id": "L29_1_s4_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's tennis shoes.",
+      "displayText": "That's tennis shoes.",
+      "style": "Steady confirming voice.",
+      "actingNotes": "06:56 — nods approvingly."
+    },
+    "L29_1_s4_i6": {
+      "id": "L29_1_s4_i6",
+      "role": "review_item",
+      "slideIdx": 4,
+      "spoken": "net",
+      "displayText": "net",
+      "style": "Short and crisp.",
+      "actingNotes": "06:25 — points to net."
+    },
+    "L29_1_s4_q6": {
+      "id": "L29_1_s4_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the net?",
+      "displayText": "Where's the net?",
+      "style": "Inquisitive questioning tone.",
+      "actingNotes": "06:38 — gestures to net."
+    },
+    "L29_1_s4_ok6": {
+      "id": "L29_1_s4_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> net! <short pause> Good job!",
+      "displayText": "HERE! net! Good job!",
+      "style": "Enthusiastic and rewarding.",
+      "actingNotes": "06:40 — taps net tile."
+    },
+    "L29_1_s4_tap6": {
+      "id": "L29_1_s4_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's net.",
+      "displayText": "That's net.",
+      "style": "Friendly confirmation.",
+      "actingNotes": "06:42 — nods gently."
+    }
+  }
+}

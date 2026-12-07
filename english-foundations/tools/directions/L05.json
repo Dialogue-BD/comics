@@ -1,0 +1,741 @@
+{
+  "lessonId": "L05",
+  "youtubeId": "LvqQzvgYcwg",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:12:35Z",
+  "lessonSummary": "Lesson 5 covers numbers four and five, plural pronouns and verb agreement with have, has, don't, doesn't, and any, plus vocabulary for vehicles and compound structures like boat, bicycle, bike, glasses, houseboat, boathouse, and demonstratives this one and that one.",
+  "usageMetadata": {
+    "initial_input_tokens": 62436,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 56347
+      },
+      {
+        "modality": "text",
+        "tokens": 6089
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 62436,
+    "total_output_tokens": 7051,
+    "total_thought_tokens": 0,
+    "total_tokens": 69487,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03636,
+  "clips": {
+    "L05_s0_title": {
+      "id": "L05_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! I am Maya. Today: four, five... <short pause> we have glasses! Look at Maya!",
+      "displayText": "Hi! I'm Maya. Today: four, five... we have glasses! Look at Maya!",
+      "style": "Bright, welcoming, and playful tone with warm pitch contour and friendly energy to set up the lesson.",
+      "actingNotes": "00:00 — Maya smiles warmly, waving fingers for four and five, then makes circle glasses around her eyes with thumb and index finger."
+    },
+    "L05_s1_i0": {
+      "id": "L05_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "Look at Maya. Does Maya have glasses? No — Maya DOESN'T have glasses.",
+      "displayText": "Look at Maya. Does Maya have glasses? No — Maya doesn't have glasses.",
+      "style": "Inquiring, gentle tone with a clear shake of the head and negative emphasis on doesn't.",
+      "actingNotes": "00:44 — Maya points to the left side of the screen, tilting her head with a questioning look, then shakes her head gently on doesn't."
+    },
+    "L05_s1_i1": {
+      "id": "L05_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "Now! Now Maya HAS glasses!",
+      "displayText": "Now! Now Maya has glasses!",
+      "style": "Excited, triumphant tone with higher pitch and emphasized has.",
+      "actingNotes": "00:52 — Maya pops real or finger-circle glasses onto her face with a bright, delighted smile."
+    },
+    "L05_s2_i0": {
+      "id": "L05_s2_i0",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "One, two, three, FOUR! <short pause> Four stars.",
+      "displayText": "One, two, three, four! Four stars.",
+      "style": "Slow, rhythmic counting with strong stress and rising pitch on four.",
+      "actingNotes": "01:08 — Maya counts slowly on her fingers, holding up 4 fingers clearly with an enthusiastic nod."
+    },
+    "L05_s2_i1": {
+      "id": "L05_s2_i1",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "And one, two, three, four, FIVE! <short pause> Five stars!",
+      "displayText": "And one, two, three, four, five! Five stars!",
+      "style": "Joyful, expansive tone opening wide with full hand display on five.",
+      "actingNotes": "01:13 — Maya opens all 5 fingers wide with a sparkling smile and energetic nod."
+    },
+    "L05_s3_i0": {
+      "id": "L05_s3_i0",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "WE! <short pause> We are people. <short pause> We're people!",
+      "displayText": "We! We are people. We're people!",
+      "style": "Inclusive, warm, sweeping tone emphasizing community and shared identity.",
+      "actingNotes": "01:31 — Maya sweeps both arms in a big inclusive circle from her chest out around the viewer."
+    },
+    "L05_s4_r0": {
+      "id": "L05_s4_r0",
+      "role": "matrix_row",
+      "slideIdx": 4,
+      "spoken": "I have a phone. <short pause> I DON'T have ANY money.",
+      "displayText": "I have a phone. I don't have any money.",
+      "style": "Contrasting tone with proud affirmation on have and definitive negative stress on don't and any.",
+      "actingNotes": "03:43 — Maya points to a phone image, then shakes her head firmly with outstretched palms on don't have any."
+    },
+    "L05_s4_r1": {
+      "id": "L05_s4_r1",
+      "role": "matrix_row",
+      "slideIdx": 4,
+      "spoken": "Maya has glasses. <short pause> Sam DOESN'T have ANY glasses.",
+      "displayText": "Maya has glasses. Sam doesn't have any glasses.",
+      "style": "Clear descriptive contrast highlighting has versus doesn't have any.",
+      "actingNotes": "03:52 — Maya points to glasses on herself, then waves a hand dismissively with a negative head shake for Sam."
+    },
+    "L05_s4_r2": {
+      "id": "L05_s4_r2",
+      "role": "matrix_row",
+      "slideIdx": 4,
+      "spoken": "Do we have books? <short pause> Does Sam have a car?",
+      "displayText": "Do we have books? Does Sam have a car?",
+      "style": "Inquiring, inquisitive tone with rising pitch at the end of each question.",
+      "actingNotes": "04:05 — Maya tilts her head with curious eyebrows raised, gesturing openly with both palms."
+    },
+    "L05_s5_i0": {
+      "id": "L05_s5_i0",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "This is a BOAT! <short pause> Boat.",
+      "displayText": "This is a boat! Boat.",
+      "style": "Enthusiastic and descriptive tone with gentle wave-like cadence.",
+      "actingNotes": "04:26 — Maya rocks her hand gently side to side like waves beneath a floating boat image."
+    },
+    "L05_s5_i1": {
+      "id": "L05_s5_i1",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "What's this? <short pause> This is a BICYCLE — or a BIKE! <short pause> Bicycle, bike.",
+      "displayText": "What's this? This is a bicycle — or a bike! Bicycle, bike.",
+      "style": "Playful, questioning curiosity turning into clear definition.",
+      "actingNotes": "04:34 — Maya pedals her hands in small forward circles with a bright, engaging smile."
+    },
+    "L05_s6_i0": {
+      "id": "L05_s6_i0",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "What are these? <short pause> GLASSES! <short pause> Glasses!",
+      "displayText": "What are these? Glasses! Glasses!",
+      "style": "Inquisitive opening followed by crisp, punchy emphasis on glasses.",
+      "actingNotes": "05:12 — Maya points two fingers to her eyes, forming neat circles around them."
+    },
+    "L05_s7_left": {
+      "id": "L05_s7_left",
+      "role": "compound_left",
+      "slideIdx": 7,
+      "spoken": "Look! <short pause> This is a house.",
+      "displayText": "Look! This is a house.",
+      "style": "Inviting, introductory tone with a steady, grounded pace.",
+      "actingNotes": "05:54 — Maya raises her hands to form a pitched roof shape above her head."
+    },
+    "L05_s7_right": {
+      "id": "L05_s7_right",
+      "role": "compound_right",
+      "slideIdx": 7,
+      "spoken": "And this is a boat.",
+      "displayText": "And this is a boat.",
+      "style": "Connecting tone with smooth transition to the second component.",
+      "actingNotes": "06:01 — Maya rocks one hand smoothly like a boat gliding over water."
+    },
+    "L05_s7_res": {
+      "id": "L05_s7_res",
+      "role": "compound_result",
+      "slideIdx": 7,
+      "spoken": "Yes! <short pause> Put them together: <short pause> HOUSEBOAT!",
+      "displayText": "Yes! Put them together: houseboat!",
+      "style": "Excited reveal tone with high energy and compound stress on houseboat.",
+      "actingNotes": "06:08 — Maya claps her hands together joyfully as the house and boat merge on screen."
+    },
+    "L05_s8_left": {
+      "id": "L05_s8_left",
+      "role": "compound_left",
+      "slideIdx": 8,
+      "spoken": "Look! <short pause> This is a boat.",
+      "displayText": "Look! This is a boat.",
+      "style": "Inviting, introductory tone setting up the reverse combination.",
+      "actingNotes": "06:33 — Maya rocks her hand gently like a boat."
+    },
+    "L05_s8_right": {
+      "id": "L05_s8_right",
+      "role": "compound_right",
+      "slideIdx": 8,
+      "spoken": "And this is a house.",
+      "displayText": "And this is a house.",
+      "style": "Connecting tone introducing the second component.",
+      "actingNotes": "06:40 — Maya makes a roof peak gesture with her fingertips touching."
+    },
+    "L05_s8_res": {
+      "id": "L05_s8_res",
+      "role": "compound_result",
+      "slideIdx": 8,
+      "spoken": "Yes! <short pause> Put them together: <short pause> BOATHOUSE!",
+      "displayText": "Yes! Put them together: boathouse!",
+      "style": "Excited reveal tone emphasizing the swapped compound structure.",
+      "actingNotes": "06:47 — Maya brings her hands together with a triumphant smile as the boathouse appears."
+    },
+    "L05_s9_q0": {
+      "id": "L05_s9_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Tap: <short pause> this one!",
+      "displayText": "Tap: this one!",
+      "style": "Direct, engaging prompt encouraging active student participation.",
+      "actingNotes": "07:10 — Maya points decisively forward with an encouraging nod."
+    },
+    "L05_s9_ok0": {
+      "id": "L05_s9_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! <short pause> This one! <short pause> Good job!",
+      "displayText": "Here! This one! Good job!",
+      "style": "Affirming, celebratory tone praising successful student choice.",
+      "actingNotes": "07:15 — Maya gives a bright thumbs up and warm encouraging smile."
+    },
+    "L05_s9_tap0": {
+      "id": "L05_s9_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That's this one.",
+      "displayText": "That's this one.",
+      "style": "Calm, confirmatory instructional voice.",
+      "actingNotes": "07:19 — Maya nods approvingly at the highlighted selection."
+    },
+    "L05_s9_i0": {
+      "id": "L05_s9_i0",
+      "role": "intro_item",
+      "slideIdx": 9,
+      "spoken": "this one",
+      "displayText": "this one",
+      "style": "Clear vocabulary presentation tone.",
+      "actingNotes": "07:22 — Maya gestures clearly to the item on screen."
+    },
+    "L05_s9_q1": {
+      "id": "L05_s9_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where's that one?",
+      "displayText": "Where's that one?",
+      "style": "Inquisitive prompting tone with rising inflection.",
+      "actingNotes": "07:30 — Maya points slightly further away with an inquisitive tilt."
+    },
+    "L05_s9_ok1": {
+      "id": "L05_s9_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! <short pause> That one! <short pause> Good job!",
+      "displayText": "Here! That one! Good job!",
+      "style": "Celebratory and encouraging affirmation.",
+      "actingNotes": "07:35 — Maya beams and claps lightly in approval."
+    },
+    "L05_s9_tap1": {
+      "id": "L05_s9_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That's that one.",
+      "displayText": "That's that one.",
+      "style": "Clear confirmatory instructional tone.",
+      "actingNotes": "07:40 — Maya nods toward the correct option."
+    },
+    "L05_s9_i1": {
+      "id": "L05_s9_i1",
+      "role": "intro_item",
+      "slideIdx": 9,
+      "spoken": "that one",
+      "displayText": "that one",
+      "style": "Clear vocabulary presentation tone.",
+      "actingNotes": "07:43 — Maya holds a steady, welcoming expression."
+    },
+    "L05_s9_q2": {
+      "id": "L05_s9_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where's the houseboat?",
+      "displayText": "Where's the houseboat?",
+      "style": "Inquisitive questioning tone.",
+      "actingNotes": "07:51 — Maya gestures openly toward the options."
+    },
+    "L05_s9_ok2": {
+      "id": "L05_s9_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! <short pause> Houseboat! <short pause> Good job!",
+      "displayText": "Here! Houseboat! Good job!",
+      "style": "Enthusiastic and rewarding affirmation.",
+      "actingNotes": "07:56 — Maya smiles brightly and nods."
+    },
+    "L05_s9_tap2": {
+      "id": "L05_s9_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That's houseboat.",
+      "displayText": "That's houseboat.",
+      "style": "Confirmatory instructional voice.",
+      "actingNotes": "08:01 — Maya indicates the correct target."
+    },
+    "L05_s9_i2": {
+      "id": "L05_s9_i2",
+      "role": "intro_item",
+      "slideIdx": 9,
+      "spoken": "houseboat",
+      "displayText": "houseboat",
+      "style": "Clear vocabulary presentation tone.",
+      "actingNotes": "08:04 — Maya presents the word clearly."
+    },
+    "L05_s9_q3": {
+      "id": "L05_s9_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where's the boathouse?",
+      "displayText": "Where's the boathouse?",
+      "style": "Inquisitive questioning tone.",
+      "actingNotes": "08:12 — Maya tilts her head inquiringly."
+    },
+    "L05_s9_ok3": {
+      "id": "L05_s9_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! <short pause> Boathouse! <short pause> Good job!",
+      "displayText": "Here! Boathouse! Good job!",
+      "style": "Enthusiastic and rewarding affirmation.",
+      "actingNotes": "08:17 — Maya gives an approving nod and smile."
+    },
+    "L05_s9_tap3": {
+      "id": "L05_s9_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That's boathouse.",
+      "displayText": "That's boathouse.",
+      "style": "Confirmatory instructional voice.",
+      "actingNotes": "08:22 — Maya confirms the correct choice."
+    },
+    "L05_s9_i3": {
+      "id": "L05_s9_i3",
+      "role": "intro_item",
+      "slideIdx": 9,
+      "spoken": "boathouse",
+      "displayText": "boathouse",
+      "style": "Clear vocabulary presentation tone.",
+      "actingNotes": "08:25 — Maya displays the word clearly."
+    },
+    "L05_s9_q4": {
+      "id": "L05_s9_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where's the bicycle?",
+      "displayText": "Where's the bicycle?",
+      "style": "Inquisitive questioning tone.",
+      "actingNotes": "08:33 — Maya gestures toward the bicycle options."
+    },
+    "L05_s9_ok4": {
+      "id": "L05_s9_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! <short pause> Bicycle! <short pause> Good job!",
+      "displayText": "Here! Bicycle! Good job!",
+      "style": "Enthusiastic and rewarding affirmation.",
+      "actingNotes": "08:38 — Maya smiles warmly and nods."
+    },
+    "L05_s9_tap4": {
+      "id": "L05_s9_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That's bicycle.",
+      "displayText": "That's bicycle.",
+      "style": "Confirmatory instructional voice.",
+      "actingNotes": "08:43 — Maya confirms the selection."
+    },
+    "L05_s9_i4": {
+      "id": "L05_s9_i4",
+      "role": "intro_item",
+      "slideIdx": 9,
+      "spoken": "bicycle or bike",
+      "displayText": "bicycle or bike",
+      "style": "Clear vocabulary presentation offering both synonyms.",
+      "actingNotes": "08:46 — Maya gestures gracefully between forms."
+    },
+    "L05_s9_q5": {
+      "id": "L05_s9_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where are the glasses?",
+      "displayText": "Where are the glasses?",
+      "style": "Inquisitive plural questioning tone.",
+      "actingNotes": "08:54 — Maya points near her eyes inquiringly."
+    },
+    "L05_s9_ok5": {
+      "id": "L05_s9_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! <short pause> Glasses! <short pause> Good job!",
+      "displayText": "Here! Glasses! Good job!",
+      "style": "Enthusiastic and rewarding affirmation.",
+      "actingNotes": "08:59 — Maya gives a bright thumbs up."
+    },
+    "L05_s9_tap5": {
+      "id": "L05_s9_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That's glasses.",
+      "displayText": "That's glasses.",
+      "style": "Confirmatory instructional voice.",
+      "actingNotes": "09:04 — Maya nods approvingly."
+    },
+    "L05_s9_i5": {
+      "id": "L05_s9_i5",
+      "role": "intro_item",
+      "slideIdx": 9,
+      "spoken": "glasses",
+      "displayText": "glasses",
+      "style": "Clear vocabulary presentation tone.",
+      "actingNotes": "09:07 — Maya touches her glasses frame lightly."
+    },
+    "L05_s10_intro": {
+      "id": "L05_s10_intro",
+      "role": "review_intro",
+      "slideIdx": 10,
+      "spoken": "Four, five, we, we're, have, has, do, don't, does, doesn't, any, boat, bicycle, bike, glasses, houseboat, boathouse, this one. <short pause> Bye!",
+      "displayText": "Four, five, we, we're, have, has, do, don't, does, doesn't, any, boat, bicycle, bike, glasses, houseboat, boathouse, this one. Bye!",
+      "style": "Brisk, comprehensive review tone ending with a warm, cheerful goodbye.",
+      "actingNotes": "09:15 — Maya reviews the vocabulary rapidly with energetic nods, finishing with a cheerful wave."
+    },
+    "L05_s10_i0": {
+      "id": "L05_s10_i0",
+      "role": "review_item",
+      "slideIdx": 10,
+      "spoken": "four",
+      "displayText": "four",
+      "style": "Clear review prompt tone.",
+      "actingNotes": "09:22 — Maya holds up four fingers clearly."
+    },
+    "L05_s10_q0": {
+      "id": "L05_s10_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 10,
+      "spoken": "Where's the four?",
+      "displayText": "Where's the four?",
+      "style": "Inquisitive review prompt.",
+      "actingNotes": "09:26 — Maya gestures toward the number four."
+    },
+    "L05_s10_ok0": {
+      "id": "L05_s10_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 10,
+      "spoken": "Here! <short pause> Four! <short pause> Good job!",
+      "displayText": "Here! Four! Good job!",
+      "style": "Affirming review confirmation.",
+      "actingNotes": "09:30 — Maya smiles and nods encouragingly."
+    },
+    "L05_s10_tap0": {
+      "id": "L05_s10_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 10,
+      "spoken": "That's four.",
+      "displayText": "That's four.",
+      "style": "Confirmatory instructional voice.",
+      "actingNotes": "09:34 — Maya indicates the correct item."
+    },
+    "L05_s10_i1": {
+      "id": "L05_s10_i1",
+      "role": "review_item",
+      "slideIdx": 10,
+      "spoken": "five",
+      "displayText": "five",
+      "style": "Clear review prompt tone.",
+      "actingNotes": "09:37 — Maya holds up five fingers."
+    },
+    "L05_s10_q1": {
+      "id": "L05_s10_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 10,
+      "spoken": "Where's the five?",
+      "displayText": "Where's the five?",
+      "style": "Inquisitive review prompt.",
+      "actingNotes": "09:41 — Maya points to the number five option."
+    },
+    "L05_s10_ok1": {
+      "id": "L05_s10_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 10,
+      "spoken": "Here! <short pause> Five! <short pause> Good job!",
+      "displayText": "Here! Five! Good job!",
+      "style": "Affirming review confirmation.",
+      "actingNotes": "09:45 — Maya smiles warmly and nods."
+    },
+    "L05_s10_tap1": {
+      "id": "L05_s10_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 10,
+      "spoken": "That's five.",
+      "displayText": "That's five.",
+      "style": "Confirmatory instructional voice.",
+      "actingNotes": "09:49 — Maya confirms the correct choice."
+    },
+    "L05_s10_i2": {
+      "id": "L05_s10_i2",
+      "role": "review_item",
+      "slideIdx": 10,
+      "spoken": "we, we're",
+      "displayText": "we, we're",
+      "style": "Inclusive review pronunciation tone.",
+      "actingNotes": "09:52 — Maya loops her hands in an inclusive gesture."
+    },
+    "L05_s10_q2": {
+      "id": "L05_s10_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 10,
+      "spoken": "Tap: we!",
+      "displayText": "Tap: we!",
+      "style": "Direct review prompt.",
+      "actingNotes": "09:56 — Maya points forward invitingly."
+    },
+    "L05_s10_ok2": {
+      "id": "L05_s10_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 10,
+      "spoken": "Here! <short pause> We! <short pause> Good job!",
+      "displayText": "Here! We! Good job!",
+      "style": "Affirming confirmation tone.",
+      "actingNotes": "10:00 — Maya beams with an encouraging thumbs up."
+    },
+    "L05_s10_tap2": {
+      "id": "L05_s10_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 10,
+      "spoken": "That's we.",
+      "displayText": "That's we.",
+      "style": "Confirmatory instructional voice.",
+      "actingNotes": "10:04 — Maya nods approvingly."
+    },
+    "L05_s10_i3": {
+      "id": "L05_s10_i3",
+      "role": "review_item",
+      "slideIdx": 10,
+      "spoken": "have, has, glasses",
+      "displayText": "have, has, glasses",
+      "style": "Clear review presentation of verbs and noun.",
+      "actingNotes": "10:07 — Maya touches her glasses frame."
+    },
+    "L05_s10_q3": {
+      "id": "L05_s10_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 10,
+      "spoken": "Where are the glasses?",
+      "displayText": "Where are the glasses?",
+      "style": "Inquisitive review prompt.",
+      "actingNotes": "10:11 — Maya points inquiringly near her eyes."
+    },
+    "L05_s10_ok3": {
+      "id": "L05_s10_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 10,
+      "spoken": "Here! <short pause> Glasses! <short pause> Good job!",
+      "displayText": "Here! Glasses! Good job!",
+      "style": "Affirming confirmation tone.",
+      "actingNotes": "10:15 — Maya smiles and nods."
+    },
+    "L05_s10_tap3": {
+      "id": "L05_s10_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 10,
+      "spoken": "That's glasses.",
+      "displayText": "That's glasses.",
+      "style": "Confirmatory instructional voice.",
+      "actingNotes": "10:19 — Maya confirms the correct option."
+    },
+    "L05_s10_i4": {
+      "id": "L05_s10_i4",
+      "role": "review_item",
+      "slideIdx": 10,
+      "spoken": "do, don't, does, doesn't, any",
+      "displayText": "do, don't, does, doesn't, any",
+      "style": "Clear review of auxiliary forms.",
+      "actingNotes": "10:22 — Maya gestures with alternating affirmative and negative hand motions."
+    },
+    "L05_s10_q4": {
+      "id": "L05_s10_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 10,
+      "spoken": "Tap: do!",
+      "displayText": "Tap: do!",
+      "style": "Direct review prompt.",
+      "actingNotes": "10:26 — Maya points forward decisively."
+    },
+    "L05_s10_ok4": {
+      "id": "L05_s10_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 10,
+      "spoken": "Here! <short pause> Do! <short pause> Good job!",
+      "displayText": "Here! Do! Good job!",
+      "style": "Enthusiastic affirmation.",
+      "actingNotes": "10:30 — Maya smiles brightly and gives a thumbs up."
+    },
+    "L05_s10_tap4": {
+      "id": "L05_s10_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 10,
+      "spoken": "That's do.",
+      "displayText": "That's do.",
+      "style": "Confirmatory instructional voice.",
+      "actingNotes": "10:34 — Maya nods approvingly."
+    },
+    "L05_s10_i5": {
+      "id": "L05_s10_i5",
+      "role": "review_item",
+      "slideIdx": 10,
+      "spoken": "boat, this one",
+      "displayText": "boat, this one",
+      "style": "Clear vocabulary review pairing.",
+      "actingNotes": "10:37 — Maya rocks her hand gently for boat."
+    },
+    "L05_s10_q5": {
+      "id": "L05_s10_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 10,
+      "spoken": "Where's the boat?",
+      "displayText": "Where's the boat?",
+      "style": "Inquisitive review prompt.",
+      "actingNotes": "10:41 — Maya gestures toward the boat option."
+    },
+    "L05_s10_ok5": {
+      "id": "L05_s10_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 10,
+      "spoken": "Here! <short pause> Boat! <short pause> Good job!",
+      "displayText": "Here! Boat! Good job!",
+      "style": "Affirming confirmation tone.",
+      "actingNotes": "10:45 — Maya smiles and nods."
+    },
+    "L05_s10_tap5": {
+      "id": "L05_s10_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 10,
+      "spoken": "That's boat.",
+      "displayText": "That's boat.",
+      "style": "Confirmatory instructional voice.",
+      "actingNotes": "10:49 — Maya confirms the correct choice."
+    },
+    "L05_s10_i6": {
+      "id": "L05_s10_i6",
+      "role": "review_item",
+      "slideIdx": 10,
+      "spoken": "bicycle or bike",
+      "displayText": "bicycle or bike",
+      "style": "Clear review of bicycle and bike synonyms.",
+      "actingNotes": "10:52 — Maya pedals her hands in small circles."
+    },
+    "L05_s10_q6": {
+      "id": "L05_s10_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 10,
+      "spoken": "Where's the bicycle?",
+      "displayText": "Where's the bicycle?",
+      "style": "Inquisitive review prompt.",
+      "actingNotes": "10:56 — Maya points toward the bicycle option."
+    },
+    "L05_s10_ok6": {
+      "id": "L05_s10_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 10,
+      "spoken": "Here! <short pause> Bicycle! <short pause> Good job!",
+      "displayText": "Here! Bicycle! Good job!",
+      "style": "Enthusiastic affirmation.",
+      "actingNotes": "11:00 — Maya smiles warmly and nods."
+    },
+    "L05_s10_tap6": {
+      "id": "L05_s10_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 10,
+      "spoken": "That's bicycle.",
+      "displayText": "That's bicycle.",
+      "style": "Confirmatory instructional voice.",
+      "actingNotes": "11:04 — Maya confirms the selection."
+    },
+    "L05_s10_i7": {
+      "id": "L05_s10_i7",
+      "role": "review_item",
+      "slideIdx": 10,
+      "spoken": "houseboat",
+      "displayText": "houseboat",
+      "style": "Clear compound review tone.",
+      "actingNotes": "11:07 — Maya combines roof and boat hand gestures."
+    },
+    "L05_s10_q7": {
+      "id": "L05_s10_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 10,
+      "spoken": "Where's the houseboat?",
+      "displayText": "Where's the houseboat?",
+      "style": "Inquisitive review prompt.",
+      "actingNotes": "11:11 — Maya gestures toward the houseboat."
+    },
+    "L05_s10_ok7": {
+      "id": "L05_s10_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 10,
+      "spoken": "Here! <short pause> Houseboat! <short pause> Good job!",
+      "displayText": "Here! Houseboat! Good job!",
+      "style": "Affirming confirmation tone.",
+      "actingNotes": "11:15 — Maya smiles and gives a thumbs up."
+    },
+    "L05_s10_tap7": {
+      "id": "L05_s10_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 10,
+      "spoken": "That's houseboat.",
+      "displayText": "That's houseboat.",
+      "style": "Confirmatory instructional voice.",
+      "actingNotes": "11:19 — Maya nods approvingly."
+    },
+    "L05_s10_i8": {
+      "id": "L05_s10_i8",
+      "role": "review_item",
+      "slideIdx": 10,
+      "spoken": "boathouse",
+      "displayText": "boathouse",
+      "style": "Clear compound review tone.",
+      "actingNotes": "11:22 — Maya shows the reversed compound gesture."
+    },
+    "L05_s10_q8": {
+      "id": "L05_s10_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 10,
+      "spoken": "Where's the boathouse?",
+      "displayText": "Where's the boathouse?",
+      "style": "Inquisitive review prompt.",
+      "actingNotes": "11:26 — Maya points toward the boathouse option."
+    },
+    "L05_s10_ok8": {
+      "id": "L05_s10_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 10,
+      "spoken": "Here! <short pause> Boathouse! <short pause> Good job!",
+      "displayText": "Here! Boathouse! Good job!",
+      "style": "Enthusiastic final confirmation.",
+      "actingNotes": "11:30 — Maya smiles warmly and nods with satisfaction."
+    },
+    "L05_s10_tap8": {
+      "id": "L05_s10_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 10,
+      "spoken": "That's boathouse.",
+      "displayText": "That's boathouse.",
+      "style": "Final confirmatory instructional voice.",
+      "actingNotes": "11:34 — Maya confirms the final target choice with a bright smile."
+    }
+  }
+}

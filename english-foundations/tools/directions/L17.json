@@ -1,0 +1,705 @@
+{
+  "lessonId": "L17",
+  "youtubeId": "oArqml5p_QA",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:13:37Z",
+  "lessonSummary": "Lesson 17 covers vocabulary related to making, knowing, the color green, greenhouses, and various types of tea such as green tea, black tea, and iced tea, along with possessive pronouns like my, your, and our.",
+  "usageMetadata": {
+    "initial_input_tokens": 61953,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 5364
+      },
+      {
+        "modality": "video",
+        "tokens": 56589
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 61953,
+    "total_output_tokens": 6045,
+    "total_thought_tokens": 0,
+    "total_tokens": 67998,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.0337,
+  "clips": {
+    "L17_s0_title": {
+      "id": "L17_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! My NAME is Maya! Are you a coffee person... or a TEA person?",
+      "displayText": "Hi! My NAME is Maya! Are you a coffee person... or a TEA person?",
+      "style": "Warm, welcoming, and upbeat tone with an inviting smile and playful cadence.",
+      "actingNotes": "00:00 — teacher smiles brightly, taps chest on 'NAME' and raises pitch slightly on 'TEA person?'"
+    },
+    "L17_s1_i0": {
+      "id": "L17_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "My name is Maya or Maya.",
+      "displayText": "My name is Maya or Maya.",
+      "style": "Friendly and clear demonstration of possessive pronouns with a hand tap to the chest.",
+      "actingNotes": "00:02 — teacher places palm firmly on chest with warm emphasis on 'My'."
+    },
+    "L17_s1_i1": {
+      "id": "L17_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "What's your name?",
+      "displayText": "What's your name?",
+      "style": "Curious, inviting tone with an open palm gesture toward the viewer.",
+      "actingNotes": "00:04 — teacher gestures outward with an inquisitive, welcoming tilt of the head."
+    },
+    "L17_s1_i2": {
+      "id": "L17_s1_i2",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "OUR class. Our books! Our phones!",
+      "displayText": "OUR class. Our books! Our phones!",
+      "style": "Inclusive and energetic delivery with a wide circular arm motion.",
+      "actingNotes": "00:06 — teacher sweeps both arms in a wide circle, emphasizing 'OUR' with great warmth."
+    },
+    "L17_s2_i0": {
+      "id": "L17_s2_i0",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "green",
+      "displayText": "green",
+      "style": "Bright, clear pronunciation with an encouraging nod.",
+      "actingNotes": "00:08 — teacher points clearly to a green reference with a bright, affirming smile."
+    },
+    "L17_s2_i1": {
+      "id": "L17_s2_i1",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "greenhouse",
+      "displayText": "greenhouse",
+      "style": "Upbeat and engaging pace, connecting two concepts clearly.",
+      "actingNotes": "00:10 — teacher forms a roof shape above her head with fingertips touching."
+    },
+    "L17_s2_i2": {
+      "id": "L17_s2_i2",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "MAKE tea. know & make",
+      "displayText": "MAKE tea. know & make",
+      "style": "Action-oriented and rhythmic delivery with hand-molding motions.",
+      "actingNotes": "00:12 — teacher taps temple for 'know' then mimics stirring or molding with both hands for 'make'."
+    },
+    "L17_s3_left": {
+      "id": "L17_s3_left",
+      "role": "compound_left",
+      "slideIdx": 3,
+      "spoken": "Look! This is a green.",
+      "displayText": "Look! This is a green.",
+      "style": "Enthusiastic and guiding tone to set up a compound word.",
+      "actingNotes": "00:14 — teacher points to the color swatch with an excited expression."
+    },
+    "L17_s3_right": {
+      "id": "L17_s3_right",
+      "role": "compound_right",
+      "slideIdx": 3,
+      "spoken": "And This is a house.",
+      "displayText": "And This is a house.",
+      "style": "Clear and instructional tone welcoming the next puzzle piece.",
+      "actingNotes": "00:16 — teacher gestures toward the house image with a nod."
+    },
+    "L17_s3_res": {
+      "id": "L17_s3_res",
+      "role": "compound_result",
+      "slideIdx": 3,
+      "spoken": "Yes! Put them together: greenhouse!",
+      "displayText": "Yes! Put them together: greenhouse!",
+      "style": "Triumphant and energetic delivery celebrating the compound word.",
+      "actingNotes": "00:18 — teacher claps hands together with a delighted smile on 'greenhouse'."
+    },
+    "L17_s4_q0": {
+      "id": "L17_s4_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the tea?",
+      "displayText": "Where's the tea?",
+      "style": "Playful and inquiring tone with rising inflection.",
+      "actingNotes": "00:20 — teacher tilts head and raises eyebrows with curious anticipation."
+    },
+    "L17_s4_ok0": {
+      "id": "L17_s4_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! tea! Good job!",
+      "displayText": "Here! tea! Good job!",
+      "style": "Enthusiastic and encouraging reinforcement.",
+      "actingNotes": "00:22 — teacher points firmly to the screen with a bright, praising smile."
+    },
+    "L17_s4_tap0": {
+      "id": "L17_s4_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's tea.",
+      "displayText": "That's tea.",
+      "style": "Affirming and clear declarative statement.",
+      "actingNotes": "00:24 — teacher nods approvingly at the correct answer."
+    },
+    "L17_s4_i0": {
+      "id": "L17_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "tea",
+      "displayText": "tea",
+      "style": "Clean, crisp pronunciation for vocabulary introduction.",
+      "actingNotes": "00:26 — teacher speaks with a warm, steady voice."
+    },
+    "L17_s4_q1": {
+      "id": "L17_s4_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the teacup?",
+      "displayText": "Where's the teacup?",
+      "style": "Playful inquiry inviting viewer participation.",
+      "actingNotes": "00:28 — teacher gestures toward the target area with a friendly smile."
+    },
+    "L17_s4_ok1": {
+      "id": "L17_s4_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! teacup! Good job!",
+      "displayText": "Here! teacup! Good job!",
+      "style": "Upbeat praise with high energy.",
+      "actingNotes": "00:30 — teacher gives an enthusiastic thumbs up."
+    },
+    "L17_s4_tap1": {
+      "id": "L17_s4_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's teacup.",
+      "displayText": "That's teacup.",
+      "style": "Clear and reassuring confirmation.",
+      "actingNotes": "00:32 — teacher nods gently with a satisfied smile."
+    },
+    "L17_s4_i1": {
+      "id": "L17_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "teacup",
+      "displayText": "teacup",
+      "style": "Crisp and distinct vocabulary delivery.",
+      "actingNotes": "00:34 — teacher articulates clearly with an open expression."
+    },
+    "L17_s4_q2": {
+      "id": "L17_s4_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the green tea?",
+      "displayText": "Where's the green tea?",
+      "style": "Inquiring and bright tone.",
+      "actingNotes": "00:36 — teacher raises voice slightly on 'green tea'."
+    },
+    "L17_s4_ok2": {
+      "id": "L17_s4_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! green tea! Good job!",
+      "displayText": "Here! green tea! Good job!",
+      "style": "Warm and enthusiastic praise.",
+      "actingNotes": "00:38 — teacher smiles brightly and claps lightly."
+    },
+    "L17_s4_tap2": {
+      "id": "L17_s4_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's green tea.",
+      "displayText": "That's green tea.",
+      "style": "Calm, affirming statement.",
+      "actingNotes": "00:40 — teacher nods with a welcoming look."
+    },
+    "L17_s4_i2": {
+      "id": "L17_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "green tea",
+      "displayText": "green tea",
+      "style": "Clear, descriptive pronunciation.",
+      "actingNotes": "00:42 — teacher emphasizes the color and noun naturally."
+    },
+    "L17_s4_q3": {
+      "id": "L17_s4_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the black tea?",
+      "displayText": "Where's the black tea?",
+      "style": "Curious and engaging quiz prompt.",
+      "actingNotes": "00:44 — teacher tilts head inquisitively."
+    },
+    "L17_s4_ok3": {
+      "id": "L17_s4_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! black tea! Good job!",
+      "displayText": "Here! black tea! Good job!",
+      "style": "Enthusiastic affirmation.",
+      "actingNotes": "00:46 — teacher beams with encouragement."
+    },
+    "L17_s4_tap3": {
+      "id": "L17_s4_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's black tea.",
+      "displayText": "That's black tea.",
+      "style": "Clear and reassuring confirmation.",
+      "actingNotes": "00:48 — teacher nods approvingly."
+    },
+    "L17_s4_i3": {
+      "id": "L17_s4_i3",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "black tea",
+      "displayText": "black tea",
+      "style": "Crisp and clear vocabulary model.",
+      "actingNotes": "00:50 — teacher speaks at an even, instructional pace."
+    },
+    "L17_s4_q4": {
+      "id": "L17_s4_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the iced tea?",
+      "displayText": "Where's the iced tea?",
+      "style": "Playful and engaging quiz delivery.",
+      "actingNotes": "00:52 — teacher smiles with rising curiosity."
+    },
+    "L17_s4_ok4": {
+      "id": "L17_s4_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! iced tea! Good job!",
+      "displayText": "Here! iced tea! Good job!",
+      "style": "Upbeat praise with high energy.",
+      "actingNotes": "00:54 — teacher gives a cheerful nod and smile."
+    },
+    "L17_s4_tap4": {
+      "id": "L17_s4_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's iced tea.",
+      "displayText": "That's iced tea.",
+      "style": "Clear and comforting statement.",
+      "actingNotes": "00:56 — teacher confirms with a gentle smile."
+    },
+    "L17_s4_i4": {
+      "id": "L17_s4_i4",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "iced tea",
+      "displayText": "iced tea",
+      "style": "Crisp pronunciation with a refreshing tone.",
+      "actingNotes": "00:58 — teacher articulates clearly."
+    },
+    "L17_s4_q5": {
+      "id": "L17_s4_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the coffee?",
+      "displayText": "Where's the coffee?",
+      "style": "Inquiring quiz prompt with a friendly smile.",
+      "actingNotes": "01:00 — teacher gestures toward the coffee option."
+    },
+    "L17_s4_ok5": {
+      "id": "L17_s4_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! coffee! Good job!",
+      "displayText": "Here! coffee! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "01:02 — teacher beams with approval."
+    },
+    "L17_s4_tap5": {
+      "id": "L17_s4_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's coffee.",
+      "displayText": "That's coffee.",
+      "style": "Clear and reassuring confirmation.",
+      "actingNotes": "01:04 — teacher nods gently."
+    },
+    "L17_s4_i5": {
+      "id": "L17_s4_i5",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "coffee",
+      "displayText": "coffee",
+      "style": "Standard instructional vocabulary model.",
+      "actingNotes": "01:06 — teacher speaks with a clear, steady voice."
+    },
+    "L17_s5_intro": {
+      "id": "L17_s5_intro",
+      "role": "review_intro",
+      "slideIdx": 5,
+      "spoken": "Know, make, green, greenhouse, tea, iced tea, green tea, black tea, teacup, drink, name, my, your, our! Bye!",
+      "displayText": "Know, make, green, greenhouse, tea, iced tea, green tea, black tea, teacup, drink, name, my, your, our! Bye!",
+      "style": "Fast-paced, joyful summary review with an energetic farewell wave.",
+      "actingNotes": "01:08 — teacher rapidly reviews key terms with hand gestures and waves goodbye cheerfully."
+    },
+    "L17_s5_i0": {
+      "id": "L17_s5_i0",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "name, my, your, our",
+      "displayText": "name, my, your, our",
+      "style": "Clear, structured grouping of possessive pronouns.",
+      "actingNotes": "01:10 — teacher points to chest then outward during review."
+    },
+    "L17_s5_q0": {
+      "id": "L17_s5_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the name?",
+      "displayText": "Where's the name?",
+      "style": "Inquiring review prompt.",
+      "actingNotes": "01:12 — teacher tilts head with a smile."
+    },
+    "L17_s5_ok0": {
+      "id": "L17_s5_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! name! Good job!",
+      "displayText": "Here! name! Good job!",
+      "style": "Upbeat praise.",
+      "actingNotes": "01:14 — teacher nods enthusiastically."
+    },
+    "L17_s5_tap0": {
+      "id": "L17_s5_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's name.",
+      "displayText": "That's name.",
+      "style": "Clear and reassuring confirmation.",
+      "actingNotes": "01:16 — teacher smiles approvingly."
+    },
+    "L17_s5_i1": {
+      "id": "L17_s5_i1",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "know",
+      "displayText": "know",
+      "style": "Crisp vocabulary reminder with temple tap.",
+      "actingNotes": "01:18 — teacher taps temple lightly."
+    },
+    "L17_s5_q1": {
+      "id": "L17_s5_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the know?",
+      "displayText": "Where's the know?",
+      "style": "Playful review prompt.",
+      "actingNotes": "01:20 — teacher gestures to the screen."
+    },
+    "L17_s5_ok1": {
+      "id": "L17_s5_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! know! Good job!",
+      "displayText": "Here! know! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "01:22 — teacher beams with praise."
+    },
+    "L17_s5_tap1": {
+      "id": "L17_s5_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's know.",
+      "displayText": "That's know.",
+      "style": "Calm, confirming statement.",
+      "actingNotes": "01:24 — teacher nods gently."
+    },
+    "L17_s5_i2": {
+      "id": "L17_s5_i2",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "make",
+      "displayText": "make",
+      "style": "Action-oriented vocabulary model.",
+      "actingNotes": "01:26 — teacher mimics molding motion."
+    },
+    "L17_s5_q2": {
+      "id": "L17_s5_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the make?",
+      "displayText": "Where's the make?",
+      "style": "Inquiring review prompt.",
+      "actingNotes": "01:28 — teacher raises eyebrows with a smile."
+    },
+    "L17_s5_ok2": {
+      "id": "L17_s5_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! make! Good job!",
+      "displayText": "Here! make! Good job!",
+      "style": "Upbeat praise.",
+      "actingNotes": "01:30 — teacher claps lightly."
+    },
+    "L17_s5_tap2": {
+      "id": "L17_s5_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's make.",
+      "displayText": "That's make.",
+      "style": "Clear confirmation.",
+      "actingNotes": "01:32 — teacher nods approvingly."
+    },
+    "L17_s5_i3": {
+      "id": "L17_s5_i3",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "green",
+      "displayText": "green",
+      "style": "Bright, clear pronunciation.",
+      "actingNotes": "01:34 — teacher points to green color reference."
+    },
+    "L17_s5_q3": {
+      "id": "L17_s5_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the green?",
+      "displayText": "Where's the green?",
+      "style": "Curious review prompt.",
+      "actingNotes": "01:36 — teacher tilts head inquiringly."
+    },
+    "L17_s5_ok3": {
+      "id": "L17_s5_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! green! Good job!",
+      "displayText": "Here! green! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "01:38 — teacher smiles brightly."
+    },
+    "L17_s5_tap3": {
+      "id": "L17_s5_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's green.",
+      "displayText": "That's green.",
+      "style": "Reassuring confirmation.",
+      "actingNotes": "01:40 — teacher nods gently."
+    },
+    "L17_s5_i4": {
+      "id": "L17_s5_i4",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "greenhouse",
+      "displayText": "greenhouse",
+      "style": "Upbeat compound word delivery.",
+      "actingNotes": "01:42 — teacher forms roof shape with hands."
+    },
+    "L17_s5_q4": {
+      "id": "L17_s5_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the greenhouse?",
+      "displayText": "Where's the greenhouse?",
+      "style": "Playful quiz prompt.",
+      "actingNotes": "01:44 — teacher gestures toward screen."
+    },
+    "L17_s5_ok4": {
+      "id": "L17_s5_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! greenhouse! Good job!",
+      "displayText": "Here! greenhouse! Good job!",
+      "style": "Upbeat praise.",
+      "actingNotes": "01:46 — teacher gives a thumbs up."
+    },
+    "L17_s5_tap4": {
+      "id": "L17_s5_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's greenhouse.",
+      "displayText": "That's greenhouse.",
+      "style": "Clear confirmation.",
+      "actingNotes": "01:48 — teacher nods approvingly."
+    },
+    "L17_s5_i5": {
+      "id": "L17_s5_i5",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "tea or drink",
+      "displayText": "tea or drink",
+      "style": "Warm, inviting vocabulary review.",
+      "actingNotes": "01:50 — teacher mimics sipping gesture."
+    },
+    "L17_s5_q5": {
+      "id": "L17_s5_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the tea?",
+      "displayText": "Where's the tea?",
+      "style": "Inquiring review prompt.",
+      "actingNotes": "01:52 — teacher tilts head with a smile."
+    },
+    "L17_s5_ok5": {
+      "id": "L17_s5_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! tea! Good job!",
+      "displayText": "Here! tea! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "01:54 — teacher beams with praise."
+    },
+    "L17_s5_tap5": {
+      "id": "L17_s5_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's tea.",
+      "displayText": "That's tea.",
+      "style": "Calm confirmation.",
+      "actingNotes": "01:56 — teacher nods gently."
+    },
+    "L17_s5_i6": {
+      "id": "L17_s5_i6",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "teacup",
+      "displayText": "teacup",
+      "style": "Crisp and clear vocabulary model.",
+      "actingNotes": "01:58 — teacher speaks with a steady voice."
+    },
+    "L17_s5_q6": {
+      "id": "L17_s5_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the teacup?",
+      "displayText": "Where's the teacup?",
+      "style": "Playful quiz prompt.",
+      "actingNotes": "02:00 — teacher gestures toward screen."
+    },
+    "L17_s5_ok6": {
+      "id": "L17_s5_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! teacup! Good job!",
+      "displayText": "Here! teacup! Good job!",
+      "style": "Upbeat praise.",
+      "actingNotes": "02:02 — teacher claps lightly."
+    },
+    "L17_s5_tap6": {
+      "id": "L17_s5_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's teacup.",
+      "displayText": "That's teacup.",
+      "style": "Clear confirmation.",
+      "actingNotes": "02:04 — teacher nods approvingly."
+    },
+    "L17_s5_i7": {
+      "id": "L17_s5_i7",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "green tea",
+      "displayText": "green tea",
+      "style": "Clear, descriptive pronunciation.",
+      "actingNotes": "02:06 — teacher emphasizes the term naturally."
+    },
+    "L17_s5_q7": {
+      "id": "L17_s5_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the green tea?",
+      "displayText": "Where's the green tea?",
+      "style": "Curious review prompt.",
+      "actingNotes": "02:08 — teacher raises pitch slightly."
+    },
+    "L17_s5_ok7": {
+      "id": "L17_s5_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! green tea! Good job!",
+      "displayText": "Here! green tea! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "02:10 — teacher beams with approval."
+    },
+    "L17_s5_tap7": {
+      "id": "L17_s5_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's green tea.",
+      "displayText": "That's green tea.",
+      "style": "Reassuring confirmation.",
+      "actingNotes": "02:12 — teacher nods gently."
+    },
+    "L17_s5_i8": {
+      "id": "L17_s5_i8",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "black tea",
+      "displayText": "black tea",
+      "style": "Crisp and clear vocabulary model.",
+      "actingNotes": "02:14 — teacher speaks at an even pace."
+    },
+    "L17_s5_q8": {
+      "id": "L17_s5_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the black tea?",
+      "displayText": "Where's the black tea?",
+      "style": "Inquiring review prompt.",
+      "actingNotes": "02:16 — teacher tilts head inquiringly."
+    },
+    "L17_s5_ok8": {
+      "id": "L17_s5_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! black tea! Good job!",
+      "displayText": "Here! black tea! Good job!",
+      "style": "Upbeat praise.",
+      "actingNotes": "02:18 — teacher gives a cheerful nod."
+    },
+    "L17_s5_tap8": {
+      "id": "L17_s5_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's black tea.",
+      "displayText": "That's black tea.",
+      "style": "Clear confirmation.",
+      "actingNotes": "02:20 — teacher nods approvingly."
+    },
+    "L17_s5_i9": {
+      "id": "L17_s5_i9",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "iced tea",
+      "displayText": "iced tea",
+      "style": "Refreshing and clear pronunciation.",
+      "actingNotes": "02:22 — teacher articulates clearly."
+    },
+    "L17_s5_q9": {
+      "id": "L17_s5_q9",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the iced tea?",
+      "displayText": "Where's the iced tea?",
+      "style": "Playful final quiz prompt.",
+      "actingNotes": "02:24 — teacher smiles warmly."
+    },
+    "L17_s5_ok9": {
+      "id": "L17_s5_ok9",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! iced tea! Good job!",
+      "displayText": "Here! iced tea! Good job!",
+      "style": "Enthusiastic final reinforcement.",
+      "actingNotes": "02:26 — teacher beams with praise and waves goodbye."
+    },
+    "L17_s5_tap9": {
+      "id": "L17_s5_tap9",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's iced tea.",
+      "displayText": "That's iced tea.",
+      "style": "Warm and satisfying conclusion.",
+      "actingNotes": "02:28 — teacher gives a final approving nod."
+    }
+  }
+}

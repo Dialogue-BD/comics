@@ -29,6 +29,7 @@ import json
 import os
 import re
 import secrets
+import socket
 import socketserver
 import threading
 import time
@@ -52,6 +53,7 @@ TTS_CLIPS = TtsClips()
 # ?v=<hash> by busy-pictures/tools/bp_data.py, so a versioned request can be
 # cached for a year and compressed once.
 BUSY_DATA_PATH_RE = re.compile(r"^/busy-pictures/data/wimmelbook_[0-9]{1,2}\.js$")
+EFZ_STATIC_MEDIA_RE = re.compile(r"^/english-foundations/media/.+\.(?:webp|png|jpe?g|mp4|mp3)$", re.IGNORECASE)
 BYTE_RANGE_RE = re.compile(r"^bytes=(\d*)-(\d*)$")
 FOREVERGREEN_VIDEO_RANGE_LIMIT = 8 * 1024 * 1024
 _GZIP_CACHE = {}
@@ -576,6 +578,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
         length = end - start + 1
         ctype = self.guess_type(real_target)
+        if EFZ_STATIC_MEDIA_RE.match(urlparse(self.path).path):
+            self._cache_policy = "public, max-age=3600"
         self.send_response(206)
         self.send_header("Content-Type", ctype)
         self.send_header("Accept-Ranges", "bytes")
@@ -601,8 +605,22 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             pass
         return True
 
+    def _redirect_legacy_paths(self, parsed) -> bool:
+        """Redirect legacy curriculum URLs to /english-foundations/."""
+        if parsed.path == "/english-from-zero" or parsed.path.startswith("/english-from-zero/"):
+            rest = parsed.path[len("/english-from-zero"):] or "/"
+            location = f"/english-foundations{rest}" + (f"?{parsed.query}" if parsed.query else "")
+            self.send_response(301)
+            self.send_header("Location", location)
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+            return True
+        return False
+
     def do_HEAD(self):
         parsed = urlparse(self.path)
+        if self._redirect_legacy_paths(parsed):
+            return
         if TTS_CLIPS.serve(self, parsed.path, head=True):
             return
         if BUSY_DATA_PATH_RE.match(parsed.path):
@@ -617,11 +635,15 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             return
         if self._serve_range_file(head=True):
             return
+        if EFZ_STATIC_MEDIA_RE.match(parsed.path):
+            self._cache_policy = "public, max-age=3600"
         self._accept_ranges = True
         super().do_HEAD()
 
     def do_GET(self):
         parsed = urlparse(self.path)
+        if self._redirect_legacy_paths(parsed):
+            return
         if parsed.path.startswith("/api/ptb/") and PTB_REPORTS.handle_get(self, parsed.path, parse_qs(parsed.query)):
             return
         if parsed.path == "/api/brand-status":
@@ -716,6 +738,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             return
         if self._serve_range_file(head=False):
             return
+        if EFZ_STATIC_MEDIA_RE.match(parsed.path):
+            self._cache_policy = "public, max-age=3600"
         self._accept_ranges = True
         super().do_GET()
 
@@ -1248,6 +1272,23 @@ class ThreadedTCPServer(socketserver.ThreadingMixIn, socketserver.TCPServer):
     daemon_threads = True
 
 
+class DualStackThreadedTCPServer(ThreadedTCPServer):
+    address_family = socket.AF_INET6
+
+    def server_bind(self):
+        self.socket.setsockopt(socket.IPPROTO_IPV6, socket.IPV6_V6ONLY, 0)
+        super().server_bind()
+
+
+def _open_server(port: int, local_preview: bool):
+    if local_preview:
+        return ThreadedTCPServer(("127.0.0.1", port), Handler), "127.0.0.1"
+    try:
+        return DualStackThreadedTCPServer(("::", port), Handler), "::"
+    except OSError:
+        return ThreadedTCPServer(("0.0.0.0", port), Handler), "0.0.0.0"
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Serve Dialogue activities and classroom APIs.")
     parser.add_argument(
@@ -1261,7 +1302,7 @@ if __name__ == "__main__":
         # Warm up the DB on the main thread before accepting connections.
         database = _get_db()
         print(f"Classroom database: {database.backend_name}")
-    host = "127.0.0.1" if args.local_preview else "0.0.0.0"
-    with ThreadedTCPServer((host, PORT), Handler) as httpd:
-        print(f"Serving on http://{host}:{httpd.server_address[1]}", flush=True)
+    httpd, bound_host = _open_server(PORT, args.local_preview)
+    with httpd:
+        print(f"Serving on http://{bound_host}:{httpd.server_address[1]}", flush=True)
         httpd.serve_forever()

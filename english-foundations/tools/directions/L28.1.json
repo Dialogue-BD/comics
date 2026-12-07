@@ -1,0 +1,588 @@
+{
+  "lessonId": "L28.1",
+  "youtubeId": "Hs4xRHEyeWA",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:14:31Z",
+  "lessonSummary": "In this lesson, Coach Maya introduces farm animals including cows, pigs, piglets, goats, ducks, ducklings, and donkeys, along with cow milk and milking.",
+  "usageMetadata": {
+    "initial_input_tokens": 20745,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 4741
+      },
+      {
+        "modality": "video",
+        "tokens": 16004
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 20745,
+    "total_output_tokens": 5247,
+    "total_thought_tokens": 0,
+    "total_tokens": 25992,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.01934,
+  "clips": {
+    "L28_1_s0_title": {
+      "id": "L28_1_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! <short pause> 7 minutes, 7 animals! <short pause> Cow, pig, piglet, goat, duck, duckling, donkey — let’s go!",
+      "displayText": "Hi! 7 minutes, 7 animals! Cow, pig, piglet, goat, duck, duckling, donkey — let’s go!",
+      "style": "Bright, high-energy welcoming tone with an upbeat pace to build immediate excitement for the lesson.",
+      "actingNotes": "00:00 — Coach Maya smiles warmly, waving with bright vocal energy and crisp phrasing on the numbers."
+    },
+    "L28_1_s1_i0": {
+      "id": "L28_1_s1_i0",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "Cow.",
+      "displayText": "Cow.",
+      "style": "Clear, rounded vowel emphasis with a warm and inviting teaching tone.",
+      "actingNotes": "00:04 — Maya tilts her head smiling slightly, emphasizing the word clearly for beginner learners."
+    },
+    "L28_1_s1_i1": {
+      "id": "L28_1_s1_i1",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "Pig.",
+      "displayText": "Pig.",
+      "style": "Short, crisp articulation with a playful bounce in voice pitch.",
+      "actingNotes": "01:00 — Maya gently touches her nose like a snout while pronouncing pig with friendly emphasis."
+    },
+    "L28_1_s1_i2": {
+      "id": "L28_1_s1_i2",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "Piglet.",
+      "displayText": "Piglet.",
+      "style": "Tender, slightly softer tone emphasizing the baby animal vocabulary.",
+      "actingNotes": "01:32 — Maya uses a warm, affectionate tone to highlight the baby form of the animal."
+    },
+    "L28_1_s2_i0": {
+      "id": "L28_1_s2_i0",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Goat.",
+      "displayText": "Goat.",
+      "style": "Upbeat and clear pronunciation with a friendly rising cadence.",
+      "actingNotes": "02:11 — Maya touches her chin playfully, mimicking a goat beard with an inviting smile."
+    },
+    "L28_1_s2_i1": {
+      "id": "L28_1_s2_i1",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Duck.",
+      "displayText": "Duck.",
+      "style": "Crisp and rhythmic articulation with friendly downward vocal resolution.",
+      "actingNotes": "03:16 — Maya makes a flat duck bill gesture with her hand, speaking with bright clarity."
+    },
+    "L28_1_s2_i2": {
+      "id": "L28_1_s2_i2",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Duckling.",
+      "displayText": "Duckling.",
+      "style": "Soft, endearing tone highlighting the baby animal term.",
+      "actingNotes": "03:46 — Maya speaks with gentle warmth, emphasizing the smaller size of the duckling."
+    },
+    "L28_1_s2_i3": {
+      "id": "L28_1_s2_i3",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Donkey.",
+      "displayText": "Donkey.",
+      "style": "Lively and expressive vocal pitch with a playful lilt.",
+      "actingNotes": "04:39 — Maya gestures floppy ears with her hands, speaking with bright enthusiasm."
+    },
+    "L28_1_s3_main": {
+      "id": "L28_1_s3_main",
+      "role": "scene",
+      "slideIdx": 3,
+      "spoken": "Look! We get MILK from a cow, COW MILK! What is she doing? MILKING! Milking a cow gives us cow milk!",
+      "displayText": "Look! We get MILK from a cow, COW MILK! What is she doing? MILKING! Milking a cow gives us cow milk!",
+      "style": "Enthusiastic and descriptive tone with strong stress on key action and noun words.",
+      "actingNotes": "00:40 — Maya mimes gentle downward milking motions with both hands, smiling brightly."
+    },
+    "L28_1_s4_q0": {
+      "id": "L28_1_s4_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the donkey?",
+      "displayText": "Where's the donkey?",
+      "style": "Inquisitive, stretched tone with a clear rising inflection on the question.",
+      "actingNotes": "01:54 — Maya leans forward with playful curiosity, raising her eyebrows as she asks."
+    },
+    "L28_1_s4_ok0": {
+      "id": "L28_1_s4_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! donkey! Good job!",
+      "displayText": "Here! donkey! Good job!",
+      "style": "Enthusiastic, affirming tone with a bright, positive resolution.",
+      "actingNotes": "01:58 — Maya nods approvingly with a wide smile and upbeat vocal energy."
+    },
+    "L28_1_s4_tap0": {
+      "id": "L28_1_s4_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's donkey.",
+      "displayText": "That's donkey.",
+      "style": "Clear, declarative statement tone delivered with supportive warmth.",
+      "actingNotes": "02:00 — Maya points clearly to the correct image with a reassuring smile."
+    },
+    "L28_1_s4_i0": {
+      "id": "L28_1_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "Donkey.",
+      "displayText": "Donkey.",
+      "style": "Crisp vocabulary reinforcement tone.",
+      "actingNotes": "02:01 — Maya pronounces the target word clearly for reinforcement."
+    },
+    "L28_1_s4_q1": {
+      "id": "L28_1_s4_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the duck?",
+      "displayText": "Where's the duck?",
+      "style": "Playful and questioning with rising pitch.",
+      "actingNotes": "02:02 — Maya tilts her head searching across the screen with gentle curiosity."
+    },
+    "L28_1_s4_ok1": {
+      "id": "L28_1_s4_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! duck! Good job!",
+      "displayText": "Here! duck! Good job!",
+      "style": "Upbeat praise tone with high energy.",
+      "actingNotes": "02:04 — Maya smiles brightly, clapping softly in encouragement."
+    },
+    "L28_1_s4_tap1": {
+      "id": "L28_1_s4_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's duck.",
+      "displayText": "That's duck.",
+      "style": "Calm and encouraging confirmation tone.",
+      "actingNotes": "02:05 — Maya points directly at the highlighted picture."
+    },
+    "L28_1_s4_i1": {
+      "id": "L28_1_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "Duck.",
+      "displayText": "Duck.",
+      "style": "Clear and concise vocabulary word.",
+      "actingNotes": "02:06 — Maya delivers the standalone word with perfect clarity."
+    },
+    "L28_1_s4_q2": {
+      "id": "L28_1_s4_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the cow?",
+      "displayText": "Where's the cow?",
+      "style": "Inquisitive and engaging questioning tone.",
+      "actingNotes": "02:56 — Maya gestures toward the options with an inviting expression."
+    },
+    "L28_1_s4_ok2": {
+      "id": "L28_1_s4_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! cow! Good job!",
+      "displayText": "Here! cow! Good job!",
+      "style": "Cheering and supportive affirmation.",
+      "actingNotes": "02:59 — Maya nods with an enthusiastic smile."
+    },
+    "L28_1_s4_tap2": {
+      "id": "L28_1_s4_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's cow.",
+      "displayText": "That's cow.",
+      "style": "Clear declarative confirmation.",
+      "actingNotes": "03:00 — Maya points to the correct animal with a warm nod."
+    },
+    "L28_1_s4_i2": {
+      "id": "L28_1_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "Cow.",
+      "displayText": "Cow.",
+      "style": "Distinct and friendly vocabulary delivery.",
+      "actingNotes": "03:01 — Maya speaks the word clearly for beginner practice."
+    },
+    "L28_1_s4_q3": {
+      "id": "L28_1_s4_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the pig?",
+      "displayText": "Where's the pig?",
+      "style": "Playful and inquiring tone.",
+      "actingNotes": "03:02 — Maya raises her pitch slightly with a curious smile."
+    },
+    "L28_1_s4_ok3": {
+      "id": "L28_1_s4_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! pig! Good job!",
+      "displayText": "Here! pig! Good job!",
+      "style": "Upbeat praise with encouraging warmth.",
+      "actingNotes": "03:04 — Maya beams with positive reinforcement."
+    },
+    "L28_1_s4_tap3": {
+      "id": "L28_1_s4_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's pig.",
+      "displayText": "That's pig.",
+      "style": "Reassuring confirmation tone.",
+      "actingNotes": "03:05 — Maya gestures to the correct visual."
+    },
+    "L28_1_s4_i3": {
+      "id": "L28_1_s4_i3",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "Pig.",
+      "displayText": "Pig.",
+      "style": "Crisp and clear pronunciation.",
+      "actingNotes": "03:06 — Maya delivers the single-word prompt cleanly."
+    },
+    "L28_1_s4_q4": {
+      "id": "L28_1_s4_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Find: duckling!",
+      "displayText": "Find: duckling!",
+      "style": "Energetic directive tone with lively engagement.",
+      "actingNotes": "04:11 — Maya speaks with bright encouragement, pointing forward."
+    },
+    "L28_1_s4_ok4": {
+      "id": "L28_1_s4_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! duckling! Good job!",
+      "displayText": "Here! duckling! Good job!",
+      "style": "Joyful and validating affirmation.",
+      "actingNotes": "04:14 — Maya nods happily with positive energy."
+    },
+    "L28_1_s4_tap4": {
+      "id": "L28_1_s4_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's duckling.",
+      "displayText": "That's duckling.",
+      "style": "Clear and supportive confirmation.",
+      "actingNotes": "04:15 — Maya confirms the correct choice with a warm smile."
+    },
+    "L28_1_s4_i4": {
+      "id": "L28_1_s4_i4",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "Duckling.",
+      "displayText": "Duckling.",
+      "style": "Tender and clear vocabulary word.",
+      "actingNotes": "04:16 — Maya pronounces the word with gentle clarity."
+    },
+    "L28_1_s4_q5": {
+      "id": "L28_1_s4_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the goat?",
+      "displayText": "Where's the goat?",
+      "style": "Curious and engaging questioning tone.",
+      "actingNotes": "04:17 — Maya tilts her head with a friendly expression."
+    },
+    "L28_1_s4_ok5": {
+      "id": "L28_1_s4_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! goat! Good job!",
+      "displayText": "Here! goat! Good job!",
+      "style": "Enthusiastic and supportive praise.",
+      "actingNotes": "04:20 — Maya smiles broadly and nods in approval."
+    },
+    "L28_1_s4_tap5": {
+      "id": "L28_1_s4_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's goat.",
+      "displayText": "That's goat.",
+      "style": "Calm and encouraging confirmation.",
+      "actingNotes": "04:21 — Maya points to the correct picture."
+    },
+    "L28_1_s4_i5": {
+      "id": "L28_1_s4_i5",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "Goat.",
+      "displayText": "Goat.",
+      "style": "Distinct and friendly vocabulary delivery.",
+      "actingNotes": "04:22 — Maya speaks the word clearly."
+    },
+    "L28_1_s5_intro": {
+      "id": "L28_1_s5_intro",
+      "role": "review_intro",
+      "slideIdx": 5,
+      "spoken": "Cow, pig, piglet, goat, duck, duckling, donkey, cow milk, milking! <short pause> Bye-bye!",
+      "displayText": "Cow, pig, piglet, goat, duck, duckling, donkey, cow milk, milking! Bye-bye!",
+      "style": "Fast-paced review summary ending with a warm, cheerful farewell.",
+      "actingNotes": "06:48 — Maya waves goodbye with a bright, friendly smile as the lesson concludes."
+    },
+    "L28_1_s5_i0": {
+      "id": "L28_1_s5_i0",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "Cow, cow milk, milking.",
+      "displayText": "Cow, cow milk, milking.",
+      "style": "Quick review pace with clear articulation.",
+      "actingNotes": "05:24 — Maya reviews the cow vocabulary items briskly."
+    },
+    "L28_1_s5_q0": {
+      "id": "L28_1_s5_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the cow?",
+      "displayText": "Where's the cow?",
+      "style": "Quick review prompt with engaging tone.",
+      "actingNotes": "05:52 — Maya points to the review grid with a lively expression."
+    },
+    "L28_1_s5_ok0": {
+      "id": "L28_1_s5_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! cow! Good job!",
+      "displayText": "Here! cow! Good job!",
+      "style": "Upbeat and affirming review praise.",
+      "actingNotes": "05:57 — Maya nods approvingly."
+    },
+    "L28_1_s5_tap0": {
+      "id": "L28_1_s5_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's cow.",
+      "displayText": "That's cow.",
+      "style": "Clear confirmation tone.",
+      "actingNotes": "05:58 — Maya points to the correct icon."
+    },
+    "L28_1_s5_i1": {
+      "id": "L28_1_s5_i1",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "Pig.",
+      "displayText": "Pig.",
+      "style": "Crisp review word.",
+      "actingNotes": "06:00 — Maya points to the pig icon cleanly."
+    },
+    "L28_1_s5_q1": {
+      "id": "L28_1_s5_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the pig?",
+      "displayText": "Where's the pig?",
+      "style": "Inquisitive review prompt.",
+      "actingNotes": "06:01 — Maya asks with a playful smile."
+    },
+    "L28_1_s5_ok1": {
+      "id": "L28_1_s5_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! pig! Good job!",
+      "displayText": "Here! pig! Good job!",
+      "style": "Enthusiastic review praise.",
+      "actingNotes": "06:04 — Maya beams with positive energy."
+    },
+    "L28_1_s5_tap1": {
+      "id": "L28_1_s5_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's pig.",
+      "displayText": "That's pig.",
+      "style": "Reassuring confirmation.",
+      "actingNotes": "06:05 — Maya confirms the correct selection."
+    },
+    "L28_1_s5_i2": {
+      "id": "L28_1_s5_i2",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "Piglet.",
+      "displayText": "Piglet.",
+      "style": "Tender review word.",
+      "actingNotes": "06:08 — Maya highlights the piglet icon warmly."
+    },
+    "L28_1_s5_q2": {
+      "id": "L28_1_s5_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the piglet?",
+      "displayText": "Where's the piglet?",
+      "style": "Curious review prompt.",
+      "actingNotes": "06:09 — Maya speaks with gentle curiosity."
+    },
+    "L28_1_s5_ok2": {
+      "id": "L28_1_s5_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! piglet! Good job!",
+      "displayText": "Here! piglet! Good job!",
+      "style": "Supportive and cheerful praise.",
+      "actingNotes": "06:13 — Maya nods with encouragement."
+    },
+    "L28_1_s5_tap2": {
+      "id": "L28_1_s5_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's piglet.",
+      "displayText": "That's piglet.",
+      "style": "Clear confirmation.",
+      "actingNotes": "06:14 — Maya points to the piglet."
+    },
+    "L28_1_s5_i3": {
+      "id": "L28_1_s5_i3",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "Goat.",
+      "displayText": "Goat.",
+      "style": "Friendly review word.",
+      "actingNotes": "06:15 — Maya points to the goat icon."
+    },
+    "L28_1_s5_q3": {
+      "id": "L28_1_s5_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the goat?",
+      "displayText": "Where's the goat?",
+      "style": "Engaging review prompt.",
+      "actingNotes": "06:16 — Maya asks with an inviting tone."
+    },
+    "L28_1_s5_ok3": {
+      "id": "L28_1_s5_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! goat! Good job!",
+      "displayText": "Here! goat! Good job!",
+      "style": "Upbeat affirmation.",
+      "actingNotes": "06:20 — Maya smiles warmly."
+    },
+    "L28_1_s5_tap3": {
+      "id": "L28_1_s5_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's goat.",
+      "displayText": "That's goat.",
+      "style": "Clear confirmation tone.",
+      "actingNotes": "06:21 — Maya confirms the goat selection."
+    },
+    "L28_1_s5_i4": {
+      "id": "L28_1_s5_i4",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "Duck.",
+      "displayText": "Duck.",
+      "style": "Crisp review word.",
+      "actingNotes": "06:23 — Maya points to the duck icon."
+    },
+    "L28_1_s5_q4": {
+      "id": "L28_1_s5_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the duck?",
+      "displayText": "Where's the duck?",
+      "style": "Inquisitive review prompt.",
+      "actingNotes": "06:24 — Maya prompts with a smile."
+    },
+    "L28_1_s5_ok4": {
+      "id": "L28_1_s5_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! duck! Good job!",
+      "displayText": "Here! duck! Good job!",
+      "style": "Enthusiastic review praise.",
+      "actingNotes": "06:29 — Maya nods approvingly."
+    },
+    "L28_1_s5_tap4": {
+      "id": "L28_1_s5_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's duck.",
+      "displayText": "That's duck.",
+      "style": "Reassuring confirmation.",
+      "actingNotes": "06:30 — Maya points to the duck."
+    },
+    "L28_1_s5_i5": {
+      "id": "L28_1_s5_i5",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "Duckling.",
+      "displayText": "Duckling.",
+      "style": "Soft and clear review word.",
+      "actingNotes": "06:31 — Maya highlights the duckling."
+    },
+    "L28_1_s5_q5": {
+      "id": "L28_1_s5_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Find: duckling!",
+      "displayText": "Find: duckling!",
+      "style": "Energetic review prompt.",
+      "actingNotes": "06:32 — Maya speaks with bright engagement."
+    },
+    "L28_1_s5_ok5": {
+      "id": "L28_1_s5_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! duckling! Good job!",
+      "displayText": "Here! duckling! Good job!",
+      "style": "Joyful affirmation.",
+      "actingNotes": "06:37 — Maya beams with positive energy."
+    },
+    "L28_1_s5_tap5": {
+      "id": "L28_1_s5_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's duckling.",
+      "displayText": "That's duckling.",
+      "style": "Clear confirmation.",
+      "actingNotes": "06:38 — Maya points to the correct choice."
+    },
+    "L28_1_s5_i6": {
+      "id": "L28_1_s5_i6",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "Donkey.",
+      "displayText": "Donkey.",
+      "style": "Lively review word.",
+      "actingNotes": "06:40 — Maya points to the donkey icon."
+    },
+    "L28_1_s5_q6": {
+      "id": "L28_1_s5_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the donkey?",
+      "displayText": "Where's the donkey?",
+      "style": "Final review prompt with friendly tone.",
+      "actingNotes": "06:41 — Maya asks with an engaging smile."
+    },
+    "L28_1_s5_ok6": {
+      "id": "L28_1_s5_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! donkey! Good job!",
+      "displayText": "Here! donkey! Good job!",
+      "style": "Enthusiastic final praise.",
+      "actingNotes": "06:46 — Maya nods happily as the review finishes."
+    },
+    "L28_1_s5_tap6": {
+      "id": "L28_1_s5_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's donkey.",
+      "displayText": "That's donkey.",
+      "style": "Clear final confirmation.",
+      "actingNotes": "06:47 — Maya points to the donkey to conclude the quiz."
+    }
+  }
+}

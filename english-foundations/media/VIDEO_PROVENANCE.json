@@ -1,0 +1,1480 @@
+{
+  "reels": {
+    "woman": {
+      "label": "Woman",
+      "video": "media/videos/woman_reel.mp4",
+      "size_bytes": 161641,
+      "shots": [
+        {
+          "src": "media/photos/disambig/woman_1.webp",
+          "alt": "Young Woman Pulling Smartphone out of Her Pocket Outdoors",
+          "caption": "Young Woman Pulling Smartphone out of Her Pocket Outdoors",
+          "source_id": "cov_NI57PgqFXF",
+          "license_url": "https://coverr.co/videos/urban-explorer-in-thoughtful-pose"
+        },
+        {
+          "src": "media/photos/disambig/woman_2.webp",
+          "alt": "Woman reading a book and drinking tea",
+          "caption": "Woman reading a book and drinking tea",
+          "source_id": "cov_ifkjS4ybwL",
+          "license_url": "https://coverr.co/videos/woman-reading-a-book-and-drinking-tea-ifkjs4ybwl"
+        },
+        {
+          "src": "media/photos/disambig/woman_3.webp",
+          "alt": "Woman on a beach in India",
+          "caption": "Woman on a beach in India",
+          "source_id": "cov_WzZv5xcg6X",
+          "license_url": "https://coverr.co/videos/woman-on-a-beach-in-india-wzzv5xcg6x"
+        },
+        {
+          "src": "media/photos/disambig/woman_4.webp",
+          "alt": "A woman smiling while using her smartphone",
+          "caption": "A woman smiling while using her smartphone",
+          "source_id": "cov_5KfvZWRrNi",
+          "license_url": "https://coverr.co/videos/a-woman-smiling-while-using-her-smartphone-5kfvzwrrni"
+        }
+      ]
+    },
+    "man": {
+      "label": "Man",
+      "video": "media/videos/man_reel.mp4",
+      "size_bytes": 183832,
+      "shots": [
+        {
+          "src": "media/photos/disambig/man_1.webp",
+          "alt": "An old man talking on his iPhone",
+          "caption": "An old man talking on his iPhone",
+          "source_id": "cov_UKB6zXKSze",
+          "license_url": "https://coverr.co/videos/an-old-man-talking-on-his-iphone-ukb6zxksze"
+        },
+        {
+          "src": "media/photos/disambig/man_2.webp",
+          "alt": "Man poses for camera",
+          "caption": "Man poses for camera",
+          "source_id": "cov_Xo9oNUBOZ8",
+          "license_url": "https://coverr.co/videos/man-poses-for-camera-xo9onuboz8"
+        },
+        {
+          "src": "media/photos/disambig/man_3.webp",
+          "alt": "Asian man using his a smartphone as a mirror",
+          "caption": "Asian man using his a smartphone as a mirror",
+          "source_id": "cov_fvWfCdP2vc",
+          "license_url": "https://coverr.co/videos/asian-man-using-his-a-smartphone-as-a-mirror-fvwfcdp2vc"
+        },
+        {
+          "src": "media/photos/disambig/man_4.webp",
+          "alt": "Men laughing and talking",
+          "caption": "Men laughing and talking",
+          "source_id": "cov_QESuV6kLhj",
+          "license_url": "https://coverr.co/videos/men-laughing-and-talking-qesuv6klhj"
+        }
+      ]
+    },
+    "girl": {
+      "label": "Girl",
+      "video": "media/videos/girl_reel.mp4",
+      "size_bytes": 206093,
+      "shots": [
+        {
+          "src": "media/photos/disambig/girl_1.webp",
+          "alt": "A girl smiling and taking a selfie at a street café",
+          "caption": "A girl smiling and taking a selfie at a street café",
+          "source_id": "cov_wYGy8XSy8I",
+          "license_url": "https://coverr.co/videos/a-girl-smiling-and-taking-a-selfie-at-a-street-cafe-wygy8xsy8i"
+        },
+        {
+          "src": "media/photos/disambig/girl_2.webp",
+          "alt": "An attractive girl smiling at the camera",
+          "caption": "An attractive girl smiling at the camera",
+          "source_id": "cov_5HPubnRYMz",
+          "license_url": "https://coverr.co/videos/an-attractive-girl-smiling-at-the-camera-5hpubnrymz"
+        },
+        {
+          "src": "media/photos/disambig/girl_3.webp",
+          "alt": "Girl smiling in a coffee shop",
+          "caption": "Girl smiling in a coffee shop",
+          "source_id": "cov_oSttEfc5iu",
+          "license_url": "https://coverr.co/videos/girl-smiling-in-a-coffee-shop-osttefc5iu"
+        },
+        {
+          "src": "media/photos/disambig/girl_4.webp",
+          "alt": "A joyful girl smiling and laughing",
+          "caption": "A joyful girl smiling and laughing",
+          "source_id": "cov_u1DgH3rEDn",
+          "license_url": "https://coverr.co/videos/a-joyful-girl-smiling-and-laughing-u1dgh3redn"
+        }
+      ]
+    },
+    "boy": {
+      "label": "Boy",
+      "video": "media/videos/boy_reel.mp4",
+      "size_bytes": 254049,
+      "shots": [
+        {
+          "src": "media/photos/disambig/boy_1.webp",
+          "alt": "Boy playing with Christmas toys",
+          "caption": "Boy playing with Christmas toys",
+          "source_id": "cov_pUyOH1xAFv",
+          "license_url": "https://coverr.co/videos/boy-playing-with-christmas-toys-puyoh1xafv"
+        },
+        {
+          "src": "media/photos/disambig/boy_2.webp",
+          "alt": "A teenage boy walking along a street",
+          "caption": "A teenage boy walking along a street",
+          "source_id": "cov_2xyoqLbSZc",
+          "license_url": "https://coverr.co/videos/a-teenage-boy-walking-along-a-street-2xyoqlbszc"
+        },
+        {
+          "src": "media/photos/disambig/boy_3.webp",
+          "alt": "Boy with headphones walks to school",
+          "caption": "Boy with headphones walks to school",
+          "source_id": "cov_d2ncJqomSK",
+          "license_url": "https://coverr.co/videos/boy-with-headphones-walks-to-school-d2ncjqomsk"
+        },
+        {
+          "src": "media/photos/disambig/boy_4.webp",
+          "alt": "Boy in a Santa hat",
+          "caption": "Boy in a Santa hat",
+          "source_id": "cov_EZfERj43MP",
+          "license_url": "https://coverr.co/videos/boy-in-a-santa-hat-ezferj43mp"
+        }
+      ]
+    },
+    "baby": {
+      "label": "Baby",
+      "video": "media/videos/baby_reel.mp4",
+      "size_bytes": 97580,
+      "shots": [
+        {
+          "src": "media/photos/disambig/baby_1.webp",
+          "alt": "The-Power-of-an-Infants-Smile-Maternal-Physiological-Responses-to-Infant-Emotional-Expressions-pone.0129672.s001",
+          "caption": "The-Power-of-an-Infants-Smile-Maternal-Physiological-Respons",
+          "source_id": "wm_41239861",
+          "license_url": "https://commons.wikimedia.org/wiki/File:The-Power-of-an-Infants-Smile-Maternal-Physiological-Responses-to-Infant-Emotional-Expressions-pone.0129672.s001.ogv"
+        },
+        {
+          "src": "media/photos/disambig/baby_2.webp",
+          "alt": "The-Power-of-an-Infants-Smile-Maternal-Physiological-Responses-to-Infant-Emotional-Expressions-pone.0129672.s002",
+          "caption": "The-Power-of-an-Infants-Smile-Maternal-Physiological-Respons",
+          "source_id": "wm_41239863",
+          "license_url": "https://commons.wikimedia.org/wiki/File:The-Power-of-an-Infants-Smile-Maternal-Physiological-Responses-to-Infant-Emotional-Expressions-pone.0129672.s002.ogv"
+        },
+        {
+          "src": "media/photos/disambig/baby_3.webp",
+          "alt": "Toddler playing with toys",
+          "caption": "Toddler playing with toys",
+          "source_id": "cov_hq6StQRO4D",
+          "license_url": "https://coverr.co/videos/toddler-playing-with-toys-hq6stqro4d"
+        }
+      ]
+    },
+    "person": {
+      "label": "Person",
+      "video": "media/videos/person_reel.mp4",
+      "size_bytes": 203954,
+      "shots": [
+        {
+          "src": "media/photos/disambig/person_1.webp",
+          "alt": "A woman smiling",
+          "caption": "A woman smiling",
+          "source_id": "cov_zP6CdLhwXN",
+          "license_url": "https://coverr.co/videos/a-woman-smiling-zp6cdlhwxn"
+        },
+        {
+          "src": "media/photos/disambig/person_2.webp",
+          "alt": "Brunette woman smiling",
+          "caption": "Brunette woman smiling",
+          "source_id": "cov_wYzoOaRbU0",
+          "license_url": "https://coverr.co/videos/brunette-woman-smiling-wyzooarbu0"
+        },
+        {
+          "src": "media/photos/disambig/person_3.webp",
+          "alt": "Man smiling through plants",
+          "caption": "Man smiling through plants",
+          "source_id": "cov_A50aXkfIDs",
+          "license_url": "https://coverr.co/videos/man-smiling-through-plants-a50axkfids"
+        },
+        {
+          "src": "media/photos/disambig/person_4.webp",
+          "alt": "An old man talking on his iPhone",
+          "caption": "An old man talking on his iPhone",
+          "source_id": "cov_UKB6zXKSze",
+          "license_url": "https://coverr.co/videos/an-old-man-talking-on-his-iphone-ukb6zxksze"
+        }
+      ]
+    },
+    "people": {
+      "label": "People",
+      "video": "media/videos/people_reel.mp4",
+      "size_bytes": 219853,
+      "shots": [
+        {
+          "src": "media/photos/disambig/people_1.webp",
+          "alt": "Group of friends hanging out",
+          "caption": "Group of friends hanging out",
+          "source_id": "cov_qirLQ3SKl4",
+          "license_url": "https://coverr.co/videos/group-of-friends-hanging-out-qirlq3skl4"
+        },
+        {
+          "src": "media/photos/disambig/people_2.webp",
+          "alt": "People walking in the city",
+          "caption": "People walking in the city",
+          "source_id": "cov_raRGPY6ocM",
+          "license_url": "https://coverr.co/videos/people-walking-in-the-city-rargpy6ocm"
+        },
+        {
+          "src": "media/photos/disambig/people_3.webp",
+          "alt": "Two people walking downstairs quickly",
+          "caption": "Two people walking downstairs quickly",
+          "source_id": "cov_HULQI1hGRr",
+          "license_url": "https://coverr.co/videos/two-people-walking-downstairs-quickly-hulqi1hgrr"
+        }
+      ]
+    },
+    "women": {
+      "label": "Women",
+      "video": "media/videos/women_reel.mp4",
+      "size_bytes": 173938,
+      "shots": [
+        {
+          "src": "media/photos/disambig/women_1.webp",
+          "alt": "Women talking at a cafe",
+          "caption": "Women talking at a cafe",
+          "source_id": "cov_PvDBNo1bY9",
+          "license_url": "https://coverr.co/videos/women-talking-at-a-cafe-pvdbno1by9"
+        },
+        {
+          "src": "media/photos/disambig/women_2.webp",
+          "alt": "Women video calling outdoors",
+          "caption": "Women video calling outdoors",
+          "source_id": "cov_Jy32YjMqFa",
+          "license_url": "https://coverr.co/videos/women-video-calling-outdoors-jy32yjmqfa"
+        },
+        {
+          "src": "media/photos/disambig/women_3.webp",
+          "alt": "Women waving sparklers around",
+          "caption": "Women waving sparklers around",
+          "source_id": "cov_jJVgyA4wiE",
+          "license_url": "https://coverr.co/videos/women-waving-sparklers-around-jjvgya4wie"
+        }
+      ]
+    },
+    "men": {
+      "label": "Men",
+      "video": "media/videos/men_reel.mp4",
+      "size_bytes": 144614,
+      "shots": [
+        {
+          "src": "media/photos/disambig/men_1.webp",
+          "alt": "Men laughing and talking",
+          "caption": "Men laughing and talking",
+          "source_id": "cov_QESuV6kLhj",
+          "license_url": "https://coverr.co/videos/men-laughing-and-talking-qesuv6klhj"
+        },
+        {
+          "src": "media/photos/disambig/men_2.webp",
+          "alt": "Two men cleaning a boat",
+          "caption": "Two men cleaning a boat",
+          "source_id": "cov_gwnTm18EHj",
+          "license_url": "https://coverr.co/videos/two-men-cleaning-a-boat-gwntm18ehj"
+        },
+        {
+          "src": "media/photos/disambig/men_3.webp",
+          "alt": "Men hanging out on mountain top",
+          "caption": "Men hanging out on mountain top",
+          "source_id": "cov_HimjDcVKa2",
+          "license_url": "https://coverr.co/videos/men-hanging-out-on-mountain-top-himjdcvka2"
+        }
+      ]
+    },
+    "kids": {
+      "label": "Kids",
+      "video": "media/videos/kids_reel.mp4",
+      "size_bytes": 166087,
+      "shots": [
+        {
+          "src": "media/photos/disambig/kids_1.webp",
+          "alt": "Children looking at Christmas decorations",
+          "caption": "Children looking at Christmas decorations",
+          "source_id": "cov_F07Ayt0IfY",
+          "license_url": "https://coverr.co/videos/children-looking-at-christmas-decorations-f07ayt0ify"
+        },
+        {
+          "src": "media/photos/disambig/kids_2.webp",
+          "alt": "Children playing on a beach",
+          "caption": "Children playing on a beach",
+          "source_id": "cov_fiVYYV4N8Z",
+          "license_url": "https://coverr.co/videos/children-playing-on-a-beach-fivyyv4n8z"
+        },
+        {
+          "src": "media/photos/disambig/kids_3.webp",
+          "alt": "Children on amusement park ride",
+          "caption": "Children on amusement park ride",
+          "source_id": "cov_9xvABcx50i",
+          "license_url": "https://coverr.co/videos/children-on-amusement-park-ride-9xvabcx50i"
+        }
+      ]
+    },
+    "dog": {
+      "label": "Dog",
+      "video": "media/videos/dog_reel.mp4",
+      "size_bytes": 172081,
+      "shots": [
+        {
+          "src": "media/photos/disambig/dog_1.webp",
+          "alt": "Golden retriever eating a snack",
+          "caption": "Golden retriever eating a snack",
+          "source_id": "cov_lHUGvokeUR",
+          "license_url": "https://coverr.co/videos/golden-retriever-eating-a-snack-lhugvokeur"
+        },
+        {
+          "src": "media/photos/disambig/dog_2.webp",
+          "alt": "Golden Retriever and Border Collie",
+          "caption": "Golden Retriever and Border Collie",
+          "source_id": "cov_DdeaOJPiyM",
+          "license_url": "https://coverr.co/videos/golden-retriever-and-border-collie-ddeaojpiym"
+        },
+        {
+          "src": "media/photos/disambig/dog_3.webp",
+          "alt": "Black dog playing in a garden",
+          "caption": "Black dog playing in a garden",
+          "source_id": "cov_DcRZ6rUr0I",
+          "license_url": "https://coverr.co/videos/black-dog-playing-in-a-garden-dcrz6rur0i"
+        }
+      ]
+    },
+    "cat": {
+      "label": "Cat",
+      "video": "media/videos/cat_reel.mp4",
+      "size_bytes": 92786,
+      "shots": [
+        {
+          "src": "media/photos/disambig/cat_1.webp",
+          "alt": "A grey and white cat licks its lips",
+          "caption": "A grey and white cat licks its lips",
+          "source_id": "cov_otuDwMne0G",
+          "license_url": "https://coverr.co/videos/a-grey-and-white-cat-licks-its-lips-otudwmne0g"
+        },
+        {
+          "src": "media/photos/disambig/cat_2.webp",
+          "alt": "Cat in the grass",
+          "caption": "Cat in the grass",
+          "source_id": "cov_K5rpLfNgsc",
+          "license_url": "https://coverr.co/videos/cat-in-the-grass-k5rplfngsc"
+        },
+        {
+          "src": "media/photos/disambig/cat_3.webp",
+          "alt": "A gorgeous black cat sitting on a carpet",
+          "caption": "A gorgeous black cat sitting on a carpet",
+          "source_id": "cov_GZ7v5quBjI",
+          "license_url": "https://coverr.co/videos/a-gorgeous-black-cat-sitting-on-a-carpet-gz7v5qubji"
+        }
+      ]
+    },
+    "bird": {
+      "label": "Bird",
+      "video": "media/videos/bird_reel.mp4",
+      "size_bytes": 147694,
+      "shots": [
+        {
+          "src": "media/photos/disambig/bird_1.webp",
+          "alt": "Birds flying above the ocean",
+          "caption": "Birds flying above the ocean",
+          "source_id": "cov_NPvE2332Jf",
+          "license_url": "https://coverr.co/videos/birds-flying-above-the-ocean-npve2332jf"
+        },
+        {
+          "src": "media/photos/disambig/bird_2.webp",
+          "alt": "Black bird in California",
+          "caption": "Black bird in California",
+          "source_id": "cov_vC6S9nsnLR",
+          "license_url": "https://coverr.co/videos/black-bird-in-california-vc6s9nsnlr"
+        },
+        {
+          "src": "media/photos/disambig/bird_3.webp",
+          "alt": "Duck on a rock",
+          "caption": "Duck on a rock",
+          "source_id": "cov_k9x6aQZjNc",
+          "license_url": "https://coverr.co/videos/duck-on-a-rock-k9x6aqzjnc"
+        }
+      ]
+    },
+    "horse": {
+      "label": "Horse",
+      "video": "media/videos/horse_reel.mp4",
+      "size_bytes": 230146,
+      "shots": [
+        {
+          "src": "media/photos/disambig/horse_1.webp",
+          "alt": "Horses in a rainforest",
+          "caption": "Horses in a rainforest",
+          "source_id": "cov_yQxHFcCr1q",
+          "license_url": "https://coverr.co/videos/horses-in-a-rainforest-yqxhfccr1q"
+        },
+        {
+          "src": "media/photos/disambig/horse_2.webp",
+          "alt": "Two horses meeting",
+          "caption": "Two horses meeting",
+          "source_id": "cov_VcnCCKamBm",
+          "license_url": "https://coverr.co/videos/two-horses-meeting-vcncckambm"
+        },
+        {
+          "src": "media/photos/disambig/horse_3.webp",
+          "alt": "Wild horses",
+          "caption": "Wild horses",
+          "source_id": "cov_8TAYvSyK3e",
+          "license_url": "https://coverr.co/videos/wild-horses-8tayvsyk3e"
+        }
+      ]
+    },
+    "fish": {
+      "label": "Fish",
+      "video": "media/videos/fish_reel.mp4",
+      "size_bytes": 256711,
+      "shots": [
+        {
+          "src": "media/photos/disambig/fish_1.webp",
+          "alt": "Fish Pond",
+          "caption": "Fish Pond",
+          "source_id": "cov_US3mmmEzJI",
+          "license_url": "https://coverr.co/videos/fish-pond-us3mmmezji"
+        },
+        {
+          "src": "media/photos/disambig/fish_2.webp",
+          "alt": "Red fish in a pond",
+          "caption": "Red fish in a pond",
+          "source_id": "cov_xM7DnYtQBJ",
+          "license_url": "https://coverr.co/videos/red-fish-in-a-pond-xm7dnytqbj"
+        },
+        {
+          "src": "media/photos/disambig/fish_3.webp",
+          "alt": "Swimming goldfish",
+          "caption": "Swimming goldfish",
+          "source_id": "cov_s5HO0Ezs8k",
+          "license_url": "https://coverr.co/videos/swimming-goldfish-s5ho0ezs8k"
+        }
+      ]
+    },
+    "car": {
+      "label": "Car",
+      "video": "media/videos/car_reel.mp4",
+      "size_bytes": 156119,
+      "shots": [
+        {
+          "src": "media/photos/disambig/car_1.webp",
+          "alt": "Cars driving on busy street",
+          "caption": "Cars driving on busy street",
+          "source_id": "cov_drWqcdzMlF",
+          "license_url": "https://coverr.co/videos/cars-driving-on-busy-street-drwqcdzmlf"
+        },
+        {
+          "src": "media/photos/disambig/car_2.webp",
+          "alt": "Man driving a car",
+          "caption": "Man driving a car",
+          "source_id": "cov_EvsDSLHnzB",
+          "license_url": "https://coverr.co/videos/man-driving-a-car-evsdslhnzb"
+        },
+        {
+          "src": "media/photos/disambig/car_3.webp",
+          "alt": "A white car driving on the road",
+          "caption": "A white car driving on the road",
+          "source_id": "cov_BlfWxjy4td",
+          "license_url": "https://coverr.co/videos/a-white-car-driving-on-the-road-blfwxjy4td"
+        }
+      ]
+    },
+    "house": {
+      "label": "House",
+      "video": "media/videos/house_reel.mp4",
+      "size_bytes": 257421,
+      "shots": [
+        {
+          "src": "media/photos/disambig/house_1.webp",
+          "alt": "House on a hill in Alentejo, Portugal",
+          "caption": "House on a hill in Alentejo, Portugal",
+          "source_id": "cov_o8nxxt99xZ",
+          "license_url": "https://coverr.co/videos/house-on-a-hill-in-alentejo-portugal-o8nxxt99xz"
+        },
+        {
+          "src": "media/photos/disambig/house_2.webp",
+          "alt": "Houses on a mountain",
+          "caption": "Houses on a mountain",
+          "source_id": "cov_VqOJjO0tzT",
+          "license_url": "https://coverr.co/videos/houses-on-a-mountain-vqojjo0tzt"
+        },
+        {
+          "src": "media/photos/disambig/house_3.webp",
+          "alt": "Dutch houses by the canal",
+          "caption": "Dutch houses by the canal",
+          "source_id": "cov_fen1D7oL0u",
+          "license_url": "https://coverr.co/videos/dutch-houses-by-the-canal-fen1d7ol0u"
+        }
+      ]
+    },
+    "food": {
+      "label": "Food",
+      "video": "media/videos/food_reel.mp4",
+      "size_bytes": 210708,
+      "shots": [
+        {
+          "src": "media/photos/disambig/food_1.webp",
+          "alt": "Breakfast dishes",
+          "caption": "Breakfast dishes",
+          "source_id": "cov_GhRKQu0ew9",
+          "license_url": "https://coverr.co/videos/breakfast-dishes-ghrkqu0ew9"
+        },
+        {
+          "src": "media/photos/disambig/food_2.webp",
+          "alt": "Making breakfast whilst camping",
+          "caption": "Making breakfast whilst camping",
+          "source_id": "cov_2ASa2cp0Ac",
+          "license_url": "https://coverr.co/videos/making-breakfast-whilst-camping-2asa2cp0ac"
+        },
+        {
+          "src": "media/photos/disambig/food_3.webp",
+          "alt": "Preparing a meal",
+          "caption": "Preparing a meal",
+          "source_id": "cov_YjOBDj2nVB",
+          "license_url": "https://coverr.co/videos/preparing-a-meal-yjobdj2nvb"
+        },
+        {
+          "src": "media/photos/disambig/food_4.webp",
+          "alt": "Picking up a slice of pizza",
+          "caption": "Picking up a slice of pizza",
+          "source_id": "cov_tGfUR035NK",
+          "license_url": "https://coverr.co/videos/picking-up-a-slice-of-pizza-tgfur035nk"
+        }
+      ]
+    },
+    "clothes": {
+      "label": "Clothes",
+      "video": "media/videos/clothes_reel.mp4",
+      "size_bytes": 196875,
+      "shots": [
+        {
+          "src": "media/photos/disambig/clothes_1.webp",
+          "alt": "Woman looking through clothes",
+          "caption": "Woman looking through clothes",
+          "source_id": "cov_OJFNqxZ5ED",
+          "license_url": "https://coverr.co/videos/woman-looking-through-clothes-ojfnqxz5ed"
+        },
+        {
+          "src": "media/photos/disambig/clothes_2.webp",
+          "alt": "Woman Browses Clothes at Street Market",
+          "caption": "Woman Browses Clothes at Street Market",
+          "source_id": "cov_CuFfZ9HgCx",
+          "license_url": "https://coverr.co/videos/woman-browses-clothes-at-street-market"
+        },
+        {
+          "src": "media/photos/disambig/clothes_3.webp",
+          "alt": "Looking through a clothing rack",
+          "caption": "Looking through a clothing rack",
+          "source_id": "cov_FCLDvhkKQs",
+          "license_url": "https://coverr.co/videos/looking-through-a-clothing-rack-fcldvhkkqs"
+        }
+      ]
+    },
+    "tree": {
+      "label": "Tree",
+      "video": "media/videos/tree_reel.mp4",
+      "size_bytes": 249894,
+      "shots": [
+        {
+          "src": "media/photos/disambig/tree_1.webp",
+          "alt": "Young maple trees with yellow leaves surround a road.",
+          "caption": "Young maple trees with yellow leaves surround a road.",
+          "source_id": "cov_gZrz3VFIPN",
+          "license_url": "https://coverr.co/videos/young-maple-trees-with-yellow-leaves-surround-a-road-gzrz3vfipn"
+        },
+        {
+          "src": "media/photos/disambig/tree_2.webp",
+          "alt": "Beautiful palm trees blowing in the wind",
+          "caption": "Beautiful palm trees blowing in the wind",
+          "source_id": "cov_67wpQn7miH",
+          "license_url": "https://coverr.co/videos/beautiful-palm-trees-blowing-in-the-wind-67wpqn7mih"
+        },
+        {
+          "src": "media/photos/disambig/tree_3.webp",
+          "alt": "Trees in the misty forest",
+          "caption": "Trees in the misty forest",
+          "source_id": "cov_I68972Om7F",
+          "license_url": "https://coverr.co/videos/trees-in-the-misty-forest-i68972om7f"
+        }
+      ]
+    },
+    "flower": {
+      "label": "Flower",
+      "video": "media/videos/flower_reel.mp4",
+      "size_bytes": 189714,
+      "shots": [
+        {
+          "src": "media/photos/disambig/flower_1.webp",
+          "alt": "White flowers in the park",
+          "caption": "White flowers in the park",
+          "source_id": "cov_D81J6JGOYz",
+          "license_url": "https://coverr.co/videos/white-flowers-in-the-park-d81j6jgoyz"
+        },
+        {
+          "src": "media/photos/disambig/flower_2.webp",
+          "alt": "Flowers and bees",
+          "caption": "Flowers and bees",
+          "source_id": "cov_0sZs5yqLAX",
+          "license_url": "https://coverr.co/videos/flowers-and-bees-0szs5yqlax"
+        },
+        {
+          "src": "media/photos/disambig/flower_3.webp",
+          "alt": "Purple flowers in the grass",
+          "caption": "Purple flowers in the grass",
+          "source_id": "cov_OWhFMnu1RA",
+          "license_url": "https://coverr.co/videos/purple-flowers-in-the-grass-owhfmnu1ra"
+        }
+      ]
+    },
+    "water": {
+      "label": "Water",
+      "video": "media/videos/water_reel.mp4",
+      "size_bytes": 282528,
+      "shots": [
+        {
+          "src": "media/photos/disambig/water_1.webp",
+          "alt": "Pouring water in a glass",
+          "caption": "Pouring water in a glass",
+          "source_id": "cov_GmunNA6Ti4",
+          "license_url": "https://coverr.co/videos/pouring-water-in-a-glass-gmunna6ti4"
+        },
+        {
+          "src": "media/photos/disambig/water_2.webp",
+          "alt": "Pouring a glass of water",
+          "caption": "Pouring a glass of water",
+          "source_id": "cov_SRJVbeHGiv",
+          "license_url": "https://coverr.co/videos/pouring-a-glass-of-water-srjvbehgiv"
+        },
+        {
+          "src": "media/photos/disambig/water_3.webp",
+          "alt": "Flowing water",
+          "caption": "Flowing water",
+          "source_id": "cov_df7NrRCVfl",
+          "license_url": "https://coverr.co/videos/flowing-water-df7nrrcvfl"
+        }
+      ]
+    },
+    "book": {
+      "label": "Book",
+      "video": "media/videos/book_reel.mp4",
+      "size_bytes": 109405,
+      "shots": [
+        {
+          "src": "media/photos/disambig/book_1.webp",
+          "alt": "A man reading a book at home late at night",
+          "caption": "A man reading a book at home late at night",
+          "source_id": "cov_9aOhTh2noe",
+          "license_url": "https://coverr.co/videos/a-man-reading-a-book-at-home-late-at-night-9aohth2noe"
+        },
+        {
+          "src": "media/photos/disambig/book_2.webp",
+          "alt": "Drinking coffee and reading a book in Paris",
+          "caption": "Drinking coffee and reading a book in Paris",
+          "source_id": "cov_WlcdGo2OCp",
+          "license_url": "https://coverr.co/videos/drinking-coffee-and-reading-a-book-in-paris-wlcdgo2ocp"
+        },
+        {
+          "src": "media/photos/disambig/book_3.webp",
+          "alt": "Woman reading a book and drinking tea",
+          "caption": "Woman reading a book and drinking tea",
+          "source_id": "cov_ifkjS4ybwL",
+          "license_url": "https://coverr.co/videos/woman-reading-a-book-and-drinking-tea-ifkjs4ybwl"
+        }
+      ]
+    },
+    "vehicle": {
+      "label": "Vehicle",
+      "video": "media/videos/vehicle_reel.mp4",
+      "size_bytes": 181483,
+      "shots": [
+        {
+          "src": "media/photos/disambig/vehicle_1.webp",
+          "alt": "Man driving a car",
+          "caption": "Man driving a car",
+          "source_id": "cov_EvsDSLHnzB",
+          "license_url": "https://coverr.co/videos/man-driving-a-car-evsdslhnzb"
+        },
+        {
+          "src": "media/photos/disambig/vehicle_2.webp",
+          "alt": "Man looks at a public transport schedule at a bus stop",
+          "caption": "Man looks at a public transport schedule at a bus stop",
+          "source_id": "cov_lxQPXyuOAq",
+          "license_url": "https://coverr.co/videos/man-looks-at-a-public-transport-schedule-at-a-bus-stop-lxqpxyuoaq"
+        },
+        {
+          "src": "media/photos/disambig/vehicle_3.webp",
+          "alt": "A moving train",
+          "caption": "A moving train",
+          "source_id": "cov_cG9wxIfyjM",
+          "license_url": "https://coverr.co/videos/a-moving-train-cg9wxifyjm"
+        },
+        {
+          "src": "media/photos/disambig/vehicle_4.webp",
+          "alt": "Airplane flying through the clouds",
+          "caption": "Airplane flying through the clouds",
+          "source_id": "cov_ihXB5OgKow",
+          "license_url": "https://coverr.co/videos/airplane-flying-through-the-clouds-ihxb5ogkow"
+        }
+      ]
+    }
+  },
+  "singles": {
+    "phone": {
+      "video": "media/videos/phone.mp4",
+      "title": "An old man using his mobile phone at home",
+      "source": "coverr",
+      "source_id": "cov_ItyJK1Tw4M",
+      "license_url": "https://coverr.co/videos/an-old-man-using-his-mobile-phone-at-home-ityjk1tw4m",
+      "size_bytes": 43223
+    },
+    "computer": {
+      "video": "media/videos/computer.mp4",
+      "title": "Typing on a laptop keyboard",
+      "source": "coverr",
+      "source_id": "cov_WY1Qd1RW2K",
+      "license_url": "https://coverr.co/videos/typing-on-a-laptop-keyboard-wy1qd1rw2k",
+      "size_bytes": 110360
+    },
+    "money": {
+      "video": "media/videos/money.mp4",
+      "title": "Close-Up View of US Dollar Bills on a Wooden Table",
+      "source": "coverr",
+      "source_id": "cov_nOUrj9NBYa",
+      "license_url": "https://coverr.co/videos/close-up-of-stack-of-us-dollars",
+      "size_bytes": 78888
+    },
+    "bike": {
+      "video": "media/videos/bike.mp4",
+      "title": "A young man rents a bicycle with an app",
+      "source": "coverr",
+      "source_id": "cov_5I3XQM2uPB",
+      "license_url": "https://coverr.co/videos/a-young-man-rents-a-bicycle-with-an-app-5i3xqm2upb",
+      "size_bytes": 93812
+    },
+    "boat": {
+      "video": "media/videos/boat.mp4",
+      "title": "Boat on the lake",
+      "source": "coverr",
+      "source_id": "cov_efoc07y0v2",
+      "license_url": "https://coverr.co/videos/boat-on-the-lake-efoc07y0v2",
+      "size_bytes": 159458
+    },
+    "egg": {
+      "video": "media/videos/egg.mp4",
+      "title": "Cracking eggs",
+      "source": "coverr",
+      "source_id": "cov_XzeFOtqMvz",
+      "license_url": "https://coverr.co/videos/cracking-eggs-xzefotqmvz",
+      "size_bytes": 107178
+    },
+    "airplane": {
+      "video": "media/videos/airplane.mp4",
+      "title": "Airplane flying through clouds",
+      "source": "coverr",
+      "source_id": "cov_KKfaJuCI5B",
+      "license_url": "https://coverr.co/videos/airplane-flying-through-clouds-kkfajuci5b",
+      "size_bytes": 148999
+    },
+    "coffee": {
+      "video": "media/videos/coffee.mp4",
+      "title": "Hand holding coffee beans",
+      "source": "coverr",
+      "source_id": "cov_xtT83so1Qh",
+      "license_url": "https://coverr.co/videos/hand-holding-coffee-beans-xtt83so1qh",
+      "size_bytes": 69632
+    },
+    "milk": {
+      "video": "media/videos/milk.mp4",
+      "title": "Pouring milk",
+      "source": "coverr",
+      "source_id": "cov_N0ElSaofSb",
+      "license_url": "https://coverr.co/videos/pouring-milk-n0elsaofsb",
+      "size_bytes": 99059
+    },
+    "basketball": {
+      "video": "media/videos/basketball.mp4",
+      "title": "Basketball hoop",
+      "source": "coverr",
+      "source_id": "cov_YDGCVTYIwp",
+      "license_url": "https://coverr.co/videos/basketball-hoop-ydgcvtyiwp",
+      "size_bytes": 147079
+    },
+    "pizza": {
+      "video": "media/videos/pizza.mp4",
+      "title": "Picking up a slice of pizza",
+      "source": "coverr",
+      "source_id": "cov_tGfUR035NK",
+      "license_url": "https://coverr.co/videos/picking-up-a-slice-of-pizza-tgfur035nk",
+      "size_bytes": 67596
+    },
+    "elephant": {
+      "video": "media/videos/elephant.mp4",
+      "title": "Baby elephant drinking water - Latest Wildlife Videos",
+      "source": "wikimedia",
+      "source_id": "wm_199969344",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Baby_elephant_drinking_water_-_Latest_Wildlife_Videos.webm",
+      "size_bytes": 247271
+    },
+    "kitten": {
+      "video": "media/videos/kitten.mp4",
+      "title": "Kitten yawning",
+      "source": "coverr",
+      "source_id": "cov_pt3CzcIAm0",
+      "license_url": "https://coverr.co/videos/kitten-yawning-pt3czciam0",
+      "size_bytes": 68419
+    },
+    "rain": {
+      "video": "media/videos/rain.mp4",
+      "title": "Woman walks with an umbrella",
+      "source": "coverr",
+      "source_id": "cov_DGYkSBc3Dj",
+      "license_url": "https://coverr.co/videos/woman-walks-with-an-umbrella-dgyksbc3dj",
+      "size_bytes": 161511
+    },
+    "snow": {
+      "video": "media/videos/snow.mp4",
+      "title": "Snow in a winter wonderland",
+      "source": "coverr",
+      "source_id": "cov_Ska8XMO3RD",
+      "license_url": "https://coverr.co/videos/snow-in-a-winter-wonderland-ska8xmo3rd",
+      "size_bytes": 208802
+    },
+    "ice_cream": {
+      "video": "media/videos/ice_cream.mp4",
+      "title": "A girl tasting chocolate ice cream with a plastic spoon",
+      "source": "coverr",
+      "source_id": "cov_jmoVpz8UL7",
+      "license_url": "https://coverr.co/videos/a-girl-tasting-chocolate-ice-cream-with-a-plastic-spoon-jmovpz8ul7",
+      "size_bytes": 78966
+    },
+    "fishing": {
+      "video": "media/videos/fishing.mp4",
+      "title": "A fisherman reeling his fishing rod",
+      "source": "coverr",
+      "source_id": "cov_hwhKdgNgHt",
+      "license_url": "https://coverr.co/videos/a-fisherman-reeling-his-fishing-rod-hwhkdgnght",
+      "size_bytes": 118997
+    },
+    "chocolate": {
+      "video": "media/videos/chocolate.mp4",
+      "title": "Chocolate truffles",
+      "source": "coverr",
+      "source_id": "cov_Knh5j3yKwe",
+      "license_url": "https://coverr.co/videos/chocolate-truffles-knh5j3ykwe",
+      "size_bytes": 116700
+    },
+    "tea": {
+      "video": "media/videos/tea.mp4",
+      "title": "Pouring Chai tea into cups",
+      "source": "coverr",
+      "source_id": "cov_1YQL1FAOST",
+      "license_url": "https://coverr.co/videos/pouring-chai-tea-into-cups-1yql1faost",
+      "size_bytes": 178309
+    },
+    "motorcycle": {
+      "video": "media/videos/motorcycle.mp4",
+      "title": "A man taking photos of his friend posing on a motorcycle",
+      "source": "coverr",
+      "source_id": "cov_775Oywc6vv",
+      "license_url": "https://coverr.co/videos/a-man-taking-photos-of-his-friend-posing-on-a-motorcycle-775oywc6vv",
+      "size_bytes": 97786
+    },
+    "truck": {
+      "video": "media/videos/truck.mp4",
+      "title": "Workers carrying fallen tree branches",
+      "source": "coverr",
+      "source_id": "cov_P5vvf4l7C5",
+      "license_url": "https://coverr.co/videos/workers-carrying-fallen-tree-branches-p5vvf4l7c5",
+      "size_bytes": 337298
+    },
+    "rabbit": {
+      "video": "media/videos/rabbit.mp4",
+      "title": "Pet rabbit eating grass",
+      "source": "wikimedia",
+      "source_id": "wm_85654452",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Pet_rabbit_eating_grass.webm",
+      "size_bytes": 109462
+    },
+    "family": {
+      "video": "media/videos/family.mp4",
+      "title": "Happy family near a Christmas tree",
+      "source": "coverr",
+      "source_id": "cov_7Lgq7llamq",
+      "license_url": "https://coverr.co/videos/happy-family-near-a-christmas-tree-7lgq7llamq",
+      "size_bytes": 191304
+    },
+    "friends": {
+      "video": "media/videos/friends.mp4",
+      "title": "Friends laughing in the park",
+      "source": "coverr",
+      "source_id": "cov_QEYI0ESuiE",
+      "license_url": "https://coverr.co/videos/friends-laughing-in-the-park-qeyi0esuie",
+      "size_bytes": 134060
+    },
+    "video_game": {
+      "video": "media/videos/video_game.mp4",
+      "title": "Couple playing video game",
+      "source": "coverr",
+      "source_id": "cov_pB7bdoTygf",
+      "license_url": "https://coverr.co/videos/couple-playing-video-game-pb7bdotygf",
+      "size_bytes": 108932
+    },
+    "city": {
+      "video": "media/videos/city.mp4",
+      "title": "Friends walking down an old city street",
+      "source": "coverr",
+      "source_id": "cov_5PjvY0hWFz",
+      "license_url": "https://coverr.co/videos/friends-walking-down-an-old-city-street-5pjvy0hwfz",
+      "size_bytes": 138327
+    },
+    "countryside": {
+      "video": "media/videos/countryside.mp4",
+      "title": "Countryside landscape",
+      "source": "coverr",
+      "source_id": "cov_E93Wkntn0B",
+      "license_url": "https://coverr.co/videos/countryside-landscape-e93wkntn0b",
+      "size_bytes": 212366
+    },
+    "panda": {
+      "video": "media/videos/panda.mp4",
+      "title": "Chengdu-oso-panda-comiendo-v01",
+      "source": "wikimedia",
+      "source_id": "wm_512954",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Chengdu-oso-panda-comiendo-v01.ogv",
+      "size_bytes": 258664
+    },
+    "sheep": {
+      "video": "media/videos/sheep.mp4",
+      "title": "Two sheep at the farm",
+      "source": "coverr",
+      "source_id": "cov_geqbVNHr8J",
+      "license_url": "https://coverr.co/videos/two-sheep-at-the-farm-geqbvnhr8j",
+      "size_bytes": 190458
+    },
+    "duck": {
+      "video": "media/videos/duck.mp4",
+      "title": "Duck on a rock",
+      "source": "coverr",
+      "source_id": "cov_k9x6aQZjNc",
+      "license_url": "https://coverr.co/videos/duck-on-a-rock-k9x6aqzjnc",
+      "size_bytes": 161478
+    },
+    "goat": {
+      "video": "media/videos/goat.mp4",
+      "title": "Goats",
+      "source": "coverr",
+      "source_id": "cov_VbnctYGo2x",
+      "license_url": "https://coverr.co/videos/goats-vbnctygo2x",
+      "size_bytes": 90917
+    },
+    "speak": {
+      "video": "media/videos/speak.mp4",
+      "title": "Women talking at a cafe",
+      "source": "coverr",
+      "source_id": "cov_PvDBNo1bY9",
+      "license_url": "https://coverr.co/videos/women-talking-at-a-cafe-pvdbno1by9",
+      "size_bytes": 99937
+    },
+    "sun": {
+      "video": "media/videos/sun.mp4",
+      "title": "Sunset over the mountains",
+      "source": "coverr",
+      "source_id": "cov_2SfgPpUUvB",
+      "license_url": "https://coverr.co/videos/sunset-over-the-mountains-2sfgppuuvb",
+      "size_bytes": 18182
+    },
+    "butterfly": {
+      "video": "media/videos/butterfly.mp4",
+      "title": "Flowers and butterflies on a field",
+      "source": "coverr",
+      "source_id": "cov_tbgmPiz0Ce",
+      "license_url": "https://coverr.co/videos/flowers-and-butterflies-on-a-field-tbgmpiz0ce",
+      "size_bytes": 137509
+    },
+    "volleyball": {
+      "video": "media/videos/volleyball.mp4",
+      "title": "Volleyball",
+      "source": "wikimedia",
+      "source_id": "wm_76358860",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Volleyball.ogv",
+      "size_bytes": 455765
+    },
+    "tennis": {
+      "video": "media/videos/tennis.mp4",
+      "title": "Woman playing tennis",
+      "source": "coverr",
+      "source_id": "cov_QTzxKDjTPu",
+      "license_url": "https://coverr.co/videos/woman-playing-tennis-qtzxkdjtpu",
+      "size_bytes": 129781
+    },
+    "golf": {
+      "video": "media/videos/golf.mp4",
+      "title": "Friends playing golf",
+      "source": "coverr",
+      "source_id": "cov_J5zLeITypw",
+      "license_url": "https://coverr.co/videos/friends-playing-golf-j5zleitypw",
+      "size_bytes": 50253
+    },
+    "hockey": {
+      "video": "media/videos/hockey.mp4",
+      "title": "Ice hockey at SAP Center at San Jose 2026-07-05 1",
+      "source": "wikimedia",
+      "source_id": "wm_195152792",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Ice_hockey_at_SAP_Center_at_San_Jose_2026-07-05_1.webm",
+      "size_bytes": 273644
+    },
+    "park": {
+      "video": "media/videos/park.mp4",
+      "title": "A beautiful park",
+      "source": "coverr",
+      "source_id": "cov_U4eH234icq",
+      "license_url": "https://coverr.co/videos/a-beautiful-park-u4eh234icq",
+      "size_bytes": 179760
+    },
+    "airport": {
+      "video": "media/videos/airport.mp4",
+      "title": "Planes at the airport",
+      "source": "coverr",
+      "source_id": "cov_rLScem3NNw",
+      "license_url": "https://coverr.co/videos/planes-at-the-airport-rlscem3nnw",
+      "size_bytes": 78261
+    },
+    "restaurant": {
+      "video": "media/videos/restaurant.mp4",
+      "title": "Chef cooking in a restaurant",
+      "source": "coverr",
+      "source_id": "cov_d7i8bxpC5k",
+      "license_url": "https://coverr.co/videos/chef-cooking-in-a-restaurant-d7i8bxpc5k",
+      "size_bytes": 101965
+    },
+    "coffee_shop": {
+      "video": "media/videos/coffee_shop.mp4",
+      "title": "Friends drinking coffee in a cafe",
+      "source": "coverr",
+      "source_id": "cov_jEoDoW8yYf",
+      "license_url": "https://coverr.co/videos/friends-drinking-coffee-in-a-cafe-jeodow8yyf",
+      "size_bytes": 132776
+    },
+    "school": {
+      "video": "media/videos/school.mp4",
+      "title": "Students giggling on campus",
+      "source": "coverr",
+      "source_id": "cov_2au63QrJKs",
+      "license_url": "https://coverr.co/videos/students-giggling-on-campus-2au63qrjks",
+      "size_bytes": 142618
+    },
+    "work": {
+      "video": "media/videos/work.mp4",
+      "title": "Student working at her home office",
+      "source": "coverr",
+      "source_id": "cov_u0D0d5oBZg",
+      "license_url": "https://coverr.co/videos/student-working-at-her-home-office-u0d0d5obzg",
+      "size_bytes": 50775
+    },
+    "selfie": {
+      "video": "media/videos/selfie.mp4",
+      "title": "Friends taking a selfie at a restaurant",
+      "source": "coverr",
+      "source_id": "cov_HQDJ0gtMEH",
+      "license_url": "https://coverr.co/videos/friends-taking-a-selfie-at-a-restaurant-hqdj0gtmeh",
+      "size_bytes": 60445
+    },
+    "bread": {
+      "video": "media/videos/bread.mp4",
+      "title": "Putting bread in a toaster",
+      "source": "coverr",
+      "source_id": "cov_URJXFEHmP9",
+      "license_url": "https://coverr.co/videos/putting-bread-in-a-toaster-urjxfehmp9",
+      "size_bytes": 78192
+    },
+    "cake": {
+      "video": "media/videos/cake.mp4",
+      "title": "Valentine's Day cakes and cookies",
+      "source": "coverr",
+      "source_id": "cov_uuFTn7cDq5",
+      "license_url": "https://coverr.co/videos/valentines-day-cakes-and-cookies-uuftn7cdq5",
+      "size_bytes": 59443
+    },
+    "hamburger": {
+      "video": "media/videos/hamburger.mp4",
+      "title": "Onion on a hamburger",
+      "source": "coverr",
+      "source_id": "cov_ESHVOhvbB0",
+      "license_url": "https://coverr.co/videos/onion-on-a-hamburger-eshvohvbb0",
+      "size_bytes": 22494
+    },
+    "gift": {
+      "video": "media/videos/gift.mp4",
+      "title": "Opening Christmas gifts",
+      "source": "coverr",
+      "source_id": "cov_1Emb9uxVq9",
+      "license_url": "https://coverr.co/videos/opening-christmas-gifts-1emb9uxvq9",
+      "size_bytes": 184103
+    },
+    "mouse": {
+      "video": "media/videos/mouse.mp4",
+      "title": "Mus musculus - japanese house mouse",
+      "source": "wikimedia",
+      "source_id": "wm_11896320",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mus_musculus_-_japanese_house_mouse.ogv",
+      "size_bytes": 133415
+    },
+    "bus": {
+      "video": "media/videos/bus.mp4",
+      "title": "Man looks at a public transport schedule at a bus stop",
+      "source": "coverr",
+      "source_id": "cov_lxQPXyuOAq",
+      "license_url": "https://coverr.co/videos/man-looks-at-a-public-transport-schedule-at-a-bus-stop-lxqpxyuoaq",
+      "size_bytes": 114767
+    },
+    "train": {
+      "video": "media/videos/train.mp4",
+      "title": "A moving train",
+      "source": "coverr",
+      "source_id": "cov_cG9wxIfyjM",
+      "license_url": "https://coverr.co/videos/a-moving-train-cg9wxifyjm",
+      "size_bytes": 146053
+    },
+    "drone": {
+      "video": "media/videos/drone.mp4",
+      "title": "Drone pre-launch",
+      "source": "coverr",
+      "source_id": "cov_0YYzRvoYzF",
+      "license_url": "https://coverr.co/videos/drone-pre-launch-0yyzrvoyzf",
+      "size_bytes": 122019
+    },
+    "driver": {
+      "video": "media/videos/driver.mp4",
+      "title": "Man driving a car",
+      "source": "coverr",
+      "source_id": "cov_EvsDSLHnzB",
+      "license_url": "https://coverr.co/videos/man-driving-a-car-evsdslhnzb",
+      "size_bytes": 154329
+    }
+  },
+  "sounds": {
+    "airplane": {
+      "key": "airplane",
+      "title": "plane.wav",
+      "url": "https://cdn.freesound.org/previews/36/36929_95609-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/UncleSigmund/sounds/36929",
+      "creator": "UncleSigmund",
+      "license": "cc0",
+      "mean_db": -16.7,
+      "max_db": -4.4,
+      "size": 22125
+    },
+    "helicopter": {
+      "key": "helicopter",
+      "title": "Helicopter Rotor Loop.flac",
+      "url": "https://cdn.freesound.org/previews/187/187681_71257-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/qubodup/sounds/187681",
+      "creator": "qubodup",
+      "license": "cc0",
+      "mean_db": -20.6,
+      "max_db": 0.0,
+      "size": 22125
+    },
+    "train": {
+      "key": "train",
+      "title": "Steam Whistle.mp3",
+      "url": "https://cdn.freesound.org/previews/71/71778_706955-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/Bidone/sounds/71778",
+      "creator": "Bidone",
+      "license": "cc0",
+      "mean_db": -18.0,
+      "max_db": -6.4,
+      "size": 22125
+    },
+    "motorcycle": {
+      "key": "motorcycle",
+      "title": "MotorCycle Engine Start",
+      "url": "https://cdn.freesound.org/previews/679/679416_14220036-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/gamer500/sounds/679416",
+      "creator": "gamer500",
+      "license": "cc0",
+      "mean_db": -17.4,
+      "max_db": -1.1,
+      "size": 22125
+    },
+    "truck": {
+      "key": "truck",
+      "title": "Truck Horn Medium Length.wav",
+      "url": "https://cdn.freesound.org/previews/652/652996_14317682-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/MisticalSounds2.o/sounds/652996",
+      "creator": "MisticalSounds2.o",
+      "license": "cc0",
+      "mean_db": -20.4,
+      "max_db": -5.2,
+      "size": 22125
+    },
+    "bus": {
+      "key": "bus",
+      "title": "A bus passes",
+      "url": "https://cdn.freesound.org/previews/715/715732_3372324-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/ovpe100/sounds/715732",
+      "creator": "ovpe100",
+      "license": "cc0",
+      "mean_db": -15.5,
+      "max_db": -1.6,
+      "size": 22125
+    },
+    "ship": {
+      "key": "ship",
+      "title": "powerfull horn",
+      "url": "https://cdn.freesound.org/previews/546/546528_5637404-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/trezz77/sounds/546528",
+      "creator": "trezz77",
+      "license": "cc0",
+      "mean_db": -21.1,
+      "max_db": -10.7,
+      "size": 20397
+    },
+    "cow": {
+      "key": "cow",
+      "title": "Cow - Moo 5 - 96kHz.wav",
+      "url": "https://cdn.freesound.org/previews/233/233134_4056007-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/JarredGibb/sounds/233134",
+      "creator": "JarredGibb",
+      "license": "cc0",
+      "mean_db": -20.4,
+      "max_db": -7.6,
+      "size": 20013
+    },
+    "pig": {
+      "key": "pig",
+      "title": "Pig - Scream 5 - 96kHz.wav",
+      "url": "https://cdn.freesound.org/previews/233/233151_4056007-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/JarredGibb/sounds/233151",
+      "creator": "JarredGibb",
+      "license": "cc0",
+      "mean_db": -21.3,
+      "max_db": -1.9,
+      "size": 16173
+    },
+    "goat": {
+      "key": "goat",
+      "title": "Single Goat Bleating 2x",
+      "url": "https://cdn.freesound.org/previews/581/581240_2247456-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/Kinoton/sounds/581240",
+      "creator": "Kinoton",
+      "license": "cc0",
+      "mean_db": -20.2,
+      "max_db": -2.7,
+      "size": 22125
+    },
+    "sheep": {
+      "key": "sheep",
+      "title": "Sheep Baa",
+      "url": "https://cdn.freesound.org/previews/414/414541_6694545-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/emilyws/sounds/414541",
+      "creator": "emilyws",
+      "license": "cc0",
+      "mean_db": -23.8,
+      "max_db": -4.9,
+      "size": 22125
+    },
+    "duck": {
+      "key": "duck",
+      "title": "Toy Ducks Quacking",
+      "url": "https://cdn.freesound.org/previews/348/348791_584239-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/nebyoolae/sounds/348791",
+      "creator": "nebyoolae",
+      "license": "cc0",
+      "mean_db": -17.7,
+      "max_db": -2.3,
+      "size": 22125
+    },
+    "chicken": {
+      "key": "chicken",
+      "title": "Chicken clucking 3",
+      "url": "https://cdn.freesound.org/previews/668/668803_14585550-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/MBPL/sounds/668803",
+      "creator": "MBPL",
+      "license": "cc0",
+      "mean_db": -16.3,
+      "max_db": -0.6,
+      "size": 8493
+    },
+    "elephant": {
+      "key": "elephant",
+      "title": "Elephant Trumpets Growls.flac",
+      "url": "https://cdn.freesound.org/previews/527/527845_11431915-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/D.jones/sounds/527845",
+      "creator": "D.jones",
+      "license": "cc0",
+      "mean_db": -20.2,
+      "max_db": -6.4,
+      "size": 16557
+    },
+    "mouse": {
+      "key": "mouse",
+      "title": "Rat.ogg",
+      "url": "https://cdn.freesound.org/previews/536/536753_1415754-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/egomassive/sounds/536753",
+      "creator": "egomassive",
+      "license": "cc0",
+      "mean_db": -20.2,
+      "max_db": -3.9,
+      "size": 9453
+    },
+    "rain": {
+      "key": "rain",
+      "title": "Thunderclap",
+      "url": "https://cdn.freesound.org/previews/534/534023_9395330-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/Fission9/sounds/534023",
+      "creator": "Fission9",
+      "license": "cc0",
+      "mean_db": -25.4,
+      "max_db": -0.0,
+      "size": 22125
+    },
+    "ocean": {
+      "key": "ocean",
+      "title": "Ocean Noise - Surf",
+      "url": "https://cdn.freesound.org/previews/372/372181_6128004-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/amholma/sounds/372181",
+      "creator": "amholma",
+      "license": "cc0",
+      "mean_db": -18.6,
+      "max_db": -6.2,
+      "size": 22125
+    },
+    "wind": {
+      "key": "wind",
+      "title": "wind.mp3",
+      "url": "https://cdn.freesound.org/previews/440/440694_6590186-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/Topschool/sounds/440694",
+      "creator": "Topschool",
+      "license": "cc0",
+      "mean_db": -14.4,
+      "max_db": -1.0,
+      "size": 22125
+    },
+    "coffee": {
+      "key": "coffee",
+      "title": "Pouring a cup of coffee.wav",
+      "url": "https://cdn.freesound.org/previews/658/658711_11755334-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/tlabrant1/sounds/658711",
+      "creator": "tlabrant1",
+      "license": "cc0",
+      "mean_db": -27.4,
+      "max_db": -0.9,
+      "size": 22125
+    },
+    "cooking": {
+      "key": "cooking",
+      "title": "Sizzle.wav",
+      "url": "https://cdn.freesound.org/previews/234/234124_3692465-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/CHEATSman115/sounds/234124",
+      "creator": "CHEATSman115",
+      "license": "cc0",
+      "mean_db": -20.7,
+      "max_db": -5.5,
+      "size": 15789
+    },
+    "eating": {
+      "key": "eating",
+      "title": "Bite (Apple)",
+      "url": "https://cdn.freesound.org/previews/275/275015_4675419-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/wadaltmon/sounds/275015",
+      "creator": "wadaltmon",
+      "license": "cc0",
+      "mean_db": -24.9,
+      "max_db": 0.0,
+      "size": 7341
+    },
+    "applause": {
+      "key": "applause",
+      "title": "Applause 2.WAV",
+      "url": "https://cdn.freesound.org/previews/277/277021_1402315-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/Sandermotions/sounds/277021",
+      "creator": "Sandermotions",
+      "license": "cc0",
+      "mean_db": -22.9,
+      "max_db": -3.0,
+      "size": 22125
+    },
+    "laugh": {
+      "key": "laugh",
+      "title": "181106_crowd_cheer_applaud_hall.wav",
+      "url": "https://cdn.freesound.org/previews/459/459556_5632138-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/wangzhuokun/sounds/459556",
+      "creator": "wangzhuokun",
+      "license": "cc0",
+      "mean_db": -18.9,
+      "max_db": -4.5,
+      "size": 22125
+    },
+    "basketball": {
+      "key": "basketball",
+      "title": "Outdoor Basketball Shot.wav",
+      "url": "https://cdn.freesound.org/previews/381/381410_4838185-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/fattirewhitey/sounds/381410",
+      "creator": "fattirewhitey",
+      "license": "cc0",
+      "mean_db": -25.8,
+      "max_db": -0.0,
+      "size": 22125
+    },
+    "tennis": {
+      "key": "tennis",
+      "title": "Tennis smash",
+      "url": "https://cdn.freesound.org/previews/412/412863_5406151-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/gprosser/sounds/412863",
+      "creator": "gprosser",
+      "license": "cc0",
+      "mean_db": -20.7,
+      "max_db": 0.0,
+      "size": 10797
+    },
+    "school_bell": {
+      "key": "school_bell",
+      "title": "School Bell",
+      "url": "https://cdn.freesound.org/previews/620/620392_13730662-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/civvy/sounds/620392",
+      "creator": "civvy",
+      "license": "cc0",
+      "mean_db": -26.1,
+      "max_db": -12.8,
+      "size": 22125
+    },
+    "music": {
+      "key": "music",
+      "title": "Clean Fingered Bass",
+      "url": "https://cdn.freesound.org/previews/385/385868_7123687-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/Streetpoptunez/sounds/385868",
+      "creator": "Streetpoptunez",
+      "license": "cc0",
+      "mean_db": -13.5,
+      "max_db": -0.8,
+      "size": 8493
+    },
+    "video_game": {
+      "key": "video_game",
+      "title": "coin-up.aif",
+      "url": "https://cdn.freesound.org/previews/58/58919_593503-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/mattwasser/sounds/58919",
+      "creator": "mattwasser",
+      "license": "cc0",
+      "mean_db": -18.9,
+      "max_db": -5.3,
+      "size": 7533
+    },
+    "door": {
+      "key": "door",
+      "title": "Wooden Door Knocks, Quickly.wav",
+      "url": "https://cdn.freesound.org/previews/672/672515_14595554-hq.mp3",
+      "foreign_landing_url": "https://freesound.org/people/NicholasJudy567/sounds/672515",
+      "creator": "NicholasJudy567",
+      "license": "cc0",
+      "mean_db": -17.2,
+      "max_db": -2.0,
+      "size": 20781
+    }
+  }
+}

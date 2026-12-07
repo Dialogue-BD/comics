@@ -1,0 +1,642 @@
+{
+  "lessonId": "L21",
+  "youtubeId": "AVV7wM3lmZA",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:13:55Z",
+  "lessonSummary": "Lesson 21 explores real versus fake objects, plants, houseplants, planter boxes, catfishes, playhouses, toys, and vocabulary around planting and watering.",
+  "usageMetadata": {
+    "initial_input_tokens": 60753,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 4972
+      },
+      {
+        "modality": "video",
+        "tokens": 55781
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 60753,
+    "total_output_tokens": 5363,
+    "total_thought_tokens": 0,
+    "total_tokens": 66116,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03163,
+  "clips": {
+    "L21_s0_title": {
+      "id": "L21_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! My phone is REAL... <short pause> wait: is a mer-cat REAL or FAKE?!",
+      "displayText": "Hi! My phone is REAL... wait: is a mer-cat REAL or FAKE?!",
+      "style": "Bright, high-energy warm-up with a playful grin and vocal contrast between real and fake.",
+      "actingNotes": "00:00 — Maya holds up a real phone with a big welcoming smile, tilting her head playfully on the question."
+    },
+    "L21_s1_i0": {
+      "id": "L21_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "A fish is REAL.",
+      "displayText": "A fish is REAL.",
+      "style": "Clear, confident tone with a firm nod of certainty.",
+      "actingNotes": "00:10 — Maya nods firmly with an affirming smile, pointing forward."
+    },
+    "L21_s1_i1": {
+      "id": "L21_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "A mermaid is FAKE!",
+      "displayText": "A mermaid is FAKE!",
+      "style": "Playful, teasing tone with wavy hand gestures.",
+      "actingNotes": "00:15 — Maya wiggles her fingers playfully with a cheeky chuckle."
+    },
+    "L21_s1_i2": {
+      "id": "L21_s1_i2",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "A dog is REAL.",
+      "displayText": "A dog is REAL.",
+      "style": "Warm and reassuring tone.",
+      "actingNotes": "00:20 — Maya gives a reassuring thumbs up and gentle smile."
+    },
+    "L21_s1_i3": {
+      "id": "L21_s1_i3",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "A toy car or toy dog is FAKE.",
+      "displayText": "A toy car or toy dog is FAKE.",
+      "style": "Lighthearted, humorous tone with a slight head tilt.",
+      "actingNotes": "00:25 — Maya gently shakes her head with an amused expression."
+    },
+    "L21_s2_i0": {
+      "id": "L21_s2_i0",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "plant or to plant",
+      "displayText": "plant or to plant",
+      "style": "Instructive, enthusiastic tone with open hand gestures.",
+      "actingNotes": "00:30 — Maya mimes tucking a plant into soil with a bright smile."
+    },
+    "L21_s2_i1": {
+      "id": "L21_s2_i1",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "houseplant",
+      "displayText": "houseplant",
+      "style": "Warm, inviting tone emphasizing the indoor nature.",
+      "actingNotes": "00:35 — Maya gestures toward an imaginary plant pot indoors."
+    },
+    "L21_s2_i2": {
+      "id": "L21_s2_i2",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "planter box",
+      "displayText": "planter box",
+      "style": "Clear, descriptive tone.",
+      "actingNotes": "00:40 — Maya outlines a rectangular box with her hands."
+    },
+    "L21_s3_i0": {
+      "id": "L21_s3_i0",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "catfish",
+      "displayText": "catfish",
+      "style": "Curious, fun tone mimicking whiskers.",
+      "actingNotes": "00:45 — Maya strokes her cheeks playfully like cat whiskers."
+    },
+    "L21_s3_i1": {
+      "id": "L21_s3_i1",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "playhouse",
+      "displayText": "playhouse",
+      "style": "Cheerful, upbeat tone.",
+      "actingNotes": "00:50 — Maya makes a roof shape above her head with her hands."
+    },
+    "L21_s3_i2": {
+      "id": "L21_s3_i2",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "a book ABOUT dogs or plants",
+      "displayText": "a book ABOUT dogs or plants",
+      "style": "Engaging, storytelling tone with emphasis on 'about'.",
+      "actingNotes": "00:55 — Maya mimes holding and opening a book."
+    },
+    "L21_s4_q0": {
+      "id": "L21_s4_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the catfish?",
+      "displayText": "Where's the catfish?",
+      "style": "Inquiring, playful tone with rising pitch.",
+      "actingNotes": "01:00 — Maya tilts her head with wide, curious eyes."
+    },
+    "L21_s4_ok0": {
+      "id": "L21_s4_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! catfish! Good job!",
+      "displayText": "Here! catfish! Good job!",
+      "style": "Celebratory, encouraging tone with high energy.",
+      "actingNotes": "01:05 — Maya claps her hands with a bright smile."
+    },
+    "L21_s4_tap0": {
+      "id": "L21_s4_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's catfish.",
+      "displayText": "That's catfish.",
+      "style": "Affirming, clear explanatory tone.",
+      "actingNotes": "01:10 — Maya points directly at the screen."
+    },
+    "L21_s4_i0": {
+      "id": "L21_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "catfish",
+      "displayText": "catfish",
+      "style": "Friendly, reinforcing tone.",
+      "actingNotes": "01:15 — Maya nods encouragingly."
+    },
+    "L21_s4_q1": {
+      "id": "L21_s4_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the playhouse?",
+      "displayText": "Where's the playhouse?",
+      "style": "Inquiring tone with rising inflection.",
+      "actingNotes": "01:20 — Maya gestures toward the screen with palms up."
+    },
+    "L21_s4_ok1": {
+      "id": "L21_s4_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! playhouse! Good job!",
+      "displayText": "Here! playhouse! Good job!",
+      "style": "Upbeat, enthusiastic praise.",
+      "actingNotes": "01:25 — Maya gives a double thumbs up."
+    },
+    "L21_s4_tap1": {
+      "id": "L21_s4_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's playhouse.",
+      "displayText": "That's playhouse.",
+      "style": "Clear, confirming tone.",
+      "actingNotes": "01:30 — Maya nods with a warm smile."
+    },
+    "L21_s4_i1": {
+      "id": "L21_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "playhouse",
+      "displayText": "playhouse",
+      "style": "Friendly repetition.",
+      "actingNotes": "01:35 — Maya smiles warmly."
+    },
+    "L21_s4_q2": {
+      "id": "L21_s4_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the toy?",
+      "displayText": "Where's the toy?",
+      "style": "Playful, searching tone.",
+      "actingNotes": "01:40 — Maya squints playfully searching the screen."
+    },
+    "L21_s4_ok2": {
+      "id": "L21_s4_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! toy! Good job!",
+      "displayText": "Here! toy! Good job!",
+      "style": "Joyful, rewarding praise.",
+      "actingNotes": "01:45 — Maya beams and nods."
+    },
+    "L21_s4_tap2": {
+      "id": "L21_s4_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's toy.",
+      "displayText": "That's toy.",
+      "style": "Affirming confirmation.",
+      "actingNotes": "01:50 — Maya points to the screen."
+    },
+    "L21_s4_i2": {
+      "id": "L21_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "toy",
+      "displayText": "toy",
+      "style": "Clear pronunciation.",
+      "actingNotes": "01:55 — Maya nods."
+    },
+    "L21_s4_q3": {
+      "id": "L21_s4_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the houseplant?",
+      "displayText": "Where's the houseplant?",
+      "style": "Curious, inquiring tone.",
+      "actingNotes": "02:00 — Maya tilts her head sideways."
+    },
+    "L21_s4_ok3": {
+      "id": "L21_s4_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! houseplant! Good job!",
+      "displayText": "Here! houseplant! Good job!",
+      "style": "Enthusiastic and encouraging.",
+      "actingNotes": "02:05 — Maya claps once happily."
+    },
+    "L21_s4_tap3": {
+      "id": "L21_s4_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's houseplant.",
+      "displayText": "That's houseplant.",
+      "style": "Warm confirmation.",
+      "actingNotes": "02:10 — Maya points forward."
+    },
+    "L21_s4_i3": {
+      "id": "L21_s4_i3",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "houseplant",
+      "displayText": "houseplant",
+      "style": "Friendly reinforcement.",
+      "actingNotes": "02:15 — Maya smiles brightly."
+    },
+    "L21_s4_q4": {
+      "id": "L21_s4_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the planter box?",
+      "displayText": "Where's the planter box?",
+      "style": "Inquiring tone with animated expression.",
+      "actingNotes": "02:20 — Maya frames a box shape with her hands."
+    },
+    "L21_s4_ok4": {
+      "id": "L21_s4_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! planter box! Good job!",
+      "displayText": "Here! planter box! Good job!",
+      "style": "High-energy praise.",
+      "actingNotes": "02:25 — Maya nods vigorously with a wide smile."
+    },
+    "L21_s4_tap4": {
+      "id": "L21_s4_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's planter box.",
+      "displayText": "That's planter box.",
+      "style": "Affirming tone.",
+      "actingNotes": "02:30 — Maya points to the screen."
+    },
+    "L21_s4_i4": {
+      "id": "L21_s4_i4",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "planter box",
+      "displayText": "planter box",
+      "style": "Clear repetition.",
+      "actingNotes": "02:35 — Maya smiles warmly."
+    },
+    "L21_s4_q5": {
+      "id": "L21_s4_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the fake?",
+      "displayText": "Where's the fake?",
+      "style": "Playful, teasing tone.",
+      "actingNotes": "02:40 — Maya raises her eyebrows playfully."
+    },
+    "L21_s4_ok5": {
+      "id": "L21_s4_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! fake!! Good job!",
+      "displayText": "Here! fake! Good job!",
+      "style": "Excited celebratory tone.",
+      "actingNotes": "02:45 — Maya laughs gently and claps."
+    },
+    "L21_s4_tap5": {
+      "id": "L21_s4_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's fake.",
+      "displayText": "That's fake.",
+      "style": "Confirming nod.",
+      "actingNotes": "02:50 — Maya points to the screen."
+    },
+    "L21_s4_i5": {
+      "id": "L21_s4_i5",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "fake!",
+      "displayText": "fake!",
+      "style": "Emphatic playful tone.",
+      "actingNotes": "02:55 — Maya wags her finger playfully."
+    },
+    "L21_s5_intro": {
+      "id": "L21_s5_intro",
+      "role": "review_intro",
+      "slideIdx": 5,
+      "spoken": "Catfish, playhouse, toy, plant, houseplant, planter box, to plant, to water, real, fake, about! <short pause> Bye!",
+      "displayText": "Catfish, playhouse, toy, plant, houseplant, planter box, to plant, to water, real, fake, about! Bye!",
+      "style": "Warm, comprehensive wrap-up with a cheerful sign-off.",
+      "actingNotes": "03:00 — Maya reviews the vocabulary with rhythmic hand taps and waves goodbye enthusiastically."
+    },
+    "L21_s5_i0": {
+      "id": "L21_s5_i0",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "catfish",
+      "displayText": "catfish",
+      "style": "Friendly review tone.",
+      "actingNotes": "03:10 — Maya gestures to the review screen."
+    },
+    "L21_s5_q0": {
+      "id": "L21_s5_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the catfish?",
+      "displayText": "Where's the catfish?",
+      "style": "Curious review prompt.",
+      "actingNotes": "03:15 — Maya tilts her head inquiringly."
+    },
+    "L21_s5_ok0": {
+      "id": "L21_s5_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! catfish! Good job!",
+      "displayText": "Here! catfish! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "03:20 — Maya claps happily."
+    },
+    "L21_s5_tap0": {
+      "id": "L21_s5_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's catfish.",
+      "displayText": "That's catfish.",
+      "style": "Clear confirmation.",
+      "actingNotes": "03:25 — Maya points to the item."
+    },
+    "L21_s5_i1": {
+      "id": "L21_s5_i1",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "playhouse",
+      "displayText": "playhouse",
+      "style": "Upbeat review tone.",
+      "actingNotes": "03:30 — Maya smiles."
+    },
+    "L21_s5_q1": {
+      "id": "L21_s5_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the playhouse?",
+      "displayText": "Where's the playhouse?",
+      "style": "Inquiring tone.",
+      "actingNotes": "03:35 — Maya gestures outward."
+    },
+    "L21_s5_ok1": {
+      "id": "L21_s5_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! playhouse! Good job!",
+      "displayText": "Here! playhouse! Good job!",
+      "style": "Joyful praise.",
+      "actingNotes": "03:40 — Maya nods enthusiastically."
+    },
+    "L21_s5_tap1": {
+      "id": "L21_s5_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's playhouse.",
+      "displayText": "That's playhouse.",
+      "style": "Confirming nod.",
+      "actingNotes": "03:45 — Maya points to the screen."
+    },
+    "L21_s5_i2": {
+      "id": "L21_s5_i2",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "toy",
+      "displayText": "toy",
+      "style": "Friendly review tone.",
+      "actingNotes": "03:50 — Maya smiles."
+    },
+    "L21_s5_q2": {
+      "id": "L21_s5_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the toy?",
+      "displayText": "Where's the toy?",
+      "style": "Curious prompt.",
+      "actingNotes": "03:55 — Maya tilts her head."
+    },
+    "L21_s5_ok2": {
+      "id": "L21_s5_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! toy! Good job!",
+      "displayText": "Here! toy! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "04:00 — Maya claps once."
+    },
+    "L21_s5_tap2": {
+      "id": "L21_s5_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's toy.",
+      "displayText": "That's toy.",
+      "style": "Clear confirmation.",
+      "actingNotes": "04:05 — Maya points forward."
+    },
+    "L21_s5_i3": {
+      "id": "L21_s5_i3",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "plant, to plant, to water",
+      "displayText": "plant, to plant, to water",
+      "style": "Action-oriented review tone.",
+      "actingNotes": "04:10 — Maya mimes watering and planting."
+    },
+    "L21_s5_q3": {
+      "id": "L21_s5_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the plant?",
+      "displayText": "Where's the plant?",
+      "style": "Inquiring tone.",
+      "actingNotes": "04:15 — Maya gestures to the screen."
+    },
+    "L21_s5_ok3": {
+      "id": "L21_s5_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! plant! Good job!",
+      "displayText": "Here! plant! Good job!",
+      "style": "Warm praise.",
+      "actingNotes": "04:20 — Maya beams and nods."
+    },
+    "L21_s5_tap3": {
+      "id": "L21_s5_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's plant.",
+      "displayText": "That's plant.",
+      "style": "Affirming tone.",
+      "actingNotes": "04:25 — Maya points to the screen."
+    },
+    "L21_s5_i4": {
+      "id": "L21_s5_i4",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "houseplant",
+      "displayText": "houseplant",
+      "style": "Friendly review tone.",
+      "actingNotes": "04:30 — Maya smiles warmly."
+    },
+    "L21_s5_q4": {
+      "id": "L21_s5_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the houseplant?",
+      "displayText": "Where's the houseplant?",
+      "style": "Curious prompt.",
+      "actingNotes": "04:35 — Maya tilts her head."
+    },
+    "L21_s5_ok4": {
+      "id": "L21_s5_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! houseplant! Good job!",
+      "displayText": "Here! houseplant! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "04:40 — Maya claps happily."
+    },
+    "L21_s5_tap4": {
+      "id": "L21_s5_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's houseplant.",
+      "displayText": "That's houseplant.",
+      "style": "Clear confirmation.",
+      "actingNotes": "04:45 — Maya points forward."
+    },
+    "L21_s5_i5": {
+      "id": "L21_s5_i5",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "planter box",
+      "displayText": "planter box",
+      "style": "Descriptive review tone.",
+      "actingNotes": "04:50 — Maya outlines a box with her hands."
+    },
+    "L21_s5_q5": {
+      "id": "L21_s5_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the planter box?",
+      "displayText": "Where's the planter box?",
+      "style": "Inquiring tone.",
+      "actingNotes": "04:55 — Maya gestures outward."
+    },
+    "L21_s5_ok5": {
+      "id": "L21_s5_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! planter box! Good job!",
+      "displayText": "Here! planter box! Good job!",
+      "style": "Joyful praise.",
+      "actingNotes": "05:00 — Maya nods enthusiastically."
+    },
+    "L21_s5_tap5": {
+      "id": "L21_s5_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's planter box.",
+      "displayText": "That's planter box.",
+      "style": "Confirming nod.",
+      "actingNotes": "05:05 — Maya points to the screen."
+    },
+    "L21_s5_i6": {
+      "id": "L21_s5_i6",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "real or about",
+      "displayText": "real or about",
+      "style": "Friendly review tone.",
+      "actingNotes": "05:10 — Maya smiles warmly."
+    },
+    "L21_s5_q6": {
+      "id": "L21_s5_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the real?",
+      "displayText": "Where's the real?",
+      "style": "Curious prompt.",
+      "actingNotes": "05:15 — Maya tilts her head with an inviting smile."
+    },
+    "L21_s5_ok6": {
+      "id": "L21_s5_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! real! Good job!",
+      "displayText": "Here! real! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "05:20 — Maya gives a thumbs up."
+    },
+    "L21_s5_tap6": {
+      "id": "L21_s5_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's real.",
+      "displayText": "That's real.",
+      "style": "Clear confirmation.",
+      "actingNotes": "05:25 — Maya points forward."
+    },
+    "L21_s5_i7": {
+      "id": "L21_s5_i7",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "fake",
+      "displayText": "fake",
+      "style": "Playful review tone.",
+      "actingNotes": "05:30 — Maya wiggles her fingers playfully."
+    },
+    "L21_s5_q7": {
+      "id": "L21_s5_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the fake?",
+      "displayText": "Where's the fake?",
+      "style": "Teasing prompt.",
+      "actingNotes": "05:35 — Maya raises her eyebrows with a grin."
+    },
+    "L21_s5_ok7": {
+      "id": "L21_s5_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! fake! Good job!",
+      "displayText": "Here! fake! Good job!",
+      "style": "Joyful praise.",
+      "actingNotes": "05:40 — Maya claps happily."
+    },
+    "L21_s5_tap7": {
+      "id": "L21_s5_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's fake.",
+      "displayText": "That's fake.",
+      "style": "Final confirming nod.",
+      "actingNotes": "05:45 — Maya points to the screen with a warm smile."
+    }
+  }
+}

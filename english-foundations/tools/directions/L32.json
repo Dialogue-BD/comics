@@ -1,0 +1,660 @@
+{
+  "lessonId": "L32",
+  "youtubeId": "CoP7bVKsnWc",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:15:12Z",
+  "lessonSummary": "Lesson 32 introduces target vocabulary including some, all, bag, handbag, purse, popcorn, easy, hard, store, and shop with interactive exercises and comprehension checks led by Maya.",
+  "usageMetadata": {
+    "initial_input_tokens": 61760,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 56732
+      },
+      {
+        "modality": "text",
+        "tokens": 5028
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 61760,
+    "total_output_tokens": 5758,
+    "total_thought_tokens": 0,
+    "total_tokens": 67518,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03292,
+  "clips": {
+    "L32_s0_title": {
+      "id": "L32_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi <short pause> Welcome to lesson thirty two of English with Maya! In this lesson, we will see new words like some, all, bag, purse, easy, hard, and store! Let's go.",
+      "displayText": "Hi! Welcome to Lesson 32 of English with Maya! In this lesson, we will see new words like some, all, bag, purse, easy, hard, and store! Let's go.",
+      "style": "Speak with a warm, inviting smile and a gentle, welcoming tone, keeping energy high and upbeat.",
+      "actingNotes": "00:00 — Maya smiles warmly at the camera, tilting her head slightly with an inviting and friendly tone."
+    },
+    "L32_s1_i0": {
+      "id": "L32_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "some apples",
+      "displayText": "some apples",
+      "style": "Speak with a friendly, conversational tone and moderate pitch, emphasizing the word some.",
+      "actingNotes": "03:34 — Maya points to the group of purple balls representing some, using a gentle and clear tone."
+    },
+    "L32_s1_i1": {
+      "id": "L32_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "ALL the apples!",
+      "displayText": "ALL the apples!",
+      "style": "Deliver with an energetic and enthusiastic pitch curve, strongly stressing ALL.",
+      "actingNotes": "03:44 — Maya gestures with a wide circular motion around all the balls, raising her pitch on ALL."
+    },
+    "L32_s2_i0": {
+      "id": "L32_s2_i0",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "bag",
+      "displayText": "bag",
+      "style": "Speak clearly and naturally with moderate warmth and curiosity.",
+      "actingNotes": "08:44 — Maya holds up a plain tote bag and smiles directly at the viewer."
+    },
+    "L32_s2_i1": {
+      "id": "L32_s2_i1",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "handbag or purse",
+      "displayText": "handbag or purse",
+      "style": "Use a smooth, conversational cadence, emphasizing both handbag and purse.",
+      "actingNotes": "12:20 — Maya gestures to the pink purse illustration on screen with a polite smile."
+    },
+    "L32_s2_i2": {
+      "id": "L32_s2_i2",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "popcorn",
+      "displayText": "popcorn",
+      "style": "Deliver with a playful, bouncy cadence and cheerful warmth.",
+      "actingNotes": "02:03 — Maya pops her fists open fast like kernels popping to illustrate popcorn."
+    },
+    "L32_s2_i3": {
+      "id": "L32_s2_i3",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "store or shop",
+      "displayText": "store or shop",
+      "style": "Speak clearly with an inviting and descriptive tone.",
+      "actingNotes": "19:15 — Maya points to the store slide graphic with an encouraging nod."
+    },
+    "L32_s3_i0": {
+      "id": "L32_s3_i0",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "1 plus 1 equals 2. EASY!",
+      "displayText": "1 plus 1 equals 2. EASY!",
+      "style": "Speak in a breezy, lighthearted tone, peaking enthusiastically on EASY!",
+      "actingNotes": "13:40 — Maya waves her hand breezily and smiles brightly as easy appears on screen."
+    },
+    "L32_s3_i1": {
+      "id": "L32_s3_i1",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "Big rock or tough work. HARD!",
+      "displayText": "Big rock or tough work. HARD!",
+      "style": "Adopt a heavier, strained tone with a firm downward inflection on HARD!",
+      "actingNotes": "13:48 — Maya furrows her brow and strains her arms slightly to represent hard."
+    },
+    "L32_s4_q0": {
+      "id": "L32_s4_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the bag?",
+      "displayText": "Where's the bag?",
+      "style": "Use a questioning, rising intonation with friendly curiosity.",
+      "actingNotes": "09:39 — Maya tilts her head with an inquiring expression, looking at the bag graphic."
+    },
+    "L32_s4_ok0": {
+      "id": "L32_s4_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! bag! Good job!",
+      "displayText": "Here! bag! Good job!",
+      "style": "Deliver with enthusiastic praise and bright vocal energy.",
+      "actingNotes": "09:44 — Maya nods affirmatively and beams with pride."
+    },
+    "L32_s4_tap0": {
+      "id": "L32_s4_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's bag.",
+      "displayText": "That's bag.",
+      "style": "Speak clearly with a reassuring, approving tone.",
+      "actingNotes": "09:46 — Maya points to the correct bag image on screen."
+    },
+    "L32_s4_i0": {
+      "id": "L32_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "bag",
+      "displayText": "bag",
+      "style": "State clearly and naturally.",
+      "actingNotes": "08:49 — Maya displays the bag image clearly."
+    },
+    "L32_s4_q1": {
+      "id": "L32_s4_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the handbag?",
+      "displayText": "Where's the handbag?",
+      "style": "Use an engaging, inquisitive tone with a rising pitch.",
+      "actingNotes": "12:15 — Maya smiles warmly while prompting for the handbag."
+    },
+    "L32_s4_ok1": {
+      "id": "L32_s4_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! handbag! Good job!",
+      "displayText": "Here! handbag! Good job!",
+      "style": "Speak with an upbeat, encouraging expression of praise.",
+      "actingNotes": "12:20 — Maya claps her hands lightly in approval."
+    },
+    "L32_s4_tap1": {
+      "id": "L32_s4_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's handbag.",
+      "displayText": "That's handbag.",
+      "style": "Maintain a supportive, clear tone.",
+      "actingNotes": "12:22 — Maya gestures toward the handbag graphic."
+    },
+    "L32_s4_i1": {
+      "id": "L32_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "handbag",
+      "displayText": "handbag",
+      "style": "Pronounce cleanly with a welcoming voice.",
+      "actingNotes": "12:21 — Maya highlights the word handbag on screen."
+    },
+    "L32_s4_q2": {
+      "id": "L32_s4_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the purse?",
+      "displayText": "Where's the purse?",
+      "style": "Raise pitch slightly with playful curiosity.",
+      "actingNotes": "12:26 — Maya points toward the purse image with an inviting smile."
+    },
+    "L32_s4_ok2": {
+      "id": "L32_s4_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! purse! Good job!",
+      "displayText": "Here! purse! Good job!",
+      "style": "Deliver cheerfully with a proud nod.",
+      "actingNotes": "12:30 — Maya smiles warmly at the correct answer."
+    },
+    "L32_s4_tap2": {
+      "id": "L32_s4_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's purse.",
+      "displayText": "That's purse.",
+      "style": "Speak smoothly with positive reinforcement.",
+      "actingNotes": "12:32 — Maya touches the screen gently near the purse."
+    },
+    "L32_s4_i2": {
+      "id": "L32_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "purse",
+      "displayText": "purse",
+      "style": "State clearly and distinctly.",
+      "actingNotes": "12:29 — Maya enunciates purse with a bright smile."
+    },
+    "L32_s4_q3": {
+      "id": "L32_s4_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the popcorn?",
+      "displayText": "Where's the popcorn?",
+      "style": "Use an eager, questioning tone.",
+      "actingNotes": "02:06 — Maya's eyes light up with playful curiosity."
+    },
+    "L32_s4_ok3": {
+      "id": "L32_s4_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! popcorn! Good job!",
+      "displayText": "Here! popcorn! Good job!",
+      "style": "Speak with enthusiastic approval and a wide smile.",
+      "actingNotes": "02:09 — Maya claps gently for the correct response."
+    },
+    "L32_s4_tap3": {
+      "id": "L32_s4_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's popcorn.",
+      "displayText": "That's popcorn.",
+      "style": "Deliver in a warm, approving voice.",
+      "actingNotes": "02:11 — Maya points to the popcorn bowl graphic."
+    },
+    "L32_s4_i3": {
+      "id": "L32_s4_i3",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "popcorn",
+      "displayText": "popcorn",
+      "style": "Enunciate clearly with a bouncy, cheerful cadence.",
+      "actingNotes": "02:05 — Maya displays the bowl of popcorn clearly."
+    },
+    "L32_s4_q4": {
+      "id": "L32_s4_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the store?",
+      "displayText": "Where's the store?",
+      "style": "Ask with an inviting, curious tone.",
+      "actingNotes": "19:10 — Maya gestures toward the store image with a welcoming smile."
+    },
+    "L32_s4_ok4": {
+      "id": "L32_s4_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! store! Good job!",
+      "displayText": "Here! store! Good job!",
+      "style": "Speak with bright, encouraging praise.",
+      "actingNotes": "19:15 — Maya beams and nods approvingly."
+    },
+    "L32_s4_tap4": {
+      "id": "L32_s4_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's store.",
+      "displayText": "That's store.",
+      "style": "Maintain a calm, reassuring tone.",
+      "actingNotes": "19:18 — Maya points to the store illustration."
+    },
+    "L32_s4_i4": {
+      "id": "L32_s4_i4",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "store or shop",
+      "displayText": "store or shop",
+      "style": "Speak clearly with an inviting pitch.",
+      "actingNotes": "19:16 — Maya smiles as the store and shop labels appear."
+    },
+    "L32_s4_q5": {
+      "id": "L32_s4_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the coffee shop?",
+      "displayText": "Where's the coffee shop?",
+      "style": "Use an engaging, questioning tone.",
+      "actingNotes": "21:40 — Maya tilts her head curiously toward the coffee shop slide."
+    },
+    "L32_s4_ok5": {
+      "id": "L32_s4_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! coffee shop! Good job!",
+      "displayText": "Here! coffee shop! Good job!",
+      "style": "Deliver with lively praise and a broad smile.",
+      "actingNotes": "21:43 — Maya nods enthusiastically in approval."
+    },
+    "L32_s4_tap5": {
+      "id": "L32_s4_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's coffee shop.",
+      "displayText": "That's coffee shop.",
+      "style": "Speak clearly with positive reinforcement.",
+      "actingNotes": "21:45 — Maya gestures to the coffee shop graphic."
+    },
+    "L32_s4_i5": {
+      "id": "L32_s4_i5",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "coffee shop",
+      "displayText": "coffee shop",
+      "style": "Enunciate clearly with a warm, friendly voice.",
+      "actingNotes": "21:41 — Maya presents the coffee shop slide with a smile."
+    },
+    "L32_s5_intro": {
+      "id": "L32_s5_intro",
+      "role": "review_intro",
+      "slideIdx": 5,
+      "spoken": "Some, all, bag, handbag, purse, popcorn, easy, hard, store, shop! Bye!",
+      "displayText": "Some, all, bag, handbag, purse, popcorn, easy, hard, store, shop! Bye!",
+      "style": "Deliver in a rapid, cheerful summary tone ending with a bright, enthusiastic goodbye wave.",
+      "actingNotes": "24:28 — Maya waves goodbye with an enthusiastic smile as the lesson concludes."
+    },
+    "L32_s5_i0": {
+      "id": "L32_s5_i0",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "some",
+      "displayText": "some",
+      "style": "Speak clearly with a calm, informative tone.",
+      "actingNotes": "23:45 — Maya gestures to the some graphic."
+    },
+    "L32_s5_q0": {
+      "id": "L32_s5_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Tap: some!",
+      "displayText": "Tap: some!",
+      "style": "Use an energetic, prompting voice.",
+      "actingNotes": "23:46 — Maya points to the screen invitingly."
+    },
+    "L32_s5_ok0": {
+      "id": "L32_s5_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! some! Good job!",
+      "displayText": "Here! some! Good job!",
+      "style": "Deliver with warm praise and an encouraging smile.",
+      "actingNotes": "23:47 — Maya nods approvingly."
+    },
+    "L32_s5_tap0": {
+      "id": "L32_s5_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's some.",
+      "displayText": "That's some.",
+      "style": "Speak with a clear, reassuring tone.",
+      "actingNotes": "23:48 — Maya touches near the some label."
+    },
+    "L32_s5_i1": {
+      "id": "L32_s5_i1",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "all",
+      "displayText": "all",
+      "style": "Pronounce clearly with a steady, confident voice.",
+      "actingNotes": "23:48 — Maya gestures widely to indicate all."
+    },
+    "L32_s5_q1": {
+      "id": "L32_s5_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Tap: all!",
+      "displayText": "Tap: all!",
+      "style": "Use an encouraging, energetic prompt.",
+      "actingNotes": "23:49 — Maya prompts the viewer with an inviting gesture."
+    },
+    "L32_s5_ok1": {
+      "id": "L32_s5_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! all! Good job!",
+      "displayText": "Here! all! Good job!",
+      "style": "Deliver with enthusiastic praise.",
+      "actingNotes": "23:50 — Maya smiles warmly."
+    },
+    "L32_s5_tap1": {
+      "id": "L32_s5_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's all.",
+      "displayText": "That's all.",
+      "style": "Speak smoothly with positive reinforcement.",
+      "actingNotes": "23:51 — Maya points to the all graphic."
+    },
+    "L32_s5_i2": {
+      "id": "L32_s5_i2",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "bag",
+      "displayText": "bag",
+      "style": "State clearly and naturally.",
+      "actingNotes": "23:51 — Maya displays the bag icon."
+    },
+    "L32_s5_q2": {
+      "id": "L32_s5_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the bag?",
+      "displayText": "Where's the bag?",
+      "style": "Ask with an engaging, curious tone.",
+      "actingNotes": "23:52 — Maya tilts her head inquisitively."
+    },
+    "L32_s5_ok2": {
+      "id": "L32_s5_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! bag! Good job!",
+      "displayText": "Here! bag! Good job!",
+      "style": "Deliver with bright, encouraging praise.",
+      "actingNotes": "23:53 — Maya beams and nods."
+    },
+    "L32_s5_tap2": {
+      "id": "L32_s5_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's bag.",
+      "displayText": "That's bag.",
+      "style": "Maintain a reassuring, clear tone.",
+      "actingNotes": "23:54 — Maya points to the bag image."
+    },
+    "L32_s5_i3": {
+      "id": "L32_s5_i3",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "handbag",
+      "displayText": "handbag",
+      "style": "Pronounce clearly with a warm voice.",
+      "actingNotes": "23:54 — Maya shows the handbag graphic."
+    },
+    "L32_s5_q3": {
+      "id": "L32_s5_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the handbag?",
+      "displayText": "Where's the handbag?",
+      "style": "Use an inviting, questioning tone.",
+      "actingNotes": "23:55 — Maya prompts the viewer with a smile."
+    },
+    "L32_s5_ok3": {
+      "id": "L32_s5_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! handbag! Good job!",
+      "displayText": "Here! handbag! Good job!",
+      "style": "Speak with enthusiastic approval.",
+      "actingNotes": "23:55 — Maya nods approvingly."
+    },
+    "L32_s5_tap3": {
+      "id": "L32_s5_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's handbag.",
+      "displayText": "That's handbag.",
+      "style": "Speak smoothly with positive feedback.",
+      "actingNotes": "23:56 — Maya gestures toward the handbag."
+    },
+    "L32_s5_i4": {
+      "id": "L32_s5_i4",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "purse",
+      "displayText": "purse",
+      "style": "State clearly with a friendly tone.",
+      "actingNotes": "23:56 — Maya displays the purse graphic."
+    },
+    "L32_s5_q4": {
+      "id": "L32_s5_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the purse?",
+      "displayText": "Where's the purse?",
+      "style": "Ask with curious enthusiasm.",
+      "actingNotes": "23:57 — Maya smiles inquiringly."
+    },
+    "L32_s5_ok4": {
+      "id": "L32_s5_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! purse! Good job!",
+      "displayText": "Here! purse! Good job!",
+      "style": "Deliver with bright praise.",
+      "actingNotes": "23:58 — Maya nods with a warm smile."
+    },
+    "L32_s5_tap4": {
+      "id": "L32_s5_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's purse.",
+      "displayText": "That's purse.",
+      "style": "Maintain a reassuring tone.",
+      "actingNotes": "23:58 — Maya points to the purse."
+    },
+    "L32_s5_i5": {
+      "id": "L32_s5_i5",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "popcorn",
+      "displayText": "popcorn",
+      "style": "Pronounce with a bouncy, cheerful cadence.",
+      "actingNotes": "23:58 — Maya displays the popcorn icon."
+    },
+    "L32_s5_q5": {
+      "id": "L32_s5_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the popcorn?",
+      "displayText": "Where's the popcorn?",
+      "style": "Use an eager, questioning voice.",
+      "actingNotes": "23:59 — Maya prompts with playful curiosity."
+    },
+    "L32_s5_ok5": {
+      "id": "L32_s5_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! popcorn! Good job!",
+      "displayText": "Here! popcorn! Good job!",
+      "style": "Speak with enthusiastic praise.",
+      "actingNotes": "23:59 — Maya claps gently in approval."
+    },
+    "L32_s5_tap5": {
+      "id": "L32_s5_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's popcorn.",
+      "displayText": "That's popcorn.",
+      "style": "Deliver with a warm, approving voice.",
+      "actingNotes": "24:00 — Maya points to the popcorn."
+    },
+    "L32_s5_i6": {
+      "id": "L32_s5_i6",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "easy",
+      "displayText": "easy",
+      "style": "Speak in a light, breezy tone.",
+      "actingNotes": "24:00 — Maya gestures smoothly for easy."
+    },
+    "L32_s5_q6": {
+      "id": "L32_s5_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Find: easy!",
+      "displayText": "Find: easy!",
+      "style": "Use an encouraging, upbeat prompt.",
+      "actingNotes": "24:01 — Maya points to the screen cheerfully."
+    },
+    "L32_s5_ok6": {
+      "id": "L32_s5_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! easy! Good job!",
+      "displayText": "Here! easy! Good job!",
+      "style": "Deliver with bright, encouraging praise.",
+      "actingNotes": "24:02 — Maya beams approvingly."
+    },
+    "L32_s5_tap6": {
+      "id": "L32_s5_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's easy.",
+      "displayText": "That's easy.",
+      "style": "Maintain a supportive tone.",
+      "actingNotes": "24:02 — Maya touches near the easy label."
+    },
+    "L32_s5_i7": {
+      "id": "L32_s5_i7",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "hard",
+      "displayText": "hard",
+      "style": "Adopt a slightly firmer, focused tone.",
+      "actingNotes": "24:03 — Maya gestures for hard."
+    },
+    "L32_s5_q7": {
+      "id": "L32_s5_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Find: hard!",
+      "displayText": "Find: hard!",
+      "style": "Use an encouraging, engaging voice.",
+      "actingNotes": "24:04 — Maya prompts the viewer with a smile."
+    },
+    "L32_s5_ok7": {
+      "id": "L32_s5_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! hard! Good job!",
+      "displayText": "Here! hard! Good job!",
+      "style": "Speak with enthusiastic approval.",
+      "actingNotes": "24:04 — Maya nods affirmatively."
+    },
+    "L32_s5_tap7": {
+      "id": "L32_s5_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's hard.",
+      "displayText": "That's hard.",
+      "style": "Speak smoothly with positive feedback.",
+      "actingNotes": "24:05 — Maya points to the hard label."
+    },
+    "L32_s5_i8": {
+      "id": "L32_s5_i8",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "store or shop",
+      "displayText": "store or shop",
+      "style": "State clearly with an inviting tone.",
+      "actingNotes": "24:05 — Maya displays the store graphic."
+    },
+    "L32_s5_q8": {
+      "id": "L32_s5_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the store?",
+      "displayText": "Where's the store?",
+      "style": "Ask with an engaging, curious tone.",
+      "actingNotes": "24:06 — Maya tilts her head inquiringly."
+    },
+    "L32_s5_ok8": {
+      "id": "L32_s5_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! store! Good job!",
+      "displayText": "Here! store! Good job!",
+      "style": "Deliver with bright, enthusiastic praise.",
+      "actingNotes": "24:07 — Maya smiles warmly and nods."
+    },
+    "L32_s5_tap8": {
+      "id": "L32_s5_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's store.",
+      "displayText": "That's store.",
+      "style": "Maintain a reassuring, clear tone.",
+      "actingNotes": "24:08 — Maya points to the store illustration as the review wraps up."
+    }
+  }
+}

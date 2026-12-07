@@ -1,0 +1,552 @@
+{
+  "lessonId": "L09",
+  "youtubeId": "QjB-2MyWMmA",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:12:53Z",
+  "lessonSummary": "Lesson 9 introduces pronouns you and you are, modal-like verb need, adverb too, along with everyday items like socks, shoes, milk, and black coffee.",
+  "usageMetadata": {
+    "initial_input_tokens": 51357,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 4541
+      },
+      {
+        "modality": "video",
+        "tokens": 46816
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 51357,
+    "total_output_tokens": 4988,
+    "total_thought_tokens": 0,
+    "total_tokens": 56345,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.02788,
+  "clips": {
+    "L09_s0_title": {
+      "id": "L09_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! I am Maya... and YOU! <short pause> You! Today we learn: you, you are, need, too, socks, and shoes!",
+      "displayText": "Hi! I’m Maya... and YOU! You! Today we learn: you, you’re, need, too, socks, and shoes!",
+      "style": "Warm and enthusiastic greeting with bright pitch on Maya and strong pointing emphasis on YOU.",
+      "actingNotes": "00:07 — waves warmly to the camera, tilts head with a bright smile, points forward invitingly on YOU."
+    },
+    "L09_s1_i0": {
+      "id": "L09_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "I, I AM. <short pause> I am a person.",
+      "displayText": "I, I’m. I'm a person.",
+      "style": "Clear, grounded, self-referential tone tapping her chest.",
+      "actingNotes": "12:10 — taps chest gently on I AM with a warm, steady gaze."
+    },
+    "L09_s1_i1": {
+      "id": "L09_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "YOU, YOU ARE. <short pause> You are a person TOO!",
+      "displayText": "YOU, YOU’RE. You're a person TOO!",
+      "style": "Energetic, engaging projection with emphasis on YOU and TOO.",
+      "actingNotes": "12:20 — points directly forward at the viewer with an open hand, brightening voice on TOO."
+    },
+    "L09_s2_i0": {
+      "id": "L09_s2_i0",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "sock <short pause> or socks",
+      "displayText": "sock or socks",
+      "style": "Friendly, instructional tone with a clear contrast between singular and plural.",
+      "actingNotes": "05:58 — holds up one sock then two, smiling with crisp articulation."
+    },
+    "L09_s2_i1": {
+      "id": "L09_s2_i1",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "shoe <short pause> or shoes",
+      "displayText": "shoe or shoes",
+      "style": "Upbeat, descriptive tone highlighting footwear vocabulary.",
+      "actingNotes": "03:55 — lifts brown leather shoes, pointing to them with an encouraging nod."
+    },
+    "L09_s3_main": {
+      "id": "L09_s3_main",
+      "role": "scene",
+      "slideIdx": 3,
+      "spoken": "Do you have shoes? <short pause> Wait, <short pause> you NEED socks and shoes! <short pause> I need water! <short pause> A baby needs milk! <short pause> You need food and water!",
+      "displayText": "Do you have shoes? Wait, you NEED socks and shoes! I need water! A baby needs milk! You need food and water!",
+      "style": "Expressive storytelling tone with emphasis on NEED and varied dramatic pauses.",
+      "actingNotes": "15:15 — gestures earnestly toward chest with both hands on NEED, switching expressions for baby and water."
+    },
+    "L09_s4_i0": {
+      "id": "L09_s4_i0",
+      "role": "contrast_item",
+      "slideIdx": 4,
+      "spoken": "milk",
+      "displayText": "milk",
+      "style": "Soft, creamy vocal texture with warm rising inflection.",
+      "actingNotes": "01:50 — points to a glass of milk with a gentle, inviting smile."
+    },
+    "L09_s4_i1": {
+      "id": "L09_s4_i1",
+      "role": "contrast_item",
+      "slideIdx": 4,
+      "spoken": "black coffee",
+      "displayText": "black coffee",
+      "style": "Crisp, distinct pronunciation emphasizing black.",
+      "actingNotes": "02:50 — points down at a cup of dark coffee with a knowing nod."
+    },
+    "L09_s5_q0": {
+      "id": "L09_s5_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the shoe?",
+      "displayText": "Where's the shoe?",
+      "style": "Inquisitive, playful tone with rising pitch.",
+      "actingNotes": "04:00 — tilts head with a curious expression, palms up."
+    },
+    "L09_s5_ok0": {
+      "id": "L09_s5_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> shoe! <short pause> Good job!",
+      "displayText": "Here! shoe! Good job!",
+      "style": "Triumphant, cheerful praise with bright energy.",
+      "actingNotes": "04:02 — points brightly to the screen with an approving nod."
+    },
+    "L09_s5_tap0": {
+      "id": "L09_s5_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is shoe.",
+      "displayText": "That's shoe.",
+      "style": "Affirming, clear instructional statement.",
+      "actingNotes": "04:05 — gestures toward the correct image with a satisfied smile."
+    },
+    "L09_s5_i0": {
+      "id": "L09_s5_i0",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "shoe",
+      "displayText": "shoe",
+      "style": "Clear, isolated vocabulary pronunciation.",
+      "actingNotes": "04:08 — holds up a single shoe clearly."
+    },
+    "L09_s5_q1": {
+      "id": "L09_s5_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where are the two shoes?",
+      "displayText": "Where are the two shoes?",
+      "style": "Curious, searching tone emphasizing two.",
+      "actingNotes": "05:23 — holds up two fingers with an inquiring look."
+    },
+    "L09_s5_ok1": {
+      "id": "L09_s5_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> two shoes! <short pause> Good job!",
+      "displayText": "Here! two shoes! Good job!",
+      "style": "Enthusiastic and rewarding affirmation.",
+      "actingNotes": "05:25 — beams with a bright smile and approving nod."
+    },
+    "L09_s5_tap1": {
+      "id": "L09_s5_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is two shoes.",
+      "displayText": "That's two shoes.",
+      "style": "Calm, educational confirmation.",
+      "actingNotes": "05:27 — points smoothly to the dual shoes."
+    },
+    "L09_s5_i1": {
+      "id": "L09_s5_i1",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "two shoes",
+      "displayText": "two shoes",
+      "style": "Rhythmic, crisp counting tone.",
+      "actingNotes": "05:29 — presents both shoes side by side."
+    },
+    "L09_s5_q2": {
+      "id": "L09_s5_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the sock?",
+      "displayText": "Where's the sock?",
+      "style": "Playful, questioning pitch contour.",
+      "actingNotes": "06:05 — gestures toward sock graphic with raised brows."
+    },
+    "L09_s5_ok2": {
+      "id": "L09_s5_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> sock! <short pause> Good job!",
+      "displayText": "Here! sock! Good job!",
+      "style": "Upbeat, celebratory encouragement.",
+      "actingNotes": "06:07 — claps hands lightly in praise."
+    },
+    "L09_s5_tap2": {
+      "id": "L09_s5_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is sock.",
+      "displayText": "That's sock.",
+      "style": "Clear, informative tone.",
+      "actingNotes": "06:10 — points directly to the single sock."
+    },
+    "L09_s5_i2": {
+      "id": "L09_s5_i2",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "sock",
+      "displayText": "sock",
+      "style": "Crisp single-word model.",
+      "actingNotes": "06:12 — holds up one colorful sock."
+    },
+    "L09_s5_q3": {
+      "id": "L09_s5_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where are the two socks?",
+      "displayText": "Where are the two socks?",
+      "style": "Inquiring, lively tone.",
+      "actingNotes": "06:06 — gestures toward a pair of socks with a smile."
+    },
+    "L09_s5_ok3": {
+      "id": "L09_s5_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> two socks! <short pause> Good job!",
+      "displayText": "Here! two socks! Good job!",
+      "style": "Joyful, validating affirmation.",
+      "actingNotes": "06:08 — nods encouragingly with bright eyes."
+    },
+    "L09_s5_tap3": {
+      "id": "L09_s5_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is two socks.",
+      "displayText": "That's two socks.",
+      "style": "Steady educational confirmation.",
+      "actingNotes": "06:11 — indicates the sock pair clearly."
+    },
+    "L09_s5_i3": {
+      "id": "L09_s5_i3",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "two socks",
+      "displayText": "two socks",
+      "style": "Clear plural vocabulary delivery.",
+      "actingNotes": "06:13 — holds up a matching pair of socks."
+    },
+    "L09_s5_q4": {
+      "id": "L09_s5_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the milk?",
+      "displayText": "Where's the milk?",
+      "style": "Curious, soft melodic tone.",
+      "actingNotes": "01:55 — points toward the milk glass with a gentle smile."
+    },
+    "L09_s5_ok4": {
+      "id": "L09_s5_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> milk! <short pause> Good job!",
+      "displayText": "Here! milk! Good job!",
+      "style": "Warm, encouraging praise.",
+      "actingNotes": "01:57 — smiles warmly and nods."
+    },
+    "L09_s5_tap4": {
+      "id": "L09_s5_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is milk.",
+      "displayText": "That's milk.",
+      "style": "Calm, instructional confirmation.",
+      "actingNotes": "02:00 — points to the white glass."
+    },
+    "L09_s5_i4": {
+      "id": "L09_s5_i4",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "milk",
+      "displayText": "milk",
+      "style": "Smooth, gentle articulation.",
+      "actingNotes": "02:02 — presents the milk container clearly."
+    },
+    "L09_s5_q5": {
+      "id": "L09_s5_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the black coffee?",
+      "displayText": "Where's the black coffee?",
+      "style": "Inquisitive tone emphasizing black coffee.",
+      "actingNotes": "03:28 — raises eyebrows playfully toward the coffee cup."
+    },
+    "L09_s5_ok5": {
+      "id": "L09_s5_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> black coffee! <short pause> Good job!",
+      "displayText": "Here! black coffee! Good job!",
+      "style": "Upbeat, satisfying affirmation.",
+      "actingNotes": "03:30 — nods with a bright, pleased smile."
+    },
+    "L09_s5_tap5": {
+      "id": "L09_s5_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is black coffee.",
+      "displayText": "That's black coffee.",
+      "style": "Clear, descriptive statement.",
+      "actingNotes": "03:33 — points to the dark cup."
+    },
+    "L09_s5_i5": {
+      "id": "L09_s5_i5",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "black coffee",
+      "displayText": "black coffee",
+      "style": "Rich, deliberate vocabulary model.",
+      "actingNotes": "03:35 — holds up the mug of dark coffee."
+    },
+    "L09_s6_main": {
+      "id": "L09_s6_main",
+      "role": "tpr",
+      "slideIdx": 6,
+      "spoken": "I have two shoes! <short pause> Do YOU have shoes? <short pause> Yes, you have shoes TOO! <short pause> Do we need water? <short pause> Yes, we need water!",
+      "displayText": "I have two shoes! Do YOU have shoes? Yes, you have shoes TOO! Do we need water? Yes, we need water!",
+      "style": "Lively, interactive conversational tone with dynamic emphasis on YOU and TOO.",
+      "actingNotes": "06:54 — gestures to her own feet, points outward to student, and nods vigorously on affirmation."
+    },
+    "L09_s7_intro": {
+      "id": "L09_s7_intro",
+      "role": "review_intro",
+      "slideIdx": 7,
+      "spoken": "You, you are, need, too, milk, shoe, sock, black coffee! <short pause> Bye!",
+      "displayText": "You, you’re, need, too, milk, shoe, sock, black coffee! Bye!",
+      "style": "Fast-paced, cheerful wrap-up review ending with a friendly wave.",
+      "actingNotes": "20:12 — rapid-fire gestures ticking off items, concluding with a bright wave and warm smile."
+    },
+    "L09_s7_i0": {
+      "id": "L09_s7_i0",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "you, you are",
+      "displayText": "you, you're",
+      "style": "Clear, foundational pronoun pairing.",
+      "actingNotes": "10:08 — points forward with both hands on pronouns."
+    },
+    "L09_s7_q0": {
+      "id": "L09_s7_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Tap: you!",
+      "displayText": "Tap: you!",
+      "style": "Direct, encouraging prompt tone.",
+      "actingNotes": "10:15 — points encouragingly to the camera."
+    },
+    "L09_s7_ok0": {
+      "id": "L09_s7_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "Here! <short pause> you! <short pause> Good job!",
+      "displayText": "Here! you! Good job!",
+      "style": "Enthusiastic and supportive praise.",
+      "actingNotes": "10:18 — smiles warmly with an approving nod."
+    },
+    "L09_s7_tap0": {
+      "id": "L09_s7_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is you.",
+      "displayText": "That's you.",
+      "style": "Calm educational confirmation.",
+      "actingNotes": "10:20 — gestures smoothly toward the screen."
+    },
+    "L09_s7_i1": {
+      "id": "L09_s7_i1",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "need",
+      "displayText": "need",
+      "style": "Earnest, expressive vocabulary model.",
+      "actingNotes": "15:08 — brings hands to chest gently on need."
+    },
+    "L09_s7_q1": {
+      "id": "L09_s7_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where is the need?",
+      "displayText": "Where's the need?",
+      "style": "Curious, inquiring pitch contour.",
+      "actingNotes": "15:10 — tilts head with a questioning smile."
+    },
+    "L09_s7_ok1": {
+      "id": "L09_s7_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "Here! <short pause> need! <short pause> Good job!",
+      "displayText": "Here! need! Good job!",
+      "style": "Bright, rewarding affirmation.",
+      "actingNotes": "15:12 — nods cheerfully with glowing approval."
+    },
+    "L09_s7_tap1": {
+      "id": "L09_s7_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is need.",
+      "displayText": "That's need.",
+      "style": "Steady instructional statement.",
+      "actingNotes": "15:14 — points to the gesture graphic."
+    },
+    "L09_s7_i2": {
+      "id": "L09_s7_i2",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "too, shoes",
+      "displayText": "too, shoes",
+      "style": "Upbeat vocabulary review pairing.",
+      "actingNotes": "05:23 — holds up shoes with an energetic smile."
+    },
+    "L09_s7_q2": {
+      "id": "L09_s7_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where are the shoes?",
+      "displayText": "Where are the shoes?",
+      "style": "Playful, questioning tone.",
+      "actingNotes": "05:25 — gestures broadly toward footwear."
+    },
+    "L09_s7_ok2": {
+      "id": "L09_s7_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "Here! <short pause> shoes! <short pause> Good job!",
+      "displayText": "Here! shoes! Good job!",
+      "style": "Enthusiastic celebratory praise.",
+      "actingNotes": "05:27 — claps lightly with a bright smile."
+    },
+    "L09_s7_tap2": {
+      "id": "L09_s7_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is shoes.",
+      "displayText": "That's shoes.",
+      "style": "Clear, definitive confirmation.",
+      "actingNotes": "05:29 — points to the shoes clearly."
+    },
+    "L09_s7_i3": {
+      "id": "L09_s7_i3",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "sock or socks",
+      "displayText": "sock or socks",
+      "style": "Friendly, structured vocabulary review.",
+      "actingNotes": "05:58 — displays sock graphics with an encouraging nod."
+    },
+    "L09_s7_q3": {
+      "id": "L09_s7_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where is the sock?",
+      "displayText": "Where's the sock?",
+      "style": "Inquisitive, melodic pitch.",
+      "actingNotes": "06:01 — raises eyebrows with a curious look."
+    },
+    "L09_s7_ok3": {
+      "id": "L09_s7_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "Here! <short pause> sock! <short pause> Good job!",
+      "displayText": "Here! sock! Good job!",
+      "style": "Warm, rewarding affirmation.",
+      "actingNotes": "06:04 — smiles brightly and approves."
+    },
+    "L09_s7_tap3": {
+      "id": "L09_s7_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is sock.",
+      "displayText": "That's sock.",
+      "style": "Calm instructional confirmation.",
+      "actingNotes": "06:06 — points to the sock image."
+    },
+    "L09_s7_i4": {
+      "id": "L09_s7_i4",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "milk",
+      "displayText": "milk",
+      "style": "Soft, welcoming vocabulary tone.",
+      "actingNotes": "01:50 — presents the milk visual smoothly."
+    },
+    "L09_s7_q4": {
+      "id": "L09_s7_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where is the milk?",
+      "displayText": "Where's the milk?",
+      "style": "Curious, searching tone.",
+      "actingNotes": "01:53 — tilts head toward the milk graphic."
+    },
+    "L09_s7_ok4": {
+      "id": "L09_s7_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "Here! <short pause> milk! <short pause> Good job!",
+      "displayText": "Here! milk! Good job!",
+      "style": "Enthusiastic and supportive praise.",
+      "actingNotes": "01:56 — nods warmly with a bright smile."
+    },
+    "L09_s7_tap4": {
+      "id": "L09_s7_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is milk.",
+      "displayText": "That's milk.",
+      "style": "Steady confirmation.",
+      "actingNotes": "01:58 — points to the milk."
+    },
+    "L09_s7_i5": {
+      "id": "L09_s7_i5",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "black coffee",
+      "displayText": "black coffee",
+      "style": "Rich, descriptive vocabulary model.",
+      "actingNotes": "02:50 — points to the coffee cup with a knowing nod."
+    },
+    "L09_s7_q5": {
+      "id": "L09_s7_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where is the black coffee?",
+      "displayText": "Where's the black coffee?",
+      "style": "Inquisitive, playful pitch contour.",
+      "actingNotes": "02:53 — raises brows with a curious smile."
+    },
+    "L09_s7_ok5": {
+      "id": "L09_s7_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "Here! <short pause> black coffee! <short pause> Good job!",
+      "displayText": "Here! black coffee! Good job!",
+      "style": "Triumphant, cheerful affirmation.",
+      "actingNotes": "02:56 — beams with approval and nods."
+    },
+    "L09_s7_tap5": {
+      "id": "L09_s7_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is black coffee.",
+      "displayText": "That's black coffee.",
+      "style": "Clear, definitive statement ending the review.",
+      "actingNotes": "02:59 — points smoothly to the coffee image."
+    }
+  }
+}

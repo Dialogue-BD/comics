@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dialogue &mdash; English Foundations &middot; A Comprehension Led English Course</title>
+  <meta name="description" content="Official Dialogue English Foundations — a Comprehension Led English course: 43 cumulative real-world video and photography slideshows, loose spoken scripts, TPR gestures, pocket-only props, and Dual-Screen Presenter Mode.">
+  <!-- EFZ_FAVICON_LINKS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=Spectral:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap">
+  <!-- EFZ_INLINE_CSS -->
+</head>
+<body>
+  <header class="efz-header" id="efz-header">
+    <div class="efz-header-inner">
+      <div class="efz-brand-left">
+        <!-- EFZ_LOGO_CHIP -->
+        <button type="button" class="btn" id="btn-hub-home" hidden>← Lessons</button>
+        <div class="efz-title-stack">
+          <div class="efz-app-title" id="header-title">English Foundations</div>
+          <div class="efz-app-sub" id="header-sub">Dialogue English &amp; Skills Center &middot; A Comprehension Led English Course</div>
+        </div>
+      </div>
+
+      <div class="efz-header-actions">
+        <div class="mode-switcher" id="mode-switcher" role="group" aria-label="Learning or Teaching Mode">
+          <button type="button" class="mode-pill is-active" id="btn-mode-student" aria-pressed="true">Student</button>
+          <button type="button" class="mode-pill" id="btn-mode-teacher" aria-pressed="false">Teacher</button>
+        </div>
+        <button type="button" class="btn btn-gold" id="btn-hub-plans" hidden>Lesson Plans (PDF)</button>
+        <button type="button" class="btn" id="btn-open-student-guide">How It Works</button>
+        <button type="button" class="btn" id="btn-open-guide" hidden>60s Teaching Guide</button>
+        <button type="button" class="btn" id="btn-toggle-captions" aria-pressed="false" hidden title="Show/hide words on student slides (C)">Words: Off (C)</button>
+        <button type="button" class="btn" id="btn-toggle-drawer" aria-pressed="true" hidden title="Show/hide Teacher Script Drawer (T)">Script (T)</button>
+        <button type="button" class="btn btn-gold" id="btn-open-projector" hidden title="Open clean Student Stage window for projector/TV (P)">Projector (P)</button>
+        <div class="more-menu-wrap" id="more-menu-wrap" hidden>
+          <button type="button" class="btn" id="btn-more-menu" aria-expanded="false" aria-haspopup="menu">More ▾</button>
+          <div class="more-menu-panel" id="more-menu-panel" role="menu" hidden>
+            <button type="button" class="more-menu-item" id="btn-toggle-video" role="menuitem" aria-pressed="true">Video Clips: On (V)</button>
+            <button type="button" class="more-menu-item" id="btn-blackout-menu" role="menuitem">Pause Screen / Eyes on Teacher (B)</button>
+            <button type="button" class="more-menu-item" id="btn-fullscreen" role="menuitem">Fullscreen Stage (F)</button>
+            <button type="button" class="more-menu-item" id="btn-print-lesson" role="menuitem">Lesson Plan / PDF (Visual Script)</button>
+            <button type="button" class="more-menu-item" id="btn-open-guide-menu" role="menuitem">60s Teaching Guide (?)</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── CURRICULUM HUB VIEW ────────────────────────────────────────────── -->
+  <main class="hub-wrap" id="hub-view">
+    <section class="hub-hero student-hero" id="student-hero" aria-labelledby="student-hub-h1">
+      <div>
+        <div class="hub-hero-brand-row">
+          <!-- EFZ_STUDENT_HERO_LOGO -->
+          <div>
+            <div class="hub-eyebrow">Dialogue &mdash; English Foundations</div>
+            <p class="hub-brand-tagline">A Comprehension Led English Course &middot; Understand first, speak naturally</p>
+          </div>
+        </div>
+        <h1 id="student-hub-h1">Learn Real English &mdash; Just Watch, Listen &amp; Understand</h1>
+        <p class="hub-hero-copy">
+          Coach Maya guides you step by step through 43 self-paced visual lessons with real-world video clips, multiple visual examples, photographs, and everyday sounds.
+          No grammar textbooks, no memorization, and no pressure to speak before you are ready.
+        </p>
+        <div class="hub-stats-row">
+          <div class="hub-stat-chip"><strong id="student-stat-words">0</strong> / 566 Words Understood</div>
+          <div class="hub-stat-chip"><strong id="student-stat-done">0</strong> / 43 Lessons</div>
+          <div class="hub-stat-chip"><strong id="student-stat-streak">Day 1</strong> Learning Streak</div>
+        </div>
+        <div class="hub-progress-wrap" id="student-progress-bar">
+          <div class="hub-progress-meta">
+            <span id="student-progress-text">0 of 43 lessons complete &middot; Start Lesson 1 with Coach Maya</span>
+          </div>
+          <div class="hub-progress-track">
+            <div class="hub-progress-fill" id="student-progress-fill" style="width: 0%;"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hub-setup-card student-start-card" aria-label="Your self-paced learning path">
+        <h2>Your Self-Paced Path</h2>
+        <p class="hub-setup-note">
+          Coach Maya speaks slowly and checks your ear with fun tap-what-you-hear challenges. Saved automatically on this device.
+        </p>
+        <div class="setup-grid">
+          <div>
+            <label class="field-label" for="input-student-name">Your Name (optional)</label>
+            <input id="input-student-name" class="text-input" type="text" placeholder="e.g., Rafi or Nadia" maxlength="32">
+          </div>
+          <div>
+            <label class="field-label" for="select-student-speed">Coach Speed</label>
+            <select id="select-student-speed" class="select-input">
+              <option value="0.75">Slow &amp; Clear (0.75×)</option>
+              <option value="0.88" selected>Natural Coach (0.88×)</option>
+              <option value="1">Normal Pace (1.0×)</option>
+            </select>
+          </div>
+        </div>
+        <div style="margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap;">
+          <button type="button" class="btn btn-forest" id="btn-student-start">Start Lesson 1 →</button>
+          <button type="button" class="btn btn-light" id="btn-student-resume" hidden>Continue <span id="student-resume-label"></span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="hub-hero" id="teacher-hero" aria-labelledby="hub-h1" hidden>
+      <div>
+        <div class="hub-hero-brand-row">
+          <!-- EFZ_HERO_LOGO -->
+          <div>
+            <div class="hub-eyebrow">Dialogue &mdash; English &amp; Skills Center</div>
+            <p class="hub-brand-tagline">A Comprehension Led English Course &middot; Understand first, speak naturally</p>
+          </div>
+        </div>
+        <h1 id="hub-h1">Teach English Foundations with Nothing but Your Laptop</h1>
+        <p class="hub-hero-copy">
+          Official Dialogue Comprehension Led English course spanning 43 cumulative visual lessons &mdash; built with real-world stock video clips, multi-example visual disambiguation reels, 385 photographs, and authentic classroom sounds.
+          Everyday family scenes come alive through our recurring cast (Maya, Sam, Lily, baby Leo, Grandma Rosa &amp; Grandpa Tom) alongside simple objects in your pocket.
+        </p>
+        <div class="hub-stats-row">
+          <div class="hub-stat-chip"><strong id="stat-lessons">43</strong> Lessons · 8 Units</div>
+          <div class="hub-stat-chip"><strong id="stat-words">566</strong> Cumulative Words</div>
+          <div class="hub-stat-chip"><strong id="stat-done">0</strong> Completed Here</div>
+        </div>
+        <div class="hub-progress-wrap" id="hub-progress-bar">
+          <div class="hub-progress-meta">
+            <span id="hub-progress-text">0 of 43 lessons complete · Ready for Lesson 1</span>
+          </div>
+          <div class="hub-progress-track">
+            <div class="hub-progress-fill" id="hub-progress-fill" style="width: 0%;"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hub-setup-card" aria-label="Teacher profile setup">
+        <h2>Personalize Your Classroom Cast</h2>
+        <p class="hub-setup-note">
+          Your name and gender slot straight into Lesson 1 (&ldquo;Hi, I&rsquo;m ___! I&rsquo;m a ___&rdquo;) and printed scripts. Stored only on your laptop.
+        </p>
+        <div class="setup-grid">
+          <div>
+            <label class="field-label" for="input-teacher-name">Your Name (spoken aloud)</label>
+            <input id="input-teacher-name" class="text-input" type="text" placeholder="e.g., Nadia or Tariq" maxlength="32">
+          </div>
+          <div>
+            <label class="field-label" for="select-teacher-gender">Lesson 1 Role</label>
+            <select id="select-teacher-gender" class="select-input">
+              <option value="woman">woman</option>
+              <option value="man">man</option>
+            </select>
+          </div>
+        </div>
+        <div style="margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap;">
+          <button type="button" class="btn btn-forest" id="btn-start-lesson1">Start Lesson 1 →</button>
+          <button type="button" class="btn btn-light" id="btn-resume-lesson" hidden>Continue <span id="resume-label"></span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="hub-toolbar" aria-label="Recurring cast, unit filter, and search">
+      <div class="cast-strip" id="cast-strip"></div>
+      <div class="hub-controls-row">
+        <div class="unit-filter-bar" id="unit-filter-bar" role="tablist" aria-label="Filter by unit"></div>
+        <div class="hub-search-box">
+          <label class="field-label" for="input-hub-search" style="position:absolute;left:-9999px;">Search lessons or vocabulary</label>
+          <input id="input-hub-search" type="search" placeholder="Search word, topic, or L01–L43" autocomplete="off">
+        </div>
+      </div>
+    </section>
+
+    <section class="units-list" id="units-container" aria-label="All 8 curriculum units"></section>
+
+    <footer class="dialogue-footer" id="dialogue-footer" aria-label="Dialogue institutional information">
+      <div class="dialogue-footer-grid">
+        <div class="dialogue-footer-brand">
+          <!-- EFZ_FOOTER_LOGO -->
+          <div>
+            <div class="dialogue-footer-kicker">Dialogue &mdash; English &amp; Skills Center</div>
+            <p class="dialogue-footer-mission">Real-world Comprehension Led English &mdash; understand first, speak naturally, built for laptop-only classrooms.</p>
+          </div>
+        </div>
+        <div class="dialogue-footer-col">
+          <h3>Program &amp; Center</h3>
+          <p>Dialogue Professional Skills Development Program (PSDP)</p>
+          <p>Ward No. 26, Rajshahi City Corporation, Rajshahi, Bangladesh</p>
+        </div>
+        <div class="dialogue-footer-col">
+          <h3>Curriculum Edition</h3>
+          <p>English Foundations &middot; 43 Lessons &middot; 8 Units &middot; 566 Words</p>
+          <p>Comprehension Led English &middot; Stock video clips, disambiguation reels &amp; 385 real-world photos</p>
+          <p>Adapted from SIL&rsquo;s English with Beth (<a href="https://www.youtube.com/@AmericanEnglishwithBeth" target="_blank" rel="noopener">YouTube Channel</a>)</p>
+        </div>
+        <div class="dialogue-footer-col">
+          <h3>Contact</h3>
+          <p><a href="mailto:bd.dialogue@simbd.org">bd.dialogue@simbd.org</a></p>
+          <p><a href="https://dialogue-bd.com" target="_blank" rel="noopener">dialogue-bd.com</a></p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ── LESSON WORKSPACE & PROJECTOR VIEW ──────────────────────────────── -->
+  <section class="workspace-shell" id="workspace-view" hidden aria-label="Lesson slideshow and coaching console">
+    <div class="stage-pane">
+      <div class="student-lesson-progress" id="student-lesson-progress" hidden>
+        <div class="student-progress-track">
+          <div class="student-progress-fill" id="student-lesson-fill" style="width: 0%;"></div>
+        </div>
+        <div class="student-progress-meta">
+          <span id="student-step-label">Step 1 of 10</span>
+          <span id="student-quiz-badge" class="student-quiz-pill" hidden></span>
+        </div>
+      </div>
+
+      <div class="stage-frame-wrap">
+        <div class="stage-surface" id="stage-surface"></div>
+        <div class="stage-zoom-overlay" id="stage-zoom-overlay" hidden role="dialog" aria-label="Enlarged photo view"></div>
+        <div class="stage-reel-overlay" id="stage-reel-overlay" hidden role="dialog" aria-label="Multiple real-world examples"></div>
+        <div class="stage-blackout-overlay" id="stage-blackout-overlay" hidden role="dialog" aria-label="Screen paused — eyes on teacher">
+          <div class="blackout-inner">
+            <!-- EFZ_BLACKOUT_EMBLEM -->
+            <div class="blackout-brand-line">English Foundations &middot; Comprehension Led English Course</div>
+            <div class="blackout-teacher-note">
+              <strong>Eyes on Teacher</strong>
+              <span>Screen paused on student display · Press <kbd>B</kbd> or click anywhere to resume</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="stage-brand-bezel" aria-hidden="true">
+        <!-- EFZ_STAGE_BEZEL_MARK -->
+        <span class="stage-bezel-label">English Foundations &middot; Comprehension Led English Course</span>
+      </div>
+
+      <div class="stage-controls">
+        <div class="stage-nav-group">
+          <button type="button" class="btn btn-light" id="btn-prev-slide">← Back</button>
+          <div class="slide-jump-wrap" id="slide-jump-wrap">
+            <button type="button" class="stage-counter-pill" id="slide-counter" aria-expanded="false" aria-haspopup="listbox" title="Jump to any slide in this lesson">1 / 10 ▾</button>
+            <div class="slide-jump-popover" id="slide-jump-popover" role="listbox" hidden></div>
+          </div>
+          <button type="button" class="btn btn-forest" id="btn-next-slide">Next Slide →</button>
+        </div>
+        <div class="slide-dots" id="slide-dots" aria-label="Slide navigation dots"></div>
+        <div class="stage-nav-group">
+          <button type="button" class="btn btn-light" id="btn-mark-done" aria-pressed="false">Mark Lesson Done ✓</button>
+          <button type="button" class="btn btn-light" id="btn-sound-fx" aria-pressed="true" title="Toggle classroom sound effects">Sound: On</button>
+        </div>
+      </div>
+
+      <div class="student-coach-bar" id="student-coach-bar" hidden aria-label="Automated English Coach controls">
+        <div class="coach-top-row">
+          <div class="coach-avatar-wrap" id="coach-avatar-wrap">
+            <div class="coach-avatar-slot" id="coach-avatar-slot"></div>
+            <span class="coach-soundwave" aria-hidden="true"><i></i><i></i><i></i></span>
+          </div>
+          <div class="coach-dialogue">
+            <div class="coach-meta-row">
+              <span class="coach-status-tag" id="coach-status-tag">Coach Maya</span>
+              <span class="coach-voice-pill" id="coach-voice-pill" hidden></span>
+              <div class="coach-quiz-dots" id="coach-quiz-dots" hidden aria-label="Listening check rounds"></div>
+              <button type="button" class="btn-coach-hint" id="btn-coach-hint" hidden>Need a hint?</button>
+            </div>
+            <p class="coach-speech-text" id="coach-speech-text">Welcome! Listen to Coach Maya or tap any picture.</p>
+          </div>
+        </div>
+        <div class="coach-bottom-row">
+          <div class="coach-tools-group">
+            <button type="button" class="btn btn-light" id="btn-coach-play" aria-pressed="true" title="Pause or resume Coach Maya">⏸ Pause</button>
+            <button type="button" class="btn btn-light" id="btn-coach-replay" title="Replay Coach on this slide">🔊 Replay</button>
+            <button type="button" class="btn btn-light" id="btn-coach-speed" title="Change Coach speaking speed">0.88× Speed</button>
+            <button type="button" class="btn btn-light" id="btn-coach-reel" hidden>⇄ More Examples</button>
+            <button type="button" class="btn btn-gold" id="btn-coach-quiz" hidden>🎯 Quick Practice</button>
+          </div>
+          <div class="coach-nav-group">
+            <button type="button" class="btn btn-light" id="btn-student-prev">← Back</button>
+            <button type="button" class="btn btn-forest btn-student-next" id="btn-student-next">Continue →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="teacher-drawer" id="teacher-drawer" aria-label="Teacher teleprompter, TPR gestures, and prep console">
+      <div class="drawer-top-bar">
+        <div id="presenter-status-banner" class="presenter-badge" hidden>
+          ● Projector Live
+        </div>
+        <div class="pace-timer-bar" id="pace-timer-bar">
+          <button type="button" class="btn btn-light btn-pace-timer" id="btn-pace-timer" title="Click to start/pause class timer">⏱ <span id="pace-clock">00:00</span></button>
+          <span class="pace-target" id="pace-target">/ 14 min</span>
+          <button type="button" class="btn btn-light btn-pace-reset" id="btn-pace-reset" title="Reset timer" aria-label="Reset pacing timer">↺</button>
+        </div>
+        <div class="drawer-top-tools">
+          <button type="button" class="btn btn-light btn-mini-tool" id="btn-blackout-stage" aria-pressed="false" title="Pause student screen — Eyes on Teacher (B)">Pause (B)</button>
+          <button type="button" class="btn btn-light btn-mini-tool" id="btn-script-size" aria-pressed="false" title="Toggle larger teleprompter text">A+</button>
+        </div>
+      </div>
+
+      <div class="teleprompter-card">
+        <div class="drawer-kicker">Say Slowly &amp; Warmly (Highlighted Words Spoken Aloud)</div>
+        <p class="script-box" id="drawer-script"></p>
+
+        <div class="tpr-inline-strip">
+          <span class="tpr-inline-badge">TPR</span>
+          <p class="tpr-box" id="drawer-tpr"></p>
+        </div>
+
+        <div class="check-inline-row" id="drawer-check-wrap">
+          <span class="check-inline-label">Check:</span>
+          <p class="check-box" id="drawer-check"></p>
+        </div>
+      </div>
+
+      <div class="drawer-section" id="drawer-remote-wrap" hidden>
+        <div class="drawer-kicker">Stage Spotlight &amp; Soundboard</div>
+        <div class="remote-actions" id="drawer-remote-actions"></div>
+      </div>
+
+      <details class="prep-accordion" id="drawer-prep-details">
+        <summary class="prep-summary" id="drawer-prep-summary">30s Prep · Props &amp; New Words</summary>
+        <div class="prep-body">
+          <div class="prep-sublabel">Zero-Bag Pocket / Classroom Props</div>
+          <ul class="props-list" id="drawer-props"></ul>
+          <div class="prep-sublabel" style="margin-top:10px;">New Words (<span id="new-word-count">0</span>) · Prior Known (<span id="known-word-count">0</span>)</div>
+          <div class="word-pills" id="drawer-new-words"></div>
+          <details style="margin-top: 8px;">
+            <summary style="cursor:pointer; font-size:0.78rem; font-weight:700; color:var(--muted);">Prior known words (<span id="known-word-count-summary">0</span>)</summary>
+            <div class="word-pills" id="drawer-known-words" style="margin-top:6px;"></div>
+          </details>
+        </div>
+      </details>
+
+      <div class="drawer-footer-nav">
+        <div class="up-next-pill" id="drawer-up-next"></div>
+        <div class="lesson-jump-row">
+          <button type="button" class="btn btn-light" id="btn-prev-lesson">← Prev Lesson</button>
+          <button type="button" class="btn btn-light" id="btn-next-lesson">Next Lesson →</button>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ── 60-SECOND METHOD GUIDE MODAL ───────────────────────────────────── -->
+  <div class="modal-scrim" id="guide-modal" hidden role="dialog" aria-modal="true" aria-labelledby="guide-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div class="modal-head-brand">
+          <!-- EFZ_GUIDE_LOGO -->
+          <div>
+            <div class="guide-kicker">Dialogue &middot; Teaching Reference</div>
+            <h2 id="guide-title">60-Second Comprehension Led English Guide</h2>
+          </div>
+        </div>
+        <button type="button" class="btn btn-light" id="btn-close-guide">Close ✕</button>
+      </div>
+      <p style="margin:0; color:var(--muted);">
+        Anyone can teach English Foundations with zero translation. Just point, act, pause, and enjoy the class!
+      </p>
+      <div class="guide-rules">
+        <div class="guide-rule-box">
+          <h3>1. 100% English + Zero Guessing</h3>
+          <p>Speak slowly, repeat naturally, and tie every single new word to a real photo, pocket object, or body gesture.</p>
+        </div>
+        <div class="guide-rule-box">
+          <h3>2. Respect the Silent Period</h3>
+          <p>Never force beginners to repeat aloud on Day 1. Check comprehension with <strong>&ldquo;Where&rsquo;s the ___?&rdquo;</strong> pointing grids &amp; TPR actions.</p>
+        </div>
+        <div class="guide-rule-box">
+          <h3>3. Words Hidden by Default</h3>
+          <p>Students train their ears and brains on meaning first through natural visual storytelling. Press <strong>C</strong> anytime if you want to show words on screen.</p>
+        </div>
+        <div class="guide-rule-box">
+          <h3>4. Dual-Screen Laptop Setup</h3>
+          <p>Plug into a projector/TV, click <strong>Projector (P)</strong>, and drag that clean window onto the projector while keeping your teleprompter on your laptop.</p>
+        </div>
+      </div>
+      <div class="shortcut-grid" aria-label="Keyboard shortcuts">
+        <div class="shortcut-item"><span><kbd>←</kbd> <kbd>→</kbd> / <kbd>Space</kbd></span><span>Next or previous slide</span></div>
+        <div class="shortcut-item"><span><kbd>1</kbd>–<kbd>9</kbd> / <kbd>0</kbd></span><span>Spotlight card &middot; Clear</span></div>
+        <div class="shortcut-item"><span><kbd>E</kbd></span><span>More examples (disambiguation reel)</span></div>
+        <div class="shortcut-item"><span><kbd>V</kbd></span><span>Toggle video clips on / off</span></div>
+        <div class="shortcut-item"><span><kbd>Z</kbd></span><span>Zoom photo / video full-stage</span></div>
+        <div class="shortcut-item"><span><kbd>B</kbd></span><span>Pause screen (Eyes on Teacher)</span></div>
+        <div class="shortcut-item"><span><kbd>S</kbd></span><span>Play real-world sound</span></div>
+        <div class="shortcut-item"><span><kbd>C</kbd></span><span>Show / hide English words</span></div>
+        <div class="shortcut-item"><span><kbd>T</kbd></span><span>Toggle teacher script drawer</span></div>
+        <div class="shortcut-item"><span><kbd>R</kbd></span><span>Reveal compound picture</span></div>
+        <div class="shortcut-item"><span><kbd>P</kbd> / <kbd>F</kbd></span><span>Projector stage &middot; Fullscreen</span></div>
+        <div class="shortcut-item"><span><kbd>?</kbd></span><span>Toggle this guide</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── STUDENT HOW IT WORKS MODAL ─────────────────────────────────────── -->
+  <div class="modal-scrim" id="student-guide-modal" hidden role="dialog" aria-modal="true" aria-labelledby="student-guide-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div class="modal-head-brand">
+          <div class="guide-brand-chip" id="student-guide-brand"></div>
+          <div>
+            <div class="guide-kicker">English Foundations &middot; Self-Paced Guide</div>
+            <h2 id="student-guide-title">How Self-Paced English Learning Works</h2>
+          </div>
+        </div>
+        <button type="button" class="btn btn-light" id="btn-close-student-guide">Close ✕</button>
+      </div>
+      <p style="margin:0; color:var(--muted);">
+        You learned your first language by watching, listening, and connecting meaning &mdash; never from a grammar book. Coach Maya helps your brain do the exact same thing in English!
+      </p>
+      <div class="guide-rules">
+        <div class="guide-rule-box">
+          <h3>1. Watch &amp; Listen First</h3>
+          <p>Coach Maya automatically highlights each real photo or video clip, plays real sounds, and speaks slowly so every word makes sense.</p>
+        </div>
+        <div class="guide-rule-box">
+          <h3>2. Tap Any Photo or Card</h3>
+          <p>Want to hear a word again? Tap any picture anytime, or open <strong>More Examples</strong> to see several real-world versions of the same word.</p>
+        </div>
+        <div class="guide-rule-box">
+          <h3>3. Play the Listening Checks</h3>
+          <p>On review grids, Coach Maya asks <em>&ldquo;Where&rsquo;s the ___?&rdquo;</em> Tap the matching picture! No failing grades &mdash; if you miss, listen again and try once more.</p>
+        </div>
+        <div class="guide-rule-box">
+          <h3>4. Zero Pressure to Speak Early</h3>
+          <p>Just enjoy understanding first. You can turn English text on or off anytime with <strong>Words</strong> and adjust Coach speed whenever you like.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── VISUAL LESSON PLAN PREVIEW & PDF MODAL ───────────────────────────── -->
+  <div class="modal-scrim plan-modal-scrim" id="plan-modal" hidden role="dialog" aria-modal="true" aria-labelledby="plan-modal-title">
+    <div class="plan-modal-card">
+      <div class="plan-toolbar">
+        <div class="plan-toolbar-left">
+          <h2 id="plan-modal-title">Visual Lesson Plan &amp; PDF</h2>
+          <label class="field-label" for="plan-scope-select" style="position:absolute;left:-9999px;">Choose lesson or unit scope</label>
+          <select id="plan-scope-select" class="select-input plan-scope-select"></select>
+        </div>
+        <div class="plan-toolbar-actions">
+          <button type="button" class="btn btn-gold" id="btn-plan-download-pdf">Download PDF</button>
+          <button type="button" class="btn" id="btn-plan-print">Print / Save PDF</button>
+          <button type="button" class="btn" id="btn-close-plan">Close ✕</button>
+        </div>
+      </div>
+      <div class="plan-status-bar" id="plan-status" hidden role="status" aria-live="polite"></div>
+      <div class="plan-preview-body" id="plan-preview-body"></div>
+    </div>
+  </div>
+
+  <!-- ── PRINTABLE LESSON PLANS ROOT ────────────────────────────────────── -->
+  <div id="print-root" aria-hidden="true"></div>
+
+  <!-- EFZ_BRAND_VARS -->
+  <!-- EFZ_INLINE_SCRIPTS -->
+</body>
+</html>

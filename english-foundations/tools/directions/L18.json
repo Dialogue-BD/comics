@@ -1,0 +1,696 @@
+{
+  "lessonId": "L18",
+  "youtubeId": "jCJHg-K7vXw",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:13:53Z",
+  "lessonSummary": "Lesson 18 introduces machines, ice machines, coffee makers, hands, motorcycles, trucks, semi trucks, rabbits, possessive forms ('s, s'), and possessive pronouns (his, her, its, their).",
+  "usageMetadata": {
+    "initial_input_tokens": 67056,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 5331
+      },
+      {
+        "modality": "video",
+        "tokens": 61725
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 67056,
+    "total_output_tokens": 5709,
+    "total_thought_tokens": 0,
+    "total_tokens": 72765,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03439,
+  "clips": {
+    "L18_s0_title": {
+      "id": "L18_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! My name is Maya. This is MY HAND! Today: machines, trucks, rabbits, and HIS, HER, ITS, THEIR!",
+      "displayText": "Hi! My name is Maya. This is my hand! Today: machines, trucks, rabbits, and his, her, its, their!",
+      "style": "Warm, welcoming, and energetic introduction with clear emphasis on possessive pronouns.",
+      "actingNotes": "00:00 — smiles brightly, holds up open palm on 'my hand', energetic posture."
+    },
+    "L18_s1_i0": {
+      "id": "L18_s1_i0",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "machine",
+      "displayText": "machine",
+      "style": "Clear, crisp articulation of the vocabulary word with friendly vocal energy.",
+      "actingNotes": "01:15 — presents word with steady, neutral tone."
+    },
+    "L18_s1_i1": {
+      "id": "L18_s1_i1",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "ice machine",
+      "displayText": "ice machine",
+      "style": "Upbeat and descriptive delivery introducing the compound noun.",
+      "actingNotes": "02:40 — clear vocal emphasis on 'ice'."
+    },
+    "L18_s1_i2": {
+      "id": "L18_s1_i2",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "coffee maker",
+      "displayText": "coffee maker",
+      "style": "Engaging and natural pronunciation of the appliance name.",
+      "actingNotes": "03:00 — casual, inviting tone."
+    },
+    "L18_s1_i3": {
+      "id": "L18_s1_i3",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "hand",
+      "displayText": "hand",
+      "style": "Warm and direct articulation pointing to the body part.",
+      "actingNotes": "09:05 — points to hand clearly."
+    },
+    "L18_s2_i0": {
+      "id": "L18_s2_i0",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "motorcycle",
+      "displayText": "motorcycle",
+      "style": "Enthusiastic and energetic vehicle vocabulary delivery.",
+      "actingNotes": "04:25 — bright tone."
+    },
+    "L18_s2_i1": {
+      "id": "L18_s2_i1",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "truck",
+      "displayText": "truck",
+      "style": "Clear and punchy delivery for the vehicle category.",
+      "actingNotes": "05:25 — steady, descriptive tone."
+    },
+    "L18_s2_i2": {
+      "id": "L18_s2_i2",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "semi truck",
+      "displayText": "semi truck",
+      "style": "Emphatic and clear articulation for larger transport vehicles.",
+      "actingNotes": "06:27 — strong, clear emphasis."
+    },
+    "L18_s2_i3": {
+      "id": "L18_s2_i3",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "rabbit",
+      "displayText": "rabbit",
+      "style": "Soft, tender, and inviting tone suitable for animals.",
+      "actingNotes": "08:00 — gentle vocal expression."
+    },
+    "L18_s3_r0": {
+      "id": "L18_s3_r0",
+      "role": "matrix_row",
+      "slideIdx": 3,
+      "spoken": "Sam. Sam's truck. HIS truck.",
+      "displayText": "Sam. Sam's truck. His truck.",
+      "style": "Contrasting possessive noun with possessive pronoun, clear emphasis on HIS.",
+      "actingNotes": "12:15 — strong stress on HIS."
+    },
+    "L18_s3_r1": {
+      "id": "L18_s3_r1",
+      "role": "matrix_row",
+      "slideIdx": 3,
+      "spoken": "Maya. Maya's coffee. HER coffee.",
+      "displayText": "Maya. Maya's coffee. Her coffee.",
+      "style": "Friendly and clear demonstration of possessive structure with HER.",
+      "actingNotes": "15:55 — warm emphasis on HER."
+    },
+    "L18_s3_r2": {
+      "id": "L18_s3_r2",
+      "role": "matrix_row",
+      "slideIdx": 3,
+      "spoken": "the dog. the dog's house. ITS house.",
+      "displayText": "the dog. The dog's house. Its house.",
+      "style": "Clear distinction of possessive form for animals using ITS.",
+      "actingNotes": "17:50 — clear, instructional cadence."
+    },
+    "L18_s3_r3": {
+      "id": "L18_s3_r3",
+      "role": "matrix_row",
+      "slideIdx": 3,
+      "spoken": "the kids. the kids' toys. THEIR toys.",
+      "displayText": "the kids. The kids' toys. Their toys.",
+      "style": "Plural possessive s' followed by THEIR with strong emphasis.",
+      "actingNotes": "22:15 — upbeat, engaging delivery."
+    },
+    "L18_s4_q0": {
+      "id": "L18_s4_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the coffee maker?",
+      "displayText": "Where's the coffee maker?",
+      "style": "Inquiring tone with rising pitch to prompt student response.",
+      "actingNotes": "03:00 — head tilted with curious expression."
+    },
+    "L18_s4_ok0": {
+      "id": "L18_s4_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! coffee maker! Good job!",
+      "displayText": "Here! Coffee maker! Good job!",
+      "style": "Excited confirmation and praise.",
+      "actingNotes": "03:02 — smiling brightly with approving nod."
+    },
+    "L18_s4_tap0": {
+      "id": "L18_s4_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's coffee maker.",
+      "displayText": "That's coffee maker.",
+      "style": "Reassuring, declarative confirmation statement.",
+      "actingNotes": "03:05 — positive instructor tone."
+    },
+    "L18_s4_i0": {
+      "id": "L18_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "coffee maker",
+      "displayText": "coffee maker",
+      "style": "Clear repetition of target noun.",
+      "actingNotes": "03:02 — steady, clear pronunciation."
+    },
+    "L18_s4_q1": {
+      "id": "L18_s4_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the ice machine?",
+      "displayText": "Where's the ice machine?",
+      "style": "Playful inquiry with rising pitch.",
+      "actingNotes": "02:45 — inquisitive expression."
+    },
+    "L18_s4_ok1": {
+      "id": "L18_s4_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! ice machine! Good job!",
+      "displayText": "Here! Ice machine! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "02:47 — cheerful nod."
+    },
+    "L18_s4_tap1": {
+      "id": "L18_s4_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's ice machine.",
+      "displayText": "That's ice machine.",
+      "style": "Calm, validating statement.",
+      "actingNotes": "02:49 — pleasant affirmation."
+    },
+    "L18_s4_i1": {
+      "id": "L18_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "ice machine",
+      "displayText": "ice machine",
+      "style": "Clear vocabulary reinforcement.",
+      "actingNotes": "02:47 — steady cadence."
+    },
+    "L18_s4_q2": {
+      "id": "L18_s4_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the motorcycle?",
+      "displayText": "Where's the motorcycle?",
+      "style": "Curious prompt inviting identification.",
+      "actingNotes": "04:27 — engaging gaze."
+    },
+    "L18_s4_ok2": {
+      "id": "L18_s4_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! motorcycle! Good job!",
+      "displayText": "Here! Motorcycle! Good job!",
+      "style": "Upbeat praise for correct identification.",
+      "actingNotes": "04:30 — smiling confirmation."
+    },
+    "L18_s4_tap2": {
+      "id": "L18_s4_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's motorcycle.",
+      "displayText": "That's motorcycle.",
+      "style": "Clear descriptive statement.",
+      "actingNotes": "04:32 — warm affirmation."
+    },
+    "L18_s4_i2": {
+      "id": "L18_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "motorcycle",
+      "displayText": "motorcycle",
+      "style": "Crisp vocabulary articulation.",
+      "actingNotes": "04:30 — steady voice."
+    },
+    "L18_s4_q3": {
+      "id": "L18_s4_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the truck?",
+      "displayText": "Where's the truck?",
+      "style": "Inquiring prompt with natural rising intonation.",
+      "actingNotes": "05:25 — friendly tone."
+    },
+    "L18_s4_ok3": {
+      "id": "L18_s4_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! truck! Good job!",
+      "displayText": "Here! Truck! Good job!",
+      "style": "Enthusiastic validation.",
+      "actingNotes": "05:27 — cheerful nod."
+    },
+    "L18_s4_tap3": {
+      "id": "L18_s4_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's truck.",
+      "displayText": "That's truck.",
+      "style": "Calm supportive confirmation.",
+      "actingNotes": "05:29 — pleasant tone."
+    },
+    "L18_s4_i3": {
+      "id": "L18_s4_i3",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "truck",
+      "displayText": "truck",
+      "style": "Clear noun presentation.",
+      "actingNotes": "05:27 — steady cadence."
+    },
+    "L18_s4_q4": {
+      "id": "L18_s4_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the semi truck?",
+      "displayText": "Where's the semi truck?",
+      "style": "Engaging question prompting student search.",
+      "actingNotes": "06:25 — curious expression."
+    },
+    "L18_s4_ok4": {
+      "id": "L18_s4_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! semi truck! Good job!",
+      "displayText": "Here! Semi truck! Good job!",
+      "style": "Excited and supportive praise.",
+      "actingNotes": "06:27 — bright smile."
+    },
+    "L18_s4_tap4": {
+      "id": "L18_s4_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's semi truck.",
+      "displayText": "That's semi truck.",
+      "style": "Reassuring confirmation.",
+      "actingNotes": "06:29 — positive tone."
+    },
+    "L18_s4_i4": {
+      "id": "L18_s4_i4",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "semi truck",
+      "displayText": "semi truck",
+      "style": "Clear compound noun articulation.",
+      "actingNotes": "06:27 — steady pace."
+    },
+    "L18_s4_q5": {
+      "id": "L18_s4_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the rabbit?",
+      "displayText": "Where's the rabbit?",
+      "style": "Tender and curious inquiry.",
+      "actingNotes": "07:50 — gentle, playful voice."
+    },
+    "L18_s4_ok5": {
+      "id": "L18_s4_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! rabbit! Good job!",
+      "displayText": "Here! Rabbit! Good job!",
+      "style": "Warm, affectionate praise.",
+      "actingNotes": "07:53 — smiling happily."
+    },
+    "L18_s4_tap5": {
+      "id": "L18_s4_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's rabbit.",
+      "displayText": "That's rabbit.",
+      "style": "Gentle confirming statement.",
+      "actingNotes": "07:55 — soft, supportive tone."
+    },
+    "L18_s4_i5": {
+      "id": "L18_s4_i5",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "rabbit",
+      "displayText": "rabbit",
+      "style": "Tender vocabulary presentation.",
+      "actingNotes": "07:53 — warm expression."
+    },
+    "L18_s5_intro": {
+      "id": "L18_s5_intro",
+      "role": "review_intro",
+      "slideIdx": 5,
+      "spoken": "Machine, ice machine, coffee maker, hand, motorcycle, truck, semi truck, rabbit, ’s, s’, his, her, its, their! Bye!",
+      "displayText": "Machine, ice machine, coffee maker, hand, motorcycle, truck, semi truck, rabbit, 's, s', his, her, its, their! Bye!",
+      "style": "Fast-paced, comprehensive review with cheerful farewell energy.",
+      "actingNotes": "26:35 — smiling brightly, waving goodbye to close the lesson."
+    },
+    "L18_s5_i0": {
+      "id": "L18_s5_i0",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "machine",
+      "displayText": "machine",
+      "style": "Clear review word delivery.",
+      "actingNotes": "01:15 — steady instructional tone."
+    },
+    "L18_s5_q0": {
+      "id": "L18_s5_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the machine?",
+      "displayText": "Where's the machine?",
+      "style": "Review prompt with inquisitive pitch.",
+      "actingNotes": "01:18 — curious expression."
+    },
+    "L18_s5_ok0": {
+      "id": "L18_s5_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! machine! Good job!",
+      "displayText": "Here! Machine! Good job!",
+      "style": "Enthusiastic review confirmation.",
+      "actingNotes": "01:20 — positive reinforcement."
+    },
+    "L18_s5_tap0": {
+      "id": "L18_s5_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's machine.",
+      "displayText": "That's machine.",
+      "style": "Calm confirmatory statement.",
+      "actingNotes": "01:22 — steady cadence."
+    },
+    "L18_s5_i1": {
+      "id": "L18_s5_i1",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "ice machine",
+      "displayText": "ice machine",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "02:40 — steady delivery."
+    },
+    "L18_s5_q1": {
+      "id": "L18_s5_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the ice machine?",
+      "displayText": "Where's the ice machine?",
+      "style": "Inquiring review prompt.",
+      "actingNotes": "02:42 — curious tone."
+    },
+    "L18_s5_ok1": {
+      "id": "L18_s5_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! ice machine! Good job!",
+      "displayText": "Here! Ice machine! Good job!",
+      "style": "Warm celebratory confirmation.",
+      "actingNotes": "02:44 — smiling nod."
+    },
+    "L18_s5_tap1": {
+      "id": "L18_s5_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's ice machine.",
+      "displayText": "That's ice machine.",
+      "style": "Reassuring statement.",
+      "actingNotes": "02:46 — positive tone."
+    },
+    "L18_s5_i2": {
+      "id": "L18_s5_i2",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "coffee maker",
+      "displayText": "coffee maker",
+      "style": "Clear vocabulary review.",
+      "actingNotes": "03:00 — steady pacing."
+    },
+    "L18_s5_q2": {
+      "id": "L18_s5_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the coffee maker?",
+      "displayText": "Where's the coffee maker?",
+      "style": "Review question with rising inflection.",
+      "actingNotes": "03:02 — engaging expression."
+    },
+    "L18_s5_ok2": {
+      "id": "L18_s5_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! coffee maker! Good job!",
+      "displayText": "Here! Coffee maker! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "03:04 — bright smile."
+    },
+    "L18_s5_tap2": {
+      "id": "L18_s5_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's coffee maker.",
+      "displayText": "That's coffee maker.",
+      "style": "Calm confirmation.",
+      "actingNotes": "03:06 — steady tone."
+    },
+    "L18_s5_i3": {
+      "id": "L18_s5_i3",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "hand",
+      "displayText": "hand",
+      "style": "Clear articulation of body part.",
+      "actingNotes": "09:05 — points clearly to hand."
+    },
+    "L18_s5_q3": {
+      "id": "L18_s5_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the hand?",
+      "displayText": "Where's the hand?",
+      "style": "Inquiring review prompt.",
+      "actingNotes": "09:08 — curious tone."
+    },
+    "L18_s5_ok3": {
+      "id": "L18_s5_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! hand! Good job!",
+      "displayText": "Here! Hand! Good job!",
+      "style": "Supportive praise.",
+      "actingNotes": "09:10 — smiling confirmation."
+    },
+    "L18_s5_tap3": {
+      "id": "L18_s5_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's hand.",
+      "displayText": "That's hand.",
+      "style": "Reassuring statement.",
+      "actingNotes": "09:12 — pleasant tone."
+    },
+    "L18_s5_i4": {
+      "id": "L18_s5_i4",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "motorcycle",
+      "displayText": "motorcycle",
+      "style": "Clear vehicle review.",
+      "actingNotes": "04:25 — steady voice."
+    },
+    "L18_s5_q4": {
+      "id": "L18_s5_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the motorcycle?",
+      "displayText": "Where's the motorcycle?",
+      "style": "Review question prompt.",
+      "actingNotes": "04:28 — curious expression."
+    },
+    "L18_s5_ok4": {
+      "id": "L18_s5_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! motorcycle! Good job!",
+      "displayText": "Here! Motorcycle! Good job!",
+      "style": "Upbeat affirmation.",
+      "actingNotes": "04:30 — cheerful nod."
+    },
+    "L18_s5_tap4": {
+      "id": "L18_s5_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's motorcycle.",
+      "displayText": "That's motorcycle.",
+      "style": "Calm confirmatory statement.",
+      "actingNotes": "04:32 — positive tone."
+    },
+    "L18_s5_i5": {
+      "id": "L18_s5_i5",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "truck",
+      "displayText": "truck",
+      "style": "Clear noun review.",
+      "actingNotes": "05:25 — steady cadence."
+    },
+    "L18_s5_q5": {
+      "id": "L18_s5_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the truck?",
+      "displayText": "Where's the truck?",
+      "style": "Review question with rising pitch.",
+      "actingNotes": "05:27 — engaging tone."
+    },
+    "L18_s5_ok5": {
+      "id": "L18_s5_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! truck! Good job!",
+      "displayText": "Here! Truck! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "05:29 — bright smile."
+    },
+    "L18_s5_tap5": {
+      "id": "L18_s5_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's truck.",
+      "displayText": "That's truck.",
+      "style": "Reassuring confirmation.",
+      "actingNotes": "05:31 — steady tone."
+    },
+    "L18_s5_i6": {
+      "id": "L18_s5_i6",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "semi truck",
+      "displayText": "semi truck",
+      "style": "Clear compound noun review.",
+      "actingNotes": "06:27 — steady pace."
+    },
+    "L18_s5_q6": {
+      "id": "L18_s5_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the semi truck?",
+      "displayText": "Where's the semi truck?",
+      "style": "Inquiring review prompt.",
+      "actingNotes": "06:30 — curious expression."
+    },
+    "L18_s5_ok6": {
+      "id": "L18_s5_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! semi truck! Good job!",
+      "displayText": "Here! Semi truck! Good job!",
+      "style": "Warm celebratory affirmation.",
+      "actingNotes": "06:32 — smiling nod."
+    },
+    "L18_s5_tap6": {
+      "id": "L18_s5_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's semi truck.",
+      "displayText": "That's semi truck.",
+      "style": "Calm confirming statement.",
+      "actingNotes": "06:34 — positive tone."
+    },
+    "L18_s5_i7": {
+      "id": "L18_s5_i7",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "rabbit",
+      "displayText": "rabbit",
+      "style": "Tender vocabulary review.",
+      "actingNotes": "08:00 — gentle voice."
+    },
+    "L18_s5_q7": {
+      "id": "L18_s5_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the rabbit?",
+      "displayText": "Where's the rabbit?",
+      "style": "Curious, tender question.",
+      "actingNotes": "08:03 — soft, inviting tone."
+    },
+    "L18_s5_ok7": {
+      "id": "L18_s5_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! rabbit! Good job!",
+      "displayText": "Here! Rabbit! Good job!",
+      "style": "Affectionate praise.",
+      "actingNotes": "08:05 — smiling happily."
+    },
+    "L18_s5_tap7": {
+      "id": "L18_s5_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's rabbit.",
+      "displayText": "That's rabbit.",
+      "style": "Gentle confirmation.",
+      "actingNotes": "08:07 — pleasant tone."
+    },
+    "L18_s5_i8": {
+      "id": "L18_s5_i8",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "'s, s', his, her, its, their",
+      "displayText": "'s, s', his, her, its, their",
+      "style": "Clear instructional grammar review with distinct pronunciation for each possessive form.",
+      "actingNotes": "14:20 — structured, articulate presentation."
+    },
+    "L18_s5_q8": {
+      "id": "L18_s5_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the 's?",
+      "displayText": "Where's the 's?",
+      "style": "Inquiring grammar prompt with clear articulation.",
+      "actingNotes": "14:25 — focused instructional tone."
+    },
+    "L18_s5_ok8": {
+      "id": "L18_s5_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! 's! Good job!",
+      "displayText": "Here! 's! Good job!",
+      "style": "Encouraging confirmation of grammar concept.",
+      "actingNotes": "14:28 — supportive smile."
+    },
+    "L18_s5_tap8": {
+      "id": "L18_s5_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's 's.",
+      "displayText": "That's 's.",
+      "style": "Clear, validating conclusion.",
+      "actingNotes": "14:30 — steady affirmation."
+    }
+  }
+}

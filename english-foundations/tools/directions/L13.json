@@ -1,0 +1,624 @@
+{
+  "lessonId": "L13",
+  "youtubeId": "_2VpVN0FuKA",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:13:14Z",
+  "lessonSummary": "Lesson 13 covers cute and pretty descriptors, baby animals like kittens, puppies, chicks, and family relationships such as mother, child, and love.",
+  "usageMetadata": {
+    "initial_input_tokens": 59244,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 4830
+      },
+      {
+        "modality": "video",
+        "tokens": 54414
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 59244,
+    "total_output_tokens": 5436,
+    "total_thought_tokens": 0,
+    "total_tokens": 64680,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03136,
+  "clips": {
+    "L13_s0_title": {
+      "id": "L13_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Aww! <short pause> Hi! <short pause> I am Maya. <short pause> Today: <short pause> CUTE things, <short pause> PRETTY things, <short pause> baby animals, <short pause> mother, <short pause> child, <short pause> and LOVE!",
+      "displayText": "Aww! Hi! I'm Maya. Today: CUTE things, PRETTY things, baby animals, mother, child, and LOVE!",
+      "style": "Warm, welcoming, and high energy with soft cheek-press TPR on cute and heart hands on love.",
+      "actingNotes": "00:04 — Coach Maya smiles warmly, presses hands to cheeks on 'Aww! CUTE!', and crosses hands over heart on 'LOVE!'."
+    },
+    "L13_s1_i0": {
+      "id": "L13_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "cat. <short pause> kitten.",
+      "displayText": "cat. kitten.",
+      "style": "Clear, contrasting pitch with a tender tone for the baby animal introduction.",
+      "actingNotes": "00:12 — Points to screen comparing cat and kitten with a playful, curious cadence."
+    },
+    "L13_s1_i1": {
+      "id": "L13_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "CUTE! <short pause> kitten",
+      "displayText": "CUTE! kitten",
+      "style": "Enthusiastic rising tone with warm affection.",
+      "actingNotes": "00:54 — Smiles broadly, touching teddy bear to demonstrate cute."
+    },
+    "L13_s1_i2": {
+      "id": "L13_s1_i2",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "dog. <short pause> puppy.",
+      "displayText": "dog. puppy.",
+      "style": "Clear descriptive tone contrasting adult and baby animal terms.",
+      "actingNotes": "04:36 — Points to puppy images with gentle vocal emphasis."
+    },
+    "L13_s1_i3": {
+      "id": "L13_s1_i3",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "CUTE! <short pause> puppy",
+      "displayText": "CUTE! puppy",
+      "style": "Bright, affectionate tone highlighting the adorable subject.",
+      "actingNotes": "05:15 — Leans in with bright expression on 'CUTE!'."
+    },
+    "L13_s2_i0": {
+      "id": "L13_s2_i0",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "chicken",
+      "displayText": "chicken",
+      "style": "Upbeat and clear instructional tone.",
+      "actingNotes": "06:03 — Points to chickens on screen with crisp articulation."
+    },
+    "L13_s2_i1": {
+      "id": "L13_s2_i1",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "baby! <short pause> chick",
+      "displayText": "baby! chick",
+      "style": "Tender, high-pitched vocal shift for baby animals.",
+      "actingNotes": "06:38 — Softens voice affectionately when introducing baby chicks."
+    },
+    "L13_s2_i2": {
+      "id": "L13_s2_i2",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "pretty flower!",
+      "displayText": "pretty flower!",
+      "style": "Adoring, admiring pitch curve with gentle extension on pretty.",
+      "actingNotes": "09:00 — Tilts head with wide smile admiring the flowers."
+    },
+    "L13_s3_main": {
+      "id": "L13_s3_main",
+      "role": "scene",
+      "slideIdx": 3,
+      "spoken": "Maya is a MOTHER! <short pause> And Lily is a CHILD. <short pause> Baby Leo is a child. <short pause> A mother and a child! <short pause> Look at the heart, <short pause> a mother LOVES her child! <short pause> I love kittens! <short pause> I love pizza! <short pause> We love English!",
+      "displayText": "Maya is a MOTHER! And Lily is a CHILD. Baby Leo is a child. A mother and a child! Look at the heart, a mother LOVES her child! I love kittens! I love pizza! We love English!",
+      "style": "Enthusiastic, narrative delivery with clear stress on family roles and warm affection on love.",
+      "actingNotes": "13:42 — Gestures to family photos on screen, touching heart on 'LOVES' and smiling brightly on 'love English'."
+    },
+    "L13_s4_q0": {
+      "id": "L13_s4_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where is the kitten?",
+      "displayText": "Where's the kitten?",
+      "style": "Inquiring, playful tone with rising pitch at the end.",
+      "actingNotes": "03:00 — Tilts head with curious expression, prompting the viewer."
+    },
+    "L13_s4_ok0": {
+      "id": "L13_s4_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! <short pause> kitten! <short pause> Good job!",
+      "displayText": "Here! kitten! Good job!",
+      "style": "Encouraging, celebratory tone with high energy.",
+      "actingNotes": "03:06 — Nods enthusiastically with a bright smile."
+    },
+    "L13_s4_tap0": {
+      "id": "L13_s4_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That is kitten.",
+      "displayText": "That's kitten.",
+      "style": "Affirming and steady instructional voice.",
+      "actingNotes": "03:09 — Points clearly to the target image."
+    },
+    "L13_s4_i0": {
+      "id": "L13_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "kitten",
+      "displayText": "kitten",
+      "style": "Clear, gentle vocabulary repetition.",
+      "actingNotes": "03:07 — Articulates clearly for beginner reinforcement."
+    },
+    "L13_s4_q1": {
+      "id": "L13_s4_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where is the puppy?",
+      "displayText": "Where's the puppy?",
+      "style": "Friendly inquiry with rising inflection.",
+      "actingNotes": "04:40 — Looks expectantly at the screen."
+    },
+    "L13_s4_ok1": {
+      "id": "L13_s4_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! <short pause> puppy! <short pause> Good job!",
+      "displayText": "Here! puppy! Good job!",
+      "style": "Joyful and praising tone.",
+      "actingNotes": "04:46 — Smiles brightly with an encouraging nod."
+    },
+    "L13_s4_tap1": {
+      "id": "L13_s4_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That is puppy.",
+      "displayText": "That's puppy.",
+      "style": "Clear and confirming voice.",
+      "actingNotes": "04:50 — Gestures toward the puppy image."
+    },
+    "L13_s4_i1": {
+      "id": "L13_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "puppy",
+      "displayText": "puppy",
+      "style": "Warm, clear vocabulary presentation.",
+      "actingNotes": "04:47 — Speaks with friendly clarity."
+    },
+    "L13_s4_q2": {
+      "id": "L13_s4_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where is the chicken?",
+      "displayText": "Where's the chicken?",
+      "style": "Playful and curious prompt.",
+      "actingNotes": "06:00 — Smiles while questioning viewer location."
+    },
+    "L13_s4_ok2": {
+      "id": "L13_s4_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! <short pause> chicken! <short pause> Good job!",
+      "displayText": "Here! chicken! Good job!",
+      "style": "Upbeat and celebratory.",
+      "actingNotes": "06:05 — Nods happily with positive reinforcement."
+    },
+    "L13_s4_tap2": {
+      "id": "L13_s4_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That is chicken.",
+      "displayText": "That's chicken.",
+      "style": "Steady confirmation tone.",
+      "actingNotes": "06:08 — Points to the chicken image."
+    },
+    "L13_s4_i2": {
+      "id": "L13_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "chicken",
+      "displayText": "chicken",
+      "style": "Crisp articulation for beginners.",
+      "actingNotes": "06:06 — Speaks clearly and slowly."
+    },
+    "L13_s4_q3": {
+      "id": "L13_s4_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where is the chick?",
+      "displayText": "Where's the chick?",
+      "style": "Light, inquiring tone.",
+      "actingNotes": "06:34 — Tilts head with curious smile."
+    },
+    "L13_s4_ok3": {
+      "id": "L13_s4_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! <short pause> chick! <short pause> Good job!",
+      "displayText": "Here! chick! Good job!",
+      "style": "Enthusiastic and warm praise.",
+      "actingNotes": "06:40 — Smiles broadly with encouraging affirmation."
+    },
+    "L13_s4_tap3": {
+      "id": "L13_s4_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That is chick.",
+      "displayText": "That's chick.",
+      "style": "Clear confirmation voice.",
+      "actingNotes": "06:44 — Points to the baby chick."
+    },
+    "L13_s4_i3": {
+      "id": "L13_s4_i3",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "chick",
+      "displayText": "chick",
+      "style": "Soft, engaging vocal delivery.",
+      "actingNotes": "06:42 — Articulates clearly with gentle warmth."
+    },
+    "L13_s4_q4": {
+      "id": "L13_s4_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where is the mother?",
+      "displayText": "Where's the mother?",
+      "style": "Gentle, inquiring prompt.",
+      "actingNotes": "14:04 — Smiles with warm curiosity."
+    },
+    "L13_s4_ok4": {
+      "id": "L13_s4_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! <short pause> mother! <short pause> Good job!",
+      "displayText": "Here! mother! Good job!",
+      "style": "Encouraging and joyful praise.",
+      "actingNotes": "14:08 — Nods affirmatively with bright expression."
+    },
+    "L13_s4_tap4": {
+      "id": "L13_s4_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That is mother.",
+      "displayText": "That's mother.",
+      "style": "Steady and clear confirmation.",
+      "actingNotes": "14:10 — Points to mother image."
+    },
+    "L13_s4_i4": {
+      "id": "L13_s4_i4",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "mother",
+      "displayText": "mother",
+      "style": "Warm, affectionate tone.",
+      "actingNotes": "14:06 — Speaks with gentle clarity."
+    },
+    "L13_s4_q5": {
+      "id": "L13_s4_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where is the child?",
+      "displayText": "Where's the child?",
+      "style": "Playful inquiry tone.",
+      "actingNotes": "14:12 — Gestures toward screen with a smile."
+    },
+    "L13_s4_ok5": {
+      "id": "L13_s4_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! <short pause> child! <short pause> Good job!",
+      "displayText": "Here! child! Good job!",
+      "style": "Upbeat, positive reinforcement.",
+      "actingNotes": "14:15 — Smiles warmly with an encouraging nod."
+    },
+    "L13_s4_tap5": {
+      "id": "L13_s4_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That is child.",
+      "displayText": "That's child.",
+      "style": "Clear confirmation tone.",
+      "actingNotes": "14:18 — Points to the child image."
+    },
+    "L13_s4_i5": {
+      "id": "L13_s4_i5",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "child",
+      "displayText": "child",
+      "style": "Clear, friendly vocabulary delivery.",
+      "actingNotes": "14:16 — Articulates distinctly for learners."
+    },
+    "L13_s5_intro": {
+      "id": "L13_s5_intro",
+      "role": "review_intro",
+      "slideIdx": 5,
+      "spoken": "Cute, <short pause> pretty, <short pause> kitten, <short pause> puppy, <short pause> chicken, <short pause> chick, <short pause> mother, <short pause> child, <short pause> love! <short pause> Bye!",
+      "displayText": "Cute, pretty, kitten, puppy, chicken, chick, mother, child, love! Bye!",
+      "style": "Fast-paced, joyful recap ending with an enthusiastic farewell wave.",
+      "actingNotes": "23:18 — Waves brightly to camera with a big parting smile."
+    },
+    "L13_s5_i0": {
+      "id": "L13_s5_i0",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "cute or kitten",
+      "displayText": "cute or kitten",
+      "style": "Clear, dual-option review prompt.",
+      "actingNotes": "16:04 — Introduces review items clearly."
+    },
+    "L13_s5_q0": {
+      "id": "L13_s5_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the cute?",
+      "displayText": "Where's the cute?",
+      "style": "Inquiring review tone.",
+      "actingNotes": "16:06 — Smiles while prompting."
+    },
+    "L13_s5_ok0": {
+      "id": "L13_s5_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> cute! <short pause> Good job!",
+      "displayText": "Here! cute! Good job!",
+      "style": "Enthusiastic affirmation.",
+      "actingNotes": "16:08 — Nods encouragingly."
+    },
+    "L13_s5_tap0": {
+      "id": "L13_s5_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is cute.",
+      "displayText": "That's cute.",
+      "style": "Clear confirmation tone.",
+      "actingNotes": "16:10 — Points to cute item."
+    },
+    "L13_s5_i1": {
+      "id": "L13_s5_i1",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "pretty",
+      "displayText": "pretty",
+      "style": "Adoring review tone.",
+      "actingNotes": "16:12 — Smiles admiringly."
+    },
+    "L13_s5_q1": {
+      "id": "L13_s5_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the pretty?",
+      "displayText": "Where's the pretty?",
+      "style": "Curious review prompt.",
+      "actingNotes": "16:14 — Gestures to screen."
+    },
+    "L13_s5_ok1": {
+      "id": "L13_s5_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> pretty! <short pause> Good job!",
+      "displayText": "Here! pretty! Good job!",
+      "style": "Upbeat praise.",
+      "actingNotes": "16:16 — Smiles warmly."
+    },
+    "L13_s5_tap1": {
+      "id": "L13_s5_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is pretty.",
+      "displayText": "That's pretty.",
+      "style": "Affirming voice.",
+      "actingNotes": "16:18 — Points to pretty item."
+    },
+    "L13_s5_i2": {
+      "id": "L13_s5_i2",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "puppy",
+      "displayText": "puppy",
+      "style": "Friendly review voice.",
+      "actingNotes": "16:11 — Articulates clearly."
+    },
+    "L13_s5_q2": {
+      "id": "L13_s5_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the puppy?",
+      "displayText": "Where's the puppy?",
+      "style": "Inquiring prompt.",
+      "actingNotes": "16:13 — Looks expectantly."
+    },
+    "L13_s5_ok2": {
+      "id": "L13_s5_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> puppy! <short pause> Good job!",
+      "displayText": "Here! puppy! Good job!",
+      "style": "Encouraging affirmation.",
+      "actingNotes": "16:15 — Nods positively."
+    },
+    "L13_s5_tap2": {
+      "id": "L13_s5_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is puppy.",
+      "displayText": "That's puppy.",
+      "style": "Clear confirmation.",
+      "actingNotes": "16:17 — Points to puppy."
+    },
+    "L13_s5_i3": {
+      "id": "L13_s5_i3",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "chicken",
+      "displayText": "chicken",
+      "style": "Clear vocabulary review.",
+      "actingNotes": "16:18 — Speaks distinctly."
+    },
+    "L13_s5_q3": {
+      "id": "L13_s5_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the chicken?",
+      "displayText": "Where's the chicken?",
+      "style": "Curious prompt.",
+      "actingNotes": "16:20 — Smiles while questioning."
+    },
+    "L13_s5_ok3": {
+      "id": "L13_s5_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> chicken! <short pause> Good job!",
+      "displayText": "Here! chicken! Good job!",
+      "style": "Joyful praise.",
+      "actingNotes": "16:22 — Nods happily."
+    },
+    "L13_s5_tap3": {
+      "id": "L13_s5_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is chicken.",
+      "displayText": "That's chicken.",
+      "style": "Steady confirmation.",
+      "actingNotes": "16:24 — Points to chicken."
+    },
+    "L13_s5_i4": {
+      "id": "L13_s5_i4",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "chick",
+      "displayText": "chick",
+      "style": "Soft, engaging review tone.",
+      "actingNotes": "16:28 — Articulates clearly."
+    },
+    "L13_s5_q4": {
+      "id": "L13_s5_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the chick?",
+      "displayText": "Where's the chick?",
+      "style": "Inquiring review prompt.",
+      "actingNotes": "16:30 — Tilts head with smile."
+    },
+    "L13_s5_ok4": {
+      "id": "L13_s5_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> chick! <short pause> Good job!",
+      "displayText": "Here! chick! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "16:33 — Smiles broadly."
+    },
+    "L13_s5_tap4": {
+      "id": "L13_s5_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is chick.",
+      "displayText": "That's chick.",
+      "style": "Clear confirmation.",
+      "actingNotes": "16:35 — Points to chick."
+    },
+    "L13_s5_i5": {
+      "id": "L13_s5_i5",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "mother",
+      "displayText": "mother",
+      "style": "Warm review tone.",
+      "actingNotes": "16:36 — Speaks warmly."
+    },
+    "L13_s5_q5": {
+      "id": "L13_s5_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the mother?",
+      "displayText": "Where's the mother?",
+      "style": "Curious review prompt.",
+      "actingNotes": "16:38 — Smiles encouragingly."
+    },
+    "L13_s5_ok5": {
+      "id": "L13_s5_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> mother! <short pause> Good job!",
+      "displayText": "Here! mother! Good job!",
+      "style": "Upbeat praise.",
+      "actingNotes": "16:40 — Nods affirmatively."
+    },
+    "L13_s5_tap5": {
+      "id": "L13_s5_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is mother.",
+      "displayText": "That's mother.",
+      "style": "Steady confirmation.",
+      "actingNotes": "16:42 — Points to mother."
+    },
+    "L13_s5_i6": {
+      "id": "L13_s5_i6",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "child",
+      "displayText": "child",
+      "style": "Friendly review voice.",
+      "actingNotes": "16:43 — Articulates clearly."
+    },
+    "L13_s5_q6": {
+      "id": "L13_s5_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the child?",
+      "displayText": "Where's the child?",
+      "style": "Inquiring prompt.",
+      "actingNotes": "16:45 — Smiles with curiosity."
+    },
+    "L13_s5_ok6": {
+      "id": "L13_s5_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> child! <short pause> Good job!",
+      "displayText": "Here! child! Good job!",
+      "style": "Encouraging praise.",
+      "actingNotes": "16:47 — Smiles warmly."
+    },
+    "L13_s5_tap6": {
+      "id": "L13_s5_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is child.",
+      "displayText": "That's child.",
+      "style": "Clear confirmation.",
+      "actingNotes": "16:49 — Points to child."
+    },
+    "L13_s5_i7": {
+      "id": "L13_s5_i7",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "love",
+      "displayText": "love",
+      "style": "Tender, affectionate review tone.",
+      "actingNotes": "16:50 — Crosses hands over heart."
+    },
+    "L13_s5_q7": {
+      "id": "L13_s5_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the love?",
+      "displayText": "Where's the love?",
+      "style": "Warm, inquiring tone.",
+      "actingNotes": "16:52 — Smiles affectionately."
+    },
+    "L13_s5_ok7": {
+      "id": "L13_s5_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> love! <short pause> Good job!",
+      "displayText": "Here! love! Good job!",
+      "style": "Joyful affirmation with heart gesture.",
+      "actingNotes": "16:55 — Nods happily with heart hands."
+    },
+    "L13_s5_tap7": {
+      "id": "L13_s5_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is love.",
+      "displayText": "That's love.",
+      "style": "Affectionate confirmation.",
+      "actingNotes": "16:56 — Points to love scene."
+    }
+  }
+}

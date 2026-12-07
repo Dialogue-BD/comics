@@ -1,0 +1,777 @@
+{
+  "lessonId": "L04",
+  "youtubeId": "bpfH_z9deO0",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:12:31Z",
+  "lessonSummary": "Lesson 4 covers numbers 1-3, money, food, clothes, ball, rock, egg, star, and starfish, featuring interactive counting and identification with Coach Maya.",
+  "usageMetadata": {
+    "initial_input_tokens": 51995,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 5995
+      },
+      {
+        "modality": "video",
+        "tokens": 46000
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 51995,
+    "total_output_tokens": 6245,
+    "total_thought_tokens": 0,
+    "total_tokens": 58240,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03121,
+  "clips": {
+    "L04_s0_title": {
+      "id": "L04_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! I am Maya. One, two, three! Let us learn numbers, money, food, and clothes!",
+      "displayText": "Hi! I am Maya. One, two, three! Let us learn numbers, money, food, and clothes!",
+      "style": "Warm, bright, inviting tone with an energetic welcoming smile and clear pacing.",
+      "actingNotes": "00:00 — holds up 1, 2, 3 fingers smiling warmly while welcoming the students to lesson 4."
+    },
+    "L04_s1_i0": {
+      "id": "L04_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "1. one",
+      "displayText": "1. one",
+      "style": "Clear, crisp, deliberate beginner pacing with a friendly rise on the digit.",
+      "actingNotes": "00:05 — holds up 1 finger smiling."
+    },
+    "L04_s1_i1": {
+      "id": "L04_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "2. two",
+      "displayText": "2. two",
+      "style": "Clear, friendly tone matching number progression.",
+      "actingNotes": "00:08 — holds up 2 fingers."
+    },
+    "L04_s1_i2": {
+      "id": "L04_s1_i2",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "3. three",
+      "displayText": "3. three",
+      "style": "Bright, encouraging tone emphasizing the number three.",
+      "actingNotes": "00:09 — holds up 3 fingers with an encouraging smile."
+    },
+    "L04_s2_i0": {
+      "id": "L04_s2_i0",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "money",
+      "displayText": "money",
+      "style": "Enthusiastic and clear beginner vocabulary introduction.",
+      "actingNotes": "04:05 — points to money proudly."
+    },
+    "L04_s2_i1": {
+      "id": "L04_s2_i1",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "food",
+      "displayText": "food",
+      "style": "Warm, engaging tone bringing fingers cheerfully toward the mouth.",
+      "actingNotes": "05:40 — holds bowl of food smiling."
+    },
+    "L04_s3_i0": {
+      "id": "L04_s3_i0",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "clothes",
+      "displayText": "clothes",
+      "style": "Gentle, inviting vocabulary delivery.",
+      "actingNotes": "06:20 — holds up shirts and pants."
+    },
+    "L04_s4_i0": {
+      "id": "L04_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "ball",
+      "displayText": "ball",
+      "style": "Playful, bright, rounded tone.",
+      "actingNotes": "07:18 — holds up a yellow smiley ball."
+    },
+    "L04_s4_i1": {
+      "id": "L04_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "rock",
+      "displayText": "rock",
+      "style": "Firm, crisp, solid tone.",
+      "actingNotes": "08:10 — holds two rocks firmly."
+    },
+    "L04_s5_i0": {
+      "id": "L04_s5_i0",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "egg",
+      "displayText": "egg",
+      "style": "Gentle, curious, clear pronunciation.",
+      "actingNotes": "09:10 — holds an egg gently."
+    },
+    "L04_s6_left": {
+      "id": "L04_s6_left",
+      "role": "compound_left",
+      "slideIdx": 6,
+      "spoken": "Look! This is a star.",
+      "displayText": "Look! This is a star.",
+      "style": "Excited, twinkling tone to introduce the compound concept.",
+      "actingNotes": "09:55 — holds a blue paper star smiling."
+    },
+    "L04_s6_right": {
+      "id": "L04_s6_right",
+      "role": "compound_right",
+      "slideIdx": 6,
+      "spoken": "And This is a fish.",
+      "displayText": "And This is a fish.",
+      "style": "Playful, curious tone.",
+      "actingNotes": "13:00 — gestures to fish graphic."
+    },
+    "L04_s6_res": {
+      "id": "L04_s6_res",
+      "role": "compound_result",
+      "slideIdx": 6,
+      "spoken": "Yes! Put them together: starfish!",
+      "displayText": "Yes! Put them together: starfish!",
+      "style": "Triumphant, cheerful discovery tone.",
+      "actingNotes": "13:05 — reveals starfish proudly."
+    },
+    "L04_s7_q0": {
+      "id": "L04_s7_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where's the money?",
+      "displayText": "Where's the money?",
+      "style": "Inquiring, bright tone with a rising prompt inflection.",
+      "actingNotes": "07:05 — points down to money on table."
+    },
+    "L04_s7_ok0": {
+      "id": "L04_s7_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 7,
+      "spoken": "Here! money! Good job!",
+      "displayText": "Here! money! Good job!",
+      "style": "Enthusiastic reinforcement tone.",
+      "actingNotes": "07:12 — taps finger on money."
+    },
+    "L04_s7_tap0": {
+      "id": "L04_s7_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That's money.",
+      "displayText": "That's money.",
+      "style": "Affirming, clear statement tone.",
+      "actingNotes": "07:13 — confirms with a smile."
+    },
+    "L04_s7_i0": {
+      "id": "L04_s7_i0",
+      "role": "intro_item",
+      "slideIdx": 7,
+      "spoken": "money",
+      "displayText": "money",
+      "style": "Clear vocabulary reminder.",
+      "actingNotes": "07:14 — points to money."
+    },
+    "L04_s7_q1": {
+      "id": "L04_s7_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where's the food?",
+      "displayText": "Where's the food?",
+      "style": "Inquiring, bright tone.",
+      "actingNotes": "07:15 — points to food bowl."
+    },
+    "L04_s7_ok1": {
+      "id": "L04_s7_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 7,
+      "spoken": "Here! food! Good job!",
+      "displayText": "Here! food! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "07:16 — taps bowl."
+    },
+    "L04_s7_tap1": {
+      "id": "L04_s7_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That's food.",
+      "displayText": "That's food.",
+      "style": "Affirming statement.",
+      "actingNotes": "07:17 — nods."
+    },
+    "L04_s7_i1": {
+      "id": "L04_s7_i1",
+      "role": "intro_item",
+      "slideIdx": 7,
+      "spoken": "food",
+      "displayText": "food",
+      "style": "Clear vocabulary reminder.",
+      "actingNotes": "07:18 — points to food."
+    },
+    "L04_s7_q2": {
+      "id": "L04_s7_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where are the clothes?",
+      "displayText": "Where are the clothes?",
+      "style": "Inquiring prompt tone.",
+      "actingNotes": "07:00 — points to clothes stack."
+    },
+    "L04_s7_ok2": {
+      "id": "L04_s7_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 7,
+      "spoken": "Here! clothes! Good job!",
+      "displayText": "Here! clothes! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "07:02 — taps clothes stack."
+    },
+    "L04_s7_tap2": {
+      "id": "L04_s7_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That's clothes.",
+      "displayText": "That's clothes.",
+      "style": "Affirming statement.",
+      "actingNotes": "07:03 — nods."
+    },
+    "L04_s7_i2": {
+      "id": "L04_s7_i2",
+      "role": "intro_item",
+      "slideIdx": 7,
+      "spoken": "clothes",
+      "displayText": "clothes",
+      "style": "Clear vocabulary reminder.",
+      "actingNotes": "07:04 — points to clothes."
+    },
+    "L04_s7_q3": {
+      "id": "L04_s7_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where's the ball?",
+      "displayText": "Where's the ball?",
+      "style": "Inquiring prompt tone.",
+      "actingNotes": "07:59 — points to ball."
+    },
+    "L04_s7_ok3": {
+      "id": "L04_s7_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 7,
+      "spoken": "Here! ball! Good job!",
+      "displayText": "Here! ball! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "08:00 — taps ball."
+    },
+    "L04_s7_tap3": {
+      "id": "L04_s7_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That's ball.",
+      "displayText": "That's ball.",
+      "style": "Affirming statement.",
+      "actingNotes": "08:01 — nods."
+    },
+    "L04_s7_i3": {
+      "id": "L04_s7_i3",
+      "role": "intro_item",
+      "slideIdx": 7,
+      "spoken": "ball",
+      "displayText": "ball",
+      "style": "Clear vocabulary reminder.",
+      "actingNotes": "08:02 — points to ball."
+    },
+    "L04_s7_q4": {
+      "id": "L04_s7_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where's the rock?",
+      "displayText": "Where's the rock?",
+      "style": "Inquiring prompt tone.",
+      "actingNotes": "08:59 — points to rock."
+    },
+    "L04_s7_ok4": {
+      "id": "L04_s7_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 7,
+      "spoken": "Here! rock! Good job!",
+      "displayText": "Here! rock! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "09:00 — taps rock."
+    },
+    "L04_s7_tap4": {
+      "id": "L04_s7_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That's rock.",
+      "displayText": "That's rock.",
+      "style": "Affirming statement.",
+      "actingNotes": "09:01 — nods."
+    },
+    "L04_s7_i4": {
+      "id": "L04_s7_i4",
+      "role": "intro_item",
+      "slideIdx": 7,
+      "spoken": "rock",
+      "displayText": "rock",
+      "style": "Clear vocabulary reminder.",
+      "actingNotes": "09:02 — points to rock."
+    },
+    "L04_s7_q5": {
+      "id": "L04_s7_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where's the egg?",
+      "displayText": "Where's the egg?",
+      "style": "Inquiring prompt tone.",
+      "actingNotes": "09:43 — points to egg."
+    },
+    "L04_s7_ok5": {
+      "id": "L04_s7_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 7,
+      "spoken": "Here! egg! Good job!",
+      "displayText": "Here! egg! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "09:44 — taps egg."
+    },
+    "L04_s7_tap5": {
+      "id": "L04_s7_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That's egg.",
+      "displayText": "That's egg.",
+      "style": "Affirming statement.",
+      "actingNotes": "09:45 — nods."
+    },
+    "L04_s7_i5": {
+      "id": "L04_s7_i5",
+      "role": "intro_item",
+      "slideIdx": 7,
+      "spoken": "egg",
+      "displayText": "egg",
+      "style": "Clear vocabulary reminder.",
+      "actingNotes": "09:46 — points to egg."
+    },
+    "L04_s8_main": {
+      "id": "L04_s8_main",
+      "role": "scene",
+      "slideIdx": 8,
+      "spoken": "Let us count! <short pause> One, two, three eggs! <short pause> And one, two starfish! <short pause> Three eggs and two starfish!",
+      "displayText": "Let's count! One, two, three eggs! And one, two starfish! Three eggs and two starfish!",
+      "style": "Energetic, counting-focused pace with warm enthusiastic inflection.",
+      "actingNotes": "10:40 — counts eggs and starfish on screen with pointing gestures."
+    },
+    "L04_s9_intro": {
+      "id": "L04_s9_intro",
+      "role": "review_intro",
+      "slideIdx": 9,
+      "spoken": "One, two, three, money, food, clothes, ball, rock, egg, star, starfish! <short pause> Bye!",
+      "displayText": "One, two, three, money, food, clothes, ball, rock, egg, star, starfish! Bye!",
+      "style": "Fast, joyful wrap-up review tone with a cheerful goodbye wave.",
+      "actingNotes": "19:40 — waves goodbye happily at the end of the lesson."
+    },
+    "L04_s9_i0": {
+      "id": "L04_s9_i0",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "one",
+      "displayText": "one",
+      "style": "Crisp review tone.",
+      "actingNotes": "10:41 — points to number one."
+    },
+    "L04_s9_q0": {
+      "id": "L04_s9_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where's the one?",
+      "displayText": "Where's the one?",
+      "style": "Inquiring prompt.",
+      "actingNotes": "10:42 — points to one."
+    },
+    "L04_s9_ok0": {
+      "id": "L04_s9_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! one! Good job!",
+      "displayText": "Here! one! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "10:43 — taps one."
+    },
+    "L04_s9_tap0": {
+      "id": "L04_s9_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That's one.",
+      "displayText": "That's one.",
+      "style": "Affirming statement.",
+      "actingNotes": "10:44 — nods."
+    },
+    "L04_s9_i1": {
+      "id": "L04_s9_i1",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "two",
+      "displayText": "two",
+      "style": "Crisp review tone.",
+      "actingNotes": "10:45 — points to two."
+    },
+    "L04_s9_q1": {
+      "id": "L04_s9_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where's the two?",
+      "displayText": "Where's the two?",
+      "style": "Inquiring prompt.",
+      "actingNotes": "10:46 — points to two."
+    },
+    "L04_s9_ok1": {
+      "id": "L04_s9_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! two! Good job!",
+      "displayText": "Here! two! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "10:47 — taps two."
+    },
+    "L04_s9_tap1": {
+      "id": "L04_s9_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That's two.",
+      "displayText": "That's two.",
+      "style": "Affirming statement.",
+      "actingNotes": "10:48 — nods."
+    },
+    "L04_s9_i2": {
+      "id": "L04_s9_i2",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "three",
+      "displayText": "three",
+      "style": "Crisp review tone.",
+      "actingNotes": "10:49 — points to three."
+    },
+    "L04_s9_q2": {
+      "id": "L04_s9_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where's the three?",
+      "displayText": "Where's the three?",
+      "style": "Inquiring prompt.",
+      "actingNotes": "10:50 — points to three."
+    },
+    "L04_s9_ok2": {
+      "id": "L04_s9_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! three! Good job!",
+      "displayText": "Here! three! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "10:51 — taps three."
+    },
+    "L04_s9_tap2": {
+      "id": "L04_s9_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That's three.",
+      "displayText": "That's three.",
+      "style": "Affirming statement.",
+      "actingNotes": "10:52 — nods."
+    },
+    "L04_s9_i3": {
+      "id": "L04_s9_i3",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "money",
+      "displayText": "money",
+      "style": "Crisp review tone.",
+      "actingNotes": "14:55 — points to money."
+    },
+    "L04_s9_q3": {
+      "id": "L04_s9_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where's the money?",
+      "displayText": "Where's the money?",
+      "style": "Inquiring prompt.",
+      "actingNotes": "14:56 — points to money."
+    },
+    "L04_s9_ok3": {
+      "id": "L04_s9_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! money! Good job!",
+      "displayText": "Here! money! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "14:57 — taps money."
+    },
+    "L04_s9_tap3": {
+      "id": "L04_s9_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That's money.",
+      "displayText": "That's money.",
+      "style": "Affirming statement.",
+      "actingNotes": "14:58 — nods."
+    },
+    "L04_s9_i4": {
+      "id": "L04_s9_i4",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "food",
+      "displayText": "food",
+      "style": "Crisp review tone.",
+      "actingNotes": "15:30 — points to food."
+    },
+    "L04_s9_q4": {
+      "id": "L04_s9_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where's the food?",
+      "displayText": "Where's the food?",
+      "style": "Inquiring prompt.",
+      "actingNotes": "15:31 — points to food."
+    },
+    "L04_s9_ok4": {
+      "id": "L04_s9_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! food! Good job!",
+      "displayText": "Here! food! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "15:32 — taps food."
+    },
+    "L04_s9_tap4": {
+      "id": "L04_s9_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That's food.",
+      "displayText": "That's food.",
+      "style": "Affirming statement.",
+      "actingNotes": "15:33 — nods."
+    },
+    "L04_s9_i5": {
+      "id": "L04_s9_i5",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "clothes",
+      "displayText": "clothes",
+      "style": "Crisp review tone.",
+      "actingNotes": "16:04 — points to clothes."
+    },
+    "L04_s9_q5": {
+      "id": "L04_s9_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where are the clothes?",
+      "displayText": "Where are the clothes?",
+      "style": "Inquiring prompt.",
+      "actingNotes": "16:05 — points to clothes."
+    },
+    "L04_s9_ok5": {
+      "id": "L04_s9_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! clothes! Good job!",
+      "displayText": "Here! clothes! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "16:06 — taps clothes."
+    },
+    "L04_s9_tap5": {
+      "id": "L04_s9_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That's clothes.",
+      "displayText": "That's clothes.",
+      "style": "Affirming statement.",
+      "actingNotes": "16:07 — nods."
+    },
+    "L04_s9_i6": {
+      "id": "L04_s9_i6",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "ball",
+      "displayText": "ball",
+      "style": "Crisp review tone.",
+      "actingNotes": "10:50 — points to ball."
+    },
+    "L04_s9_q6": {
+      "id": "L04_s9_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where's the ball?",
+      "displayText": "Where's the ball?",
+      "style": "Inquiring prompt.",
+      "actingNotes": "10:51 — points to ball."
+    },
+    "L04_s9_ok6": {
+      "id": "L04_s9_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! ball! Good job!",
+      "displayText": "Here! ball! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "10:52 — taps ball."
+    },
+    "L04_s9_tap6": {
+      "id": "L04_s9_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That's ball.",
+      "displayText": "That's ball.",
+      "style": "Affirming statement.",
+      "actingNotes": "10:53 — nods."
+    },
+    "L04_s9_i7": {
+      "id": "L04_s9_i7",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "rock",
+      "displayText": "rock",
+      "style": "Crisp review tone.",
+      "actingNotes": "09:03 — points to rock."
+    },
+    "L04_s9_q7": {
+      "id": "L04_s9_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where's the rock?",
+      "displayText": "Where's the rock?",
+      "style": "Inquiring prompt.",
+      "actingNotes": "09:04 — points to rock."
+    },
+    "L04_s9_ok7": {
+      "id": "L04_s9_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! rock! Good job!",
+      "displayText": "Here! rock! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "09:05 — taps rock."
+    },
+    "L04_s9_tap7": {
+      "id": "L04_s9_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That's rock.",
+      "displayText": "That's rock.",
+      "style": "Affirming statement.",
+      "actingNotes": "09:06 — nods."
+    },
+    "L04_s9_i8": {
+      "id": "L04_s9_i8",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "egg",
+      "displayText": "egg",
+      "style": "Crisp review tone.",
+      "actingNotes": "11:05 — points to egg."
+    },
+    "L04_s9_q8": {
+      "id": "L04_s9_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where's the egg?",
+      "displayText": "Where's the egg?",
+      "style": "Inquiring prompt.",
+      "actingNotes": "11:06 — points to egg."
+    },
+    "L04_s9_ok8": {
+      "id": "L04_s9_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! egg! Good job!",
+      "displayText": "Here! egg! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "11:07 — taps egg."
+    },
+    "L04_s9_tap8": {
+      "id": "L04_s9_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That's egg.",
+      "displayText": "That's egg.",
+      "style": "Affirming statement.",
+      "actingNotes": "11:08 — nods."
+    },
+    "L04_s9_i9": {
+      "id": "L04_s9_i9",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "star",
+      "displayText": "star",
+      "style": "Crisp review tone.",
+      "actingNotes": "10:59 — points to star."
+    },
+    "L04_s9_q9": {
+      "id": "L04_s9_q9",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where's the star?",
+      "displayText": "Where's the star?",
+      "style": "Inquiring prompt.",
+      "actingNotes": "11:00 — points to star."
+    },
+    "L04_s9_ok9": {
+      "id": "L04_s9_ok9",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! star! Good job!",
+      "displayText": "Here! star! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "11:01 — taps star."
+    },
+    "L04_s9_tap9": {
+      "id": "L04_s9_tap9",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That's star.",
+      "displayText": "That's star.",
+      "style": "Affirming statement.",
+      "actingNotes": "11:02 — nods."
+    },
+    "L04_s9_i10": {
+      "id": "L04_s9_i10",
+      "role": "review_item",
+      "slideIdx": 9,
+      "spoken": "starfish",
+      "displayText": "starfish",
+      "style": "Crisp review tone.",
+      "actingNotes": "13:10 — points to starfish."
+    },
+    "L04_s9_q10": {
+      "id": "L04_s9_q10",
+      "role": "review_quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where's the starfish?",
+      "displayText": "Where's the starfish?",
+      "style": "Inquiring prompt.",
+      "actingNotes": "13:11 — points to starfish."
+    },
+    "L04_s9_ok10": {
+      "id": "L04_s9_ok10",
+      "role": "review_quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! starfish! Good job!",
+      "displayText": "Here! starfish! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "13:12 — taps starfish."
+    },
+    "L04_s9_tap10": {
+      "id": "L04_s9_tap10",
+      "role": "review_quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That's starfish.",
+      "displayText": "That's starfish.",
+      "style": "Affirming statement.",
+      "actingNotes": "13:13 — nods."
+    }
+  }
+}

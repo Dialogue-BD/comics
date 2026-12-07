@@ -1,0 +1,651 @@
+{
+  "lessonId": "L24",
+  "youtubeId": "9XDGzaBBUaw",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:14:15Z",
+  "lessonSummary": "Lesson 24 introduces new countries, geographic concepts like city and state, and vocabulary terms including also and sign, taught by Coach Maya.",
+  "usageMetadata": {
+    "initial_input_tokens": 54753,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 49624
+      },
+      {
+        "modality": "text",
+        "tokens": 5129
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 54753,
+    "total_output_tokens": 5463,
+    "total_thought_tokens": 0,
+    "total_tokens": 60216,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03008,
+  "clips": {
+    "L24_s0_title": {
+      "id": "L24_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! Where are you FROM? I am from... Let us learn six more countries, city, state, also, and sign!",
+      "displayText": "Hi! Where are you FROM? I'm from... Let's learn 6 more countries, city, state, also, and sign!",
+      "style": "Warm, welcoming, and energetic tone with a bright smile.",
+      "actingNotes": "00:00 — Maya smiles warmly, sweeping her hand from a distant point back to her chest."
+    },
+    "L24_s1_i0": {
+      "id": "L24_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "Where are you from? From Japan!",
+      "displayText": "Where are you from? From Japan!",
+      "style": "Enthusiastic and clear, inviting curiosity.",
+      "actingNotes": "00:35 — Maya points toward the map with an inquiring tilt of her head."
+    },
+    "L24_s1_i1": {
+      "id": "L24_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "sign",
+      "displayText": "sign",
+      "style": "Clear, crisp articulation with a playful nod.",
+      "actingNotes": "03:04 — Maya gestures towards the street sign with a bright expression."
+    },
+    "L24_s2_q0": {
+      "id": "L24_s2_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 2,
+      "spoken": "Where is Italy?",
+      "displayText": "Where's the Italy?",
+      "style": "Curious and rising inflection, encouraging student participation.",
+      "actingNotes": "04:36 — Maya points to the billboard and looks inquiringly at the camera."
+    },
+    "L24_s2_ok0": {
+      "id": "L24_s2_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 2,
+      "spoken": "Here! Italy! Good job!",
+      "displayText": "Here! Italy! Good job!",
+      "style": "Excited and affirmative with enthusiastic praise.",
+      "actingNotes": "04:40 — Maya nods briskly with a big encouraging smile."
+    },
+    "L24_s2_tap0": {
+      "id": "L24_s2_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 2,
+      "spoken": "That is Italy.",
+      "displayText": "That's Italy.",
+      "style": "Clear, informative tone.",
+      "actingNotes": "04:42 — Maya gestures towards the flag waving in Rome."
+    },
+    "L24_s2_i0": {
+      "id": "L24_s2_i0",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Italy",
+      "displayText": "Italy",
+      "style": "Clear, vibrant pronunciation.",
+      "actingNotes": "04:58 — Maya points clearly to the map of Italy."
+    },
+    "L24_s2_q1": {
+      "id": "L24_s2_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 2,
+      "spoken": "Where is Indonesia?",
+      "displayText": "Where's the Indonesia?",
+      "style": "Curious and engaging rising tone.",
+      "actingNotes": "05:00 — Maya directs attention to the Indonesian flag."
+    },
+    "L24_s2_ok1": {
+      "id": "L24_s2_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 2,
+      "spoken": "Here! Indonesia! Good job!",
+      "displayText": "Here! Indonesia! Good job!",
+      "style": "Enthusiastic and positive.",
+      "actingNotes": "05:05 — Maya smiles warmly and gives a thumbs up."
+    },
+    "L24_s2_tap1": {
+      "id": "L24_s2_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 2,
+      "spoken": "That is Indonesia.",
+      "displayText": "That's Indonesia.",
+      "style": "Clear, affirming tone.",
+      "actingNotes": "05:07 — Maya gestures smoothly toward the screen."
+    },
+    "L24_s2_i1": {
+      "id": "L24_s2_i1",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Indonesia",
+      "displayText": "Indonesia",
+      "style": "Crisp articulation.",
+      "actingNotes": "05:10 — Maya points to the map."
+    },
+    "L24_s2_q2": {
+      "id": "L24_s2_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 2,
+      "spoken": "Where is Morocco?",
+      "displayText": "Where's the Morocco?",
+      "style": "Playfully inquisitive tone.",
+      "actingNotes": "05:12 — Maya tilts her head with rising curiosity."
+    },
+    "L24_s2_ok2": {
+      "id": "L24_s2_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 2,
+      "spoken": "Here! Morocco! Good job!",
+      "displayText": "Here! Morocco! Good job!",
+      "style": "Bright, encouraging affirmation.",
+      "actingNotes": "05:15 — Maya beams and nods."
+    },
+    "L24_s2_tap2": {
+      "id": "L24_s2_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 2,
+      "spoken": "That is Morocco.",
+      "displayText": "That's Morocco.",
+      "style": "Clear, steady voice.",
+      "actingNotes": "05:18 — Maya points clearly to the location."
+    },
+    "L24_s2_i2": {
+      "id": "L24_s2_i2",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Morocco",
+      "displayText": "Morocco",
+      "style": "Confident and clear.",
+      "actingNotes": "05:20 — Maya gestures toward the Moroccan flag."
+    },
+    "L24_s2_q3": {
+      "id": "L24_s2_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 2,
+      "spoken": "Where is Jordan?",
+      "displayText": "Where's the Jordan?",
+      "style": "Inquisitive and inviting.",
+      "actingNotes": "05:23 — Maya points expectantly at the screen."
+    },
+    "L24_s2_ok3": {
+      "id": "L24_s2_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 2,
+      "spoken": "Here! Jordan! Good job!",
+      "displayText": "Here! Jordan! Good job!",
+      "style": "Energetic and praising.",
+      "actingNotes": "05:26 — Maya claps her hands lightly."
+    },
+    "L24_s2_tap3": {
+      "id": "L24_s2_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 2,
+      "spoken": "That is Jordan.",
+      "displayText": "That's Jordan.",
+      "style": "Reassuring tone.",
+      "actingNotes": "05:29 — Maya nods approvingly."
+    },
+    "L24_s2_i3": {
+      "id": "L24_s2_i3",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Jordan",
+      "displayText": "Jordan",
+      "style": "Clear, friendly articulation.",
+      "actingNotes": "05:32 — Maya points toward Jordan on the map."
+    },
+    "L24_s2_q4": {
+      "id": "L24_s2_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 2,
+      "spoken": "Where is Israel?",
+      "displayText": "Where's the Israel?",
+      "style": "Curious rising pitch.",
+      "actingNotes": "05:35 — Maya highlights Israel with an open hand gesture."
+    },
+    "L24_s2_ok4": {
+      "id": "L24_s2_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 2,
+      "spoken": "Here! Israel! Good job!",
+      "displayText": "Here! Israel! Good job!",
+      "style": "Warm and encouraging.",
+      "actingNotes": "05:38 — Maya smiles brightly."
+    },
+    "L24_s2_tap4": {
+      "id": "L24_s2_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 2,
+      "spoken": "That is Israel.",
+      "displayText": "That's Israel.",
+      "style": "Clear instructional tone.",
+      "actingNotes": "05:40 — Maya points to the screen."
+    },
+    "L24_s2_i4": {
+      "id": "L24_s2_i4",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Israel",
+      "displayText": "Israel",
+      "style": "Crisp and welcoming.",
+      "actingNotes": "05:42 — Maya gestures toward the Israeli flag."
+    },
+    "L24_s2_q5": {
+      "id": "L24_s2_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 2,
+      "spoken": "Where is Japan?",
+      "displayText": "Where is Japan?",
+      "style": "Inquisitive and friendly.",
+      "actingNotes": "06:10 — Maya points directly to the map of Japan."
+    },
+    "L24_s2_ok5": {
+      "id": "L24_s2_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 2,
+      "spoken": "Here! Japan! Good job!",
+      "displayText": "Here! Japan! Good job!",
+      "style": "Enthusiastic and joyful.",
+      "actingNotes": "06:14 — Maya nods with a big encouraging smile."
+    },
+    "L24_s2_tap5": {
+      "id": "L24_s2_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 2,
+      "spoken": "That is Japan.",
+      "displayText": "That's Japan.",
+      "style": "Clear, steady voice.",
+      "actingNotes": "06:16 — Maya gestures toward the skyline of Tokyo."
+    },
+    "L24_s2_i5": {
+      "id": "L24_s2_i5",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Japan",
+      "displayText": "Japan",
+      "style": "Warm and clear.",
+      "actingNotes": "06:18 — Maya points to Tokyo Tower."
+    },
+    "L24_s3_i0": {
+      "id": "L24_s3_i0",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "city or in the city",
+      "displayText": "city or in the city",
+      "style": "Upbeat and illustrative.",
+      "actingNotes": "05:05 — Maya stacks her hands vertically to represent tall buildings in a city."
+    },
+    "L24_s3_i1": {
+      "id": "L24_s3_i1",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "state",
+      "displayText": "state",
+      "style": "Clear, explanatory tone.",
+      "actingNotes": "07:11 — Maya outlines a state border shape on the map."
+    },
+    "L24_s3_i2": {
+      "id": "L24_s3_i2",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "in the country",
+      "displayText": "in the country",
+      "style": "Calm, sweeping vocal delivery.",
+      "actingNotes": "11:50 — Maya sweeps her hands wide to represent open fields and countryside."
+    },
+    "L24_s4_main": {
+      "id": "L24_s4_main",
+      "role": "scene",
+      "slideIdx": 4,
+      "spoken": "Look at Maya: she is FROM the US! Look at Grandma Rosa: she is from Mexico, and she ALSO lives in Texas! Where are YOU from?",
+      "displayText": "Look at Maya: she is FROM the US! Look at Grandma Rosa: she's from Mexico, and she ALSO lives in Texas! Where are YOU from?",
+      "style": "Conversational, engaging, and expressive with emphasized contrast words.",
+      "actingNotes": "14:50 — Maya points to pictures of cast members, emphasizing 'FROM' and 'ALSO'."
+    },
+    "L24_s5_main": {
+      "id": "L24_s5_main",
+      "role": "tpr",
+      "slideIdx": 5,
+      "spoken": "Lots of taxis! IN THE CITY! Lots of horses and trees! IN THE COUNTRY! A sign on the street! SIGN!",
+      "displayText": "Lots of taxis! IN THE CITY! Lots of horses and trees! IN THE COUNTRY! A sign on the street! SIGN!",
+      "style": "Energetic TPR pacing with distinct contrast stress.",
+      "actingNotes": "12:10 — Maya alternates between tall city gestures and wide country sweeps."
+    },
+    "L24_s6_intro": {
+      "id": "L24_s6_intro",
+      "role": "review_intro",
+      "slideIdx": 6,
+      "spoken": "Sign, Italy, Indonesia, Morocco, Jordan, Israel, Japan, city, state, in the country, in the city, also, from! Bye!",
+      "displayText": "Sign, Italy, Indonesia, Morocco, Jordan, Israel, Japan, city, state, in the country, in the city, also, from! Bye!",
+      "style": "Upbeat, rhythmic review tone ending in a cheerful goodbye.",
+      "actingNotes": "21:19 — Maya waves brightly as the review concludes."
+    },
+    "L24_s6_i0": {
+      "id": "L24_s6_i0",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "sign",
+      "displayText": "sign",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "21:00 — Maya points to the review graphic for sign."
+    },
+    "L24_s6_q0": {
+      "id": "L24_s6_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is the sign?",
+      "displayText": "Where's the sign?",
+      "style": "Inquisitive review prompt.",
+      "actingNotes": "21:01 — Maya looks inquiringly at the camera."
+    },
+    "L24_s6_ok0": {
+      "id": "L24_s6_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! sign! Good job!",
+      "displayText": "Here! sign! Good job!",
+      "style": "Enthusiastic affirmation.",
+      "actingNotes": "21:02 — Maya nods with a big smile."
+    },
+    "L24_s6_tap0": {
+      "id": "L24_s6_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is sign.",
+      "displayText": "That's sign.",
+      "style": "Clear confirmation.",
+      "actingNotes": "21:03 — Maya points to the sign icon."
+    },
+    "L24_s6_i1": {
+      "id": "L24_s6_i1",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "Italy",
+      "displayText": "Italy",
+      "style": "Clear review prompt.",
+      "actingNotes": "21:04 — Maya points to the Italy graphic."
+    },
+    "L24_s6_q1": {
+      "id": "L24_s6_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is Italy?",
+      "displayText": "Where's the Italy?",
+      "style": "Curious rising inflection.",
+      "actingNotes": "21:05 — Maya tilts her head expectantly."
+    },
+    "L24_s6_ok1": {
+      "id": "L24_s6_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! Italy! Good job!",
+      "displayText": "Here! Italy! Good job!",
+      "style": "Positive praise.",
+      "actingNotes": "21:06 — Maya beams and nods."
+    },
+    "L24_s6_tap1": {
+      "id": "L24_s6_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is Italy.",
+      "displayText": "That's Italy.",
+      "style": "Steady confirmation.",
+      "actingNotes": "21:07 — Maya gestures smoothly."
+    },
+    "L24_s6_i2": {
+      "id": "L24_s6_i2",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "Indonesia",
+      "displayText": "Indonesia",
+      "style": "Clear articulation.",
+      "actingNotes": "21:08 — Maya points to Indonesia icon."
+    },
+    "L24_s6_q2": {
+      "id": "L24_s6_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is Indonesia?",
+      "displayText": "Where's the Indonesia?",
+      "style": "Inquisitive tone.",
+      "actingNotes": "21:09 — Maya looks toward the screen."
+    },
+    "L24_s6_ok2": {
+      "id": "L24_s6_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! Indonesia! Good job!",
+      "displayText": "Here! Indonesia! Good job!",
+      "style": "Enthusiastic affirmation.",
+      "actingNotes": "21:10 — Maya smiles warmly."
+    },
+    "L24_s6_tap2": {
+      "id": "L24_s6_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is Indonesia.",
+      "displayText": "That's Indonesia.",
+      "style": "Clear statement.",
+      "actingNotes": "21:11 — Maya points to the graphic."
+    },
+    "L24_s6_i3": {
+      "id": "L24_s6_i3",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "Morocco",
+      "displayText": "Morocco",
+      "style": "Crisp pronunciation.",
+      "actingNotes": "21:12 — Maya highlights Morocco."
+    },
+    "L24_s6_q3": {
+      "id": "L24_s6_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is Morocco?",
+      "displayText": "Where's the Morocco?",
+      "style": "Curious pitch.",
+      "actingNotes": "21:13 — Maya gestures expectantly."
+    },
+    "L24_s6_ok3": {
+      "id": "L24_s6_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! Morocco! Good job!",
+      "displayText": "Here! Morocco! Good job!",
+      "style": "Praising affirmation.",
+      "actingNotes": "21:14 — Maya nods approvingly."
+    },
+    "L24_s6_tap3": {
+      "id": "L24_s6_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is Morocco.",
+      "displayText": "That's Morocco.",
+      "style": "Steady tone.",
+      "actingNotes": "21:15 — Maya points to the screen."
+    },
+    "L24_s6_i4": {
+      "id": "L24_s6_i4",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "Jordan",
+      "displayText": "Jordan",
+      "style": "Clear review word.",
+      "actingNotes": "21:16 — Maya points to Jordan icon."
+    },
+    "L24_s6_q4": {
+      "id": "L24_s6_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is Jordan?",
+      "displayText": "Where's the Jordan?",
+      "style": "Inquisitive tone.",
+      "actingNotes": "21:17 — Maya tilts her head."
+    },
+    "L24_s6_ok4": {
+      "id": "L24_s6_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! Jordan! Good job!",
+      "displayText": "Here! Jordan! Good job!",
+      "style": "Encouraging praise.",
+      "actingNotes": "21:18 — Maya smiles broadly."
+    },
+    "L24_s6_tap4": {
+      "id": "L24_s6_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is Jordan.",
+      "displayText": "That's Jordan.",
+      "style": "Clear confirmation.",
+      "actingNotes": "21:19 — Maya gestures smoothly."
+    },
+    "L24_s6_i5": {
+      "id": "L24_s6_i5",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "Israel",
+      "displayText": "Israel",
+      "style": "Crisp review word.",
+      "actingNotes": "21:20 — Maya points to Israel."
+    },
+    "L24_s6_q5": {
+      "id": "L24_s6_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is Israel?",
+      "displayText": "Where's the Israel?",
+      "style": "Curious prompt.",
+      "actingNotes": "21:21 — Maya looks inquiringly."
+    },
+    "L24_s6_ok5": {
+      "id": "L24_s6_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! Israel! Good job!",
+      "displayText": "Here! Israel! Good job!",
+      "style": "Enthusiastic affirmation.",
+      "actingNotes": "21:22 — Maya nods happily."
+    },
+    "L24_s6_tap5": {
+      "id": "L24_s6_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is Israel.",
+      "displayText": "That's Israel.",
+      "style": "Steady tone.",
+      "actingNotes": "21:23 — Maya points to the screen."
+    },
+    "L24_s6_i6": {
+      "id": "L24_s6_i6",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "Japan",
+      "displayText": "Japan",
+      "style": "Clear review word.",
+      "actingNotes": "21:24 — Maya points to Japan."
+    },
+    "L24_s6_q6": {
+      "id": "L24_s6_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is Japan?",
+      "displayText": "Where is Japan?",
+      "style": "Inquisitive tone.",
+      "actingNotes": "21:25 — Maya gestures toward the map."
+    },
+    "L24_s6_ok6": {
+      "id": "L24_s6_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! Japan! Good job!",
+      "displayText": "Here! Japan! Good job!",
+      "style": "Praising affirmation.",
+      "actingNotes": "21:26 — Maya beams and nods."
+    },
+    "L24_s6_tap6": {
+      "id": "L24_s6_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is Japan.",
+      "displayText": "That's Japan.",
+      "style": "Clear statement.",
+      "actingNotes": "21:27 — Maya points to the screen."
+    },
+    "L24_s6_i7": {
+      "id": "L24_s6_i7",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "city, in the city, state",
+      "displayText": "city, in the city, state",
+      "style": "Clear conceptual review.",
+      "actingNotes": "21:04 — Maya gestures with stacked hands for city and an outline for state."
+    },
+    "L24_s6_q7": {
+      "id": "L24_s6_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is the city?",
+      "displayText": "Where's the city?",
+      "style": "Curious prompt.",
+      "actingNotes": "21:06 — Maya looks inquiringly at the camera."
+    },
+    "L24_s6_ok7": {
+      "id": "L24_s6_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! city! Good job!",
+      "displayText": "Here! city! Good job!",
+      "style": "Enthusiastic affirmation.",
+      "actingNotes": "21:07 — Maya nods with a bright smile."
+    },
+    "L24_s6_tap7": {
+      "id": "L24_s6_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is city.",
+      "displayText": "That's city.",
+      "style": "Steady confirmation.",
+      "actingNotes": "21:08 — Maya points to the city icon."
+    },
+    "L24_s6_i8": {
+      "id": "L24_s6_i8",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "in the country, also, from",
+      "displayText": "in the country, also, from",
+      "style": "Calm, descriptive review tone.",
+      "actingNotes": "21:10 — Maya sweeps her hands wide for the country and taps two fingers for also."
+    },
+    "L24_s6_q8": {
+      "id": "L24_s6_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is in the country?",
+      "displayText": "Where's the in the country?",
+      "style": "Inquisitive review prompt.",
+      "actingNotes": "21:12 — Maya tilts her head expectantly."
+    },
+    "L24_s6_ok8": {
+      "id": "L24_s6_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! in the country! Good job!",
+      "displayText": "Here! in the country! Good job!",
+      "style": "Warm, encouraging praise.",
+      "actingNotes": "21:14 — Maya beams and nods."
+    },
+    "L24_s6_tap8": {
+      "id": "L24_s6_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is in the country.",
+      "displayText": "That's in the country.",
+      "style": "Clear final confirmation.",
+      "actingNotes": "21:15 — Maya gestures smoothly toward the country icon."
+    }
+  }
+}

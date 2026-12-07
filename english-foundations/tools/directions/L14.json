@@ -1,0 +1,606 @@
+{
+  "lessonId": "L14",
+  "youtubeId": "Y2Wv4tS4WYA",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:13:30Z",
+  "lessonSummary": "Lesson 14 focuses on clothing, accessories, and appearance vocabulary including t-shirts, shirts, coats, hats, jeans, makeup, and verbs like put on, have on, and wear.",
+  "usageMetadata": {
+    "initial_input_tokens": 63251,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 4853
+      },
+      {
+        "modality": "video",
+        "tokens": 58398
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 63251,
+    "total_output_tokens": 5192,
+    "total_thought_tokens": 0,
+    "total_tokens": 68443,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03196,
+  "clips": {
+    "L14_s0_title": {
+      "id": "L14_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! I am Maya. What are you WEARING?! Today: t-shirt, shirt, coat, hat, jeans, makeup!",
+      "displayText": "Hi! I am Maya. What are you wearing?! Today: t-shirt, shirt, coat, hat, jeans, makeup!",
+      "style": "Warm, energetic welcome with bright enthusiasm and gentle emphasis on key clothing words.",
+      "actingNotes": "00:03 — Maya smiles warmly, brushes hands down her shirt, and speaks with high energy."
+    },
+    "L14_s1_i0": {
+      "id": "L14_s1_i0",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "T-shirt.",
+      "displayText": "T-shirt",
+      "style": "Clear, emphasized articulation with a rising and falling pitch to highlight the compound word.",
+      "actingNotes": "03:45 — Maya holds up a pink striped shirt on a hanger and points directly to it."
+    },
+    "L14_s1_i1": {
+      "id": "L14_s1_i1",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "shirt.",
+      "displayText": "shirt",
+      "style": "Clear and crisp pronunciation with an encouraging tone.",
+      "actingNotes": "03:49 — Maya nods and points again to the item."
+    },
+    "L14_s1_i2": {
+      "id": "L14_s1_i2",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "coat.",
+      "displayText": "coat",
+      "style": "Warm and solid tone emphasizing the heavy outerwear garment.",
+      "actingNotes": "09:40 — Maya displays a red puffy coat on her arm."
+    },
+    "L14_s2_i0": {
+      "id": "L14_s2_i0",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "hat.",
+      "displayText": "hat",
+      "style": "Upbeat and playful delivery as she places an item on her head.",
+      "actingNotes": "10:59 — Maya picks up a sunhat and places it on her head with a smile."
+    },
+    "L14_s2_i1": {
+      "id": "L14_s2_i1",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "jeans.",
+      "displayText": "jeans",
+      "style": "Casual, friendly tone with clear vocal rounding on the vowel.",
+      "actingNotes": "07:55 — Maya holds up a pair of blue denim jeans."
+    },
+    "L14_s2_i2": {
+      "id": "L14_s2_i2",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "makeup.",
+      "displayText": "makeup",
+      "style": "Bright, engaging tone as she mimes applying cosmetic powder.",
+      "actingNotes": "14:28 — Maya holds a makeup compact and powder brush near her face."
+    },
+    "L14_s3_i0": {
+      "id": "L14_s3_i0",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "1. PUT ON. Sam puts on a hat.",
+      "displayText": "1. PUT ON. Sam puts on a hat.",
+      "style": "Instructional tone emphasizing the action verb phrase 'put on'.",
+      "actingNotes": "01:59 — Maya gestures smoothly with her hands to show active dressing."
+    },
+    "L14_s3_i1": {
+      "id": "L14_s3_i1",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "2. HAVE ON. Maya has on glasses and makeup.",
+      "displayText": "2. HAVE ON. Maya has on glasses & makeup.",
+      "style": "Clear, steady descriptive tone indicating a continuous state.",
+      "actingNotes": "05:25 — Maya points to herself, highlighting her current outfit and accessories."
+    },
+    "L14_s3_i2": {
+      "id": "L14_s3_i2",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "3. WEAR. Lily is wearing a coat.",
+      "displayText": "3. WEAR. Lily is wearing a coat.",
+      "style": "Informative and bright storytelling tone.",
+      "actingNotes": "16:15 — Maya points outward, demonstrating the verb 'wear'."
+    },
+    "L14_s4_q0": {
+      "id": "L14_s4_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where is the t-shirt?",
+      "displayText": "Where's the t-shirt?",
+      "style": "Inquisitive and playful tone with a rising inflection on 't-shirt'.",
+      "actingNotes": "04:20 — Maya tilts her head with a questioning expression."
+    },
+    "L14_s4_ok0": {
+      "id": "L14_s4_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! T-shirt! Good job!",
+      "displayText": "Here! T-shirt! Good job!",
+      "style": "Excited, reinforcing tone with high praise and joyful energy.",
+      "actingNotes": "04:22 — Maya smiles broadly and gestures enthusiastically."
+    },
+    "L14_s4_tap0": {
+      "id": "L14_s4_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That is a t-shirt.",
+      "displayText": "That's t-shirt.",
+      "style": "Affirming and clear instructional tone.",
+      "actingNotes": "04:25 — Maya nods approvingly at the screen."
+    },
+    "L14_s4_i0": {
+      "id": "L14_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "t-shirt",
+      "displayText": "t-shirt",
+      "style": "Clear articulation of target vocabulary.",
+      "actingNotes": "04:26 — Maya points to a graphic t-shirt."
+    },
+    "L14_s4_q1": {
+      "id": "L14_s4_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where is the shirt?",
+      "displayText": "Where's the shirt?",
+      "style": "Curious rising inflection inviting participation.",
+      "actingNotes": "04:38 — Maya gestures toward the clothing rack."
+    },
+    "L14_s4_ok1": {
+      "id": "L14_s4_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! Shirt! Good job!",
+      "displayText": "Here! shirt! Good job!",
+      "style": "Upbeat praise validating the correct answer.",
+      "actingNotes": "04:40 — Maya beams with positive encouragement."
+    },
+    "L14_s4_tap1": {
+      "id": "L14_s4_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That is a shirt.",
+      "displayText": "That's shirt.",
+      "style": "Friendly, confirming tone.",
+      "actingNotes": "04:42 — Maya nods affirmatively."
+    },
+    "L14_s4_i1": {
+      "id": "L14_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "shirt",
+      "displayText": "shirt",
+      "style": "Crisp pronunciation.",
+      "actingNotes": "04:44 — Maya points clearly to the button-down shirt."
+    },
+    "L14_s4_q2": {
+      "id": "L14_s4_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where is the coat?",
+      "displayText": "Where's the coat?",
+      "style": "Playful questioning tone.",
+      "actingNotes": "09:46 — Maya holds up the red coat with both hands."
+    },
+    "L14_s4_ok2": {
+      "id": "L14_s4_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! Coat! Good job!",
+      "displayText": "Here! coat! Good job!",
+      "style": "Enthusiastic and rewarding delivery.",
+      "actingNotes": "09:48 — Maya smiles happily."
+    },
+    "L14_s4_tap2": {
+      "id": "L14_s4_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That is a coat.",
+      "displayText": "That's coat.",
+      "style": "Calm, confirming voice.",
+      "actingNotes": "09:50 — Maya points to the coat."
+    },
+    "L14_s4_i2": {
+      "id": "L14_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "coat",
+      "displayText": "coat",
+      "style": "Clear, warm enunciation.",
+      "actingNotes": "09:52 — Maya drapes the coat over her shoulders."
+    },
+    "L14_s4_q3": {
+      "id": "L14_s4_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where is the hat?",
+      "displayText": "Where's the hat?",
+      "style": "Light, curious questioning inflection.",
+      "actingNotes": "11:02 — Maya tilts her head toward the sunhat."
+    },
+    "L14_s4_ok3": {
+      "id": "L14_s4_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! Hat! Good job!",
+      "displayText": "Here! hat! Good job!",
+      "style": "Joyful validation and praise.",
+      "actingNotes": "11:04 — Maya smiles and gestures to her hat."
+    },
+    "L14_s4_tap3": {
+      "id": "L14_s4_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That is a hat.",
+      "displayText": "That's hat.",
+      "style": "Friendly affirming tone.",
+      "actingNotes": "11:06 — Maya nods warmly."
+    },
+    "L14_s4_i3": {
+      "id": "L14_s4_i3",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "hat",
+      "displayText": "hat",
+      "style": "Clear vocal delivery.",
+      "actingNotes": "11:08 — Maya adjusts the brim of her hat."
+    },
+    "L14_s4_q4": {
+      "id": "L14_s4_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where are the jeans?",
+      "displayText": "Where are the jeans?",
+      "style": "Curious rising tone.",
+      "actingNotes": "07:58 — Maya holds up the denim jeans."
+    },
+    "L14_s4_ok4": {
+      "id": "L14_s4_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! Jeans! Good job!",
+      "displayText": "Here! jeans! Good job!",
+      "style": "Enthusiastic rewarding praise.",
+      "actingNotes": "08:00 — Maya smiles brightly."
+    },
+    "L14_s4_tap4": {
+      "id": "L14_s4_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "Those are jeans.",
+      "displayText": "That's jeans.",
+      "style": "Friendly confirming voice.",
+      "actingNotes": "08:02 — Maya nods affirmatively."
+    },
+    "L14_s4_i4": {
+      "id": "L14_s4_i4",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "jeans",
+      "displayText": "jeans",
+      "style": "Crisp and clear pronunciation.",
+      "actingNotes": "08:04 — Maya folds the jeans neatly."
+    },
+    "L14_s4_q5": {
+      "id": "L14_s4_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where is the makeup?",
+      "displayText": "Where's the makeup?",
+      "style": "Playful and engaging questioning tone.",
+      "actingNotes": "14:30 — Maya gestures toward her makeup compact."
+    },
+    "L14_s4_ok5": {
+      "id": "L14_s4_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! Makeup! Good job!",
+      "displayText": "Here! makeup! Good job!",
+      "style": "Upbeat and encouraging praise.",
+      "actingNotes": "14:32 — Maya smiles cheerfully."
+    },
+    "L14_s4_tap5": {
+      "id": "L14_s4_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That is makeup.",
+      "displayText": "That's makeup.",
+      "style": "Warm confirming tone.",
+      "actingNotes": "14:34 — Maya nods happily."
+    },
+    "L14_s4_i5": {
+      "id": "L14_s4_i5",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "makeup",
+      "displayText": "makeup",
+      "style": "Clear, friendly enunciation.",
+      "actingNotes": "14:36 — Maya brushes powder on her cheek."
+    },
+    "L14_s5_main": {
+      "id": "L14_s5_main",
+      "role": "tpr",
+      "slideIdx": 5,
+      "spoken": "What am I wearing? I have on a shirt, shoes, socks... What are YOU wearing? Oh, he is wearing a t-shirt! She is wearing jeans!",
+      "displayText": "What am I wearing? I have on a shirt, shoes, socks... What are YOU wearing? Oh, he’s wearing a T-shirt! She’s wearing jeans!",
+      "style": "Conversational, engaging roleplay tone, shifting smoothly between self-reflection and direct questions.",
+      "actingNotes": "18:30 — Maya looks down at her outfit, points to herself, and then gestures outward to ask the viewer."
+    },
+    "L14_s6_intro": {
+      "id": "L14_s6_intro",
+      "role": "review_intro",
+      "slideIdx": 6,
+      "spoken": "T-shirt, shirt, coat, hat, jeans, makeup, put on, have on, wear! Bye!",
+      "displayText": "T-shirt, shirt, coat, hat, jeans, makeup, put on, have on, wear! Bye!",
+      "style": "Upbeat, summary review tone with a cheerful farewell.",
+      "actingNotes": "25:09 — Maya smiles brightly, waving goodbye as review icons appear."
+    },
+    "L14_s6_i0": {
+      "id": "L14_s6_i0",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "t-shirt",
+      "displayText": "T-shirt",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "25:10 — Maya points to the t-shirt icon."
+    },
+    "L14_s6_q0": {
+      "id": "L14_s6_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is the t-shirt?",
+      "displayText": "Where's the T-shirt?",
+      "style": "Playful review prompt with rising inflection.",
+      "actingNotes": "25:11 — Maya tilts her head inquiringly."
+    },
+    "L14_s6_ok0": {
+      "id": "L14_s6_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! T-shirt! Good job!",
+      "displayText": "Here! T-shirt! Good job!",
+      "style": "Enthusiastic affirmation.",
+      "actingNotes": "25:12 — Maya smiles broadly."
+    },
+    "L14_s6_tap0": {
+      "id": "L14_s6_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is a t-shirt.",
+      "displayText": "That's T-shirt.",
+      "style": "Friendly confirming voice.",
+      "actingNotes": "25:13 — Maya nods affirmatively."
+    },
+    "L14_s6_i1": {
+      "id": "L14_s6_i1",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "shirt",
+      "displayText": "shirt",
+      "style": "Crisp and clear delivery.",
+      "actingNotes": "25:14 — Maya points to the shirt icon."
+    },
+    "L14_s6_q1": {
+      "id": "L14_s6_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is the shirt?",
+      "displayText": "Where's the shirt?",
+      "style": "Curious questioning tone.",
+      "actingNotes": "25:15 — Maya smiles warmly."
+    },
+    "L14_s6_ok1": {
+      "id": "L14_s6_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! Shirt! Good job!",
+      "displayText": "Here! shirt! Good job!",
+      "style": "Upbeat positive praise.",
+      "actingNotes": "25:16 — Maya nods encouragingly."
+    },
+    "L14_s6_tap1": {
+      "id": "L14_s6_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is a shirt.",
+      "displayText": "That's shirt.",
+      "style": "Friendly confirmation.",
+      "actingNotes": "25:17 — Maya points to the screen."
+    },
+    "L14_s6_i2": {
+      "id": "L14_s6_i2",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "coat",
+      "displayText": "coat",
+      "style": "Warm, solid tone.",
+      "actingNotes": "25:18 — Maya points to the coat icon."
+    },
+    "L14_s6_q2": {
+      "id": "L14_s6_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is the coat?",
+      "displayText": "Where's the coat?",
+      "style": "Inquisitive rising inflection.",
+      "actingNotes": "25:19 — Maya tilts her head."
+    },
+    "L14_s6_ok2": {
+      "id": "L14_s6_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! Coat! Good job!",
+      "displayText": "Here! coat! Good job!",
+      "style": "Enthusiastic encouragement.",
+      "actingNotes": "25:20 — Maya smiles brightly."
+    },
+    "L14_s6_tap2": {
+      "id": "L14_s6_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is a coat.",
+      "displayText": "That's coat.",
+      "style": "Calm confirming voice.",
+      "actingNotes": "25:21 — Maya nods approvingly."
+    },
+    "L14_s6_i3": {
+      "id": "L14_s6_i3",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "hat",
+      "displayText": "hat",
+      "style": "Upbeat pronunciation.",
+      "actingNotes": "25:22 — Maya points to the hat icon."
+    },
+    "L14_s6_q3": {
+      "id": "L14_s6_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is the hat?",
+      "displayText": "Where's the hat?",
+      "style": "Playful questioning tone.",
+      "actingNotes": "25:23 — Maya smiles inquiringly."
+    },
+    "L14_s6_ok3": {
+      "id": "L14_s6_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! Hat! Good job!",
+      "displayText": "Here! hat! Good job!",
+      "style": "Joyful praise.",
+      "actingNotes": "25:24 — Maya nods happily."
+    },
+    "L14_s6_tap3": {
+      "id": "L14_s6_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is a hat.",
+      "displayText": "That's hat.",
+      "style": "Friendly confirming tone.",
+      "actingNotes": "25:25 — Maya points forward."
+    },
+    "L14_s6_i4": {
+      "id": "L14_s6_i4",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "jeans",
+      "displayText": "jeans",
+      "style": "Clear and casual delivery.",
+      "actingNotes": "25:26 — Maya points to the jeans icon."
+    },
+    "L14_s6_q4": {
+      "id": "L14_s6_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where are the jeans?",
+      "displayText": "Where are the jeans?",
+      "style": "Curious questioning tone.",
+      "actingNotes": "25:27 — Maya smiles engagingly."
+    },
+    "L14_s6_ok4": {
+      "id": "L14_s6_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! Jeans! Good job!",
+      "displayText": "Here! jeans! Good job!",
+      "style": "Enthusiastic validation.",
+      "actingNotes": "25:28 — Maya beams positively."
+    },
+    "L14_s6_tap4": {
+      "id": "L14_s6_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "Those are jeans.",
+      "displayText": "That's jeans.",
+      "style": "Friendly confirming voice.",
+      "actingNotes": "25:29 — Maya nods affirmatively."
+    },
+    "L14_s6_i5": {
+      "id": "L14_s6_i5",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "makeup",
+      "displayText": "makeup",
+      "style": "Bright, friendly tone.",
+      "actingNotes": "25:30 — Maya points to the makeup icon."
+    },
+    "L14_s6_q5": {
+      "id": "L14_s6_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where is the makeup?",
+      "displayText": "Where's the makeup?",
+      "style": "Playful inquiry.",
+      "actingNotes": "25:31 — Maya tilts her head with a smile."
+    },
+    "L14_s6_ok5": {
+      "id": "L14_s6_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! Makeup! Good job!",
+      "displayText": "Here! makeup! Good job!",
+      "style": "Upbeat supportive praise.",
+      "actingNotes": "25:32 — Maya nods encouragingly."
+    },
+    "L14_s6_tap5": {
+      "id": "L14_s6_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is makeup.",
+      "displayText": "That's makeup.",
+      "style": "Warm confirmation.",
+      "actingNotes": "25:33 — Maya smiles warmly."
+    },
+    "L14_s6_i6": {
+      "id": "L14_s6_i6",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "put on, have on, wear",
+      "displayText": "put on, have on, wear",
+      "style": "Clear instructional listing tone.",
+      "actingNotes": "25:34 — Maya gestures with her hands for each verb."
+    },
+    "L14_s6_q6": {
+      "id": "L14_s6_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Find: put on!",
+      "displayText": "Find: put on!",
+      "style": "Excited challenge prompt.",
+      "actingNotes": "25:35 — Maya points eagerly to the screen."
+    },
+    "L14_s6_ok6": {
+      "id": "L14_s6_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! Put on! Good job!",
+      "displayText": "Here! put on! Good job!",
+      "style": "Joyful final celebration praise.",
+      "actingNotes": "25:36 — Maya smiles radiantly and waves."
+    },
+    "L14_s6_tap6": {
+      "id": "L14_s6_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That is put on.",
+      "displayText": "That's put on.",
+      "style": "Warm, satisfied concluding tone.",
+      "actingNotes": "25:37 — Maya nods with a bright closing smile."
+    }
+  }
+}

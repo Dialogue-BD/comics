@@ -1,0 +1,83 @@
+{
+  "waveOrder": [2, 3, 4, 5, 6, 7, 8],
+  "units": {
+    "1": {
+      "id": 1,
+      "title": "Naming Your World",
+      "lessons": ["L01", "L02", "L03", "L04", "L05"],
+      "status": "done",
+      "target_specs": 0,
+      "remaining_svg_specs": 0,
+      "photos": 67
+    },
+    "2": {
+      "id": 2,
+      "title": "Describing & Placing Things",
+      "lessons": ["L06", "L07", "L08", "L09", "L10"],
+      "status": "done",
+      "target_specs": 58,
+      "remaining_svg_specs": 0,
+      "new_photos": 54,
+      "total_photos": 121
+    },
+    "3": {
+      "id": 3,
+      "title": "Actions, Clothes & Weather",
+      "lessons": ["L11", "L12", "L13", "L14", "L15", "L16"],
+      "status": "done",
+      "target_specs": 50,
+      "remaining_svg_specs": 0,
+      "new_photos": 46
+    },
+    "4": {
+      "id": 4,
+      "title": "Knowing, Making & Family",
+      "lessons": ["L17", "L18", "L19", "L20", "L21", "L22"],
+      "status": "done",
+      "target_specs": 57,
+      "remaining_svg_specs": 0,
+      "new_photos": 43,
+      "total_photos": 210
+    },
+    "5": {
+      "id": 5,
+      "title": "Countries, Languages & Colors",
+      "lessons": ["L23", "L24", "L25", "L26", "L27", "L28", "L28.1"],
+      "status": "done",
+      "target_specs": 77,
+      "remaining_svg_specs": 0,
+      "new_photos": 67,
+      "total_photos": 277
+    },
+    "6": {
+      "id": 6,
+      "title": "Day, Night, Sports & Places",
+      "lessons": ["L29", "L29.1", "L30", "L31", "L32", "L32.1"],
+      "status": "done",
+      "target_specs": 57,
+      "remaining_svg_specs": 0,
+      "new_photos": 55,
+      "total_photos": 332
+    },
+    "7": {
+      "id": 7,
+      "title": "Direction, Food, Giving & Wanting",
+      "lessons": ["L33", "L34", "L34.1", "L35", "L36"],
+      "status": "done",
+      "target_specs": 35,
+      "remaining_svg_specs": 0,
+      "new_photos": 32,
+      "total_photos": 364
+    },
+    "8": {
+      "id": 8,
+      "title": "Everything, Vehicles & Storybooks",
+      "lessons": ["L37", "L38", "L39"],
+      "status": "done",
+      "target_specs": 25,
+      "remaining_svg_specs": 0,
+      "new_photos": 21,
+      "total_photos": 385
+    }
+  }
+}

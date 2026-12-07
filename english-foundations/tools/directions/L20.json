@@ -1,0 +1,678 @@
+{
+  "lessonId": "L20",
+  "youtubeId": "8Am1TIB7EZg",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:13:59Z",
+  "lessonSummary": "Lesson 20 covers family members like grandparents and grandkids, activities such as video, game, play, read, Bible, and agent nouns ending in -er like gamer, player, reader, and biker.",
+  "usageMetadata": {
+    "initial_input_tokens": 71766,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 5340
+      },
+      {
+        "modality": "video",
+        "tokens": 66426
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 71766,
+    "total_output_tokens": 6224,
+    "total_thought_tokens": 0,
+    "total_tokens": 77990,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03709,
+  "clips": {
+    "L20_s0_title": {
+      "id": "L20_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! Remember Maya’s family? Today we meet Maya’s MOM and DAD, Lily’s GRANDMA and GRANDPA, plus games, reading, and -ER words!",
+      "displayText": "Hi! Remember Maya’s family? Today we meet Maya’s MOM and DAD, Lily’s GRANDMA and GRANDPA, plus games, reading, and -ER words!",
+      "style": "Bright, warm, inviting introduction with an encouraging smile and gentle vocal bounce.",
+      "actingNotes": "00:00 — Coach Maya waves cheerfully at the camera with wide, welcoming eyes and a gentle smile."
+    },
+    "L20_s1_main": {
+      "id": "L20_s1_main",
+      "role": "scene",
+      "slideIdx": 1,
+      "spoken": "Look up here! Rosa is Maya’s mom, and Lily’s GRANDMOTHER, or GRANDMA! Tom is Maya’s dad, and Lily’s GRANDFATHER, or GRANDPA! Together they are GRANDPARENTS! And down here: Lily is their GRANDDAUGHTER, Leo is their GRANDSON! Together: GRANDKIDS, or GRANDCHILDREN!",
+      "displayText": "Look up here! Rosa is Maya’s mom, and Lily’s GRANDMOTHER, or GRANDMA! Tom is Maya’s dad, and Lily’s GRANDFATHER, or GRANDPA! Together they are GRANDPARENTS! And down here: Lily is their GRANDDAUGHTER, Leo is their GRANDSON! Together: GRANDKIDS, or GRANDCHILDREN!",
+      "style": "Enthusiastic and clear instructional tone with distinct emphasis on family vocabulary.",
+      "actingNotes": "01:15 — Maya points upward and downward to indicate the generations on screen with an upbeat, encouraging voice."
+    },
+    "L20_s2_i0": {
+      "id": "L20_s2_i0",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "video",
+      "displayText": "video",
+      "style": "Clear, crisp articulation with a bright upward inflection.",
+      "actingNotes": "09:31 — Maya points to the screen with a friendly smile, enunciating the word clearly."
+    },
+    "L20_s2_i1": {
+      "id": "L20_s2_i1",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "game, video game, play",
+      "displayText": "game, video game, play",
+      "style": "Playful and energetic tone with light finger-clicking gestures.",
+      "actingNotes": "10:02 — Maya mimes holding an imaginary controller and pressing buttons with a fun smile."
+    },
+    "L20_s3_i0": {
+      "id": "L20_s3_i0",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "read",
+      "displayText": "read",
+      "style": "Warm, engaging pace with an open-book hand gesture.",
+      "actingNotes": "17:55 — Maya holds her hands open like pages of a book, speaking with a gentle, inviting tone."
+    },
+    "L20_s3_i1": {
+      "id": "L20_s3_i1",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "reading glasses",
+      "displayText": "reading glasses",
+      "style": "Expressive tone with a light touch near the eyes.",
+      "actingNotes": "21:15 — Maya gently gestures near her eyes, mimicking putting on glasses with a warm smile."
+    },
+    "L20_s3_i2": {
+      "id": "L20_s3_i2",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "Bible",
+      "displayText": "Bible",
+      "style": "Calm, respectful, and clear vocal delivery.",
+      "actingNotes": "22:36 — Maya speaks with a calm, reverent tone while gesturing toward an imaginary book."
+    },
+    "L20_s4_i0": {
+      "id": "L20_s4_i0",
+      "role": "contrast_item",
+      "slideIdx": 4,
+      "spoken": "game, GAMER. Ben plays games. gamer.",
+      "displayText": "game, GAMER. Ben plays games. gamer.",
+      "style": "Clear contrast between the base action and the -er agent noun with strong emphasis.",
+      "actingNotes": "25:55 — Maya tilts her head with a bright smile, emphasizing the grammatical shift to '-er'."
+    },
+    "L20_s4_i1": {
+      "id": "L20_s4_i1",
+      "role": "contrast_item",
+      "slideIdx": 4,
+      "spoken": "play, PLAYER. plays sports. player.",
+      "displayText": "play, PLAYER. plays sports. player.",
+      "style": "Upbeat and rhythmic pacing highlighting the root and the suffix.",
+      "actingNotes": "25:10 — Maya gestures forward with an energetic bounce on the word PLAYER."
+    },
+    "L20_s4_i2": {
+      "id": "L20_s4_i2",
+      "role": "contrast_item",
+      "slideIdx": 4,
+      "spoken": "read, READER. Rosa reads. reader.",
+      "displayText": "read, READER. Rosa reads. reader.",
+      "style": "Gentle, educational tone with clear vowel articulation.",
+      "actingNotes": "25:45 — Maya nods warmly, emphasizing the transition from action to person."
+    },
+    "L20_s4_i3": {
+      "id": "L20_s4_i3",
+      "role": "contrast_item",
+      "slideIdx": 4,
+      "spoken": "bike, BIKER. rides a bike. biker.",
+      "displayText": "bike, BIKER. rides a bike. biker.",
+      "style": "Lively and rhythmic pronunciation with strong stress on BIKER.",
+      "actingNotes": "24:40 — Maya smiles broadly, gesturing as if gripping motorcycle handlebars."
+    },
+    "L20_s5_q0": {
+      "id": "L20_s5_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the grandma?",
+      "displayText": "Where's the grandma?",
+      "style": "Curious, inviting question with rising pitch at the end.",
+      "actingNotes": "02:35 — Maya opens her hands outward with an inquisitive expression and raised eyebrows."
+    },
+    "L20_s5_ok0": {
+      "id": "L20_s5_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! grandma! Good job!",
+      "displayText": "Here! grandma! Good job!",
+      "style": "Celebratory, enthusiastic tone with a proud nod.",
+      "actingNotes": "02:47 — Maya claps her hands lightly with a bright, encouraging smile."
+    },
+    "L20_s5_tap0": {
+      "id": "L20_s5_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's grandma.",
+      "displayText": "That's grandma.",
+      "style": "Affirming and clear instructional tone.",
+      "actingNotes": "03:04 — Maya points to the screen approvingly."
+    },
+    "L20_s5_i0": {
+      "id": "L20_s5_i0",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "grandma or grandmother",
+      "displayText": "grandma or grandmother",
+      "style": "Clear, warm alternative presentation with a friendly smile.",
+      "actingNotes": "02:37 — Maya gestures clearly to the visual aid on screen."
+    },
+    "L20_s5_q1": {
+      "id": "L20_s5_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the grandpa?",
+      "displayText": "Where's the grandpa?",
+      "style": "Playful, questioning tone with friendly curiosity.",
+      "actingNotes": "02:50 — Maya tilts her head and looks expectantly at the viewer."
+    },
+    "L20_s5_ok1": {
+      "id": "L20_s5_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! grandpa! Good job!",
+      "displayText": "Here! grandpa! Good job!",
+      "style": "Upbeat praise with high energy and a big smile.",
+      "actingNotes": "03:01 — Maya nods enthusiastically with bright vocal inflection."
+    },
+    "L20_s5_tap1": {
+      "id": "L20_s5_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's grandpa.",
+      "displayText": "That's grandpa.",
+      "style": "Confident, reassuring affirmation.",
+      "actingNotes": "03:03 — Maya points forward with a satisfied smile."
+    },
+    "L20_s5_i1": {
+      "id": "L20_s5_i1",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "grandpa or grandfather",
+      "displayText": "grandpa or grandfather",
+      "style": "Gentle, explanatory tone presenting both vocabulary options.",
+      "actingNotes": "02:53 — Maya smiles and gestures toward the illustration."
+    },
+    "L20_s5_q2": {
+      "id": "L20_s5_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where are the grandkids?",
+      "displayText": "Where are the grandkids?",
+      "style": "Enthusiastic prompt with a rising, inquisitive melody.",
+      "actingNotes": "02:13 — Maya sweeps her hand across the image with a cheerful expression."
+    },
+    "L20_s5_ok2": {
+      "id": "L20_s5_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! grandkids! Good job!",
+      "displayText": "Here! grandkids! Good job!",
+      "style": "Joyful and rewarding praise with an energetic nod.",
+      "actingNotes": "02:29 — Maya flashes a proud, beaming smile."
+    },
+    "L20_s5_tap2": {
+      "id": "L20_s5_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's grandkids.",
+      "displayText": "That's grandkids.",
+      "style": "Clear and positive confirmation.",
+      "actingNotes": "02:31 — Maya taps her finger gently in the air toward the screen."
+    },
+    "L20_s5_i2": {
+      "id": "L20_s5_i2",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "grandkids or grandchildren",
+      "displayText": "grandkids or grandchildren",
+      "style": "Friendly, dual-vocabulary presentation tone.",
+      "actingNotes": "02:15 — Maya points clearly to both terms displayed on screen."
+    },
+    "L20_s5_q3": {
+      "id": "L20_s5_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the gamer?",
+      "displayText": "Where's the gamer?",
+      "style": "Inquisitive and playful tone inviting interaction.",
+      "actingNotes": "26:00 — Maya raises her eyebrows in playful curiosity."
+    },
+    "L20_s5_ok3": {
+      "id": "L20_s5_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! gamer! Good job!",
+      "displayText": "Here! gamer! Good job!",
+      "style": "Upbeat, encouraging celebration.",
+      "actingNotes": "26:10 — Maya claps lightly with an encouraging grin."
+    },
+    "L20_s5_tap3": {
+      "id": "L20_s5_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's gamer.",
+      "displayText": "That's gamer.",
+      "style": "Clear, affirmative instructional tone.",
+      "actingNotes": "26:20 — Maya points to the screen approvingly."
+    },
+    "L20_s5_i3": {
+      "id": "L20_s5_i3",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "gamer or video game",
+      "displayText": "gamer or video game",
+      "style": "Warm and instructional pacing connecting concept and person.",
+      "actingNotes": "26:05 — Maya smiles warmly while gesturing to the gamer graphic."
+    },
+    "L20_s5_q4": {
+      "id": "L20_s5_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the reader?",
+      "displayText": "Where's the reader?",
+      "style": "Warm, questioning voice with a gentle smile.",
+      "actingNotes": "18:15 — Maya tilts her head toward the book illustration with curious warmth."
+    },
+    "L20_s5_ok4": {
+      "id": "L20_s5_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! reader! Good job!",
+      "displayText": "Here! reader! Good job!",
+      "style": "Enthusiastic and supportive praise.",
+      "actingNotes": "18:22 — Maya nods with a bright, encouraging smile."
+    },
+    "L20_s5_tap4": {
+      "id": "L20_s5_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's reader.",
+      "displayText": "That's reader.",
+      "style": "Clear, satisfying confirmation.",
+      "actingNotes": "18:25 — Maya gestures directly to the reader image."
+    },
+    "L20_s5_i4": {
+      "id": "L20_s5_i4",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "reader or reading glasses",
+      "displayText": "reader or reading glasses",
+      "style": "Clear and connected instructional delivery.",
+      "actingNotes": "18:18 — Maya points between the reader and the book."
+    },
+    "L20_s5_q5": {
+      "id": "L20_s5_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the Bible?",
+      "displayText": "Where's the Bible?",
+      "style": "Gentle, inquiring tone with calm focus.",
+      "actingNotes": "22:45 — Maya looks toward the book graphic with a soft, curious expression."
+    },
+    "L20_s5_ok5": {
+      "id": "L20_s5_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! Bible! Good job!",
+      "displayText": "Here! Bible! Good job!",
+      "style": "Warm, encouraging praise with a happy nod.",
+      "actingNotes": "22:52 — Maya beams with positive reinforcement."
+    },
+    "L20_s5_tap5": {
+      "id": "L20_s5_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's Bible.",
+      "displayText": "That's Bible.",
+      "style": "Clear, reassuring confirmation.",
+      "actingNotes": "22:56 — Maya points to the screen gently."
+    },
+    "L20_s5_i5": {
+      "id": "L20_s5_i5",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "Bible",
+      "displayText": "Bible",
+      "style": "Calm and distinct articulation.",
+      "actingNotes": "22:40 — Maya presents the vocabulary word clearly."
+    },
+    "L20_s6_intro": {
+      "id": "L20_s6_intro",
+      "role": "review_intro",
+      "slideIdx": 6,
+      "spoken": "Great progress! Tap any picture below to hear it again, or try Quick Practice.",
+      "displayText": "Great progress! Tap any picture below to hear it again, or try Quick Practice.",
+      "style": "Upbeat, encouraging review intro with an enthusiastic smile.",
+      "actingNotes": "26:50 — Maya gestures toward the review options with a supportive, cheerful expression."
+    },
+    "L20_s6_i0": {
+      "id": "L20_s6_i0",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "grandmother, grandfather, grandma, grandpa, grandparents",
+      "displayText": "grandmother, grandfather, grandma, grandpa, grandparents",
+      "style": "Clear, well-paced review of family elder terms.",
+      "actingNotes": "26:52 — Maya points systematically to each elder family member on screen."
+    },
+    "L20_s6_q0": {
+      "id": "L20_s6_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the grandmother?",
+      "displayText": "Where's the grandmother?",
+      "style": "Friendly and inquisitive review prompt.",
+      "actingNotes": "26:55 — Maya tilts her head with an engaging smile."
+    },
+    "L20_s6_ok0": {
+      "id": "L20_s6_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! grandmother! Good job!",
+      "displayText": "Here! grandmother! Good job!",
+      "style": "Enthusiastic and celebratory praise.",
+      "actingNotes": "26:58 — Maya nods happily with bright vocal energy."
+    },
+    "L20_s6_tap0": {
+      "id": "L20_s6_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's grandmother.",
+      "displayText": "That's grandmother.",
+      "style": "Clear and positive confirmation.",
+      "actingNotes": "27:00 — Maya points directly to the grandmother."
+    },
+    "L20_s6_i1": {
+      "id": "L20_s6_i1",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "granddaughter",
+      "displayText": "granddaughter",
+      "style": "Crisp and clear pronunciation.",
+      "actingNotes": "27:02 — Maya points to the younger female family member."
+    },
+    "L20_s6_q1": {
+      "id": "L20_s6_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the granddaughter?",
+      "displayText": "Where's the granddaughter?",
+      "style": "Playful and curious review tone.",
+      "actingNotes": "27:04 — Maya raises her eyebrows with a welcoming smile."
+    },
+    "L20_s6_ok1": {
+      "id": "L20_s6_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! granddaughter! Good job!",
+      "displayText": "Here! granddaughter! Good job!",
+      "style": "Upbeat, rewarding cheer.",
+      "actingNotes": "27:06 — Maya claps softly with a proud grin."
+    },
+    "L20_s6_tap1": {
+      "id": "L20_s6_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's granddaughter.",
+      "displayText": "That's granddaughter.",
+      "style": "Affirming and clear confirmation.",
+      "actingNotes": "27:08 — Maya points to the screen approvingly."
+    },
+    "L20_s6_i2": {
+      "id": "L20_s6_i2",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "grandson",
+      "displayText": "grandson",
+      "style": "Clear, distinct articulation.",
+      "actingNotes": "27:05 — Maya points to the grandson graphic."
+    },
+    "L20_s6_q2": {
+      "id": "L20_s6_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the grandson?",
+      "displayText": "Where's the grandson?",
+      "style": "Inquisitive review prompt with friendly pitch.",
+      "actingNotes": "27:07 — Maya tilts her head expectantly."
+    },
+    "L20_s6_ok2": {
+      "id": "L20_s6_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! grandson! Good job!",
+      "displayText": "Here! grandson! Good job!",
+      "style": "Enthusiastic, positive praise.",
+      "actingNotes": "27:09 — Maya beams with encouragement."
+    },
+    "L20_s6_tap2": {
+      "id": "L20_s6_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's grandson.",
+      "displayText": "That's grandson.",
+      "style": "Satisfying and clear confirmation.",
+      "actingNotes": "27:11 — Maya points to the grandson."
+    },
+    "L20_s6_i3": {
+      "id": "L20_s6_i3",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "grandkids or grandchildren",
+      "displayText": "grandkids or grandchildren",
+      "style": "Warm, inclusive review of group terms.",
+      "actingNotes": "27:03 — Maya gestures broadly across the group illustration."
+    },
+    "L20_s6_q3": {
+      "id": "L20_s6_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where are the grandkids?",
+      "displayText": "Where are the grandkids?",
+      "style": "Upbeat, inquiring review prompt.",
+      "actingNotes": "27:05 — Maya looks toward the group with a bright smile."
+    },
+    "L20_s6_ok3": {
+      "id": "L20_s6_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! grandkids! Good job!",
+      "displayText": "Here! grandkids! Good job!",
+      "style": "Joyful, celebratory praise.",
+      "actingNotes": "27:08 — Maya nods happily with an encouraging tone."
+    },
+    "L20_s6_tap3": {
+      "id": "L20_s6_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's grandkids.",
+      "displayText": "That's grandkids.",
+      "style": "Clear, positive confirmation.",
+      "actingNotes": "27:10 — Maya points directly to the grandkids."
+    },
+    "L20_s6_i4": {
+      "id": "L20_s6_i4",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "video",
+      "displayText": "video",
+      "style": "Crisp, bright review articulation.",
+      "actingNotes": "27:11 — Maya points to the video icon."
+    },
+    "L20_s6_q4": {
+      "id": "L20_s6_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the video?",
+      "displayText": "Where's the video?",
+      "style": "Curious review question.",
+      "actingNotes": "27:13 — Maya raises her eyebrows inquiringly."
+    },
+    "L20_s6_ok4": {
+      "id": "L20_s6_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! video! Good job!",
+      "displayText": "Here! video! Good job!",
+      "style": "Upbeat, positive reinforcement.",
+      "actingNotes": "27:15 — Maya smiles warmly and nods."
+    },
+    "L20_s6_tap4": {
+      "id": "L20_s6_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's video.",
+      "displayText": "That's video.",
+      "style": "Clear, affirming confirmation.",
+      "actingNotes": "27:17 — Maya points to the video screen."
+    },
+    "L20_s6_i5": {
+      "id": "L20_s6_i5",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "video game, game, play",
+      "displayText": "video game, game, play",
+      "style": "Playful and energetic review pacing.",
+      "actingNotes": "27:15 — Maya mimes clicking an imaginary game controller."
+    },
+    "L20_s6_q5": {
+      "id": "L20_s6_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the video game?",
+      "displayText": "Where's the video game?",
+      "style": "Inquisitive, fun review tone.",
+      "actingNotes": "27:18 — Maya tilts her head with a playful smile."
+    },
+    "L20_s6_ok5": {
+      "id": "L20_s6_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! video game! Good job!",
+      "displayText": "Here! video game! Good job!",
+      "style": "Enthusiastic and celebratory praise.",
+      "actingNotes": "27:20 — Maya claps lightly with a big smile."
+    },
+    "L20_s6_tap5": {
+      "id": "L20_s6_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's video game.",
+      "displayText": "That's video game.",
+      "style": "Clear and positive confirmation.",
+      "actingNotes": "27:22 — Maya points to the video game graphic."
+    },
+    "L20_s6_i6": {
+      "id": "L20_s6_i6",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "read or reading glasses",
+      "displayText": "read or reading glasses",
+      "style": "Gentle, clear review connection.",
+      "actingNotes": "27:20 — Maya gestures toward the reading icons."
+    },
+    "L20_s6_q6": {
+      "id": "L20_s6_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Find: read!",
+      "displayText": "Find: read!",
+      "style": "Direct, encouraging prompt with upbeat energy.",
+      "actingNotes": "27:22 — Maya points decisively toward the screen."
+    },
+    "L20_s6_ok6": {
+      "id": "L20_s6_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! read! Good job!",
+      "displayText": "Here! read! Good job!",
+      "style": "Warm, supportive praise.",
+      "actingNotes": "27:24 — Maya nods happily with positive reinforcement."
+    },
+    "L20_s6_tap6": {
+      "id": "L20_s6_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's read.",
+      "displayText": "That's read.",
+      "style": "Clear, affirming confirmation.",
+      "actingNotes": "27:26 — Maya points directly to the read icon."
+    },
+    "L20_s6_i7": {
+      "id": "L20_s6_i7",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "Bible",
+      "displayText": "Bible",
+      "style": "Calm and distinct review pronunciation.",
+      "actingNotes": "27:24 — Maya gestures toward the Bible illustration."
+    },
+    "L20_s6_q7": {
+      "id": "L20_s6_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the Bible?",
+      "displayText": "Where's the Bible?",
+      "style": "Gentle, inquiring tone.",
+      "actingNotes": "27:26 — Maya looks toward the Bible graphic with curious warmth."
+    },
+    "L20_s6_ok7": {
+      "id": "L20_s6_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! Bible! Good job!",
+      "displayText": "Here! Bible! Good job!",
+      "style": "Warm and encouraging praise.",
+      "actingNotes": "27:28 — Maya smiles brightly and nods."
+    },
+    "L20_s6_tap7": {
+      "id": "L20_s6_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's Bible.",
+      "displayText": "That's Bible.",
+      "style": "Satisfying confirmation.",
+      "actingNotes": "27:30 — Maya points to the Bible icon."
+    },
+    "L20_s6_i8": {
+      "id": "L20_s6_i8",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "gamer, player, reader, biker",
+      "displayText": "gamer, player, reader, biker",
+      "style": "Rhythmic and energetic review of -er agent nouns.",
+      "actingNotes": "27:28 — Maya gestures systematically to each agent noun icon."
+    },
+    "L20_s6_q8": {
+      "id": "L20_s6_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the gamer?",
+      "displayText": "Where's the gamer?",
+      "style": "Playful and engaging review prompt.",
+      "actingNotes": "27:30 — Maya raises her eyebrows with an inviting smile."
+    },
+    "L20_s6_ok8": {
+      "id": "L20_s6_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! gamer! Good job!",
+      "displayText": "Here! gamer! Good job!",
+      "style": "Enthusiastic and joyful celebration.",
+      "actingNotes": "27:33 — Maya claps lightly with a proud grin."
+    },
+    "L20_s6_tap8": {
+      "id": "L20_s6_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's gamer.",
+      "displayText": "That's gamer.",
+      "style": "Clear, final confirmation with a warm smile.",
+      "actingNotes": "27:36 — Maya points directly to the gamer icon, concluding the review."
+    }
+  }
+}

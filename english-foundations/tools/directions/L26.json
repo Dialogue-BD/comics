@@ -1,0 +1,1074 @@
+{
+  "lessonId": "L26",
+  "youtubeId": "Dd89NZkz2xI",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:14:41Z",
+  "lessonSummary": "Lesson 26 explores countries, nationalities, continents, and cultural foods from around the world with Coach Maya.",
+  "usageMetadata": {
+    "initial_input_tokens": 65581,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 57921
+      },
+      {
+        "modality": "text",
+        "tokens": 7660
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 65581,
+    "total_output_tokens": 9497,
+    "total_thought_tokens": 0,
+    "total_tokens": 75078,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.04342,
+  "clips": {
+    "L26_s0_title": {
+      "id": "L26_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! Today we travel ALL around the world, <short pause> Asia, Africa, Europe, <short pause> countries, nationalities, and FOOD!",
+      "displayText": "Hi! Today we travel ALL around the world, Asia, Africa, Europe, countries, nationalities, and FOOD!",
+      "style": "Warm, inviting, and energetic tone with a wide welcoming smile and an expansive arm gesture drawing a globe in the air.",
+      "actingNotes": "00:05 — Maya smiles brightly, spinning arms in a large circle to introduce a global travel theme."
+    },
+    "L26_s1_i0": {
+      "id": "L26_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "Look at the big world! <short pause> Here is ASIA! <short pause> People and food from Asia are ASIAN!",
+      "displayText": "ASIA, ASIAN. Asia or Asian",
+      "style": "Clear, enthusiastic instructional tone with a deliberate, sweeping gesture toward the map region.",
+      "actingNotes": "02:40 — Points enthusiastically across the highlighted region of Asia on screen."
+    },
+    "L26_s1_i1": {
+      "id": "L26_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "Here is AFRICA! <short pause> People and food from Africa are AFRICAN!",
+      "displayText": "AFRICA, AFRICAN. Africa or African",
+      "style": "Warm and inviting explanatory tone, pausing slightly between continent and nationality.",
+      "actingNotes": "08:43 — Swings arm gracefully down to point at the African continent."
+    },
+    "L26_s1_i2": {
+      "id": "L26_s1_i2",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "Here is EUROPE! <short pause> People and food from Europe are EUROPEAN!",
+      "displayText": "EUROPE, EUROPEAN. Europe or European",
+      "style": "Upbeat and articulate, with a distinct emphasis on EUROPEAN.",
+      "actingNotes": "09:00 — Gestures across the European map with a friendly nod."
+    },
+    "L26_s2_q0": {
+      "id": "L26_s2_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 2,
+      "spoken": "Where's the Russian?",
+      "displayText": "Where's the Russian?",
+      "style": "Playful, questioning tone with a rising inflection on Russian and a slight head tilt.",
+      "actingNotes": "08:10 — Tilts head with curious inquiry, looking at the Russia map graphic."
+    },
+    "L26_s2_ok0": {
+      "id": "L26_s2_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 2,
+      "spoken": "Here! Russian! <short pause> Good job!",
+      "displayText": "Here! Russian! Good job!",
+      "style": "Encouraging, bright, and celebratory voice with an approving nod.",
+      "actingNotes": "08:12 — Nods enthusiastically with positive reinforcement."
+    },
+    "L26_s2_tap0": {
+      "id": "L26_s2_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 2,
+      "spoken": "That's Russia. <short pause> Russian.",
+      "displayText": "That's Russia. Russian.",
+      "style": "Clear, steady pedagogical tone connecting country name to nationality.",
+      "actingNotes": "08:14 — Points clearly to the screen text matching country and nationality."
+    },
+    "L26_s2_i0": {
+      "id": "L26_s2_i0",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Russia. <short pause> Russian.",
+      "displayText": "Russia. Russian.",
+      "style": "Crisp and educational tone.",
+      "actingNotes": "08:16 — Articulates cleanly for beginner practice."
+    },
+    "L26_s2_q1": {
+      "id": "L26_s2_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 2,
+      "spoken": "Where's the Korean?",
+      "displayText": "Where's the Korean?",
+      "style": "Curious, bright inquiry with a rising pitch.",
+      "actingNotes": "11:10 — Points toward the South Korea map with an inquiring smile."
+    },
+    "L26_s2_ok1": {
+      "id": "L26_s2_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 2,
+      "spoken": "Here! Korean! <short pause> Good job!",
+      "displayText": "Here! Korean! Good job!",
+      "style": "Upbeat and encouraging praise.",
+      "actingNotes": "11:13 — Smiles warmly and gives a thumbs-up."
+    },
+    "L26_s2_tap1": {
+      "id": "L26_s2_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 2,
+      "spoken": "That's Korea. <short pause> Korean.",
+      "displayText": "That's Korea. Korean.",
+      "style": "Clear teaching voice.",
+      "actingNotes": "11:15 — Points from country flag to nationality label."
+    },
+    "L26_s2_i1": {
+      "id": "L26_s2_i1",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Korea. <short pause> Korean.",
+      "displayText": "Korea. Korean.",
+      "style": "Steady and crisp vocabulary pacing.",
+      "actingNotes": "11:18 — Clearly separates country and nationality."
+    },
+    "L26_s2_q2": {
+      "id": "L26_s2_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 2,
+      "spoken": "Where's the Argentinian?",
+      "displayText": "Where's the Argentinian?",
+      "style": "Inquiring tone with friendly curiosity.",
+      "actingNotes": "07:50 — Gestures toward the Argentina map graphic."
+    },
+    "L26_s2_ok2": {
+      "id": "L26_s2_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 2,
+      "spoken": "Here! Argentinian! <short pause> Good job!",
+      "displayText": "Here! Argentinian! Good job!",
+      "style": "Enthusiastic and celebratory.",
+      "actingNotes": "07:53 — Smiles broadly with a nod."
+    },
+    "L26_s2_tap2": {
+      "id": "L26_s2_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 2,
+      "spoken": "That's Argentina. <short pause> Argentinian.",
+      "displayText": "That's Argentina. Argentinian.",
+      "style": "Clear pedagogical pacing.",
+      "actingNotes": "07:55 — Points directly to the map and people graphic."
+    },
+    "L26_s2_i2": {
+      "id": "L26_s2_i2",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Argentina. <short pause> Argentinian.",
+      "displayText": "Argentina. Argentinian.",
+      "style": "Crisp instructional pronunciation.",
+      "actingNotes": "07:58 — Emphasizes the suffix cleanly."
+    },
+    "L26_s2_q3": {
+      "id": "L26_s2_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 2,
+      "spoken": "Where's the Chilean?",
+      "displayText": "Where's the Chilean?",
+      "style": "Inquiring and welcoming tone.",
+      "actingNotes": "08:35 — Highlights the Chile flag and map icon."
+    },
+    "L26_s2_ok3": {
+      "id": "L26_s2_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 2,
+      "spoken": "Here! Chilean! <short pause> Good job!",
+      "displayText": "Here! Chilean! Good job!",
+      "style": "Warm, encouraging praise.",
+      "actingNotes": "08:37 — Nods approvingly."
+    },
+    "L26_s2_tap3": {
+      "id": "L26_s2_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 2,
+      "spoken": "That's Chile. <short pause> Chilean.",
+      "displayText": "That's Chile. Chilean.",
+      "style": "Clear vocabulary connection.",
+      "actingNotes": "08:39 — Points from Chile to Chilean."
+    },
+    "L26_s2_i3": {
+      "id": "L26_s2_i3",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Chile. <short pause> Chilean.",
+      "displayText": "Chile. Chilean.",
+      "style": "Steady pronunciation pacing.",
+      "actingNotes": "08:41 — Articulates clearly for students."
+    },
+    "L26_s2_q4": {
+      "id": "L26_s2_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 2,
+      "spoken": "Where's the Costa Rican?",
+      "displayText": "Where's the Costa Rican?",
+      "style": "Curious inquiry with friendly intonation.",
+      "actingNotes": "08:30 — Points to Costa Rica map and flag."
+    },
+    "L26_s2_ok4": {
+      "id": "L26_s2_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 2,
+      "spoken": "Here! Costa Rican! <short pause> Good job!",
+      "displayText": "Here! Costa Rican! Good job!",
+      "style": "Enthusiastic and supportive tone.",
+      "actingNotes": "08:32 — Smiles and nods brightly."
+    },
+    "L26_s2_tap4": {
+      "id": "L26_s2_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 2,
+      "spoken": "That's Costa Rica. <short pause> Costa Rican.",
+      "displayText": "That's Costa Rica. Costa Rican.",
+      "style": "Clear pedagogical pacing.",
+      "actingNotes": "08:34 — Connects country to nationality clearly."
+    },
+    "L26_s2_i4": {
+      "id": "L26_s2_i4",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Costa Rica. <short pause> Costa Rican.",
+      "displayText": "Costa Rica. Costa Rican.",
+      "style": "Crisp and natural pronunciation.",
+      "actingNotes": "08:36 — Emphasizes word components clearly."
+    },
+    "L26_s2_q5": {
+      "id": "L26_s2_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 2,
+      "spoken": "Where is Spanish?",
+      "displayText": "Where is Spanish?",
+      "style": "Inquiring tone with rising pitch.",
+      "actingNotes": "19:05 — Points toward Spain map graphic."
+    },
+    "L26_s2_ok5": {
+      "id": "L26_s2_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 2,
+      "spoken": "Here! Spanish! <short pause> Good job!",
+      "displayText": "Here! Spanish! Good job!",
+      "style": "Warm and celebratory reinforcement.",
+      "actingNotes": "19:08 — Smiles warmly with an affirming nod."
+    },
+    "L26_s2_tap5": {
+      "id": "L26_s2_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 2,
+      "spoken": "That's Spain. <short pause> Spanish.",
+      "displayText": "That's Spain. Spanish.",
+      "style": "Clear teaching delivery.",
+      "actingNotes": "19:10 — Connects Spain flag and Spanish label."
+    },
+    "L26_s2_i5": {
+      "id": "L26_s2_i5",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Spain. <short pause> Spanish.",
+      "displayText": "Spain. Spanish.",
+      "style": "Steady pedagogical pronunciation.",
+      "actingNotes": "19:13 — Articulates clearly for students."
+    },
+    "L26_s3_q0": {
+      "id": "L26_s3_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the French?",
+      "displayText": "Where's the French?",
+      "style": "Curious and engaging tone.",
+      "actingNotes": "16:10 — Points toward France map graphic."
+    },
+    "L26_s3_ok0": {
+      "id": "L26_s3_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "Here! French! <short pause> Good job!",
+      "displayText": "Here! French! Good job!",
+      "style": "Enthusiastic and supportive praise.",
+      "actingNotes": "16:13 — Nods encouragingly with a bright smile."
+    },
+    "L26_s3_tap0": {
+      "id": "L26_s3_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's France. <short pause> French.",
+      "displayText": "That's France. French.",
+      "style": "Clear instructional pacing.",
+      "actingNotes": "16:15 — Points from country to nationality graphic."
+    },
+    "L26_s3_i0": {
+      "id": "L26_s3_i0",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "France. <short pause> French.",
+      "displayText": "France. French.",
+      "style": "Crisp vocabulary presentation.",
+      "actingNotes": "16:17 — Articulates clearly for beginners."
+    },
+    "L26_s3_q1": {
+      "id": "L26_s3_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the German?",
+      "displayText": "Where's the German?",
+      "style": "Inquiring tone with a friendly smile.",
+      "actingNotes": "18:10 — Points toward Germany map graphic."
+    },
+    "L26_s3_ok1": {
+      "id": "L26_s3_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "Here! German! <short pause> Good job!",
+      "displayText": "Here! German! Good job!",
+      "style": "Warm and celebratory reinforcement.",
+      "actingNotes": "18:13 — Smiles approvingly."
+    },
+    "L26_s3_tap1": {
+      "id": "L26_s3_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's Germany. <short pause> German.",
+      "displayText": "That's Germany. German.",
+      "style": "Clear teaching delivery.",
+      "actingNotes": "18:15 — Connects Germany flag and German label."
+    },
+    "L26_s3_i1": {
+      "id": "L26_s3_i1",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "Germany. <short pause> German.",
+      "displayText": "Germany. German.",
+      "style": "Steady pronunciation pacing.",
+      "actingNotes": "18:17 — Articulates clearly for students."
+    },
+    "L26_s3_q2": {
+      "id": "L26_s3_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the Nigerian?",
+      "displayText": "Where's the Nigerian?",
+      "style": "Curious inquiry with friendly intonation.",
+      "actingNotes": "09:35 — Points toward Nigeria map graphic."
+    },
+    "L26_s3_ok2": {
+      "id": "L26_s3_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "Here! Nigerian! <short pause> Good job!",
+      "displayText": "Here! Nigerian! Good job!",
+      "style": "Enthusiastic and supportive tone.",
+      "actingNotes": "09:38 — Smiles and nods brightly."
+    },
+    "L26_s3_tap2": {
+      "id": "L26_s3_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's Nigeria. <short pause> Nigerian.",
+      "displayText": "That's Nigeria. Nigerian.",
+      "style": "Clear pedagogical pacing.",
+      "actingNotes": "09:40 — Connects country to nationality clearly."
+    },
+    "L26_s3_i2": {
+      "id": "L26_s3_i2",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "Nigeria. <short pause> Nigerian.",
+      "displayText": "Nigeria. Nigerian.",
+      "style": "Crisp and natural pronunciation.",
+      "actingNotes": "09:43 — Emphasizes word components clearly."
+    },
+    "L26_s3_q3": {
+      "id": "L26_s3_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the Portuguese?",
+      "displayText": "Where's the Portuguese?",
+      "style": "Inquiring tone with rising pitch.",
+      "actingNotes": "15:45 — Points toward Portugal map graphic."
+    },
+    "L26_s3_ok3": {
+      "id": "L26_s3_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "Here! Portuguese! <short pause> Good job!",
+      "displayText": "Here! Portuguese! Good job!",
+      "style": "Warm and celebratory reinforcement.",
+      "actingNotes": "15:48 — Smiles warmly with an affirming nod."
+    },
+    "L26_s3_tap3": {
+      "id": "L26_s3_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's Portugal. <short pause> Portuguese.",
+      "displayText": "That's Portugal. Portuguese.",
+      "style": "Clear teaching delivery.",
+      "actingNotes": "15:50 — Connects Portugal flag and Portuguese label."
+    },
+    "L26_s3_i3": {
+      "id": "L26_s3_i3",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "Portugal. <short pause> Portuguese.",
+      "displayText": "Portugal. Portuguese.",
+      "style": "Steady pedagogical pronunciation.",
+      "actingNotes": "15:53 — Articulates clearly for students."
+    },
+    "L26_s3_q4": {
+      "id": "L26_s3_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the Australian?",
+      "displayText": "Where's the Australian?",
+      "style": "Curious and engaging tone.",
+      "actingNotes": "07:05 — Points toward Australia map graphic."
+    },
+    "L26_s3_ok4": {
+      "id": "L26_s3_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "Here! Australian! <short pause> Good job!",
+      "displayText": "Here! Australian! Good job!",
+      "style": "Enthusiastic and supportive praise.",
+      "actingNotes": "07:08 — Nods encouragingly with a bright smile."
+    },
+    "L26_s3_tap4": {
+      "id": "L26_s3_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's Australia. <short pause> Australian.",
+      "displayText": "That's Australia. Australian.",
+      "style": "Clear instructional pacing.",
+      "actingNotes": "07:10 — Points from country to nationality graphic."
+    },
+    "L26_s3_i4": {
+      "id": "L26_s3_i4",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "Australia. <short pause> Australian.",
+      "displayText": "Australia. Australian.",
+      "style": "Crisp vocabulary presentation.",
+      "actingNotes": "07:13 — Articulates clearly for beginners."
+    },
+    "L26_s3_q5": {
+      "id": "L26_s3_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the blouse?",
+      "displayText": "Where's the blouse?",
+      "style": "Inquiring tone with a playful touch, gesturing toward her own shirt.",
+      "actingNotes": "03:45 — Touches her own blouse collar with a curious smile."
+    },
+    "L26_s3_ok5": {
+      "id": "L26_s3_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "Here! blouse! <short pause> Good job!",
+      "displayText": "Here! blouse! Good job!",
+      "style": "Warm and encouraging praise.",
+      "actingNotes": "03:48 — Smiles brightly and nods."
+    },
+    "L26_s3_tap5": {
+      "id": "L26_s3_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's blouse.",
+      "displayText": "That's blouse.",
+      "style": "Clear vocabulary identification tone.",
+      "actingNotes": "03:50 — Points clearly to the blouse image on screen."
+    },
+    "L26_s3_i5": {
+      "id": "L26_s3_i5",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "blouse",
+      "displayText": "blouse",
+      "style": "Crisp and enunciated vocabulary delivery.",
+      "actingNotes": "03:52 — Pronounces 'blouse' with clear emphasis."
+    },
+    "L26_s4_q0": {
+      "id": "L26_s4_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the bibimbap?",
+      "displayText": "Where's the bibimbap?",
+      "style": "Enthusiastic and curious inquiry about food.",
+      "actingNotes": "11:50 — Gestures toward the bibimbap dish image with excitement."
+    },
+    "L26_s4_ok0": {
+      "id": "L26_s4_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! bibimbap! <short pause> Good job!",
+      "displayText": "Here! bibimbap! Good job!",
+      "style": "Delighted and encouraging praise.",
+      "actingNotes": "11:53 — Smiles warmly and nods."
+    },
+    "L26_s4_tap0": {
+      "id": "L26_s4_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's bibimbap.",
+      "displayText": "That's bibimbap.",
+      "style": "Clear food identification tone.",
+      "actingNotes": "11:55 — Points directly to the bibimbap bowl."
+    },
+    "L26_s4_i0": {
+      "id": "L26_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "bibimbap",
+      "displayText": "bibimbap",
+      "style": "Crisp and appetizing pronunciation.",
+      "actingNotes": "11:58 — Articulates clearly for students."
+    },
+    "L26_s4_q1": {
+      "id": "L26_s4_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the kimchi?",
+      "displayText": "Where's the kimchi?",
+      "style": "Curious and lively tone.",
+      "actingNotes": "11:35 — Gestures toward the kimchi jar image."
+    },
+    "L26_s4_ok1": {
+      "id": "L26_s4_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! kimchi! <short pause> Good job!",
+      "displayText": "Here! kimchi! Good job!",
+      "style": "Encouraging and cheerful praise.",
+      "actingNotes": "11:38 — Nods with an approving smile."
+    },
+    "L26_s4_tap1": {
+      "id": "L26_s4_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's kimchi.",
+      "displayText": "That's kimchi.",
+      "style": "Clear item identification tone.",
+      "actingNotes": "11:40 — Points to the kimchi bowl."
+    },
+    "L26_s4_i1": {
+      "id": "L26_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "kimchi",
+      "displayText": "kimchi",
+      "style": "Crisp pronunciation.",
+      "actingNotes": "11:42 — Pronounces clearly for practice."
+    },
+    "L26_s4_q2": {
+      "id": "L26_s4_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the sushi?",
+      "displayText": "Where's the sushi?",
+      "style": "Playful and curious tone.",
+      "actingNotes": "14:20 — Gestures toward the sushi platter image."
+    },
+    "L26_s4_ok2": {
+      "id": "L26_s4_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! sushi! <short pause> Good job!",
+      "displayText": "Here! sushi! Good job!",
+      "style": "Enthusiastic and warm praise.",
+      "actingNotes": "14:23 — Smiles brightly with a nod."
+    },
+    "L26_s4_tap2": {
+      "id": "L26_s4_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's sushi.",
+      "displayText": "That's sushi.",
+      "style": "Clear food identification tone.",
+      "actingNotes": "14:25 — Points to the sushi platter."
+    },
+    "L26_s4_i2": {
+      "id": "L26_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "sushi",
+      "displayText": "sushi",
+      "style": "Crisp and appetizing pronunciation.",
+      "actingNotes": "14:28 — Articulates clearly."
+    },
+    "L26_s4_q3": {
+      "id": "L26_s4_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the gelato?",
+      "displayText": "Where's the gelato?",
+      "style": "Inquiring tone with a fond smile.",
+      "actingNotes": "05:10 — Gestures toward the gelato display image."
+    },
+    "L26_s4_ok3": {
+      "id": "L26_s4_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! gelato! <short pause> Good job!",
+      "displayText": "Here! gelato! Good job!",
+      "style": "Encouraging and cheerful praise.",
+      "actingNotes": "05:13 — Nods warmly."
+    },
+    "L26_s4_tap3": {
+      "id": "L26_s4_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's gelato.",
+      "displayText": "That's gelato.",
+      "style": "Clear food identification tone.",
+      "actingNotes": "05:15 — Points to the gelato image."
+    },
+    "L26_s4_i3": {
+      "id": "L26_s4_i3",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "gelato",
+      "displayText": "gelato",
+      "style": "Crisp pronunciation with a sweet tone.",
+      "actingNotes": "05:18 — Pronounces clearly for students."
+    },
+    "L26_s4_q4": {
+      "id": "L26_s4_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the arepa?",
+      "displayText": "Where's the arepa?",
+      "style": "Curious and welcoming tone.",
+      "actingNotes": "06:30 — Gestures toward the arepa basket image."
+    },
+    "L26_s4_ok4": {
+      "id": "L26_s4_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! arepa! <short pause> Good job!",
+      "displayText": "Here! arepa! Good job!",
+      "style": "Enthusiastic and supportive praise.",
+      "actingNotes": "06:33 — Smiles and nods approvingly."
+    },
+    "L26_s4_tap4": {
+      "id": "L26_s4_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's arepa.",
+      "displayText": "That's arepa.",
+      "style": "Clear food identification tone.",
+      "actingNotes": "06:35 — Points to the arepas."
+    },
+    "L26_s4_i4": {
+      "id": "L26_s4_i4",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "arepa",
+      "displayText": "arepa",
+      "style": "Crisp pronunciation.",
+      "actingNotes": "06:38 — Articulates clearly for practice."
+    },
+    "L26_s4_q5": {
+      "id": "L26_s4_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where are the french fries?",
+      "displayText": "Where are the french fries?",
+      "style": "Playful and inquiring tone.",
+      "actingNotes": "17:20 — Gestures toward the french fries image with a smile."
+    },
+    "L26_s4_ok5": {
+      "id": "L26_s4_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! french fries! <short pause> Good job!",
+      "displayText": "Here! french fries! Good job!",
+      "style": "Enthusiastic and cheerful praise.",
+      "actingNotes": "17:23 — Nods with a bright smile."
+    },
+    "L26_s4_tap5": {
+      "id": "L26_s4_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's french fries.",
+      "displayText": "That's french fries.",
+      "style": "Clear item identification tone.",
+      "actingNotes": "17:25 — Points to the french fries."
+    },
+    "L26_s4_i5": {
+      "id": "L26_s4_i5",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "french fries",
+      "displayText": "french fries",
+      "style": "Crisp pronunciation with emphasis.",
+      "actingNotes": "17:28 — Articulates clearly for students."
+    },
+    "L26_s5_r0": {
+      "id": "L26_s5_r0",
+      "role": "matrix_row",
+      "slideIdx": 5,
+      "spoken": "-an or -ian. <short pause> American, Mexican, Canadian, Colombian, Italian, Korean, Russian, Argentinian, Chilean, Costa Rican, Nigerian, Australian.",
+      "displayText": "-an or -ian. American, Mexican, Canadian, Colombian, Italian, Korean, Russian, Argentinian, Chilean, Costa Rican, Nigerian, Australian.",
+      "style": "Steady, rhythmic instructional chant, tapping gently on hand to mark syllable patterns.",
+      "actingNotes": "05:35 — Points to chalkboard rows, tapping rhythm lightly for each nationality suffix."
+    },
+    "L26_s5_r1": {
+      "id": "L26_s5_r1",
+      "role": "matrix_row",
+      "slideIdx": 5,
+      "spoken": "-ese. <short pause> Chinese, Japanese, Portuguese.",
+      "displayText": "-ese. Chinese, Japanese, Portuguese.",
+      "style": "Clear rhythmic pacing, emphasizing the '-ese' ending.",
+      "actingNotes": "12:15 — Points to chalkboard '-ese' row with a clear rhythmic cadence."
+    },
+    "L26_s5_r2": {
+      "id": "L26_s5_r2",
+      "role": "matrix_row",
+      "slideIdx": 5,
+      "spoken": "Special. <short pause> French, German, Spanish, British.",
+      "displayText": "Special. French, German, Spanish, British.",
+      "style": "Engaging and clear instructional tone highlighting special endings.",
+      "actingNotes": "18:55 — Points to the special category row on chalkboard."
+    },
+    "L26_s6_intro": {
+      "id": "L26_s6_intro",
+      "role": "review_intro",
+      "slideIdx": 6,
+      "spoken": "Great progress! <short pause> Tap any picture below to hear it again, or try Quick Practice.",
+      "displayText": "Great progress! Tap any picture below to hear it again, or try Quick Practice.",
+      "style": "Warm, encouraging summary tone celebrating lesson completion.",
+      "actingNotes": "22:30 — Smiles warmly while gesturing across the review menu."
+    },
+    "L26_s6_i0": {
+      "id": "L26_s6_i0",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "blouse",
+      "displayText": "blouse",
+      "style": "Crisp review pronunciation.",
+      "actingNotes": "22:35 — Highlights the blouse icon in review."
+    },
+    "L26_s6_q0": {
+      "id": "L26_s6_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the blouse?",
+      "displayText": "Where's the blouse?",
+      "style": "Friendly review inquiry.",
+      "actingNotes": "22:36 — Points to blouse icon."
+    },
+    "L26_s6_ok0": {
+      "id": "L26_s6_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! blouse! <short pause> Good job!",
+      "displayText": "Here! blouse! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "22:37 — Nods approvingly."
+    },
+    "L26_s6_tap0": {
+      "id": "L26_s6_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's blouse.",
+      "displayText": "That's blouse.",
+      "style": "Clear identification.",
+      "actingNotes": "22:38 — Taps screen on blouse."
+    },
+    "L26_s6_i1": {
+      "id": "L26_s6_i1",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "french fries",
+      "displayText": "french fries",
+      "style": "Crisp review pronunciation.",
+      "actingNotes": "22:40 — Highlights french fries icon."
+    },
+    "L26_s6_q1": {
+      "id": "L26_s6_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where are the french fries?",
+      "displayText": "Where are the french fries?",
+      "style": "Friendly review inquiry.",
+      "actingNotes": "22:41 — Points to french fries icon."
+    },
+    "L26_s6_ok1": {
+      "id": "L26_s6_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! french fries! <short pause> Good job!",
+      "displayText": "Here! french fries! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "22:42 — Nods approvingly."
+    },
+    "L26_s6_tap1": {
+      "id": "L26_s6_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's french fries.",
+      "displayText": "That's french fries.",
+      "style": "Clear identification.",
+      "actingNotes": "22:43 — Taps screen on french fries."
+    },
+    "L26_s6_i2": {
+      "id": "L26_s6_i2",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "Asia or Asian",
+      "displayText": "Asia or Asian",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "23:25 — Highlights Asia icon."
+    },
+    "L26_s6_q2": {
+      "id": "L26_s6_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the Asia?",
+      "displayText": "Where's the Asia?",
+      "style": "Friendly review inquiry.",
+      "actingNotes": "23:26 — Points to Asia icon."
+    },
+    "L26_s6_ok2": {
+      "id": "L26_s6_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! Asia! <short pause> Good job!",
+      "displayText": "Here! Asia! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "23:27 — Nods approvingly."
+    },
+    "L26_s6_tap2": {
+      "id": "L26_s6_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's Asia.",
+      "displayText": "That's Asia.",
+      "style": "Clear identification.",
+      "actingNotes": "23:28 — Taps screen on Asia."
+    },
+    "L26_s6_i3": {
+      "id": "L26_s6_i3",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "Africa or African",
+      "displayText": "Africa or African",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "23:40 — Highlights Africa icon."
+    },
+    "L26_s6_q3": {
+      "id": "L26_s6_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the Africa?",
+      "displayText": "Where's the Africa?",
+      "style": "Friendly review inquiry.",
+      "actingNotes": "23:41 — Points to Africa icon."
+    },
+    "L26_s6_ok3": {
+      "id": "L26_s6_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! Africa! <short pause> Good job!",
+      "displayText": "Here! Africa! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "23:42 — Nods approvingly."
+    },
+    "L26_s6_tap3": {
+      "id": "L26_s6_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's Africa.",
+      "displayText": "That's Africa.",
+      "style": "Clear identification.",
+      "actingNotes": "23:43 — Taps screen on Africa."
+    },
+    "L26_s6_i4": {
+      "id": "L26_s6_i4",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "Europe or European",
+      "displayText": "Europe or European",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "23:10 — Highlights Europe icon."
+    },
+    "L26_s6_q4": {
+      "id": "L26_s6_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the Europe?",
+      "displayText": "Where's the Europe?",
+      "style": "Friendly review inquiry.",
+      "actingNotes": "23:11 — Points to Europe icon."
+    },
+    "L26_s6_ok4": {
+      "id": "L26_s6_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! Europe! <short pause> Good job!",
+      "displayText": "Here! Europe! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "23:12 — Nods approvingly."
+    },
+    "L26_s6_tap4": {
+      "id": "L26_s6_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's Europe.",
+      "displayText": "That's Europe.",
+      "style": "Clear identification.",
+      "actingNotes": "23:13 — Taps screen on Europe."
+    },
+    "L26_s6_i5": {
+      "id": "L26_s6_i5",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "bibimbap or kimchi",
+      "displayText": "bibimbap or kimchi",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "24:45 — Highlights bibimbap icon."
+    },
+    "L26_s6_q5": {
+      "id": "L26_s6_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the bibimbap?",
+      "displayText": "Where's the bibimbap?",
+      "style": "Friendly review inquiry.",
+      "actingNotes": "24:46 — Points to bibimbap icon."
+    },
+    "L26_s6_ok5": {
+      "id": "L26_s6_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! bibimbap! <short pause> Good job!",
+      "displayText": "Here! bibimbap! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "24:47 — Nods approvingly."
+    },
+    "L26_s6_tap5": {
+      "id": "L26_s6_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's bibimbap.",
+      "displayText": "That's bibimbap.",
+      "style": "Clear identification.",
+      "actingNotes": "24:48 — Taps screen on bibimbap."
+    },
+    "L26_s6_i6": {
+      "id": "L26_s6_i6",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "sushi",
+      "displayText": "sushi",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "24:57 — Highlights sushi icon."
+    },
+    "L26_s6_q6": {
+      "id": "L26_s6_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the sushi?",
+      "displayText": "Where's the sushi?",
+      "style": "Friendly review inquiry.",
+      "actingNotes": "24:58 — Points to sushi icon."
+    },
+    "L26_s6_ok6": {
+      "id": "L26_s6_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! sushi! <short pause> Good job!",
+      "displayText": "Here! sushi! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "24:59 — Nods approvingly."
+    },
+    "L26_s6_tap6": {
+      "id": "L26_s6_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's sushi.",
+      "displayText": "That's sushi.",
+      "style": "Clear identification.",
+      "actingNotes": "25:00 — Taps screen on sushi."
+    },
+    "L26_s6_i7": {
+      "id": "L26_s6_i7",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "gelato",
+      "displayText": "gelato",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "24:52 — Highlights gelato icon."
+    },
+    "L26_s6_q7": {
+      "id": "L26_s6_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the gelato?",
+      "displayText": "Where's the gelato?",
+      "style": "Friendly review inquiry.",
+      "actingNotes": "24:53 — Points to gelato icon."
+    },
+    "L26_s6_ok7": {
+      "id": "L26_s6_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! gelato! <short pause> Good job!",
+      "displayText": "Here! gelato! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "24:54 — Nods approvingly."
+    },
+    "L26_s6_tap7": {
+      "id": "L26_s6_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's gelato.",
+      "displayText": "That's gelato.",
+      "style": "Clear identification.",
+      "actingNotes": "24:55 — Taps screen on gelato."
+    },
+    "L26_s6_i8": {
+      "id": "L26_s6_i8",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "arepa",
+      "displayText": "arepa",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "24:43 — Highlights arepa icon."
+    },
+    "L26_s6_q8": {
+      "id": "L26_s6_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the arepa?",
+      "displayText": "Where's the arepa?",
+      "style": "Friendly review inquiry.",
+      "actingNotes": "24:44 — Points to arepa icon."
+    },
+    "L26_s6_ok8": {
+      "id": "L26_s6_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! arepa! <short pause> Good job!",
+      "displayText": "Here! arepa! Good job!",
+      "style": "Enthusiastic reinforcement.",
+      "actingNotes": "24:45 — Nods approvingly."
+    },
+    "L26_s6_tap8": {
+      "id": "L26_s6_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's arepa.",
+      "displayText": "That's arepa.",
+      "style": "Clear identification.",
+      "actingNotes": "25:05 — Taps screen on arepa."
+    }
+  }
+}

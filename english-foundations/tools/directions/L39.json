@@ -1,0 +1,363 @@
+{
+  "lessonId": "L39",
+  "youtubeId": "4AwseM0-8Zg",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:15:44Z",
+  "lessonSummary": "Lesson L39 graduation reader course wrap-up, focusing on fluent story-book reading and comprehensive review with Coach Maya.",
+  "usageMetadata": {
+    "initial_input_tokens": 39166,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 3455
+      },
+      {
+        "modality": "video",
+        "tokens": 35711
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 39166,
+    "total_output_tokens": 3490,
+    "total_thought_tokens": 0,
+    "total_tokens": 42656,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.02047,
+  "clips": {
+    "L39_s0_title": {
+      "id": "L39_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi everybody! Today: NO new hard words, LET’S READ SOME BOOKS! You understand EVERY sentence!",
+      "displayText": "Hi everybody! Today: NO new hard words, LET’S READ SOME BOOKS! You understand EVERY sentence!",
+      "style": "Bright, enthusiastic, and welcoming tone with encouraging warmth and celebratory emphasis on EVERY.",
+      "actingNotes": "00:00 — opens with a wide, welcoming smile, holding up storybooks proudly with high vocal energy."
+    },
+    "L39_s1_ln0": {
+      "id": "L39_s1_ln0",
+      "role": "story_line",
+      "slideIdx": 1,
+      "spoken": "Look at Sam and Ben!",
+      "displayText": "Look at Sam and Ben!",
+      "style": "Inviting, friendly story-reader tone, moderately paced with upbeat curiosity.",
+      "actingNotes": "00:30 — points directly to the illustration on the page with an inviting expression."
+    },
+    "L39_s1_ln1": {
+      "id": "L39_s1_ln1",
+      "role": "story_line",
+      "slideIdx": 1,
+      "spoken": "They have wood and tools.",
+      "displayText": "They have wood and tools.",
+      "style": "Clear, descriptive story tone with gentle vocal emphasis on the tools.",
+      "actingNotes": "00:33 — glances from the text to the camera warmly before pointing at the tools in the picture."
+    },
+    "L39_s1_ln2": {
+      "id": "L39_s1_ln2",
+      "role": "story_line",
+      "slideIdx": 1,
+      "spoken": "They're making a boat!",
+      "displayText": "They're making a boat!",
+      "style": "Enthusiastic and playful tone with a bright rise on boat.",
+      "actingNotes": "00:37 — mimics a small rowing motion with a delighted smile."
+    },
+    "L39_s1_ln3": {
+      "id": "L39_s1_ln3",
+      "role": "story_line",
+      "slideIdx": 1,
+      "spoken": "It is a big brown boat.",
+      "displayText": "It is a big brown boat.",
+      "style": "Warm, reassuring storytelling voice with measured pacing.",
+      "actingNotes": "00:41 — points slowly along the text line, tracing the sentence for beginner readers."
+    },
+    "L39_s2_ln0": {
+      "id": "L39_s2_ln0",
+      "role": "story_line",
+      "slideIdx": 2,
+      "spoken": "Look at Grandpa Tom.",
+      "displayText": "Look at Grandpa Tom.",
+      "style": "Friendly, engaging tone with clear pronunciation.",
+      "actingNotes": "00:50 — turns the page smoothly and points to the character."
+    },
+    "L39_s2_ln1": {
+      "id": "L39_s2_ln1",
+      "role": "story_line",
+      "slideIdx": 2,
+      "spoken": "He's making a house!",
+      "displayText": "He's making a house!",
+      "style": "Excited and expressive voice with an energetic rise on house.",
+      "actingNotes": "00:54 — forms a peaked roof shape above her head with both hands."
+    },
+    "L39_s2_ln2": {
+      "id": "L39_s2_ln2",
+      "role": "story_line",
+      "slideIdx": 2,
+      "spoken": "It has red on top and white walls.",
+      "displayText": "It has red on top and white walls.",
+      "style": "Descriptive and gentle story pace with emphasis on red and white.",
+      "actingNotes": "00:58 — taps the red roof and white walls in the illustration."
+    },
+    "L39_s2_ln3": {
+      "id": "L39_s2_ln3",
+      "role": "story_line",
+      "slideIdx": 2,
+      "spoken": "That is a nice new house!",
+      "displayText": "That is a nice new house!",
+      "style": "Warm, approving tone with a cheerful lift on nice.",
+      "actingNotes": "01:03 — nods approvingly with a wide, pleasant smile."
+    },
+    "L39_s3_ln0": {
+      "id": "L39_s3_ln0",
+      "role": "story_line",
+      "slideIdx": 3,
+      "spoken": "What else are they making?",
+      "displayText": "What else are they making?",
+      "style": "Inquisitive, playful tone with a crisp rising inflection on making.",
+      "actingNotes": "01:10 — tilts head slightly with genuine curiosity."
+    },
+    "L39_s3_ln1": {
+      "id": "L39_s3_ln1",
+      "role": "story_line",
+      "slideIdx": 3,
+      "spoken": "They're making tables, and chairs, and beds!",
+      "displayText": "They're making tables, and chairs, and beds!",
+      "style": "Rhythmic, listing tone with joyful emphasis on each item.",
+      "actingNotes": "01:15 — taps each item in the picture in sequence with a rhythmic cadence."
+    },
+    "L39_s3_ln2": {
+      "id": "L39_s3_ln2",
+      "role": "story_line",
+      "slideIdx": 3,
+      "spoken": "A brown table, a brown chair, and a blue bed.",
+      "displayText": "A brown table, a brown chair, and a blue bed.",
+      "style": "Clear, descriptive story cadence emphasizing colors.",
+      "actingNotes": "01:22 — points precisely to the corresponding colored furniture illustrations."
+    },
+    "L39_s3_ln3": {
+      "id": "L39_s3_ln3",
+      "role": "story_line",
+      "slideIdx": 3,
+      "spoken": "Everything for the new house!",
+      "displayText": "Everything for the new house!",
+      "style": "Warm and satisfying conclusion tone.",
+      "actingNotes": "01:28 — sweeps hands outward open-palmed across the entire page spread."
+    },
+    "L39_s4_ln0": {
+      "id": "L39_s4_ln0",
+      "role": "story_line",
+      "slideIdx": 4,
+      "spoken": "Look at Maya and Sara!",
+      "displayText": "Look at Maya and Sara!",
+      "style": "Upbeat, friendly introduction tone with clear character names.",
+      "actingNotes": "01:35 — turns page with excitement and points to the characters."
+    },
+    "L39_s4_ln1": {
+      "id": "L39_s4_ln1",
+      "role": "story_line",
+      "slideIdx": 4,
+      "spoken": "These people are making clothes.",
+      "displayText": "These people are making clothes.",
+      "style": "Calm, narrative voice with a clear, steady pace.",
+      "actingNotes": "01:40 — gestures smoothly toward the clothing illustrations."
+    },
+    "L39_s4_ln2": {
+      "id": "L39_s4_ln2",
+      "role": "story_line",
+      "slideIdx": 4,
+      "spoken": "They're making little blue dresses!",
+      "displayText": "They're making little blue dresses!",
+      "style": "Playful and descriptive tone, softening slightly on little.",
+      "actingNotes": "01:45 — pinches thumb and forefinger together to show 'little', then traces a dress shape."
+    },
+    "L39_s4_ln3": {
+      "id": "L39_s4_ln3",
+      "role": "story_line",
+      "slideIdx": 4,
+      "spoken": "One, two little blue dresses for Lily!",
+      "displayText": "One, two little blue dresses for Lily!",
+      "style": "Cheerful, counting tone with bouncy emphasis on numbers.",
+      "actingNotes": "01:52 — counts on fingers (one, two) with an encouraging smile."
+    },
+    "L39_s5_ln0": {
+      "id": "L39_s5_ln0",
+      "role": "story_line",
+      "slideIdx": 5,
+      "spoken": "Look at Grandma Rosa!",
+      "displayText": "Look at Grandma Rosa!",
+      "style": "Warm, affectionate storytelling tone.",
+      "actingNotes": "02:00 — turns page carefully and points to the character."
+    },
+    "L39_s5_ln1": {
+      "id": "L39_s5_ln1",
+      "role": "story_line",
+      "slideIdx": 5,
+      "spoken": "She's making bread.",
+      "displayText": "She's making bread.",
+      "style": "Gentle, reassuring narrative voice.",
+      "actingNotes": "02:05 — gestures toward the baking illustration."
+    },
+    "L39_s5_ln2": {
+      "id": "L39_s5_ln2",
+      "role": "story_line",
+      "slideIdx": 5,
+      "spoken": "Very, very large bread!",
+      "displayText": "Very, very large bread!",
+      "style": "Exaggerated, playful voice with stretched emphasis on VERY.",
+      "actingNotes": "02:10 — stretches arms out super wide to mime giant bread size with a delighted chuckle."
+    },
+    "L39_s5_ln3": {
+      "id": "L39_s5_ln3",
+      "role": "story_line",
+      "slideIdx": 5,
+      "spoken": "Mmm, good! The end!",
+      "displayText": "Mmm, good! The end!",
+      "style": "Satisfied, joyful closing tone with a playful hum.",
+      "actingNotes": "02:18 — rubs tummy happily ('Mmm, good!') then closes the book with a flourish ('The end!')."
+    },
+    "L39_s6_ln0": {
+      "id": "L39_s6_ln0",
+      "role": "story_line",
+      "slideIdx": 6,
+      "spoken": "It is daytime! The sun is bright.",
+      "displayText": "It is daytime! The sun is bright.",
+      "style": "Bright, sunny narration tone with cheerful energy.",
+      "actingNotes": "02:28 — opens the second storybook with enthusiastic anticipation."
+    },
+    "L39_s6_ln1": {
+      "id": "L39_s6_ln1",
+      "role": "story_line",
+      "slideIdx": 6,
+      "spoken": "Maya puts on her sunglasses and walks outside.",
+      "displayText": "Maya puts on her sunglasses and walks outside.",
+      "style": "Narrative and expressive voice, acting out the actions lightly.",
+      "actingNotes": "02:35 — mimes putting on sunglasses with a playful smile."
+    },
+    "L39_s6_ln2": {
+      "id": "L39_s6_ln2",
+      "role": "story_line",
+      "slideIdx": 6,
+      "spoken": "She goes into a coffee shop and gets iced coffee.",
+      "displayText": "She goes into a coffee shop and gets iced coffee.",
+      "style": "Smooth storytelling pace with friendly vocal warmth.",
+      "actingNotes": "02:42 — points to the coffee shop illustration in the book."
+    },
+    "L39_s6_ln3": {
+      "id": "L39_s6_ln3",
+      "role": "story_line",
+      "slideIdx": 6,
+      "spoken": "Lily wants a cupcake and orange juice!",
+      "displayText": "Lily wants a cupcake and orange juice!",
+      "style": "Enthusiastic and upbeat tone with delicious emphasis.",
+      "actingNotes": "02:50 — points to the cupcake and juice illustrations with delight."
+    },
+    "L39_s7_ln0": {
+      "id": "L39_s7_ln0",
+      "role": "story_line",
+      "slideIdx": 7,
+      "spoken": "After coffee, Maya and Lily go to the park.",
+      "displayText": "After coffee, Maya and Lily go to the park.",
+      "style": "Relaxed, pleasant storytelling voice.",
+      "actingNotes": "02:58 — turns page smoothly to the park scene."
+    },
+    "L39_s7_ln1": {
+      "id": "L39_s7_ln1",
+      "role": "story_line",
+      "slideIdx": 7,
+      "spoken": "Lily sees a cute bunny and a little butterfly.",
+      "displayText": "Lily sees a cute bunny and a little butterfly.",
+      "style": "Tender and expressive tone, highlighting cute and little.",
+      "actingNotes": "03:05 — flutters fingers like a butterfly and points to the bunny."
+    },
+    "L39_s7_ln2": {
+      "id": "L39_s7_ln2",
+      "role": "story_line",
+      "slideIdx": 7,
+      "spoken": "Maya takes out her camera: \"Smile!\"",
+      "displayText": "Maya takes out her camera: \"Smile!\"",
+      "style": "Playful, bright quote delivery with an encouraging grin.",
+      "actingNotes": "03:13 — mimes holding a camera up to take a picture."
+    },
+    "L39_s7_ln3": {
+      "id": "L39_s7_ln3",
+      "role": "story_line",
+      "slideIdx": 7,
+      "spoken": "She takes a selfie with Lily! Good day!",
+      "displayText": "She takes a selfie with Lily! Good day!",
+      "style": "Warm, satisfying conclusion tone with upbeat pride.",
+      "actingNotes": "03:20 — gives a double thumbs-up with a glowing smile."
+    },
+    "L39_s8_ln0": {
+      "id": "L39_s8_ln0",
+      "role": "story_line",
+      "slideIdx": 8,
+      "spoken": "In the morning, everyone is going somewhere!",
+      "displayText": "In the morning, everyone is going somewhere!",
+      "style": "Energetic, bustling introduction tone for the third book.",
+      "actingNotes": "03:30 — opens the final book with lively excitement."
+    },
+    "L39_s8_ln1": {
+      "id": "L39_s8_ln1",
+      "role": "story_line",
+      "slideIdx": 8,
+      "spoken": "A driver sits in the driver’s seat and drives the yellow school bus.",
+      "displayText": "A driver sits in the driver’s seat and drives the yellow school bus.",
+      "style": "Descriptive, engaging voice with rhythmic steering action.",
+      "actingNotes": "03:38 — mimes steering a large steering wheel like a bus driver."
+    },
+    "L39_s8_ln2": {
+      "id": "L39_s8_ln2",
+      "role": "story_line",
+      "slideIdx": 8,
+      "spoken": "The kids go inside the school with their books and schoolwork.",
+      "displayText": "The kids go inside the school with their books and schoolwork.",
+      "style": "Clear, encouraging educational cadence.",
+      "actingNotes": "03:46 — points to the school building illustration."
+    },
+    "L39_s8_ln3": {
+      "id": "L39_s8_ln3",
+      "role": "story_line",
+      "slideIdx": 8,
+      "spoken": "Have a good day at school!",
+      "displayText": "Have a good day at school!",
+      "style": "Warm, supportive teacher tone wishing students well.",
+      "actingNotes": "03:53 — waves goodbye happily toward the camera."
+    },
+    "L39_s9_ln0": {
+      "id": "L39_s9_ln0",
+      "role": "story_line",
+      "slideIdx": 9,
+      "spoken": "Look up in the sky!",
+      "displayText": "Look up in the sky!",
+      "style": "Excited, uplifting tone with upward inflection.",
+      "actingNotes": "04:02 — points upward toward the sky with an eager expression."
+    },
+    "L39_s9_ln1": {
+      "id": "L39_s9_ln1",
+      "role": "story_line",
+      "slideIdx": 9,
+      "spoken": "At the airport, a pilot flies a big white airplane.",
+      "displayText": "At the airport, a pilot flies a big white airplane.",
+      "style": "Engaging, smooth narration with soaring vocal shape.",
+      "actingNotes": "04:10 — swoops hand like an airplane flying across the page."
+    },
+    "L39_s9_ln2": {
+      "id": "L39_s9_ln2",
+      "role": "story_line",
+      "slideIdx": 9,
+      "spoken": "A helicopter flies over the city, and a trucker drives a semi truck.",
+      "displayText": "A helicopter flies over the city, and a trucker drives a semi truck.",
+      "style": "Rhythmic, illustrative pacing highlighting vehicles.",
+      "actingNotes": "04:18 — mimes helicopter rotors spinning with one hand."
+    },
+    "L39_s9_ln3": {
+      "id": "L39_s9_ln3",
+      "role": "story_line",
+      "slideIdx": 9,
+      "spoken": "Where do YOU want to go? The end, bye everybody!",
+      "displayText": "Where do YOU want to go? The end, bye everybody!",
+      "style": "Triumphant, joyful graduation wrap-up tone with massive warmth and affection.",
+      "actingNotes": "04:26 — closes the book, looks up with glowing pride, waves both hands enthusiastically, and beams a final goodbye."
+    }
+  }
+}

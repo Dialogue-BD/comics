@@ -1,0 +1,615 @@
+{
+  "lessonId": "L19",
+  "youtubeId": "3_aLe1aLf8s",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:13:53Z",
+  "lessonSummary": "Lesson 19 focuses on family members and relationships including mother, father, parents, husband, wife, son, daughter, brother, and sister.",
+  "usageMetadata": {
+    "initial_input_tokens": 52486,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 47604
+      },
+      {
+        "modality": "text",
+        "tokens": 4882
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 52486,
+    "total_output_tokens": 5354,
+    "total_thought_tokens": 0,
+    "total_tokens": 57840,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.02913,
+  "clips": {
+    "L19_s0_title": {
+      "id": "L19_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! Today we meet ALL of Maya and Sam’s FAMILY! <short pause> Look at our family!",
+      "displayText": "Hi! Today we meet ALL of Maya and Sam’s FAMILY! Look at our family!",
+      "style": "Warm, welcoming, and energetic tone with a bright smile.",
+      "actingNotes": "00:00 — opens with a wide, bright smile, waving hands happily, emphasizing FAMILY."
+    },
+    "L19_s1_main": {
+      "id": "L19_s1_main",
+      "role": "scene",
+      "slideIdx": 1,
+      "spoken": "Look! This is a FAMILY! <short pause> Here is Maya, and here is Sam. <short pause> Here are Maya’s PARENTS, <short pause> and here are Lily and baby Leo!",
+      "displayText": "Look! This is a FAMILY! Here is Maya, and here is Sam. Here are Maya’s PARENTS, and here are Lily and baby Leo!",
+      "style": "Clear, instructional pace with friendly pointing gestures.",
+      "actingNotes": "00:02 — gestures toward the screen with open palms, introducing each family member clearly."
+    },
+    "L19_s2_i0": {
+      "id": "L19_s2_i0",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "HUSBAND and WIFE. <short pause> Sam is Maya’s husband. <short pause> Maya is Sam’s wife.",
+      "displayText": "HUSBAND & WIFE. Sam is Maya’s husband. Maya is Sam’s wife.",
+      "style": "Conversational and distinct, emphasizing key relational terms.",
+      "actingNotes": "01:38 — points to ring finger and smiles warmly while introducing husband and wife."
+    },
+    "L19_s2_i1": {
+      "id": "L19_s2_i1",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "PARENTS. <short pause> Sam is Lily’s father <short pause> or dad. <short pause> Maya is her mom.",
+      "displayText": "PARENTS. Sam is Lily’s father or dad. Maya is her mom.",
+      "style": "Warm and gentle tone, grouping parents clearly.",
+      "actingNotes": "01:50 — brings hands together to represent parents, smiling at the camera."
+    },
+    "L19_s3_i0": {
+      "id": "L19_s3_i0",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "DAUGHTER, <short pause> SISTER. <short pause> Lily is Maya’s daughter and Leo’s sister.",
+      "displayText": "DAUGHTER, SISTER. Lily is Maya’s daughter & Leo’s sister.",
+      "style": "Clear and upbeat tone highlighting family roles.",
+      "actingNotes": "06:05 — gestures toward the child character tile with a bright facial expression."
+    },
+    "L19_s3_i1": {
+      "id": "L19_s3_i1",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "SON, <short pause> BROTHER. <short pause> Leo is Sam’s son and Lily’s brother.",
+      "displayText": "SON, BROTHER. Leo is Sam’s son & Lily’s brother.",
+      "style": "Enthusiastic and educational tone.",
+      "actingNotes": "06:24 — nods affirmatively while introducing son and brother."
+    },
+    "L19_s3_i2": {
+      "id": "L19_s3_i2",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "Ben is Maya’s brother.",
+      "displayText": "Ben is Maya’s brother.",
+      "style": "Friendly and clear introductory pace.",
+      "actingNotes": "07:25 — gestures toward the brother photo tile."
+    },
+    "L19_s3_i3": {
+      "id": "L19_s3_i3",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "Sara is Maya’s sister.",
+      "displayText": "Sara is Maya’s sister.",
+      "style": "Friendly and upbeat instructional voice.",
+      "actingNotes": "07:27 — points smoothly to the sister tile."
+    },
+    "L19_s4_q0": {
+      "id": "L19_s4_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the husband?",
+      "displayText": "Where's the husband?",
+      "style": "Playful, questioning tone with rising inflection.",
+      "actingNotes": "07:29 — tilts head with curious expression, prompting the viewer."
+    },
+    "L19_s4_ok0": {
+      "id": "L19_s4_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! <short pause> husband! <short pause> Good job!",
+      "displayText": "Here! husband! Good job!",
+      "style": "Excited and affirming tone.",
+      "actingNotes": "07:31 — smiles broadly and claps lightly in celebration."
+    },
+    "L19_s4_tap0": {
+      "id": "L19_s4_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's husband.",
+      "displayText": "That's husband.",
+      "style": "Calm and validating affirmation.",
+      "actingNotes": "07:33 — nods warmly toward the correct answer."
+    },
+    "L19_s4_i0": {
+      "id": "L19_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "husband, father, dad",
+      "displayText": "husband, father, dad",
+      "style": "Clear vocabulary review voice.",
+      "actingNotes": "07:35 — lists terms with gentle hand gestures."
+    },
+    "L19_s4_q1": {
+      "id": "L19_s4_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the wife?",
+      "displayText": "Where's the wife?",
+      "style": "Inquiring tone with rising pitch.",
+      "actingNotes": "07:38 — raises eyebrows playfully in search mode."
+    },
+    "L19_s4_ok1": {
+      "id": "L19_s4_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! <short pause> wife! <short pause> Good job!",
+      "displayText": "Here! wife! Good job!",
+      "style": "Upbeat and encouraging.",
+      "actingNotes": "07:40 — beams with positive reinforcement."
+    },
+    "L19_s4_tap1": {
+      "id": "L19_s4_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's wife.",
+      "displayText": "That's wife.",
+      "style": "Reassuring confirmation tone.",
+      "actingNotes": "07:42 — points to the screen approvingly."
+    },
+    "L19_s4_i1": {
+      "id": "L19_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "wife, mom, sister",
+      "displayText": "wife, mom, sister",
+      "style": "Smooth list delivery.",
+      "actingNotes": "07:44 — counts on fingers gently."
+    },
+    "L19_s4_q2": {
+      "id": "L19_s4_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the daughter?",
+      "displayText": "Where's the daughter?",
+      "style": "Playful questioning tone.",
+      "actingNotes": "07:46 — tilts head with inviting smile."
+    },
+    "L19_s4_ok2": {
+      "id": "L19_s4_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! <short pause> daughter! <short pause> Good job!",
+      "displayText": "Here! daughter! Good job!",
+      "style": "Enthusiastic and bright.",
+      "actingNotes": "07:48 — claps hands gently in praise."
+    },
+    "L19_s4_tap2": {
+      "id": "L19_s4_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's daughter.",
+      "displayText": "That's daughter.",
+      "style": "Calm, affirmative tone.",
+      "actingNotes": "07:50 — nods toward the correct tile."
+    },
+    "L19_s4_i2": {
+      "id": "L19_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "daughter or sister",
+      "displayText": "daughter or sister",
+      "style": "Clear alternative grouping.",
+      "actingNotes": "07:52 — gestures between options."
+    },
+    "L19_s4_q3": {
+      "id": "L19_s4_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the son?",
+      "displayText": "Where's the son?",
+      "style": "Curious and engaging prompt.",
+      "actingNotes": "07:54 — leans in slightly toward the camera."
+    },
+    "L19_s4_ok3": {
+      "id": "L19_s4_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! <short pause> son! <short pause> Good job!",
+      "displayText": "Here! son! Good job!",
+      "style": "Warm and joyful confirmation.",
+      "actingNotes": "07:56 — smiles brightly with an approving nod."
+    },
+    "L19_s4_tap3": {
+      "id": "L19_s4_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's son.",
+      "displayText": "That's son.",
+      "style": "Encouraging voice.",
+      "actingNotes": "07:58 — points to the screen."
+    },
+    "L19_s4_i3": {
+      "id": "L19_s4_i3",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "son or brother",
+      "displayText": "son or brother",
+      "style": "Clear categorization voice.",
+      "actingNotes": "08:00 — gestures open-palmed."
+    },
+    "L19_s4_q4": {
+      "id": "L19_s4_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the brother?",
+      "displayText": "Where's the brother?",
+      "style": "Inquiring and friendly.",
+      "actingNotes": "08:02 — smiles with rising tone."
+    },
+    "L19_s4_ok4": {
+      "id": "L19_s4_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! <short pause> brother! <short pause> Good job!",
+      "displayText": "Here! brother! Good job!",
+      "style": "Excited affirmation.",
+      "actingNotes": "08:04 — gives a thumbs up gesture."
+    },
+    "L19_s4_tap4": {
+      "id": "L19_s4_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's brother.",
+      "displayText": "That's brother.",
+      "style": "Calm confirmation.",
+      "actingNotes": "08:06 — nods gently."
+    },
+    "L19_s4_i4": {
+      "id": "L19_s4_i4",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "brother",
+      "displayText": "brother",
+      "style": "Simple and distinct vocabulary word.",
+      "actingNotes": "08:08 — smiles warmly."
+    },
+    "L19_s4_q5": {
+      "id": "L19_s4_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the sister?",
+      "displayText": "Where's the sister?",
+      "style": "Playful rising inflection.",
+      "actingNotes": "08:10 — tilts head with curious smile."
+    },
+    "L19_s4_ok5": {
+      "id": "L19_s4_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! <short pause> sister! <short pause> Good job!",
+      "displayText": "Here! sister! Good job!",
+      "style": "Bright and cheerful.",
+      "actingNotes": "08:12 — claps hands happily."
+    },
+    "L19_s4_tap5": {
+      "id": "L19_s4_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's sister.",
+      "displayText": "That's sister.",
+      "style": "Affirmative and warm.",
+      "actingNotes": "08:14 — points to screen."
+    },
+    "L19_s4_i5": {
+      "id": "L19_s4_i5",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "sister",
+      "displayText": "sister",
+      "style": "Clear, friendly pronunciation.",
+      "actingNotes": "08:16 — smiles brightly."
+    },
+    "L19_s5_intro": {
+      "id": "L19_s5_intro",
+      "role": "review_intro",
+      "slideIdx": 5,
+      "spoken": "Family, father, dad, mom, parents, brother, sister, son, daughter, husband, wife! <short pause> Bye!",
+      "displayText": "Family, father, dad, mom, parents, brother, sister, son, daughter, husband, wife! Bye!",
+      "style": "Upbeat, rhythmic review wrap-up with a cheery goodbye wave.",
+      "actingNotes": "20:25 — smiles warmly while listing vocabulary quickly, waving goodbye at the end."
+    },
+    "L19_s5_i0": {
+      "id": "L19_s5_i0",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "family",
+      "displayText": "family",
+      "style": "Clear, distinct vocabulary presentation.",
+      "actingNotes": "10:53 — opens hands welcomingly."
+    },
+    "L19_s5_q0": {
+      "id": "L19_s5_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the family?",
+      "displayText": "Where's the family?",
+      "style": "Curious questioning tone.",
+      "actingNotes": "10:55 — tilts head with a smile."
+    },
+    "L19_s5_ok0": {
+      "id": "L19_s5_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> family! <short pause> Good job!",
+      "displayText": "Here! family! Good job!",
+      "style": "Enthusiastic and encouraging.",
+      "actingNotes": "10:58 — nods approvingly."
+    },
+    "L19_s5_tap0": {
+      "id": "L19_s5_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's family.",
+      "displayText": "That's family.",
+      "style": "Calm affirmative tone.",
+      "actingNotes": "11:00 — points to the screen."
+    },
+    "L19_s5_i1": {
+      "id": "L19_s5_i1",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "father, dad, husband",
+      "displayText": "father, dad, husband",
+      "style": "Clear grouping of synonyms.",
+      "actingNotes": "15:17 — gestures gracefully across terms."
+    },
+    "L19_s5_q1": {
+      "id": "L19_s5_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the father?",
+      "displayText": "Where's the father?",
+      "style": "Engaging prompt tone.",
+      "actingNotes": "15:19 — smiles with raised eyebrows."
+    },
+    "L19_s5_ok1": {
+      "id": "L19_s5_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> father! <short pause> Good job!",
+      "displayText": "Here! father! Good job!",
+      "style": "Bright and positive.",
+      "actingNotes": "15:21 — claps lightly."
+    },
+    "L19_s5_tap1": {
+      "id": "L19_s5_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's father.",
+      "displayText": "That's father.",
+      "style": "Reassuring confirmation.",
+      "actingNotes": "15:23 — nods toward the correct tile."
+    },
+    "L19_s5_i2": {
+      "id": "L19_s5_i2",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "mom or wife",
+      "displayText": "mom or wife",
+      "style": "Clear alternative presentation.",
+      "actingNotes": "15:24 — gestures open-palmed."
+    },
+    "L19_s5_q2": {
+      "id": "L19_s5_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the mom?",
+      "displayText": "Where's the mom?",
+      "style": "Playful questioning tone.",
+      "actingNotes": "15:25 — smiles inquiringly."
+    },
+    "L19_s5_ok2": {
+      "id": "L19_s5_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> mom! <short pause> Good job!",
+      "displayText": "Here! mom! Good job!",
+      "style": "Encouraging and warm.",
+      "actingNotes": "15:26 — gives a thumbs up."
+    },
+    "L19_s5_tap2": {
+      "id": "L19_s5_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's mom.",
+      "displayText": "That's mom.",
+      "style": "Calm affirmation.",
+      "actingNotes": "15:27 — points to screen."
+    },
+    "L19_s5_i3": {
+      "id": "L19_s5_i3",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "parents",
+      "displayText": "parents",
+      "style": "Clear plural vocabulary word.",
+      "actingNotes": "15:28 — brings two hands together."
+    },
+    "L19_s5_q3": {
+      "id": "L19_s5_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where are the parents?",
+      "displayText": "Where are the parents?",
+      "style": "Engaging prompt with rising pitch.",
+      "actingNotes": "15:29 — tilts head with a smile."
+    },
+    "L19_s5_ok3": {
+      "id": "L19_s5_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> parents! <short pause> Good job!",
+      "displayText": "Here! parents! Good job!",
+      "style": "Bright, joyful affirmation.",
+      "actingNotes": "15:30 — claps hands happily."
+    },
+    "L19_s5_tap3": {
+      "id": "L19_s5_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's parents.",
+      "displayText": "That's parents.",
+      "style": "Reassuring tone.",
+      "actingNotes": "15:31 — nods approvingly."
+    },
+    "L19_s5_i4": {
+      "id": "L19_s5_i4",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "brother",
+      "displayText": "brother",
+      "style": "Simple and clear vocabulary pronunciation.",
+      "actingNotes": "15:34 — points to the brother icon."
+    },
+    "L19_s5_q4": {
+      "id": "L19_s5_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the brother?",
+      "displayText": "Where's the brother?",
+      "style": "Curious questioning tone.",
+      "actingNotes": "15:35 — smiles inquiringly."
+    },
+    "L19_s5_ok4": {
+      "id": "L19_s5_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> brother! <short pause> Good job!",
+      "displayText": "Here! brother! Good job!",
+      "style": "Upbeat praise.",
+      "actingNotes": "15:36 — gives a cheerful nod."
+    },
+    "L19_s5_tap4": {
+      "id": "L19_s5_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's brother.",
+      "displayText": "That's brother.",
+      "style": "Calm confirmation.",
+      "actingNotes": "15:37 — points to screen."
+    },
+    "L19_s5_i5": {
+      "id": "L19_s5_i5",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "sister",
+      "displayText": "sister",
+      "style": "Clear, friendly pronunciation.",
+      "actingNotes": "15:38 — smiles brightly."
+    },
+    "L19_s5_q5": {
+      "id": "L19_s5_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the sister?",
+      "displayText": "Where's the sister?",
+      "style": "Playful questioning tone.",
+      "actingNotes": "15:39 — tilts head with a smile."
+    },
+    "L19_s5_ok5": {
+      "id": "L19_s5_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> sister! <short pause> Good job!",
+      "displayText": "Here! sister! Good job!",
+      "style": "Enthusiastic and encouraging.",
+      "actingNotes": "15:40 — claps lightly."
+    },
+    "L19_s5_tap5": {
+      "id": "L19_s5_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's sister.",
+      "displayText": "That's sister.",
+      "style": "Reassuring confirmation.",
+      "actingNotes": "15:41 — nods toward the correct answer."
+    },
+    "L19_s5_i6": {
+      "id": "L19_s5_i6",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "son",
+      "displayText": "son",
+      "style": "Clear and distinct vocabulary word.",
+      "actingNotes": "15:19 — smiles warmly."
+    },
+    "L19_s5_q6": {
+      "id": "L19_s5_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the son?",
+      "displayText": "Where's the son?",
+      "style": "Engaging prompt.",
+      "actingNotes": "15:20 — raises eyebrows inquiringly."
+    },
+    "L19_s5_ok6": {
+      "id": "L19_s5_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> son! <short pause> Good job!",
+      "displayText": "Here! son! Good job!",
+      "style": "Bright and positive.",
+      "actingNotes": "15:21 — gives a thumbs up."
+    },
+    "L19_s5_tap6": {
+      "id": "L19_s5_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's son.",
+      "displayText": "That's son.",
+      "style": "Calm confirmation.",
+      "actingNotes": "15:22 — points to screen."
+    },
+    "L19_s5_i7": {
+      "id": "L19_s5_i7",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "daughter",
+      "displayText": "daughter",
+      "style": "Clear and cheerful pronunciation.",
+      "actingNotes": "15:25 — smiles brightly."
+    },
+    "L19_s5_q7": {
+      "id": "L19_s5_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the daughter?",
+      "displayText": "Where's the daughter?",
+      "style": "Playful questioning tone.",
+      "actingNotes": "15:26 — tilts head with a smile."
+    },
+    "L19_s5_ok7": {
+      "id": "L19_s5_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> daughter! <short pause> Good job!",
+      "displayText": "Here! daughter! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "15:27 — claps hands happily."
+    },
+    "L19_s5_tap7": {
+      "id": "L19_s5_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's daughter.",
+      "displayText": "That's daughter.",
+      "style": "Affirmative and warm.",
+      "actingNotes": "15:28 — nods approvingly."
+    }
+  }
+}

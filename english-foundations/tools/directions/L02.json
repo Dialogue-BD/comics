@@ -1,0 +1,732 @@
+{
+  "lessonId": "L02",
+  "youtubeId": "jOuNG7ev8VE",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:12:33Z",
+  "lessonSummary": "Lesson 2 of English Foundations introduces new vocabulary for people, animals, and objects including girl, boy, baby, bird, horse, fish, and photo of a baby, while building foundational grammar structures like negation with NOT, contrast between this and that, choice with OR, and compound possessive phrases with OF.",
+  "usageMetadata": {
+    "initial_input_tokens": 53853,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 6108
+      },
+      {
+        "modality": "video",
+        "tokens": 47745
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 53853,
+    "total_output_tokens": 6460,
+    "total_thought_tokens": 0,
+    "total_tokens": 60313,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03231,
+  "clips": {
+    "L02_s0_title": {
+      "id": "L02_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! I am Maya. What is this? Where is the dog? Let us look at new people and animals!",
+      "displayText": "Hi! I'm Maya. What's this? Where's the dog? Let's look at new people and animals!",
+      "style": "Warm, inviting pitch curve with an enthusiastic tone and friendly smile to welcome beginners.",
+      "actingNotes": "00:03 — waves cheerfully to camera, tapping chest on I am and gesturing broadly for the warm-up intro."
+    },
+    "L02_s1_i0": {
+      "id": "L02_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "This is a phone.",
+      "displayText": "This is a phone.",
+      "style": "Clear, close-up centered tone with firm emphasis on the near object.",
+      "actingNotes": "00:51 — holds small toy phone right in front of chest, tapping it with index finger."
+    },
+    "L02_s1_i1": {
+      "id": "L02_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "That is a computer.",
+      "displayText": "That's a computer.",
+      "style": "Stretched vowel on THAT with a leaning gesture toward the distance.",
+      "actingNotes": "11:50 — points far across the room toward a laptop resting on the table."
+    },
+    "L02_s2_i0": {
+      "id": "L02_s2_i0",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "This is a dog.",
+      "displayText": "This is a dog.",
+      "style": "Affirming, upbeat tone nodding slightly to confirm the object.",
+      "actingNotes": "02:13 — points directly to the toy dog held in her hand with a bright smile."
+    },
+    "L02_s2_i1": {
+      "id": "L02_s2_i1",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "This is NOT a dog!",
+      "displayText": "This is NOT a dog!",
+      "style": "Firm contrast stress on NOT with a clear head shake and crossed arms.",
+      "actingNotes": "00:24 — shakes head side-to-side with strong emphasis on NOT while holding a cat toy."
+    },
+    "L02_s3_i0": {
+      "id": "L02_s3_i0",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "This is Lily. Lily is a girl.",
+      "displayText": "This is Lily. Lily is a girl.",
+      "style": "Gentle, introductory tone introducing a character with a warm smile.",
+      "actingNotes": "03:20 — holds up doll Lily, pointing to her face with soft curiosity."
+    },
+    "L02_s3_i1": {
+      "id": "L02_s3_i1",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "boy",
+      "displayText": "boy",
+      "style": "Crisp, clear single-word prompt delivered with upbeat curiosity.",
+      "actingNotes": "04:09 — points directly to the boy doll held near her shoulder."
+    },
+    "L02_s4_i0": {
+      "id": "L02_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "This is Leo. Leo is a baby.",
+      "displayText": "This is Leo. Leo is a baby.",
+      "style": "Tender, softened voice tone with a cradling gesture.",
+      "actingNotes": "04:46 — gently cradles the tiny baby figurine in her palm with a sweet smile."
+    },
+    "L02_s5_i0": {
+      "id": "L02_s5_i0",
+      "role": "contrast_item",
+      "slideIdx": 5,
+      "spoken": "woman? A woman...",
+      "displayText": "woman? A woman...",
+      "style": "Inquisitive rising inflection balancing options on the left hand.",
+      "actingNotes": "02:37 — holds left palm up like a weighing scale, tilting head with rising curiosity."
+    },
+    "L02_s5_i1": {
+      "id": "L02_s5_i1",
+      "role": "contrast_item",
+      "slideIdx": 5,
+      "spoken": "...OR a man?",
+      "displayText": "...OR a man?",
+      "style": "Balancing drop-and-rise inflection shifting to the right hand.",
+      "actingNotes": "02:41 — lifts right palm up to balance the scale, emphasizing OR."
+    },
+    "L02_s6_i0": {
+      "id": "L02_s6_i0",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "bird",
+      "displayText": "bird",
+      "style": "Light, airy tone mimicking gentle motion.",
+      "actingNotes": "06:56 — holds up small bird figurine and flutters free hand lightly."
+    },
+    "L02_s6_i1": {
+      "id": "L02_s6_i1",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "horse",
+      "displayText": "horse",
+      "style": "Grounded, steady voice tone with stable posture.",
+      "actingNotes": "07:42 — holds up toy horse figurine, nodding firmly."
+    },
+    "L02_s7_i0": {
+      "id": "L02_s7_i0",
+      "role": "intro_item",
+      "slideIdx": 7,
+      "spoken": "fish",
+      "displayText": "fish",
+      "style": "Smooth, flowing tone with soft emphasis.",
+      "actingNotes": "08:50 — holds up toy fish and wiggles hand smoothly."
+    },
+    "L02_s8_left": {
+      "id": "L02_s8_left",
+      "role": "compound_left",
+      "slideIdx": 8,
+      "spoken": "Look! This is a photo.",
+      "displayText": "Look! This is a photo.",
+      "style": "Excited introductory tone drawing focus to the picture.",
+      "actingNotes": "09:30 — points excitedly to a small photo card held in her hand."
+    },
+    "L02_s8_right": {
+      "id": "L02_s8_right",
+      "role": "compound_right",
+      "slideIdx": 8,
+      "spoken": "And This is a baby.",
+      "displayText": "And This is a baby.",
+      "style": "Tender, connective tone linking the two concepts.",
+      "actingNotes": "04:46 — holds up baby figurine next to the photo with a gentle smile."
+    },
+    "L02_s8_res": {
+      "id": "L02_s8_res",
+      "role": "compound_result",
+      "slideIdx": 8,
+      "spoken": "Yes! Put them together: photo of a baby!",
+      "displayText": "Yes! Put them together: photo of a baby!",
+      "style": "Triumphant, encouraging instructional tone.",
+      "actingNotes": "15:15 — brings hands together cheerfully to show compound phrase combination."
+    },
+    "L02_s9_q0": {
+      "id": "L02_s9_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the bird?",
+      "displayText": "Where's the bird?",
+      "style": "Playful searchful tone with open palm gesture.",
+      "actingNotes": "06:19 — holds palm open inquiringly over the table selection tray."
+    },
+    "L02_s9_ok0": {
+      "id": "L02_s9_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! bird! Good job!",
+      "displayText": "Here! bird! Good job!",
+      "style": "Bright, celebratory tone praising correct identification.",
+      "actingNotes": "06:55 — points directly to the bird figurine with an enthusiastic nod."
+    },
+    "L02_s9_tap0": {
+      "id": "L02_s9_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is bird.",
+      "displayText": "That's bird.",
+      "style": "Affirming confirmatory tone.",
+      "actingNotes": "06:56 — taps gently on the bird figurine."
+    },
+    "L02_s9_i0": {
+      "id": "L02_s9_i0",
+      "role": "intro_item",
+      "slideIdx": 9,
+      "spoken": "bird",
+      "displayText": "bird",
+      "style": "Clear vocabulary reinforcement tone.",
+      "actingNotes": "06:57 — holds bird up clearly to camera."
+    },
+    "L02_s9_q1": {
+      "id": "L02_s9_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the horse?",
+      "displayText": "Where's the horse?",
+      "style": "Inquisitive search tone scanning the table.",
+      "actingNotes": "07:40 — sweeps hand across the tray looking for the horse."
+    },
+    "L02_s9_ok1": {
+      "id": "L02_s9_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! horse! Good job!",
+      "displayText": "Here! horse! Good job!",
+      "style": "Enthusiastic celebratory praise tone.",
+      "actingNotes": "07:41 — points firmly to the horse figurine with a wide smile."
+    },
+    "L02_s9_tap1": {
+      "id": "L02_s9_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is horse.",
+      "displayText": "That's horse.",
+      "style": "Calm confirmatory tone.",
+      "actingNotes": "07:42 — taps the horse figurine."
+    },
+    "L02_s9_i1": {
+      "id": "L02_s9_i1",
+      "role": "intro_item",
+      "slideIdx": 9,
+      "spoken": "horse",
+      "displayText": "horse",
+      "style": "Clear vocabulary recap tone.",
+      "actingNotes": "07:43 — holds horse figurine up steadily."
+    },
+    "L02_s9_q2": {
+      "id": "L02_s9_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the fish?",
+      "displayText": "Where's the fish?",
+      "style": "Curious searchful tone.",
+      "actingNotes": "08:45 — tilts head and gestures toward the fish toy."
+    },
+    "L02_s9_ok2": {
+      "id": "L02_s9_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! fish! Good job!",
+      "displayText": "Here! fish! Good job!",
+      "style": "Bright, joyful praise tone.",
+      "actingNotes": "08:50 — points proudly to the fish toy with an encouraging nod."
+    },
+    "L02_s9_tap2": {
+      "id": "L02_s9_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is fish.",
+      "displayText": "That's fish.",
+      "style": "Steady confirmatory tone.",
+      "actingNotes": "08:51 — taps the fish toy."
+    },
+    "L02_s9_i2": {
+      "id": "L02_s9_i2",
+      "role": "intro_item",
+      "slideIdx": 9,
+      "spoken": "fish",
+      "displayText": "fish",
+      "style": "Clear vocabulary reminder tone.",
+      "actingNotes": "08:52 — displays the fish toy clearly."
+    },
+    "L02_s9_q3": {
+      "id": "L02_s9_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the girl?",
+      "displayText": "Where's the girl?",
+      "style": "Inquisitive questioning tone.",
+      "actingNotes": "09:17 — points toward the girl doll on the table."
+    },
+    "L02_s9_ok3": {
+      "id": "L02_s9_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! girl! Good job!",
+      "displayText": "Here! girl! Good job!",
+      "style": "Enthusiastic approval tone.",
+      "actingNotes": "03:30 — points directly to the girl doll with a bright smile."
+    },
+    "L02_s9_tap3": {
+      "id": "L02_s9_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is girl.",
+      "displayText": "That's girl.",
+      "style": "Clear confirmatory tone.",
+      "actingNotes": "03:31 — taps the girl doll gently."
+    },
+    "L02_s9_i3": {
+      "id": "L02_s9_i3",
+      "role": "intro_item",
+      "slideIdx": 9,
+      "spoken": "girl",
+      "displayText": "girl",
+      "style": "Friendly vocabulary reinforcement tone.",
+      "actingNotes": "03:32 — holds girl doll up to camera."
+    },
+    "L02_s9_q4": {
+      "id": "L02_s9_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the boy?",
+      "displayText": "Where's the boy?",
+      "style": "Curious questioning tone.",
+      "actingNotes": "04:02 — gestures toward the boy doll on the table tray."
+    },
+    "L02_s9_ok4": {
+      "id": "L02_s9_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! boy! Good job!",
+      "displayText": "Here! boy! Good job!",
+      "style": "Warm, celebratory praise tone.",
+      "actingNotes": "04:05 — points to the boy doll with an encouraging nod."
+    },
+    "L02_s9_tap4": {
+      "id": "L02_s9_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is boy.",
+      "displayText": "That's boy.",
+      "style": "Steady confirmatory tone.",
+      "actingNotes": "04:06 — taps the boy doll gently."
+    },
+    "L02_s9_i4": {
+      "id": "L02_s9_i4",
+      "role": "intro_item",
+      "slideIdx": 9,
+      "spoken": "boy",
+      "displayText": "boy",
+      "style": "Clear vocabulary reinforcement tone.",
+      "actingNotes": "04:07 — holds boy doll up clearly."
+    },
+    "L02_s9_q5": {
+      "id": "L02_s9_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 9,
+      "spoken": "Where is the photo of a baby?",
+      "displayText": "Where's the photo of a baby?",
+      "style": "Playful, engaging search tone.",
+      "actingNotes": "09:30 — points toward the photo card on the table tray."
+    },
+    "L02_s9_ok5": {
+      "id": "L02_s9_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 9,
+      "spoken": "Here! photo of a baby! Good job!",
+      "displayText": "Here! photo of a baby! Good job!",
+      "style": "Enthusiastic, cheerful praise tone.",
+      "actingNotes": "09:32 — points triumphantly to the photo card with a bright smile."
+    },
+    "L02_s9_tap5": {
+      "id": "L02_s9_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 9,
+      "spoken": "That is photo of a baby.",
+      "displayText": "That's photo of a baby.",
+      "style": "Affirming confirmatory tone.",
+      "actingNotes": "09:33 — taps the photo card gently."
+    },
+    "L02_s9_i5": {
+      "id": "L02_s9_i5",
+      "role": "intro_item",
+      "slideIdx": 9,
+      "spoken": "photo of a baby",
+      "displayText": "photo of a baby",
+      "style": "Clear compound phrase recap tone.",
+      "actingNotes": "09:34 — holds photo card up to camera."
+    },
+    "L02_s10_main": {
+      "id": "L02_s10_main",
+      "role": "scene",
+      "slideIdx": 10,
+      "spoken": "Look! Who is this? Lily, a girl. And a horse, and a bird. Is that a fish? No! Not a fish! That is a bird and a horse.",
+      "displayText": "Look! Who is this? Lily, a girl. And a horse, and a bird. Is that a fish? No! Not a fish! That's a bird and a horse.",
+      "style": "Dynamic, storytelling pace with expressive negation and bright pointing gestures.",
+      "actingNotes": "13:30 — gestures across the scene elements, shaking head firmly on 'Not a fish!' and pointing to the animals."
+    },
+    "L02_s11_intro": {
+      "id": "L02_s11_intro",
+      "role": "review_intro",
+      "slideIdx": 11,
+      "spoken": "Not, that, that is, who, or, of, girl, boy, baby, bird, horse, fish, photo of a baby. Bye!",
+      "displayText": "Not, that, that's, who, or, of, girl, boy, baby, bird, horse, fish, photo of a baby. Bye!",
+      "style": "Fast, cheerful review pace with an upbeat goodbye wave.",
+      "actingNotes": "20:30 — reviews all lesson vocabulary briskly before waving cheerfully to conclude the lesson."
+    },
+    "L02_s11_i0": {
+      "id": "L02_s11_i0",
+      "role": "review_item",
+      "slideIdx": 11,
+      "spoken": "not",
+      "displayText": "not",
+      "style": "Firm, crisp vocabulary recap tone.",
+      "actingNotes": "00:25 — holds finger up in a small side-to-side motion."
+    },
+    "L02_s11_q0": {
+      "id": "L02_s11_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 11,
+      "spoken": "Tap: not!",
+      "displayText": "Tap: not!",
+      "style": "Encouraging interactive quiz prompt tone.",
+      "actingNotes": "00:26 — points forward invitingly for student interaction."
+    },
+    "L02_s11_ok0": {
+      "id": "L02_s11_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 11,
+      "spoken": "Here! not! Good job!",
+      "displayText": "Here! not! Good job!",
+      "style": "Bright celebratory praise tone.",
+      "actingNotes": "00:27 — nods encouragingly with a wide smile."
+    },
+    "L02_s11_tap0": {
+      "id": "L02_s11_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 11,
+      "spoken": "That is not.",
+      "displayText": "That's not.",
+      "style": "Clear confirmatory tone.",
+      "actingNotes": "00:28 — taps lightly to confirm."
+    },
+    "L02_s11_i1": {
+      "id": "L02_s11_i1",
+      "role": "review_item",
+      "slideIdx": 11,
+      "spoken": "that, that is",
+      "displayText": "that, that's",
+      "style": "Stretched distance-pointing vocabulary tone.",
+      "actingNotes": "11:51 — stretches arm out pointing across the room."
+    },
+    "L02_s11_q1": {
+      "id": "L02_s11_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 11,
+      "spoken": "Tap: that!",
+      "displayText": "Tap: that!",
+      "style": "Inquisitive interactive prompt tone.",
+      "actingNotes": "11:52 — gestures toward the distant object."
+    },
+    "L02_s11_ok1": {
+      "id": "L02_s11_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 11,
+      "spoken": "Here! that! Good job!",
+      "displayText": "Here! that! Good job!",
+      "style": "Enthusiastic praise tone.",
+      "actingNotes": "11:53 — nods with bright approval."
+    },
+    "L02_s11_tap1": {
+      "id": "L02_s11_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 11,
+      "spoken": "That is that.",
+      "displayText": "That's that.",
+      "style": "Steady confirmatory tone.",
+      "actingNotes": "11:54 — taps gently."
+    },
+    "L02_s11_i2": {
+      "id": "L02_s11_i2",
+      "role": "review_item",
+      "slideIdx": 11,
+      "spoken": "who, girl",
+      "displayText": "who, girl",
+      "style": "Friendly introductory vocabulary tone.",
+      "actingNotes": "03:30 — points to the girl doll."
+    },
+    "L02_s11_q2": {
+      "id": "L02_s11_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 11,
+      "spoken": "Where is the girl?",
+      "displayText": "Where's the girl?",
+      "style": "Curious questioning quiz tone.",
+      "actingNotes": "03:31 — tilts head inquiringly."
+    },
+    "L02_s11_ok2": {
+      "id": "L02_s11_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 11,
+      "spoken": "Here! girl! Good job!",
+      "displayText": "Here! girl! Good job!",
+      "style": "Bright celebratory praise tone.",
+      "actingNotes": "03:32 — points proudly to the girl doll."
+    },
+    "L02_s11_tap2": {
+      "id": "L02_s11_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 11,
+      "spoken": "That is girl.",
+      "displayText": "That's girl.",
+      "style": "Clear confirmatory tone.",
+      "actingNotes": "03:33 — taps the girl doll."
+    },
+    "L02_s11_i3": {
+      "id": "L02_s11_i3",
+      "role": "review_item",
+      "slideIdx": 11,
+      "spoken": "boy",
+      "displayText": "boy",
+      "style": "Clear vocabulary reinforcement tone.",
+      "actingNotes": "04:05 — holds up boy doll."
+    },
+    "L02_s11_q3": {
+      "id": "L02_s11_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 11,
+      "spoken": "Where is the boy?",
+      "displayText": "Where's the boy?",
+      "style": "Inquisitive quiz prompt tone.",
+      "actingNotes": "04:06 — gestures toward the boy doll."
+    },
+    "L02_s11_ok3": {
+      "id": "L02_s11_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 11,
+      "spoken": "Here! boy! Good job!",
+      "displayText": "Here! boy! Good job!",
+      "style": "Enthusiastic praise tone.",
+      "actingNotes": "04:07 — points to the boy doll with an encouraging nod."
+    },
+    "L02_s11_tap3": {
+      "id": "L02_s11_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 11,
+      "spoken": "That is boy.",
+      "displayText": "That's boy.",
+      "style": "Steady confirmatory tone.",
+      "actingNotes": "04:08 — taps the boy doll."
+    },
+    "L02_s11_i4": {
+      "id": "L02_s11_i4",
+      "role": "review_item",
+      "slideIdx": 11,
+      "spoken": "baby",
+      "displayText": "baby",
+      "style": "Tender vocabulary tone.",
+      "actingNotes": "04:46 — cradles arms gently."
+    },
+    "L02_s11_q4": {
+      "id": "L02_s11_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 11,
+      "spoken": "Where is the baby?",
+      "displayText": "Where's the baby?",
+      "style": "Soft, inquisitive questioning tone.",
+      "actingNotes": "04:47 — gestures toward the baby figurine."
+    },
+    "L02_s11_ok4": {
+      "id": "L02_s11_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 11,
+      "spoken": "Here! baby! Good job!",
+      "displayText": "Here! baby! Good job!",
+      "style": "Warm, encouraging praise tone.",
+      "actingNotes": "04:48 — points gently to the baby figurine with a sweet smile."
+    },
+    "L02_s11_tap4": {
+      "id": "L02_s11_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 11,
+      "spoken": "That is baby.",
+      "displayText": "That's baby.",
+      "style": "Calm confirmatory tone.",
+      "actingNotes": "04:49 — taps the baby figurine."
+    },
+    "L02_s11_i5": {
+      "id": "L02_s11_i5",
+      "role": "review_item",
+      "slideIdx": 11,
+      "spoken": "bird, or",
+      "displayText": "bird, or",
+      "style": "Light vocabulary tone.",
+      "actingNotes": "06:56 — holds up bird figurine."
+    },
+    "L02_s11_q5": {
+      "id": "L02_s11_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 11,
+      "spoken": "Where is the bird?",
+      "displayText": "Where's the bird?",
+      "style": "Curious quiz prompt tone.",
+      "actingNotes": "06:57 — gestures toward the bird."
+    },
+    "L02_s11_ok5": {
+      "id": "L02_s11_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 11,
+      "spoken": "Here! bird! Good job!",
+      "displayText": "Here! bird! Good job!",
+      "style": "Bright celebratory praise tone.",
+      "actingNotes": "06:58 — points to the bird with an approving nod."
+    },
+    "L02_s11_tap5": {
+      "id": "L02_s11_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 11,
+      "spoken": "That is bird.",
+      "displayText": "That's bird.",
+      "style": "Clear confirmatory tone.",
+      "actingNotes": "06:59 — taps the bird figurine."
+    },
+    "L02_s11_i6": {
+      "id": "L02_s11_i6",
+      "role": "review_item",
+      "slideIdx": 11,
+      "spoken": "horse",
+      "displayText": "horse",
+      "style": "Grounded vocabulary tone.",
+      "actingNotes": "07:42 — holds up horse figurine."
+    },
+    "L02_s11_q6": {
+      "id": "L02_s11_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 11,
+      "spoken": "Where is the horse?",
+      "displayText": "Where's the horse?",
+      "style": "Inquisitive quiz prompt tone.",
+      "actingNotes": "07:43 — gestures toward the horse."
+    },
+    "L02_s11_ok6": {
+      "id": "L02_s11_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 11,
+      "spoken": "Here! horse! Good job!",
+      "displayText": "Here! horse! Good job!",
+      "style": "Enthusiastic approval tone.",
+      "actingNotes": "07:44 — points firmly to the horse."
+    },
+    "L02_s11_tap6": {
+      "id": "L02_s11_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 11,
+      "spoken": "That is horse.",
+      "displayText": "That's horse.",
+      "style": "Steady confirmatory tone.",
+      "actingNotes": "07:45 — taps the horse figurine."
+    },
+    "L02_s11_i7": {
+      "id": "L02_s11_i7",
+      "role": "review_item",
+      "slideIdx": 11,
+      "spoken": "fish",
+      "displayText": "fish",
+      "style": "Smooth vocabulary tone.",
+      "actingNotes": "08:50 — holds up fish toy."
+    },
+    "L02_s11_q7": {
+      "id": "L02_s11_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 11,
+      "spoken": "Where is the fish?",
+      "displayText": "Where's the fish?",
+      "style": "Curious quiz prompt tone.",
+      "actingNotes": "08:51 — gestures toward the fish."
+    },
+    "L02_s11_ok7": {
+      "id": "L02_s11_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 11,
+      "spoken": "Here! fish! Good job!",
+      "displayText": "Here! fish! Good job!",
+      "style": "Bright celebratory praise tone.",
+      "actingNotes": "08:52 — points proudly to the fish toy."
+    },
+    "L02_s11_tap7": {
+      "id": "L02_s11_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 11,
+      "spoken": "That is fish.",
+      "displayText": "That's fish.",
+      "style": "Clear confirmatory tone.",
+      "actingNotes": "08:53 — taps the fish toy."
+    },
+    "L02_s11_i8": {
+      "id": "L02_s11_i8",
+      "role": "review_item",
+      "slideIdx": 11,
+      "spoken": "photo, of",
+      "displayText": "photo, of",
+      "style": "Engaging vocabulary tone.",
+      "actingNotes": "09:30 — holds up photo card."
+    },
+    "L02_s11_q8": {
+      "id": "L02_s11_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 11,
+      "spoken": "Where is the photo?",
+      "displayText": "Where's the photo?",
+      "style": "Inquisitive quiz prompt tone.",
+      "actingNotes": "09:31 — gestures toward the photo card."
+    },
+    "L02_s11_ok8": {
+      "id": "L02_s11_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 11,
+      "spoken": "Here! photo! Good job!",
+      "displayText": "Here! photo! Good job!",
+      "style": "Enthusiastic celebratory praise tone.",
+      "actingNotes": "09:32 — points directly to the photo card with a wide smile."
+    },
+    "L02_s11_tap8": {
+      "id": "L02_s11_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 11,
+      "spoken": "That is photo.",
+      "displayText": "That's photo.",
+      "style": "Steady confirmatory tone.",
+      "actingNotes": "09:33 — taps the photo card gently."
+    }
+  }
+}

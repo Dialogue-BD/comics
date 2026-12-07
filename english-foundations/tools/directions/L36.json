@@ -1,0 +1,507 @@
+{
+  "lessonId": "L36",
+  "youtubeId": "iZ1BKZIavhw",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:15:30Z",
+  "lessonSummary": "In Lesson 36, Coach Maya introduces key vocabulary related to photography and desires, including camera, picture, photographer, selfie, and want. Students practice taking pictures, snapping selfies, expressing what they want or don't want, and using want with other people.",
+  "usageMetadata": {
+    "initial_input_tokens": 55826,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 51618
+      },
+      {
+        "modality": "text",
+        "tokens": 4208
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 55826,
+    "total_output_tokens": 4424,
+    "total_thought_tokens": 0,
+    "total_tokens": 60250,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.02781,
+  "clips": {
+    "L36_s0_title": {
+      "id": "L36_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! Look at my phone CAMERA! <short pause> I WANT to take a picture! <short pause> Today: picture, selfie, photographer, camera, and WANT!",
+      "displayText": "Hi! Look at my phone CAMERA! I WANT to take a picture! Today: picture, selfie, photographer, camera, and WANT!",
+      "style": "Warm, cheerful greeting with an excited tone. Emphasize CAMERA and WANT with bright pitch and clear framing gestures.",
+      "actingNotes": "00:00 — Coach Maya smiles warmly, frames an imaginary camera with her fingers, and speaks with enthusiastic rising energy on key vocabulary."
+    },
+    "L36_s1_i0": {
+      "id": "L36_s1_i0",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "camera",
+      "displayText": "camera",
+      "style": "Clear, crisp articulation with a bright, encouraging teacher tone.",
+      "actingNotes": "01:22 — Maya points outward with a warm smile introducing the camera vocabulary."
+    },
+    "L36_s1_i1": {
+      "id": "L36_s1_i1",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "photographer",
+      "displayText": "photographer",
+      "style": "Upbeat and clear, emphasizing the middle syllable with a welcoming teacher cadence.",
+      "actingNotes": "08:46 — Maya nods approvingly while presenting the word photographer."
+    },
+    "L36_s2_i0": {
+      "id": "L36_s2_i0",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "picture. <short pause> take a picture or photo.",
+      "displayText": "picture. take a picture or photo.",
+      "style": "Friendly and descriptive, dropping pitch slightly on picture for natural beginner clarity.",
+      "actingNotes": "02:11 — Maya gestures toward the picture slide with an open palm."
+    },
+    "L36_s2_i1": {
+      "id": "L36_s2_i1",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "selfie",
+      "displayText": "selfie",
+      "style": "Playful and bright, holding phone-holding posture.",
+      "actingNotes": "07:20 — Maya smiles brightly, mimicking a selfie pose."
+    },
+    "L36_s3_i0": {
+      "id": "L36_s3_i0",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "I WANT... <short pause> Lily wants ice cream!",
+      "displayText": "I WANT... Lily wants ice cream!",
+      "style": "Energetic contrast. Warm and earnest on I WANT, lively on Lily wants ice cream.",
+      "actingNotes": "10:10 — Maya pulls her hands toward her chest for want, then gestures outward."
+    },
+    "L36_s3_i1": {
+      "id": "L36_s3_i1",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "I WANT YOU TO... <short pause> Maya wants Sam & Grandma Rosa to be at the birth!",
+      "displayText": "I WANT YOU TO... Maya wants Sam & Grandma Rosa to be at the birth!",
+      "style": "Tender yet clear, emphasizing WANT YOU TO with supportive vocal warmth.",
+      "actingNotes": "00:55 — Maya speaks with gentle excitement about family presence."
+    },
+    "L36_s4_q0": {
+      "id": "L36_s4_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the camera?",
+      "displayText": "Where's the camera?",
+      "style": "Upbeat quiz prompt with a high rising inflection on camera.",
+      "actingNotes": "01:20 — Maya tilts her head with playful curiosity waiting for the student response."
+    },
+    "L36_s4_ok0": {
+      "id": "L36_s4_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! camera! Good job!",
+      "displayText": "Here! camera! Good job!",
+      "style": "High energy celebration, validating the correct answer instantly.",
+      "actingNotes": "01:25 — Maya nods enthusiastically with a bright smile."
+    },
+    "L36_s4_tap0": {
+      "id": "L36_s4_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's camera.",
+      "displayText": "That's camera.",
+      "style": "Affirming and calm declarative tone.",
+      "actingNotes": "01:26 — Maya gestures to the screen with a reassuring nod."
+    },
+    "L36_s4_i0": {
+      "id": "L36_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "camera",
+      "displayText": "camera",
+      "style": "Clear, isolated vocabulary repetition.",
+      "actingNotes": "01:27 — Maya reinforces the word camera clearly."
+    },
+    "L36_s4_q1": {
+      "id": "L36_s4_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the photographer?",
+      "displayText": "Where's the photographer?",
+      "style": "Rising inflection with friendly curiosity.",
+      "actingNotes": "08:45 — Maya scans the screen playfully."
+    },
+    "L36_s4_ok1": {
+      "id": "L36_s4_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! photographer! Good job!",
+      "displayText": "Here! photographer! Good job!",
+      "style": "Encouraging and celebratory.",
+      "actingNotes": "08:48 — Maya claps gently in approval."
+    },
+    "L36_s4_tap1": {
+      "id": "L36_s4_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's photographer.",
+      "displayText": "That's photographer.",
+      "style": "Calm, reinforcing statement.",
+      "actingNotes": "08:50 — Maya points to the screen."
+    },
+    "L36_s4_i1": {
+      "id": "L36_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "photographer",
+      "displayText": "photographer",
+      "style": "Clear pronunciation model.",
+      "actingNotes": "08:52 — Maya models photographer with careful articulation."
+    },
+    "L36_s4_q2": {
+      "id": "L36_s4_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the selfie?",
+      "displayText": "Where's the selfie?",
+      "style": "Playful tone with rising pitch.",
+      "actingNotes": "07:15 — Maya tilts her head with a smile."
+    },
+    "L36_s4_ok2": {
+      "id": "L36_s4_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! selfie! Good job!",
+      "displayText": "Here! selfie! Good job!",
+      "style": "Enthusiastic validation.",
+      "actingNotes": "07:18 — Maya beams with positive energy."
+    },
+    "L36_s4_tap2": {
+      "id": "L36_s4_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's selfie.",
+      "displayText": "That's selfie.",
+      "style": "Warm confirmation.",
+      "actingNotes": "07:19 — Maya nods."
+    },
+    "L36_s4_i2": {
+      "id": "L36_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "selfie",
+      "displayText": "selfie",
+      "style": "Clear and upbeat.",
+      "actingNotes": "07:21 — Maya repeats selfie clearly."
+    },
+    "L36_s4_q3": {
+      "id": "L36_s4_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the picture?",
+      "displayText": "Where's the picture?",
+      "style": "Inquiring tone with rising pitch.",
+      "actingNotes": "02:12 — Maya gestures toward the picture examples."
+    },
+    "L36_s4_ok3": {
+      "id": "L36_s4_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! picture! Good job!",
+      "displayText": "Here! picture! Good job!",
+      "style": "Happy celebration.",
+      "actingNotes": "02:15 — Maya smiles brightly."
+    },
+    "L36_s4_tap3": {
+      "id": "L36_s4_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's picture.",
+      "displayText": "That's picture.",
+      "style": "Calm confirming tone.",
+      "actingNotes": "02:17 — Maya nods affirming the answer."
+    },
+    "L36_s4_i3": {
+      "id": "L36_s4_i3",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "picture, take a picture, take a photo",
+      "displayText": "picture, take a picture, take a photo",
+      "style": "Smooth and natural phrasing connecting related terms.",
+      "actingNotes": "02:20 — Maya groups the picture phrases clearly."
+    },
+    "L36_s4_q4": {
+      "id": "L36_s4_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the want popcorn?",
+      "displayText": "Where's the want popcorn?",
+      "style": "Playful questioning tone.",
+      "actingNotes": "21:55 — Maya points toward the popcorn scene."
+    },
+    "L36_s4_ok4": {
+      "id": "L36_s4_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! want popcorn!! Good job!",
+      "displayText": "Here! want popcorn! Good job!",
+      "style": "Excited and cheerful praise.",
+      "actingNotes": "21:58 — Maya celebrates the correct answer."
+    },
+    "L36_s4_tap4": {
+      "id": "L36_s4_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's want popcorn.",
+      "displayText": "That's want popcorn.",
+      "style": "Reassuring affirmation.",
+      "actingNotes": "22:00 — Maya nods."
+    },
+    "L36_s4_i4": {
+      "id": "L36_s4_i4",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "want popcorn!",
+      "displayText": "want popcorn!",
+      "style": "Enthusiastic and clear vocabulary reinforcement.",
+      "actingNotes": "22:02 — Maya emphasizes want popcorn."
+    },
+    "L36_s4_q5": {
+      "id": "L36_s4_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the Maya wants them here?",
+      "displayText": "Where's the Maya wants them here?",
+      "style": "Curious and engaging question.",
+      "actingNotes": "21:30 — Maya looks toward the screen inquisitively."
+    },
+    "L36_s4_ok5": {
+      "id": "L36_s4_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! Maya wants them here!! Good job!",
+      "displayText": "Here! Maya wants them here! Good job!",
+      "style": "Warm, joyful celebration.",
+      "actingNotes": "21:33 — Maya claps happily."
+    },
+    "L36_s4_tap5": {
+      "id": "L36_s4_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's Maya wants them here.",
+      "displayText": "That's Maya wants them here.",
+      "style": "Calm, confirming tone.",
+      "actingNotes": "21:35 — Maya nods."
+    },
+    "L36_s4_i5": {
+      "id": "L36_s4_i5",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "Maya wants them here!",
+      "displayText": "Maya wants them here!",
+      "style": "Clear, expressive phrasing model.",
+      "actingNotes": "21:36 — Maya models the full phrase with warmth."
+    },
+    "L36_s5_main": {
+      "id": "L36_s5_main",
+      "role": "tpr",
+      "slideIdx": 5,
+      "spoken": "I WANT to take a picture of our class! <short pause> Wait, I DON’T want you to see this... <chuckle> haha, do you WANT to see it?!",
+      "displayText": "I WANT to take a picture of our class! Wait, I DON’T want you to see this... haha, do you WANT to see it?!",
+      "style": "Playful and dramatic. Shift from excited eagerness on WANT to a teasing whisper tone on DON'T want, ending with a bubbly chuckle.",
+      "actingNotes": "06:03 — Maya playfully covers her eyes then peeks through her fingers with a giggle."
+    },
+    "L36_s6_intro": {
+      "id": "L36_s6_intro",
+      "role": "review_intro",
+      "slideIdx": 6,
+      "spoken": "Picture, selfie, photographer, camera, take a picture, take a photo, want! <short pause> Bye guys, see you!",
+      "displayText": "Picture, selfie, photographer, camera, take a picture, take a photo, want! Bye guys, see you!",
+      "style": "Warm, affectionate wrap-up tone. Clear recap pace ending in a fond goodbye wave.",
+      "actingNotes": "22:15 — Maya smiles warmly and waves goodbye to the students."
+    },
+    "L36_s6_i0": {
+      "id": "L36_s6_i0",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "picture, take a picture, take a photo",
+      "displayText": "picture, take a picture, take a photo",
+      "style": "Clear, rhythmic review delivery.",
+      "actingNotes": "02:30 — Maya reviews picture phrases clearly."
+    },
+    "L36_s6_q0": {
+      "id": "L36_s6_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the picture?",
+      "displayText": "Where's the picture?",
+      "style": "Upbeat quiz prompt.",
+      "actingNotes": "02:32 — Maya prompts the review question."
+    },
+    "L36_s6_ok0": {
+      "id": "L36_s6_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! picture! Good job!",
+      "displayText": "Here! picture! Good job!",
+      "style": "Enthusiastic validation.",
+      "actingNotes": "02:35 — Maya celebrates success."
+    },
+    "L36_s6_tap0": {
+      "id": "L36_s6_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's picture.",
+      "displayText": "That's picture.",
+      "style": "Calm affirmation.",
+      "actingNotes": "02:36 — Maya nods."
+    },
+    "L36_s6_i1": {
+      "id": "L36_s6_i1",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "selfie",
+      "displayText": "selfie",
+      "style": "Playful review word.",
+      "actingNotes": "07:25 — Maya reviews selfie."
+    },
+    "L36_s6_q1": {
+      "id": "L36_s6_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the selfie?",
+      "displayText": "Where's the selfie?",
+      "style": "Inquiring tone.",
+      "actingNotes": "07:27 — Maya prompts selfie review."
+    },
+    "L36_s6_ok1": {
+      "id": "L36_s6_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! selfie! Good job!",
+      "displayText": "Here! selfie! Good job!",
+      "style": "Happy praise.",
+      "actingNotes": "07:30 — Maya smiles."
+    },
+    "L36_s6_tap1": {
+      "id": "L36_s6_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's selfie.",
+      "displayText": "That's selfie.",
+      "style": "Affirming tone.",
+      "actingNotes": "07:32 — Maya nods."
+    },
+    "L36_s6_i2": {
+      "id": "L36_s6_i2",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "photographer",
+      "displayText": "photographer",
+      "style": "Clear pronunciation model.",
+      "actingNotes": "09:05 — Maya reviews photographer."
+    },
+    "L36_s6_q2": {
+      "id": "L36_s6_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the photographer?",
+      "displayText": "Where's the photographer?",
+      "style": "Engaging prompt.",
+      "actingNotes": "09:08 — Maya queries the viewer."
+    },
+    "L36_s6_ok2": {
+      "id": "L36_s6_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! photographer! Good job!",
+      "displayText": "Here! photographer! Good job!",
+      "style": "Encouraging celebration.",
+      "actingNotes": "09:10 — Maya claps."
+    },
+    "L36_s6_tap2": {
+      "id": "L36_s6_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's photographer.",
+      "displayText": "That's photographer.",
+      "style": "Calm confirmation.",
+      "actingNotes": "09:12 — Maya nods."
+    },
+    "L36_s6_i3": {
+      "id": "L36_s6_i3",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "camera",
+      "displayText": "camera",
+      "style": "Clear review word.",
+      "actingNotes": "01:40 — Maya reviews camera."
+    },
+    "L36_s6_q3": {
+      "id": "L36_s6_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the camera?",
+      "displayText": "Where's the camera?",
+      "style": "Curious prompt.",
+      "actingNotes": "01:42 — Maya asks the review question."
+    },
+    "L36_s6_ok3": {
+      "id": "L36_s6_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! camera! Good job!",
+      "displayText": "Here! camera! Good job!",
+      "style": "Joyful praise.",
+      "actingNotes": "01:45 — Maya celebrates."
+    },
+    "L36_s6_tap3": {
+      "id": "L36_s6_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's camera.",
+      "displayText": "That's camera.",
+      "style": "Reassuring tone.",
+      "actingNotes": "01:47 — Maya nods."
+    },
+    "L36_s6_i4": {
+      "id": "L36_s6_i4",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "want",
+      "displayText": "want",
+      "style": "Earnest, clear review word.",
+      "actingNotes": "10:05 — Maya reviews want."
+    },
+    "L36_s6_q4": {
+      "id": "L36_s6_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the want?",
+      "displayText": "Where's the want?",
+      "style": "Engaging review prompt.",
+      "actingNotes": "10:08 — Maya prompts the viewer."
+    },
+    "L36_s6_ok4": {
+      "id": "L36_s6_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! want! Good job!",
+      "displayText": "Here! want! Good job!",
+      "style": "Enthusiastic celebration.",
+      "actingNotes": "10:11 — Maya beams with approval."
+    },
+    "L36_s6_tap4": {
+      "id": "L36_s6_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's want.",
+      "displayText": "That's want.",
+      "style": "Warm confirmation.",
+      "actingNotes": "10:13 — Maya nods approvingly."
+    }
+  }
+}

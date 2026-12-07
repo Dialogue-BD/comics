@@ -1,0 +1,759 @@
+{
+  "lessonId": "L29",
+  "youtubeId": "POjHEkIdaRQ",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:14:54Z",
+  "lessonSummary": "Lesson 29 covers sky, sun, moon, day and night, bright and dark, compound words like sunglasses and sunflowers, and greetings like good day and goodnight.",
+  "usageMetadata": {
+    "initial_input_tokens": 54587,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 48685
+      },
+      {
+        "modality": "text",
+        "tokens": 5902
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 54587,
+    "total_output_tokens": 6684,
+    "total_thought_tokens": 0,
+    "total_tokens": 61271,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03309,
+  "clips": {
+    "L29_s0_title": {
+      "id": "L29_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi <short pause> Today: DAY and NIGHT, <short pause> SUN and MOON, <short pause> BRIGHT and DARK!",
+      "displayText": "Hi! Today: DAY and NIGHT, SUN and MOON, BRIGHT and DARK!",
+      "style": "Warm, cheerful greeting with an inviting smile and energized pitch on contrasting pairs.",
+      "actingNotes": "00:00 — teacher wears orange glasses and pink shirt, shields eyes for bright then cups hands for dark with bright enthusiastic delivery"
+    },
+    "L29_s1_i0": {
+      "id": "L29_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "sky",
+      "displayText": "sky",
+      "style": "Clear, wide-eyed rising pitch pointing upward.",
+      "actingNotes": "03:25 — sweeps wide sky arc pointing up"
+    },
+    "L29_s1_i1": {
+      "id": "L29_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "DAY, <short pause> SUNLIGHT. <short pause> sun, <short pause> day, <short pause> daytime, <short pause> during the day",
+      "displayText": "DAY, SUNLIGHT. sun, day, daytime, during the day",
+      "style": "Bright, radiant voice with warm emphasis on sun and daytime.",
+      "actingNotes": "04:13 — forms glowing sun circle with glowing sun visuals"
+    },
+    "L29_s1_i2": {
+      "id": "L29_s1_i2",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "NIGHT, <short pause> MOONLIGHT. <short pause> moon, <short pause> night, <short pause> nighttime, <short pause> at night",
+      "displayText": "NIGHT, MOONLIGHT. moon, night, nighttime, at night",
+      "style": "Tender, cozy voice with a lower, gentle pitch.",
+      "actingNotes": "04:46 — curves C-moon with soft nighttime visuals"
+    },
+    "L29_s2_i0": {
+      "id": "L29_s2_i0",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "BRIGHT <short pause> bright. <short pause> Have a good day!",
+      "displayText": "BRIGHT! bright. Have a good day!",
+      "style": "Energetic, squinting posture with strong stress on BRIGHT.",
+      "actingNotes": "16:40 — shields eyes against bright sunshine with an upbeat tone"
+    },
+    "L29_s2_i1": {
+      "id": "L29_s2_i1",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "DARK <short pause> dark. <short pause> Goodnight!",
+      "displayText": "DARK! dark. Goodnight!",
+      "style": "Low, hushed, cozy tone.",
+      "actingNotes": "18:12 — lowers voice gently for dark and goodnight"
+    },
+    "L29_s3_q0": {
+      "id": "L29_s3_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where are the sunflowers?",
+      "displayText": "Where are the sunflowers?",
+      "style": "Curious, inviting tone with rising inflection on sunflowers.",
+      "actingNotes": "06:52 — tilts head with friendly searching gesture"
+    },
+    "L29_s3_ok0": {
+      "id": "L29_s3_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! <short pause> sunflowers! <short pause> Good job!",
+      "displayText": "Here! sunflowers! Good job!",
+      "style": "Enthusiastic confirmation with high, encouraging pitch.",
+      "actingNotes": "06:55 — gestures broadly to screen with bright smile"
+    },
+    "L29_s3_tap0": {
+      "id": "L29_s3_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's sunflowers.",
+      "displayText": "That's sunflowers.",
+      "style": "Affirming, clear instructional tone.",
+      "actingNotes": "06:58 — nods approvingly at sunflower field image"
+    },
+    "L29_s3_i0": {
+      "id": "L29_s3_i0",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "sunflowers",
+      "displayText": "sunflowers",
+      "style": "Bright, sunny articulation.",
+      "actingNotes": "07:00 — highlights single sunflower"
+    },
+    "L29_s3_q1": {
+      "id": "L29_s3_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where are the sunglasses?",
+      "displayText": "Where are the sunglasses?",
+      "style": "Playful, questioning tone.",
+      "actingNotes": "07:55 — points to sunglasses on screen"
+    },
+    "L29_s3_ok1": {
+      "id": "L29_s3_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! <short pause> sunglasses! <short pause> Good job!",
+      "displayText": "Here! sunglasses! Good job!",
+      "style": "Cheerfully upbeat reward tone.",
+      "actingNotes": "08:05 — gives thumbs up gesture"
+    },
+    "L29_s3_tap1": {
+      "id": "L29_s3_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's sunglasses.",
+      "displayText": "That's sunglasses.",
+      "style": "Clear, friendly confirmation.",
+      "actingNotes": "08:07 — points directly to graphic"
+    },
+    "L29_s3_i1": {
+      "id": "L29_s3_i1",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "sunglasses",
+      "displayText": "sunglasses",
+      "style": "Cool, confident tone.",
+      "actingNotes": "08:11 — adjusts imaginary sunglasses on face"
+    },
+    "L29_s3_q2": {
+      "id": "L29_s3_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the butterfly?",
+      "displayText": "Where's the butterfly?",
+      "style": "Inquisitive, fluttering tone.",
+      "actingNotes": "05:57 — smiles with gentle curiosity"
+    },
+    "L29_s3_ok2": {
+      "id": "L29_s3_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! <short pause> butterfly! <short pause> Good job!",
+      "displayText": "Here! butterfly! Good job!",
+      "style": "Delighted, bright affirmation.",
+      "actingNotes": "06:03 — flutters hands like wings"
+    },
+    "L29_s3_tap2": {
+      "id": "L29_s3_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's butterfly.",
+      "displayText": "That's butterfly.",
+      "style": "Friendly declarative tone.",
+      "actingNotes": "06:05 — points to butterfly image"
+    },
+    "L29_s3_i2": {
+      "id": "L29_s3_i2",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "butterfly",
+      "displayText": "butterfly",
+      "style": "Soft, light tone.",
+      "actingNotes": "06:08 — smiles warmly"
+    },
+    "L29_s3_q3": {
+      "id": "L29_s3_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the blacklight?",
+      "displayText": "Where's the blacklight?",
+      "style": "Mysterious, curious pitch.",
+      "actingNotes": "12:43 — gestures to blacklight graphic"
+    },
+    "L29_s3_ok3": {
+      "id": "L29_s3_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! <short pause> blacklight! <short pause> Good job!",
+      "displayText": "Here! blacklight! Good job!",
+      "style": "Energetic and validating.",
+      "actingNotes": "12:46 — nods affirmatively"
+    },
+    "L29_s3_tap3": {
+      "id": "L29_s3_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's blacklight.",
+      "displayText": "That's blacklight.",
+      "style": "Clear descriptive tone.",
+      "actingNotes": "12:48 — points to screen"
+    },
+    "L29_s3_i3": {
+      "id": "L29_s3_i3",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "blacklight",
+      "displayText": "blacklight",
+      "style": "Smooth and distinct.",
+      "actingNotes": "12:49 — holds up prop reference"
+    },
+    "L29_s3_q4": {
+      "id": "L29_s3_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the nightlight?",
+      "displayText": "Where's the nightlight?",
+      "style": "Cozy, questioning tone.",
+      "actingNotes": "12:51 — points to nightlight graphic"
+    },
+    "L29_s3_ok4": {
+      "id": "L29_s3_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! <short pause> nightlight! <short pause> Good job!",
+      "displayText": "Here! nightlight! Good job!",
+      "style": "Warm and encouraging.",
+      "actingNotes": "12:54 — smiles brightly"
+    },
+    "L29_s3_tap4": {
+      "id": "L29_s3_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's nightlight.",
+      "displayText": "That's nightlight.",
+      "style": "Clear, gentle declarative tone.",
+      "actingNotes": "12:56 — points to screen"
+    },
+    "L29_s3_i4": {
+      "id": "L29_s3_i4",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "nightlight",
+      "displayText": "nightlight",
+      "style": "Soft, reassuring pitch.",
+      "actingNotes": "12:58 — holds up nightlight object"
+    },
+    "L29_s3_q5": {
+      "id": "L29_s3_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the skylight?",
+      "displayText": "Where's the skylight?",
+      "style": "Upward-looking, curious tone.",
+      "actingNotes": "13:00 — looks up toward ceiling"
+    },
+    "L29_s3_ok5": {
+      "id": "L29_s3_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! <short pause> skylight! <short pause> Good job!",
+      "displayText": "Here! skylight! Good job!",
+      "style": "Upbeat and praising.",
+      "actingNotes": "13:04 — smiles and nods"
+    },
+    "L29_s3_tap5": {
+      "id": "L29_s3_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's skylight.",
+      "displayText": "That's skylight.",
+      "style": "Clear, helpful instructional tone.",
+      "actingNotes": "13:08 — points to skylight image"
+    },
+    "L29_s3_i5": {
+      "id": "L29_s3_i5",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "skylight",
+      "displayText": "skylight",
+      "style": "Bright, uplifting tone.",
+      "actingNotes": "13:12 — gestures upward"
+    },
+    "L29_s4_main": {
+      "id": "L29_s4_main",
+      "role": "scene",
+      "slideIdx": 4,
+      "spoken": "During the day, <short pause> the sun is in the sky! <short pause> We have SUNLIGHT! <short pause> At night, <short pause> the moon is in the sky! <short pause> We have MOONLIGHT! <short pause> Goodnight!",
+      "displayText": "During the day, the sun is in the sky! We have SUNLIGHT! At night, the moon is in the sky! We have MOONLIGHT! Goodnight!",
+      "style": "Expressive narrative flow transitioning from bright daytime energy to cozy nighttime calm.",
+      "actingNotes": "04:20 — sweeps hand across daytime visual then transitions to cozy moonlight setting"
+    },
+    "L29_s5_main": {
+      "id": "L29_s5_main",
+      "role": "tpr",
+      "slideIdx": 5,
+      "spoken": "The sun is bright, <short pause> DAYTIME! <short pause> Have a good day! <short pause> Now moon and stars, <short pause> NIGHTTIME! <short pause> Goodnight!",
+      "displayText": "The sun is bright, DAYTIME! Have a good day! Now moon and stars, NIGHTTIME! Goodnight!",
+      "style": "Fast-paced, playful energy encouraging quick physical responses.",
+      "actingNotes": "09:20 — alternates energetic morning stretch with cozy resting pose"
+    },
+    "L29_s6_intro": {
+      "id": "L29_s6_intro",
+      "role": "review_intro",
+      "slideIdx": 6,
+      "spoken": "Goodnight! <short pause> Have a good day! <short pause> Bye!",
+      "displayText": "Goodnight! Have a good day! Bye!",
+      "style": "Warm, affectionate closing wave with bright smiles.",
+      "actingNotes": "14:30 — waves goodbye happily with bright lighting"
+    },
+    "L29_s6_i0": {
+      "id": "L29_s6_i0",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "YouTuber",
+      "displayText": "YouTuber",
+      "style": "Clear, modern, enthusiastic introduction.",
+      "actingNotes": "02:08 — points to screen displaying a YouTuber"
+    },
+    "L29_s6_q0": {
+      "id": "L29_s6_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the YouTuber?",
+      "displayText": "Where's the YouTuber?",
+      "style": "Curious, inviting question.",
+      "actingNotes": "02:12 — gestures toward creator graphic"
+    },
+    "L29_s6_ok0": {
+      "id": "L29_s6_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> YouTuber! <short pause> Good job!",
+      "displayText": "Here! YouTuber! Good job!",
+      "style": "Enthusiastic reward tone.",
+      "actingNotes": "02:14 — smiles broadly with thumbs up"
+    },
+    "L29_s6_tap0": {
+      "id": "L29_s6_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's YouTuber.",
+      "displayText": "That's YouTuber.",
+      "style": "Clear declarative tone.",
+      "actingNotes": "02:16 — points to screen"
+    },
+    "L29_s6_i1": {
+      "id": "L29_s6_i1",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "sky",
+      "displayText": "sky",
+      "style": "Bright, uplifting tone.",
+      "actingNotes": "03:26 — points up toward sky image"
+    },
+    "L29_s6_q1": {
+      "id": "L29_s6_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the sky?",
+      "displayText": "Where's the sky?",
+      "style": "Inquisitive, friendly tone.",
+      "actingNotes": "03:30 — tilts head upward"
+    },
+    "L29_s6_ok1": {
+      "id": "L29_s6_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> sky! <short pause> Good job!",
+      "displayText": "Here! sky! Good job!",
+      "style": "Upbeat and encouraging.",
+      "actingNotes": "03:33 — nods cheerfully"
+    },
+    "L29_s6_tap1": {
+      "id": "L29_s6_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's sky.",
+      "displayText": "That's sky.",
+      "style": "Clear statement.",
+      "actingNotes": "03:35 — points to sky graphic"
+    },
+    "L29_s6_i2": {
+      "id": "L29_s6_i2",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "sun, <short pause> sunlight, <short pause> day, <short pause> daytime, <short pause> during the day, <short pause> Have a good day!",
+      "displayText": "sun, sunlight, day, daytime, during the day, Have a good day!",
+      "style": "Sunny, radiant pitch with warm friendly greeting.",
+      "actingNotes": "09:25 — smiles warmly while gesturing to sun visual"
+    },
+    "L29_s6_q2": {
+      "id": "L29_s6_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the sun?",
+      "displayText": "Where's the sun?",
+      "style": "Curious, searching tone.",
+      "actingNotes": "09:28 — looks toward sun icon"
+    },
+    "L29_s6_ok2": {
+      "id": "L29_s6_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> sun! <short pause> Good job!",
+      "displayText": "Here! sun! Good job!",
+      "style": "Delighted confirmation.",
+      "actingNotes": "09:31 — gives positive nod"
+    },
+    "L29_s6_tap2": {
+      "id": "L29_s6_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's sun.",
+      "displayText": "That's sun.",
+      "style": "Clear declarative tone.",
+      "actingNotes": "09:34 — points to sun image"
+    },
+    "L29_s6_i3": {
+      "id": "L29_s6_i3",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "moon, <short pause> moonlight, <short pause> night, <short pause> nighttime, <short pause> at night, <short pause> Goodnight!",
+      "displayText": "moon, moonlight, night, nighttime, at night, Goodnight!",
+      "style": "Cozy, lowered, gentle tone.",
+      "actingNotes": "09:36 — tilts head softly toward night scene"
+    },
+    "L29_s6_q3": {
+      "id": "L29_s6_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the moon?",
+      "displayText": "Where's the moon?",
+      "style": "Soft, questioning tone.",
+      "actingNotes": "09:38 — points to moon graphic"
+    },
+    "L29_s6_ok3": {
+      "id": "L29_s6_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> moon! <short pause> Good job!",
+      "displayText": "Here! moon! Good job!",
+      "style": "Warm, encouraging reward.",
+      "actingNotes": "09:41 — smiles gently"
+    },
+    "L29_s6_tap3": {
+      "id": "L29_s6_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's moon.",
+      "displayText": "That's moon.",
+      "style": "Gentle declarative statement.",
+      "actingNotes": "09:43 — points to screen"
+    },
+    "L29_s6_i4": {
+      "id": "L29_s6_i4",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "bright",
+      "displayText": "bright",
+      "style": "Vibrant, energized pitch.",
+      "actingNotes": "16:41 — shields eyes playfully"
+    },
+    "L29_s6_q4": {
+      "id": "L29_s6_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the bright?",
+      "displayText": "Where's the bright?",
+      "style": "Curious, searching tone.",
+      "actingNotes": "16:45 — gestures to bright light image"
+    },
+    "L29_s6_ok4": {
+      "id": "L29_s6_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> bright! <short pause> Good job!",
+      "displayText": "Here! bright! Good job!",
+      "style": "Upbeat confirmation.",
+      "actingNotes": "16:48 — nods with a smile"
+    },
+    "L29_s6_tap4": {
+      "id": "L29_s6_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's bright.",
+      "displayText": "That's bright.",
+      "style": "Clear confirmation tone.",
+      "actingNotes": "16:50 — points to screen"
+    },
+    "L29_s6_i5": {
+      "id": "L29_s6_i5",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "dark",
+      "displayText": "dark",
+      "style": "Low, hushed, mysterious tone.",
+      "actingNotes": "18:14 — softens voice for dark"
+    },
+    "L29_s6_q5": {
+      "id": "L29_s6_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the dark?",
+      "displayText": "Where's the dark?",
+      "style": "Quiet, curious question.",
+      "actingNotes": "18:16 — gestures to night scene"
+    },
+    "L29_s6_ok5": {
+      "id": "L29_s6_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> dark! <short pause> Good job!",
+      "displayText": "Here! dark! Good job!",
+      "style": "Encouraging reward tone.",
+      "actingNotes": "18:18 — smiles warmly"
+    },
+    "L29_s6_tap5": {
+      "id": "L29_s6_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's dark.",
+      "displayText": "That's dark.",
+      "style": "Clear statement.",
+      "actingNotes": "18:20 — points to screen"
+    },
+    "L29_s6_i6": {
+      "id": "L29_s6_i6",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "sunflowers",
+      "displayText": "sunflowers",
+      "style": "Bright, cheerful tone.",
+      "actingNotes": "06:53 — highlights sunflower graphic"
+    },
+    "L29_s6_q6": {
+      "id": "L29_s6_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where are the sunflowers?",
+      "displayText": "Where are the sunflowers?",
+      "style": "Friendly, inquisitive question.",
+      "actingNotes": "06:56 — tilts head smiling"
+    },
+    "L29_s6_ok6": {
+      "id": "L29_s6_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> sunflowers! <short pause> Good job!",
+      "displayText": "Here! sunflowers! Good job!",
+      "style": "Enthusiastic reward.",
+      "actingNotes": "06:59 — gives enthusiastic thumbs up"
+    },
+    "L29_s6_tap6": {
+      "id": "L29_s6_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's sunflowers.",
+      "displayText": "That's sunflowers.",
+      "style": "Clear declarative tone.",
+      "actingNotes": "07:01 — points to screen"
+    },
+    "L29_s6_i7": {
+      "id": "L29_s6_i7",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "sunglasses",
+      "displayText": "sunglasses",
+      "style": "Cool, confident pitch.",
+      "actingNotes": "07:56 — adjusts sunglasses"
+    },
+    "L29_s6_q7": {
+      "id": "L29_s6_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where are the sunglasses?",
+      "displayText": "Where are the sunglasses?",
+      "style": "Playful, questioning tone.",
+      "actingNotes": "08:00 — gestures to sunglasses graphic"
+    },
+    "L29_s6_ok7": {
+      "id": "L29_s6_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> sunglasses! <short pause> Good job!",
+      "displayText": "Here! sunglasses! Good job!",
+      "style": "Bright, encouraging reward.",
+      "actingNotes": "08:06 — nods affirmatively"
+    },
+    "L29_s6_tap7": {
+      "id": "L29_s6_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's sunglasses.",
+      "displayText": "That's sunglasses.",
+      "style": "Clear statement.",
+      "actingNotes": "08:08 — points to screen"
+    },
+    "L29_s6_i8": {
+      "id": "L29_s6_i8",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "butterfly",
+      "displayText": "butterfly",
+      "style": "Light, gentle tone.",
+      "actingNotes": "06:00 — flutters fingers"
+    },
+    "L29_s6_q8": {
+      "id": "L29_s6_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the butterfly?",
+      "displayText": "Where's the butterfly?",
+      "style": "Curious question.",
+      "actingNotes": "06:02 — points to butterfly image"
+    },
+    "L29_s6_ok8": {
+      "id": "L29_s6_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> butterfly! <short pause> Good job!",
+      "displayText": "Here! butterfly! Good job!",
+      "style": "Delighted affirmation.",
+      "actingNotes": "06:04 — smiles brightly"
+    },
+    "L29_s6_tap8": {
+      "id": "L29_s6_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's butterfly.",
+      "displayText": "That's butterfly.",
+      "style": "Friendly declarative tone.",
+      "actingNotes": "06:06 — points to screen"
+    },
+    "L29_s6_i9": {
+      "id": "L29_s6_i9",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "blacklight",
+      "displayText": "blacklight",
+      "style": "Smooth, distinct delivery.",
+      "actingNotes": "12:44 — holds up blacklight prop"
+    },
+    "L29_s6_q9": {
+      "id": "L29_s6_q9",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the blacklight?",
+      "displayText": "Where's the blacklight?",
+      "style": "Inquisitive tone.",
+      "actingNotes": "12:47 — gestures to graphic"
+    },
+    "L29_s6_ok9": {
+      "id": "L29_s6_ok9",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> blacklight! <short pause> Good job!",
+      "displayText": "Here! blacklight! Good job!",
+      "style": "Upbeat reward.",
+      "actingNotes": "12:49 — nods approvingly"
+    },
+    "L29_s6_tap9": {
+      "id": "L29_s6_tap9",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's blacklight.",
+      "displayText": "That's blacklight.",
+      "style": "Clear descriptive statement.",
+      "actingNotes": "12:50 — points to screen"
+    },
+    "L29_s6_i10": {
+      "id": "L29_s6_i10",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "nightlight",
+      "displayText": "nightlight",
+      "style": "Soft, cozy tone.",
+      "actingNotes": "12:52 — holds up nightlight"
+    },
+    "L29_s6_q10": {
+      "id": "L29_s6_q10",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the nightlight?",
+      "displayText": "Where's the nightlight?",
+      "style": "Gentle question.",
+      "actingNotes": "12:55 — points to nightlight image"
+    },
+    "L29_s6_ok10": {
+      "id": "L29_s6_ok10",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> nightlight! <short pause> Good job!",
+      "displayText": "Here! nightlight! Good job!",
+      "style": "Warm and encouraging.",
+      "actingNotes": "12:57 — smiles warmly"
+    },
+    "L29_s6_tap10": {
+      "id": "L29_s6_tap10",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's nightlight.",
+      "displayText": "That's nightlight.",
+      "style": "Clear declarative tone.",
+      "actingNotes": "12:59 — points to screen"
+    },
+    "L29_s6_i11": {
+      "id": "L29_s6_i11",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "skylight",
+      "displayText": "skylight",
+      "style": "Bright, uplifting tone.",
+      "actingNotes": "13:01 — gestures upward toward ceiling"
+    },
+    "L29_s6_q11": {
+      "id": "L29_s6_q11",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the skylight?",
+      "displayText": "Where's the skylight?",
+      "style": "Curious looking up gesture.",
+      "actingNotes": "13:05 — tilts head up"
+    },
+    "L29_s6_ok11": {
+      "id": "L29_s6_ok11",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "HERE! <short pause> skylight! <short pause> Good job!",
+      "displayText": "Here! skylight! Good job!",
+      "style": "Enthusiastic and praising.",
+      "actingNotes": "13:09 — smiles broadly"
+    },
+    "L29_s6_tap11": {
+      "id": "L29_s6_tap11",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's skylight.",
+      "displayText": "That's skylight.",
+      "style": "Clear statement.",
+      "actingNotes": "13:13 — points to screen"
+    }
+  }
+}

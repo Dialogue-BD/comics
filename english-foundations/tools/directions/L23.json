@@ -1,0 +1,678 @@
+{
+  "lessonId": "L23",
+  "youtubeId": "X1NjoFicqnE",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:14:14Z",
+  "lessonSummary": "Lesson 23 covers saying verbs (say / says), cute children vocabulary for animals and family members (bunny, doggy, kitty, horsy, birdy, fishy, mommy, daddy), countries and flags (United States, the UK, China, India, Mexico, Canada, Brazil, Colombia), and sports terminology differences between the US and the UK (soccer vs football).",
+  "usageMetadata": {
+    "initial_input_tokens": 59598,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 54386
+      },
+      {
+        "modality": "text",
+        "tokens": 5212
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 59598,
+    "total_output_tokens": 6105,
+    "total_thought_tokens": 0,
+    "total_tokens": 65703,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03314,
+  "clips": {
+    "L23_s0_title": {
+      "id": "L23_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi <short pause> Today: What do people SAY in the United States vs the UK? <short pause> Plus cute words and FLAGS!",
+      "displayText": "Hi! Today: What do people SAY in the United States vs the UK? Plus cute words and FLAGS!",
+      "style": "Warm, welcoming, and upbeat tone with an inviting smile and gentle rising inflection on questions.",
+      "actingNotes": "00:00 — smiles brightly, tilts head welcomingly, taps chin/lips outward on 'say'."
+    },
+    "L23_s1_i0": {
+      "id": "L23_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "Kids say: bunny <short pause> or bunny rabbit!",
+      "displayText": "Kids say: bunny or bunny rabbit!",
+      "style": "Friendly, expressive tone with playful elongation on cute terms.",
+      "actingNotes": "00:25 — speaks with tender playfulness while pointing to animal pictures."
+    },
+    "L23_s1_i1": {
+      "id": "L23_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "doggy or puppy dog <short pause> doggy <short pause> puppy dog",
+      "displayText": "doggy or puppy dog. doggy. puppy dog.",
+      "style": "Bright, encouraging tone with clear pronunciation and friendly emphasis.",
+      "actingNotes": "00:29 — nods gently with a warm smile on each cute pet term."
+    },
+    "L23_s1_i2": {
+      "id": "L23_s1_i2",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "kitty or kitty cat <short pause> kitty <short pause> kitty cat",
+      "displayText": "kitty or kitty cat. kitty. kitty cat.",
+      "style": "Soft, engaging voice with a cheerful cadence.",
+      "actingNotes": "00:32 — smiles warmly, maintaining eye contact with a gentle rhythm."
+    },
+    "L23_s1_i3": {
+      "id": "L23_s1_i3",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "horsy <short pause> birdy <short pause> fishy <short pause> horsy <short pause> birdy <short pause> fishy <short pause> mommy <short pause> daddy",
+      "displayText": "horsy, birdy, fishy. horsy. birdy. fishy. mommy. daddy.",
+      "style": "Warm, expressive pace with affectionate vocal color for family terms.",
+      "actingNotes": "00:35 — pats cheeks playfully on cute '-y' words."
+    },
+    "L23_s2_i0": {
+      "id": "L23_s2_i0",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "country <short pause> or countries",
+      "displayText": "country or countries",
+      "style": "Clear, educational tone with steady pacing and engaging projection.",
+      "actingNotes": "01:20 — gestures towards the globe map with an open hand."
+    },
+    "L23_s2_i1": {
+      "id": "L23_s2_i1",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "flag <short pause> United States",
+      "displayText": "flag. United States.",
+      "style": "Proud, clear delivery with emphasis on the nation name.",
+      "actingNotes": "01:23 — points to the US map graphic with an upbeat smile."
+    },
+    "L23_s2_i2": {
+      "id": "L23_s2_i2",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "the UK",
+      "displayText": "the UK",
+      "style": "Crisp, inviting pronunciation with friendly rising pitch.",
+      "actingNotes": "01:26 — gestures toward the UK flag graphic."
+    },
+    "L23_s3_q0": {
+      "id": "L23_s3_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where is China?",
+      "displayText": "Where is China?",
+      "style": "Inquisitive, playful tone with a rising pitch on the question.",
+      "actingNotes": "01:30 — tilts head with curiosity, pointing to the map."
+    },
+    "L23_s3_ok0": {
+      "id": "L23_s3_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "Here! <short pause> China! <short pause> Good job!",
+      "displayText": "Here! China! Good job!",
+      "style": "Enthusiastic and celebratory tone with high energy.",
+      "actingNotes": "01:33 — smiles brightly and claps hands lightly in praise."
+    },
+    "L23_s3_tap0": {
+      "id": "L23_s3_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's China.",
+      "displayText": "That's China.",
+      "style": "Affirming, clear educational tone.",
+      "actingNotes": "01:35 — nods approvingly at the highlighted map."
+    },
+    "L23_s3_i0": {
+      "id": "L23_s3_i0",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "China",
+      "displayText": "China",
+      "style": "Clear, direct beginner vocabulary pronunciation.",
+      "actingNotes": "01:36 — points clearly to the country label."
+    },
+    "L23_s3_q1": {
+      "id": "L23_s3_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where is India?",
+      "displayText": "Where is India?",
+      "style": "Playful, inquisitive tone with rising curiosity.",
+      "actingNotes": "01:38 — tilts head and gestures to the map region."
+    },
+    "L23_s3_ok1": {
+      "id": "L23_s3_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "Here! <short pause> India! <short pause> Good job!",
+      "displayText": "Here! India! Good job!",
+      "style": "Cheerful, celebratory voice with high warmth.",
+      "actingNotes": "01:40 — smiles warmly with encouraging hand gestures."
+    },
+    "L23_s3_tap1": {
+      "id": "L23_s3_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's India.",
+      "displayText": "That's India.",
+      "style": "Calm, affirming statement delivery.",
+      "actingNotes": "01:42 — nods with a satisfied smile."
+    },
+    "L23_s3_i1": {
+      "id": "L23_s3_i1",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "India",
+      "displayText": "India",
+      "style": "Clear, standard pronunciation.",
+      "actingNotes": "01:43 — points directly to the map."
+    },
+    "L23_s3_q2": {
+      "id": "L23_s3_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where is Mexico?",
+      "displayText": "Where is Mexico?",
+      "style": "Inquisitive, bright tone.",
+      "actingNotes": "01:45 — raises eyebrows with friendly curiosity."
+    },
+    "L23_s3_ok2": {
+      "id": "L23_s3_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "Here! <short pause> Mexico! <short pause> Good job!",
+      "displayText": "Here! Mexico! Good job!",
+      "style": "Upbeat and encouraging praise.",
+      "actingNotes": "01:47 — beams with approval and nods."
+    },
+    "L23_s3_tap2": {
+      "id": "L23_s3_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's Mexico.",
+      "displayText": "That's Mexico.",
+      "style": "Clear, affirming voice.",
+      "actingNotes": "01:49 — points steadily to the region."
+    },
+    "L23_s3_i2": {
+      "id": "L23_s3_i2",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "Mexico",
+      "displayText": "Mexico",
+      "style": "Crisp beginner vocabulary delivery.",
+      "actingNotes": "01:50 — maintains a pleasant, encouraging posture."
+    },
+    "L23_s3_q3": {
+      "id": "L23_s3_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where is Canada?",
+      "displayText": "Where is Canada?",
+      "style": "Friendly, inquisitive tone.",
+      "actingNotes": "01:52 — gestures toward northern North America."
+    },
+    "L23_s3_ok3": {
+      "id": "L23_s3_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "Here! <short pause> Canada! <short pause> Good job!",
+      "displayText": "Here! Canada! Good job!",
+      "style": "Enthusiastic and warm encouragement.",
+      "actingNotes": "01:54 — smiles brightly with an approving nod."
+    },
+    "L23_s3_tap3": {
+      "id": "L23_s3_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's Canada.",
+      "displayText": "That's Canada.",
+      "style": "Clear and affirming statement.",
+      "actingNotes": "01:56 — points clearly to the highlighted area."
+    },
+    "L23_s3_i3": {
+      "id": "L23_s3_i3",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "Canada",
+      "displayText": "Canada",
+      "style": "Standard, clear pronunciation.",
+      "actingNotes": "01:57 — smiles gently."
+    },
+    "L23_s3_q4": {
+      "id": "L23_s3_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where is Brazil?",
+      "displayText": "Where is Brazil?",
+      "style": "Inquisitive and engaging tone.",
+      "actingNotes": "01:59 — points to South America with curious expression."
+    },
+    "L23_s3_ok4": {
+      "id": "L23_s3_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "Here! <short pause> Brazil! <short pause> Good job!",
+      "displayText": "Here! Brazil! Good job!",
+      "style": "Celebratory and warm praise.",
+      "actingNotes": "02:01 — claps hands lightly with a big smile."
+    },
+    "L23_s3_tap4": {
+      "id": "L23_s3_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's Brazil.",
+      "displayText": "That's Brazil.",
+      "style": "Affirming and clear.",
+      "actingNotes": "02:03 — nods approvingly."
+    },
+    "L23_s3_i4": {
+      "id": "L23_s3_i4",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "Brazil",
+      "displayText": "Brazil",
+      "style": "Clear beginner pronunciation.",
+      "actingNotes": "02:04 — maintains eye contact with the viewer."
+    },
+    "L23_s3_q5": {
+      "id": "L23_s3_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the Colombia?",
+      "displayText": "Where's the Colombia?",
+      "style": "Playful, inquisitive question tone.",
+      "actingNotes": "02:06 — gestures inquiringly toward the map."
+    },
+    "L23_s3_ok5": {
+      "id": "L23_s3_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "Here! <short pause> Colombia! <short pause> Good job!",
+      "displayText": "Here! Colombia! Good job!",
+      "style": "Enthusiastic and encouraging praise.",
+      "actingNotes": "02:08 — beams with approval and nods."
+    },
+    "L23_s3_tap5": {
+      "id": "L23_s3_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's Colombia.",
+      "displayText": "That's Colombia.",
+      "style": "Clear affirming tone.",
+      "actingNotes": "02:10 — points to the country on screen."
+    },
+    "L23_s3_i5": {
+      "id": "L23_s3_i5",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "Colombia",
+      "displayText": "Colombia",
+      "style": "Standard clear pronunciation.",
+      "actingNotes": "02:12 — smiles gently."
+    },
+    "L23_s4_i0": {
+      "id": "L23_s4_i0",
+      "role": "contrast_item",
+      "slideIdx": 4,
+      "spoken": "In the US: <short pause> In the US, people say SOCCER!",
+      "displayText": "In the US:. In the US, people say SOCCER !",
+      "style": "Energetic, explanatory tone with strong emphasis on 'soccer'.",
+      "actingNotes": "02:15 — mimes a light kick with a playful smile."
+    },
+    "L23_s4_i1": {
+      "id": "L23_s4_i1",
+      "role": "contrast_item",
+      "slideIdx": 4,
+      "spoken": "US: soccer <short pause> UK: football",
+      "displayText": "US: soccer. UK: football.",
+      "style": "Contrasting, clear educational pace.",
+      "actingNotes": "02:18 — gestures between two imaginary sides to contrast terms."
+    },
+    "L23_s4_i2": {
+      "id": "L23_s4_i2",
+      "role": "contrast_item",
+      "slideIdx": 4,
+      "spoken": "In the US, THIS is football!",
+      "displayText": "In the US, THIS is football!",
+      "style": "Enthusiastic, emphatic tone with punchy stress on 'THIS'.",
+      "actingNotes": "02:21 — mimes throwing an American football pass with high energy."
+    },
+    "L23_s5_intro": {
+      "id": "L23_s5_intro",
+      "role": "review_intro",
+      "slideIdx": 5,
+      "spoken": "Great progress! <short pause> Tap any picture below to hear it again, or try Quick Practice.",
+      "displayText": "Great progress! Tap any picture below to hear it again, or try Quick Practice.",
+      "style": "Warm, encouraging, and supportive concluding tone.",
+      "actingNotes": "02:25 — smiles warmly at the camera with an inviting gesture."
+    },
+    "L23_s5_i0": {
+      "id": "L23_s5_i0",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "say <short pause> or says",
+      "displayText": "say or says",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "02:28 — points to the review word."
+    },
+    "L23_s5_q0": {
+      "id": "L23_s5_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the say?",
+      "displayText": "Where's the say?",
+      "style": "Playful quiz prompt with rising curiosity.",
+      "actingNotes": "02:30 — tilts head inquiringly."
+    },
+    "L23_s5_ok0": {
+      "id": "L23_s5_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> say! <short pause> Good job!",
+      "displayText": "Here! say! Good job!",
+      "style": "Enthusiastic and celebratory praise.",
+      "actingNotes": "02:32 — nods with an approving smile."
+    },
+    "L23_s5_tap0": {
+      "id": "L23_s5_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's say.",
+      "displayText": "That's say.",
+      "style": "Clear, affirming tone.",
+      "actingNotes": "02:34 — points to the correct choice."
+    },
+    "L23_s5_i1": {
+      "id": "L23_s5_i1",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "bunny <short pause> or bunny rabbit",
+      "displayText": "bunny or bunny rabbit",
+      "style": "Warm, friendly review tone.",
+      "actingNotes": "02:36 — smiles warmly."
+    },
+    "L23_s5_q1": {
+      "id": "L23_s5_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the bunny?",
+      "displayText": "Where's the bunny?",
+      "style": "Inquisitive and playful prompt.",
+      "actingNotes": "02:38 — raises eyebrows with friendly curiosity."
+    },
+    "L23_s5_ok1": {
+      "id": "L23_s5_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> bunny! <short pause> Good job!",
+      "displayText": "Here! bunny! Good job!",
+      "style": "Upbeat, celebratory praise.",
+      "actingNotes": "02:40 — claps hands lightly."
+    },
+    "L23_s5_tap1": {
+      "id": "L23_s5_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's bunny.",
+      "displayText": "That's bunny.",
+      "style": "Affirming statement.",
+      "actingNotes": "02:42 — points to the bunny image."
+    },
+    "L23_s5_i2": {
+      "id": "L23_s5_i2",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "doggy <short pause> or puppy dog",
+      "displayText": "doggy or puppy dog",
+      "style": "Friendly review delivery.",
+      "actingNotes": "02:44 — smiles with gentle enthusiasm."
+    },
+    "L23_s5_q2": {
+      "id": "L23_s5_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the doggy?",
+      "displayText": "Where's the doggy?",
+      "style": "Inquisitive quiz prompt.",
+      "actingNotes": "02:46 — tilts head playfully."
+    },
+    "L23_s5_ok2": {
+      "id": "L23_s5_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> doggy! <short pause> Good job!",
+      "displayText": "Here! doggy! Good job!",
+      "style": "Enthusiastic and warm praise.",
+      "actingNotes": "02:48 — nods approvingly."
+    },
+    "L23_s5_tap2": {
+      "id": "L23_s5_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's doggy.",
+      "displayText": "That's doggy.",
+      "style": "Clear, affirming tone.",
+      "actingNotes": "02:50 — points to the dog image."
+    },
+    "L23_s5_i3": {
+      "id": "L23_s5_i3",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "kitty <short pause> or kitty cat",
+      "displayText": "kitty or kitty cat",
+      "style": "Soft, engaging review tone.",
+      "actingNotes": "02:52 — smiles gently."
+    },
+    "L23_s5_q3": {
+      "id": "L23_s5_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the kitty?",
+      "displayText": "Where's the kitty?",
+      "style": "Playful quiz prompt.",
+      "actingNotes": "02:54 — gestures inquiringly."
+    },
+    "L23_s5_ok3": {
+      "id": "L23_s5_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> kitty! <short pause> Good job!",
+      "displayText": "Here! kitty! Good job!",
+      "style": "Upbeat, celebratory praise.",
+      "actingNotes": "02:56 — beams with approval."
+    },
+    "L23_s5_tap3": {
+      "id": "L23_s5_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's kitty.",
+      "displayText": "That's kitty.",
+      "style": "Affirming statement.",
+      "actingNotes": "02:58 — points to the cat image."
+    },
+    "L23_s5_i4": {
+      "id": "L23_s5_i4",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "horsy <short pause> birdy <short pause> fishy",
+      "displayText": "horsy, birdy, fishy",
+      "style": "Warm, cheerful review delivery.",
+      "actingNotes": "03:00 — nods with a pleasant smile."
+    },
+    "L23_s5_q4": {
+      "id": "L23_s5_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the horsy?",
+      "displayText": "Where's the horsy?",
+      "style": "Inquisitive quiz tone.",
+      "actingNotes": "03:02 — tilts head with curiosity."
+    },
+    "L23_s5_ok4": {
+      "id": "L23_s5_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> horsy! <short pause> Good job!",
+      "displayText": "Here! horsy! Good job!",
+      "style": "Enthusiastic and warm praise.",
+      "actingNotes": "03:04 — claps lightly with a big smile."
+    },
+    "L23_s5_tap4": {
+      "id": "L23_s5_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's horsy.",
+      "displayText": "That's horsy.",
+      "style": "Clear affirming tone.",
+      "actingNotes": "03:06 — points to the horse image."
+    },
+    "L23_s5_i5": {
+      "id": "L23_s5_i5",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "daddy <short pause> or mommy",
+      "displayText": "daddy or mommy",
+      "style": "Affectionate review tone.",
+      "actingNotes": "03:08 — smiles warmly."
+    },
+    "L23_s5_q5": {
+      "id": "L23_s5_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the daddy?",
+      "displayText": "Where's the daddy?",
+      "style": "Playful quiz prompt.",
+      "actingNotes": "03:10 — raises eyebrows inquiringly."
+    },
+    "L23_s5_ok5": {
+      "id": "L23_s5_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> daddy! <short pause> Good job!",
+      "displayText": "Here! daddy! Good job!",
+      "style": "Enthusiastic and celebratory praise.",
+      "actingNotes": "03:12 — nods approvingly."
+    },
+    "L23_s5_tap5": {
+      "id": "L23_s5_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's daddy.",
+      "displayText": "That's daddy.",
+      "style": "Affirming statement.",
+      "actingNotes": "03:14 — points to the daddy image."
+    },
+    "L23_s5_i6": {
+      "id": "L23_s5_i6",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "country <short pause> flag <short pause> United States <short pause> the UK",
+      "displayText": "country, flag, United States, the UK",
+      "style": "Clear educational review pace.",
+      "actingNotes": "03:16 — gestures toward the country and flag graphics."
+    },
+    "L23_s5_q6": {
+      "id": "L23_s5_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the country?",
+      "displayText": "Where's the country?",
+      "style": "Inquisitive quiz prompt.",
+      "actingNotes": "03:18 — tilts head with friendly curiosity."
+    },
+    "L23_s5_ok6": {
+      "id": "L23_s5_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> country! <short pause> Good job!",
+      "displayText": "Here! country! Good job!",
+      "style": "Celebratory and warm encouragement.",
+      "actingNotes": "03:20 — beams with approval."
+    },
+    "L23_s5_tap6": {
+      "id": "L23_s5_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's country.",
+      "displayText": "That's country.",
+      "style": "Clear affirming tone.",
+      "actingNotes": "03:22 — points to the country map."
+    },
+    "L23_s5_i7": {
+      "id": "L23_s5_i7",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "China <short pause> India <short pause> Mexico <short pause> Canada <short pause> Brazil <short pause> Colombia",
+      "displayText": "China, India, Mexico, Canada, Brazil, Colombia",
+      "style": "Clear review of country names.",
+      "actingNotes": "03:24 — gestures across the country map grid."
+    },
+    "L23_s5_q7": {
+      "id": "L23_s5_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is China?",
+      "displayText": "Where is China?",
+      "style": "Inquisitive quiz prompt.",
+      "actingNotes": "03:26 — points inquiringly to the map."
+    },
+    "L23_s5_ok7": {
+      "id": "L23_s5_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> China! <short pause> Good job!",
+      "displayText": "Here! China! Good job!",
+      "style": "Enthusiastic and warm praise.",
+      "actingNotes": "03:28 — nods approvingly."
+    },
+    "L23_s5_tap7": {
+      "id": "L23_s5_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's China.",
+      "displayText": "That's China.",
+      "style": "Clear affirming tone.",
+      "actingNotes": "03:30 — points directly to China."
+    },
+    "L23_s5_i8": {
+      "id": "L23_s5_i8",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "soccer <short pause> soccer ball <short pause> football",
+      "displayText": "soccer, soccer ball, football",
+      "style": "Enthusiastic review of sports terms.",
+      "actingNotes": "03:32 — mimes kicking a ball and throwing a pass."
+    },
+    "L23_s5_q8": {
+      "id": "L23_s5_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the soccer?",
+      "displayText": "Where's the soccer?",
+      "style": "Playful quiz prompt.",
+      "actingNotes": "03:34 — tilts head with curiosity."
+    },
+    "L23_s5_ok8": {
+      "id": "L23_s5_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! <short pause> soccer! <short pause> Good job!",
+      "displayText": "Here! soccer! Good job!",
+      "style": "Celebratory and warm encouragement.",
+      "actingNotes": "03:36 — beams with approval and claps lightly."
+    },
+    "L23_s5_tap8": {
+      "id": "L23_s5_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's soccer.",
+      "displayText": "That's soccer.",
+      "style": "Final affirming statement with a warm smile.",
+      "actingNotes": "03:38 — points to the soccer ball image and waves goodbye warmly."
+    }
+  }
+}

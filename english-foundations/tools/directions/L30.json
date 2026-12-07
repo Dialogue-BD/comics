@@ -1,0 +1,435 @@
+{
+  "lessonId": "L30",
+  "youtubeId": "NEkJzL09taw",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:14:53Z",
+  "lessonSummary": "Lesson 30 introduces stop, go, and come, along with color shades, sky blue, sneakers, nets, and O-vowel sounds.",
+  "usageMetadata": {
+    "initial_input_tokens": 57373,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 53525
+      },
+      {
+        "modality": "text",
+        "tokens": 3848
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 57373,
+    "total_output_tokens": 3812,
+    "total_thought_tokens": 0,
+    "total_tokens": 61185,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.02674,
+  "clips": {
+    "L30_s0_title": {
+      "id": "L30_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! COME! GO! STOP! Today we move, check lights and colors, and hear how O sounds!",
+      "displayText": "Hi! COME! GO! STOP! Today we move, check lights and colors, and hear how O sounds!",
+      "style": "Bright, warm, and inviting welcoming tone with energetic peaks on action words.",
+      "actingNotes": "00:00 — Maya smiles warmly at the camera, gesturing welcomingly."
+    },
+    "L30_s1_main": {
+      "id": "L30_s1_main",
+      "role": "tpr",
+      "slideIdx": 1,
+      "spoken": "This is a STOPLIGHT! Red means STOP! Green means GO! And this red octagon is a STOP SIGN! Stop! Now watch me: COME! Come here! GO! Go there! Stop, go, come!",
+      "displayText": "This is a STOPLIGHT! Red means STOP! Green means GO! And this red octagon is a STOP SIGN! Stop! Now watch me: COME! Come here! GO! Go there! Stop, go, come!",
+      "style": "Enthusiastic and clear teaching voice, emphasizing stop, go, and come with corresponding hand gestures.",
+      "actingNotes": "09:24 — Maya demonstrates stop and go with enthusiastic physical gestures."
+    },
+    "L30_s2_i0": {
+      "id": "L30_s2_i0",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "DARK, BRIGHT, LIGHT. dark colors. bright colors. light colors.",
+      "displayText": "DARK, BRIGHT, LIGHT. dark colors. bright colors. light colors.",
+      "style": "Clear, distinct articulation with contrasting tones for dark, bright, and light.",
+      "actingNotes": "02:29 — Maya gestures across color swatch examples."
+    },
+    "L30_s2_i1": {
+      "id": "L30_s2_i1",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "sky blue",
+      "displayText": "sky blue",
+      "style": "Soft, airy, and bright tone matching the color concept.",
+      "actingNotes": "04:25 — Maya points toward sky blue color samples."
+    },
+    "L30_s2_i2": {
+      "id": "L30_s2_i2",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "tennis shoes means sneakers",
+      "displayText": "tennis shoes means sneakers",
+      "style": "Friendly and conversational tone explaining vocabulary equivalence.",
+      "actingNotes": "06:58 — Maya holds up shoes while comparing terms."
+    },
+    "L30_s3_i0": {
+      "id": "L30_s3_i0",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "FISH plus NET. fishing net",
+      "displayText": "FISH plus NET. fishing net",
+      "style": "Playful and descriptive tone building up compound words.",
+      "actingNotes": "08:23 — Maya demonstrates casting a fishing net."
+    },
+    "L30_s3_i1": {
+      "id": "L30_s3_i1",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "BUTTERFLY plus NET. butterfly net",
+      "displayText": "BUTTERFLY plus NET. butterfly net",
+      "style": "Light and curious tone with an upbeat swoop.",
+      "actingNotes": "08:48 — Maya swings an imaginary butterfly net."
+    },
+    "L30_s3_i2": {
+      "id": "L30_s3_i2",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "HOCKEY plus NET. hockey net",
+      "displayText": "HOCKEY plus NET. hockey net",
+      "style": "Active and athletic tone.",
+      "actingNotes": "07:59 — Maya mimics hockey stick movements."
+    },
+    "L30_s4_r0": {
+      "id": "L30_s4_r0",
+      "role": "matrix_row",
+      "slideIdx": 4,
+      "spoken": "STOP. not. hockey. hot. box. dog.",
+      "displayText": "STOP. not. hockey. hot. box. dog.",
+      "style": "Clear vowel pronunciation with a wide, dropped jaw feel on the short o sound.",
+      "actingNotes": "21:18 — Maya enunciates clearly, pointing to the stop vowel row."
+    },
+    "L30_s4_r1": {
+      "id": "L30_s4_r1",
+      "role": "matrix_row",
+      "slideIdx": 4,
+      "spoken": "GO. don't. no. cold. old. phone.",
+      "displayText": "GO. don't. no. cold. old. phone.",
+      "style": "Rounded, smooth vowel tone emphasizing the long o sound.",
+      "actingNotes": "21:55 — Maya rounds her lips playfully for the go sound."
+    },
+    "L30_s4_r2": {
+      "id": "L30_s4_r2",
+      "role": "matrix_row",
+      "slideIdx": 4,
+      "spoken": "COME. sun. does. color. mother. love.",
+      "displayText": "COME. sun. does. color. mother. love.",
+      "style": "Warm, relaxed vocal production for the short u sound.",
+      "actingNotes": "22:03 — Maya tilts her head with a gentle smile."
+    },
+    "L30_s4_r3": {
+      "id": "L30_s4_r3",
+      "role": "matrix_row",
+      "slideIdx": 4,
+      "spoken": "DO. two. shoe. too. who. food.",
+      "displayText": "DO. two. shoe. too. who. food.",
+      "style": "Puckered, crisp tone highlighting the oo sound.",
+      "actingNotes": "22:25 — Maya rounds her lips tightly for the do sound."
+    },
+    "L30_s5_intro": {
+      "id": "L30_s5_intro",
+      "role": "review_intro",
+      "slideIdx": 5,
+      "spoken": "Dark colors, bright colors, light colors, sky blue, sneakers, fishing net, butterfly net, stop, go, come, stoplight, stop sign! Bye!",
+      "displayText": "Dark colors, bright colors, light colors, sky blue, sneakers, fishing net, butterfly net, stop, go, come, stoplight, stop sign! Bye!",
+      "style": "Upbeat, summary review tone with a cheerful farewell.",
+      "actingNotes": "22:28 — Maya waves goodbye warmly with a bright smile."
+    },
+    "L30_s5_i0": {
+      "id": "L30_s5_i0",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "stop or stop sign",
+      "displayText": "stop or stop sign",
+      "style": "Clear, prompting tone.",
+      "actingNotes": "09:24 — Maya points to the stop sign graphic."
+    },
+    "L30_s5_q0": {
+      "id": "L30_s5_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Find: stop!",
+      "displayText": "Find: stop!",
+      "style": "Encouraging, inquisitive prompt.",
+      "actingNotes": "09:25 — Maya tilts her head inquiringly."
+    },
+    "L30_s5_ok0": {
+      "id": "L30_s5_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! stop! Good job!",
+      "displayText": "Here! stop! Good job!",
+      "style": "Celebratory and affirming confirmation.",
+      "actingNotes": "09:28 — Maya smiles brightly and nods."
+    },
+    "L30_s5_tap0": {
+      "id": "L30_s5_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's stop.",
+      "displayText": "That's stop.",
+      "style": "Reassuring, informative tone.",
+      "actingNotes": "09:30 — Maya points affirmatively."
+    },
+    "L30_s5_i1": {
+      "id": "L30_s5_i1",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "go or stoplight",
+      "displayText": "go or stoplight",
+      "style": "Upbeat and clear.",
+      "actingNotes": "11:34 — Maya gestures toward the options."
+    },
+    "L30_s5_q1": {
+      "id": "L30_s5_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Find: go!",
+      "displayText": "Find: go!",
+      "style": "Playful challenge prompt.",
+      "actingNotes": "11:35 — Maya smiles with rising inflection."
+    },
+    "L30_s5_ok1": {
+      "id": "L30_s5_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! go! Good job!",
+      "displayText": "Here! go! Good job!",
+      "style": "Delighted praise.",
+      "actingNotes": "11:38 — Maya claps gently."
+    },
+    "L30_s5_tap1": {
+      "id": "L30_s5_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's go.",
+      "displayText": "That's go.",
+      "style": "Friendly confirmation.",
+      "actingNotes": "11:40 — Maya nods encouragingly."
+    },
+    "L30_s5_i2": {
+      "id": "L30_s5_i2",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "come",
+      "displayText": "come",
+      "style": "Welcoming, inviting tone.",
+      "actingNotes": "16:13 — Maya beckons toward herself."
+    },
+    "L30_s5_q2": {
+      "id": "L30_s5_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Find: come!",
+      "displayText": "Find: come!",
+      "style": "Enthusiastic prompt.",
+      "actingNotes": "16:14 — Maya gestures warmly."
+    },
+    "L30_s5_ok2": {
+      "id": "L30_s5_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! come! Good job!",
+      "displayText": "Here! come! Good job!",
+      "style": "Warm, cheerful validation.",
+      "actingNotes": "16:16 — Maya beams with approval."
+    },
+    "L30_s5_tap2": {
+      "id": "L30_s5_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's come.",
+      "displayText": "That's come.",
+      "style": "Clear, affirming statement.",
+      "actingNotes": "16:18 — Maya nods."
+    },
+    "L30_s5_i3": {
+      "id": "L30_s5_i3",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "dark, bright, light colors",
+      "displayText": "dark, bright, light colors",
+      "style": "Explanatory and structured tone.",
+      "actingNotes": "02:29 — Maya points across color swatches."
+    },
+    "L30_s5_q3": {
+      "id": "L30_s5_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the dark?",
+      "displayText": "Where's the dark?",
+      "style": "Curious, searching tone.",
+      "actingNotes": "02:30 — Maya tilts her head inquiringly."
+    },
+    "L30_s5_ok3": {
+      "id": "L30_s5_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! dark! Good job!",
+      "displayText": "Here! dark! Good job!",
+      "style": "Encouraging affirmation.",
+      "actingNotes": "02:32 — Maya points directly to the dark swatch."
+    },
+    "L30_s5_tap3": {
+      "id": "L30_s5_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's dark.",
+      "displayText": "That's dark.",
+      "style": "Calm, confirmatory tone.",
+      "actingNotes": "02:34 — Maya nods."
+    },
+    "L30_s5_i4": {
+      "id": "L30_s5_i4",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "sky blue",
+      "displayText": "sky blue",
+      "style": "Soft, airy tone.",
+      "actingNotes": "04:00 — Maya gestures toward the sky blue example."
+    },
+    "L30_s5_q4": {
+      "id": "L30_s5_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the sky blue?",
+      "displayText": "Where's the sky blue?",
+      "style": "Inquisitive, gentle prompt.",
+      "actingNotes": "04:02 — Maya raises her eyebrows playfully."
+    },
+    "L30_s5_ok4": {
+      "id": "L30_s5_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! sky blue! Good job!",
+      "displayText": "Here! sky blue! Good job!",
+      "style": "Delighted praise.",
+      "actingNotes": "04:04 — Maya smiles warmly."
+    },
+    "L30_s5_tap4": {
+      "id": "L30_s5_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's sky blue.",
+      "displayText": "That's sky blue.",
+      "style": "Affirming statement.",
+      "actingNotes": "04:06 — Maya nods approvingly."
+    },
+    "L30_s5_i5": {
+      "id": "L30_s5_i5",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "sneakers",
+      "displayText": "sneakers",
+      "style": "Upbeat, casual tone.",
+      "actingNotes": "05:01 — Maya holds up the blue shoes."
+    },
+    "L30_s5_q5": {
+      "id": "L30_s5_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where are the sneakers?",
+      "displayText": "Where are the sneakers?",
+      "style": "Curious, engaging prompt.",
+      "actingNotes": "05:03 — Maya looks at the shoes playfully."
+    },
+    "L30_s5_ok5": {
+      "id": "L30_s5_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! sneakers! Good job!",
+      "displayText": "Here! sneakers! Good job!",
+      "style": "Enthusiastic confirmation.",
+      "actingNotes": "05:05 — Maya smiles brightly."
+    },
+    "L30_s5_tap5": {
+      "id": "L30_s5_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's sneakers.",
+      "displayText": "That's sneakers.",
+      "style": "Friendly affirmation.",
+      "actingNotes": "05:07 — Maya nods."
+    },
+    "L30_s5_i6": {
+      "id": "L30_s5_i6",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "fishing net",
+      "displayText": "fishing net",
+      "style": "Descriptive and active tone.",
+      "actingNotes": "08:05 — Maya gestures toward the fishing net scene."
+    },
+    "L30_s5_q6": {
+      "id": "L30_s5_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Find: fishing net!",
+      "displayText": "Find: fishing net!",
+      "style": "Engaging, playful prompt.",
+      "actingNotes": "08:08 — Maya gestures inquiringly."
+    },
+    "L30_s5_ok6": {
+      "id": "L30_s5_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! fishing net! Good job!",
+      "displayText": "Here! fishing net! Good job!",
+      "style": "Affirming and cheerful.",
+      "actingNotes": "08:11 — Maya nods with a smile."
+    },
+    "L30_s5_tap6": {
+      "id": "L30_s5_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's fishing net.",
+      "displayText": "That's fishing net.",
+      "style": "Clear confirmation.",
+      "actingNotes": "08:14 — Maya points affirmatively."
+    },
+    "L30_s5_i7": {
+      "id": "L30_s5_i7",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "butterfly net",
+      "displayText": "butterfly net",
+      "style": "Light and curious tone.",
+      "actingNotes": "08:45 — Maya holds up the butterfly net prop."
+    },
+    "L30_s5_q7": {
+      "id": "L30_s5_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the butterfly net?",
+      "displayText": "Where's the butterfly net?",
+      "style": "Inquisitive, playful prompt.",
+      "actingNotes": "08:48 — Maya tilts her head with a smile."
+    },
+    "L30_s5_ok7": {
+      "id": "L30_s5_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! butterfly net! Good job!",
+      "displayText": "Here! butterfly net! Good job!",
+      "style": "Enthusiastic and warm praise.",
+      "actingNotes": "08:50 — Maya beams brightly."
+    },
+    "L30_s5_tap7": {
+      "id": "L30_s5_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's butterfly net.",
+      "displayText": "That's butterfly net.",
+      "style": "Satisfied, friendly confirmation.",
+      "actingNotes": "08:52 — Maya nods approvingly."
+    }
+  }
+}

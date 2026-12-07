@@ -1,0 +1,669 @@
+{
+  "lessonId": "L12",
+  "youtubeId": "19m-7cw3_Xk",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:13:14Z",
+  "lessonSummary": "Lesson 12 covers pronouns he, she, it, they, descriptive terms like pregnant, and nouns such as apple, juice, pizza, and elephant, alongside core verbs eat, watch, shop, and ride.",
+  "usageMetadata": {
+    "initial_input_tokens": 65231,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 59763
+      },
+      {
+        "modality": "text",
+        "tokens": 5468
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 65231,
+    "total_output_tokens": 6395,
+    "total_thought_tokens": 0,
+    "total_tokens": 71626,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03556,
+  "clips": {
+    "L12_s0_title": {
+      "id": "L12_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! <short pause> I am Maya. <short pause> Today Maya has big news, <short pause> AND we learn he, she, it, they, apple, pizza, juice, and elephant!",
+      "displayText": "Hi! I'm Maya. Today Maya has big news, AND we learn he, she, it, they, apple, pizza, juice, and elephant!",
+      "style": "Warm, welcoming, and high-energy tone with bright pitch and inviting smile.",
+      "actingNotes": "00:00 — Maya waves warmly to the camera with a bright smile, setting an enthusiastic tone for the lesson."
+    },
+    "L12_s1_main": {
+      "id": "L12_s1_main",
+      "role": "scene",
+      "slideIdx": 1,
+      "spoken": "Look at Maya! <short pause> Maya has a baby in there! <short pause> Maya says: I AM PREGNANT! <short pause> She is pregnant! <short pause> She is pregnant! <short pause> Now point to Sam: <short pause> Is Sam pregnant? <short pause> NO! <short pause> HE is NOT pregnant! <short pause> Am I pregnant? <short pause> No, <short pause> I am NOT pregnant! <short pause> Maya IS pregnant!",
+      "displayText": "Look at Maya! Maya has a baby in there! Maya says: I'M PREGNANT! She is pregnant! She's pregnant! Now point to Sam: Is Sam pregnant? NO! HE is not pregnant! Am I pregnant? No, I'm NOT pregnant! Maya IS pregnant!",
+      "style": "Playful, expressive voice with exaggerated surprise and gentle self-touch on the tummy.",
+      "actingNotes": "00:40 — Maya cradles her belly smiling, then shakes her head playfully with strong contrast stress on 'HE' and 'NOT'."
+    },
+    "L12_s2_i0": {
+      "id": "L12_s2_i0",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "HE, <short pause> HE IS. <short pause> Sam. <short pause> He is a man.",
+      "displayText": "HE, HE'S. Sam. He's a man.",
+      "style": "Clear, crisp, rising instructional tone pointing towards the male volunteer.",
+      "actingNotes": "02:14 — Maya points clearly to the left toward a male avatar with a confident, friendly nod."
+    },
+    "L12_s2_i1": {
+      "id": "L12_s2_i1",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "SHE, <short pause> SHE IS. <short pause> Maya. <short pause> She is a woman.",
+      "displayText": "SHE, SHE'S. Maya. She's a woman.",
+      "style": "Bright, encouraging voice highlighting the feminine pronoun.",
+      "actingNotes": "02:21 — Maya gestures to herself with an open palm, emphasizing 'SHE'."
+    },
+    "L12_s2_i2": {
+      "id": "L12_s2_i2",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "IT, <short pause> IT IS. <short pause> Phone. <short pause> It is a phone.",
+      "displayText": "IT, IT'S. Phone. It's a phone.",
+      "style": "Matter-of-fact, sharp pronunciation with an inquiring lift.",
+      "actingNotes": "02:29 — Maya points down toward an inanimate object icon on screen."
+    },
+    "L12_s2_i3": {
+      "id": "L12_s2_i3",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "THEY, <short pause> THEY ARE. <short pause> People. <short pause> They are people.",
+      "displayText": "THEY, THEY'RE. People. They're people.",
+      "style": "Broad, sweeping hand gesture with an inclusive, welcoming vocal tone.",
+      "actingNotes": "03:25 — Maya sweeps both hands outwards to indicate a group of people."
+    },
+    "L12_s3_i0": {
+      "id": "L12_s3_i0",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "apple",
+      "displayText": "apple",
+      "style": "Crisp, bright vocabulary delivery with a cheerful inflection.",
+      "actingNotes": "07:26 — Maya holds up a real apple near her cheek with a wide smile."
+    },
+    "L12_s3_i1": {
+      "id": "L12_s3_i1",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "juice",
+      "displayText": "juice",
+      "style": "Upbeat, refreshing tone with a lingering vowel sound.",
+      "actingNotes": "06:30 — Maya points to a glass of orange juice, smiling eagerly."
+    },
+    "L12_s3_i2": {
+      "id": "L12_s3_i2",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "pizza",
+      "displayText": "pizza",
+      "style": "Enthusiastic, fun pronunciation with high energy.",
+      "actingNotes": "13:08 — Maya's eyes widen playfully as she introduces pizza."
+    },
+    "L12_s3_i3": {
+      "id": "L12_s3_i3",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "elephant",
+      "displayText": "elephant",
+      "style": "Playful, deep rounded vowels with a gentle chuckle.",
+      "actingNotes": "22:28 — Maya mimics a trunk with her arm while pronouncing elephant."
+    },
+    "L12_s4_left": {
+      "id": "L12_s4_left",
+      "role": "compound_left",
+      "slideIdx": 4,
+      "spoken": "Look! <short pause> apple, <short pause> juice, <short pause> pizza.",
+      "displayText": "Look! apple, juice, pizza.",
+      "style": "Curious, guiding pace inviting the learner to combine items.",
+      "actingNotes": "20:37 — Maya gestures across her open palm presenting the base items."
+    },
+    "L12_s4_right": {
+      "id": "L12_s4_right",
+      "role": "compound_right",
+      "slideIdx": 4,
+      "spoken": "And tree, <short pause> juice, <short pause> box.",
+      "displayText": "And tree, juice, box.",
+      "style": "Upbeat continuation tone building anticipation.",
+      "actingNotes": "20:41 — Maya nods encouragingly while pointing to the right side of the screen."
+    },
+    "L12_s4_res": {
+      "id": "L12_s4_res",
+      "role": "compound_result",
+      "slideIdx": 4,
+      "spoken": "Yes! <short pause> Put them together: <short pause> apple tree. <short pause> apple juice. <short pause> juice box. <short pause> pizza box. <short pause> flowering!",
+      "displayText": "Yes! Put them together: apple tree. apple juice. juice box. pizza box. flowering!",
+      "style": "Triumphant, energetic tone celebrating compound formations.",
+      "actingNotes": "20:45 — Maya claps her hands together lightly with a delighted smile."
+    },
+    "L12_s5_q0": {
+      "id": "L12_s5_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the apple tree?",
+      "displayText": "Where's the apple tree?",
+      "style": "Inquiring, playful rising intonation inviting selection.",
+      "actingNotes": "08:16 — Maya tilts her head with curious expectation."
+    },
+    "L12_s5_ok0": {
+      "id": "L12_s5_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> Apple tree! <short pause> Good job!",
+      "displayText": "Here! apple tree! Good job!",
+      "style": "High-energy, congratulatory voice with strong approval.",
+      "actingNotes": "08:19 — Maya points firmly at the correct image with a proud smile."
+    },
+    "L12_s5_tap0": {
+      "id": "L12_s5_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is apple tree.",
+      "displayText": "That's apple tree.",
+      "style": "Affirming, steady instructional statement.",
+      "actingNotes": "08:21 — Maya nods approvingly at the screen."
+    },
+    "L12_s5_i0": {
+      "id": "L12_s5_i0",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "apple tree",
+      "displayText": "apple tree",
+      "style": "Clear, standard vocabulary presentation.",
+      "actingNotes": "08:18 — Maya gestures toward the apple tree image."
+    },
+    "L12_s5_q1": {
+      "id": "L12_s5_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the apple juice?",
+      "displayText": "Where's the apple juice?",
+      "style": "Bright, inquiring tone.",
+      "actingNotes": "09:07 — Maya gestures toward the juice options with a curious tilt."
+    },
+    "L12_s5_ok1": {
+      "id": "L12_s5_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> Apple juice! <short pause> Good job!",
+      "displayText": "Here! apple juice! Good job!",
+      "style": "Enthusiastic affirmation.",
+      "actingNotes": "09:10 — Maya points sharply at the apple juice glass."
+    },
+    "L12_s5_tap1": {
+      "id": "L12_s5_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is apple juice.",
+      "displayText": "That's apple juice.",
+      "style": "Calm, confirmatory tone.",
+      "actingNotes": "09:12 — Maya nods with a warm smile."
+    },
+    "L12_s5_i1": {
+      "id": "L12_s5_i1",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "apple juice",
+      "displayText": "apple juice",
+      "style": "Clear, distinct pronunciation.",
+      "actingNotes": "09:09 — Maya highlights the apple juice carton on screen."
+    },
+    "L12_s5_q2": {
+      "id": "L12_s5_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the juice box?",
+      "displayText": "Where's the juice box?",
+      "style": "Playful questioning tone.",
+      "actingNotes": "07:11 — Maya taps her chin in mock search."
+    },
+    "L12_s5_ok2": {
+      "id": "L12_s5_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> Juice box! <short pause> Good job!",
+      "displayText": "Here! juice box! Good job!",
+      "style": "Upbeat, encouraging praise.",
+      "actingNotes": "07:14 — Maya points directly at the juice box illustration."
+    },
+    "L12_s5_tap2": {
+      "id": "L12_s5_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is juice box.",
+      "displayText": "That's juice box.",
+      "style": "Steady confirmation.",
+      "actingNotes": "07:16 — Maya smiles warmly at the viewer."
+    },
+    "L12_s5_i2": {
+      "id": "L12_s5_i2",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "juice box",
+      "displayText": "juice box",
+      "style": "Crisp and clear articulation.",
+      "actingNotes": "07:12 — Maya presents the juice box image."
+    },
+    "L12_s5_q3": {
+      "id": "L12_s5_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the pizza box?",
+      "displayText": "Where's the pizza box?",
+      "style": "Inquiring, musical tone.",
+      "actingNotes": "13:42 — Maya gestures toward the pizza box."
+    },
+    "L12_s5_ok3": {
+      "id": "L12_s5_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> Pizza box! <short pause> Good job!",
+      "displayText": "Here! pizza box! Good job!",
+      "style": "Enthusiastic validation.",
+      "actingNotes": "13:45 — Maya beams and points to the correct box."
+    },
+    "L12_s5_tap3": {
+      "id": "L12_s5_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is pizza box.",
+      "displayText": "That's pizza box.",
+      "style": "Calm, affirmative tone.",
+      "actingNotes": "13:47 — Maya nods gently."
+    },
+    "L12_s5_i3": {
+      "id": "L12_s5_i3",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "pizza box",
+      "displayText": "pizza box",
+      "style": "Clear, friendly presentation.",
+      "actingNotes": "13:43 — Maya holds out her hand toward the graphic."
+    },
+    "L12_s5_q4": {
+      "id": "L12_s5_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the elephant?",
+      "displayText": "Where's the elephant?",
+      "style": "Playful, stretched vowel curiosity.",
+      "actingNotes": "22:33 — Maya tilts her head with an excited smile."
+    },
+    "L12_s5_ok4": {
+      "id": "L12_s5_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> Elephant! <short pause> Good job!",
+      "displayText": "Here! elephant! Good job!",
+      "style": "Excited celebratory tone.",
+      "actingNotes": "22:36 — Maya points enthusiastically at the elephant picture."
+    },
+    "L12_s5_tap4": {
+      "id": "L12_s5_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is elephant.",
+      "displayText": "That's elephant.",
+      "style": "Warm confirmation.",
+      "actingNotes": "22:38 — Maya nods with a satisfied smile."
+    },
+    "L12_s5_i4": {
+      "id": "L12_s5_i4",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "elephant",
+      "displayText": "elephant",
+      "style": "Clear, resonant articulation.",
+      "actingNotes": "22:34 — Maya points to the elephant image."
+    },
+    "L12_s5_q5": {
+      "id": "L12_s5_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the flower?",
+      "displayText": "Where's the flower?",
+      "style": "Soft, inquiring tone.",
+      "actingNotes": "08:30 — Maya looks toward the blooming tree image."
+    },
+    "L12_s5_ok5": {
+      "id": "L12_s5_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 5,
+      "spoken": "HERE! <short pause> Flower! <short pause> Good job!",
+      "displayText": "Here! flower! Good job!",
+      "style": "Bright, encouraging approval.",
+      "actingNotes": "08:33 — Maya points to the flowers with delight."
+    },
+    "L12_s5_tap5": {
+      "id": "L12_s5_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is flower.",
+      "displayText": "That's flower.",
+      "style": "Steady confirmation.",
+      "actingNotes": "08:35 — Maya smiles warmly."
+    },
+    "L12_s5_i5": {
+      "id": "L12_s5_i5",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "flower or flowering",
+      "displayText": "flower or flowering",
+      "style": "Expressive, blooming vocal energy.",
+      "actingNotes": "08:31 — Maya opens her hands like a blossoming flower."
+    },
+    "L12_s6_main": {
+      "id": "L12_s6_main",
+      "role": "tpr",
+      "slideIdx": 6,
+      "spoken": "Eat! <short pause> They are eating pizza! <short pause> Watch! <short pause> We are watching a movie! <short pause> Shop! <short pause> She shops for clothes! <short pause> Ride! <short pause> Look at Lily, <short pause> she is riding a horse! <short pause> Ride a bike! <short pause> Ride an elephant!",
+      "displayText": "Eat! They're eating pizza! Watch! We're watching a movie! Shop! She shops for clothes! Ride! Look at Lily, she's riding a horse! Ride a bike! Ride an elephant!",
+      "style": "High-energy TPR action pace with dynamic physical gestures for each verb.",
+      "actingNotes": "10:13 — Maya acts out eating, watching, shopping, and riding with lively animated gestures."
+    },
+    "L12_s7_intro": {
+      "id": "L12_s7_intro",
+      "role": "review_intro",
+      "slideIdx": 7,
+      "spoken": "Great progress! <short pause> Tap any picture below to hear it again, <short pause> or try Quick Practice.",
+      "displayText": "Great progress! Tap any picture below to hear it again, or try Quick Practice.",
+      "style": "Warm, encouraging closing review tone.",
+      "actingNotes": "23:30 — Maya smiles warmly at the camera with an inviting gesture."
+    },
+    "L12_s7_i0": {
+      "id": "L12_s7_i0",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "pregnant, <short pause> she, <short pause> she is",
+      "displayText": "pregnant, she, she's",
+      "style": "Clear, review-oriented vocal delivery.",
+      "actingNotes": "23:28 — Maya gestures toward the review grid."
+    },
+    "L12_s7_q0": {
+      "id": "L12_s7_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Find: pregnant!",
+      "displayText": "Find: pregnant!",
+      "style": "Playful, inquiring challenge tone.",
+      "actingNotes": "23:29 — Maya points to the pregnant icon."
+    },
+    "L12_s7_ok0": {
+      "id": "L12_s7_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! <short pause> Pregnant! <short pause> Good job!",
+      "displayText": "Here! pregnant! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "23:30 — Maya nods proudly."
+    },
+    "L12_s7_tap0": {
+      "id": "L12_s7_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is pregnant.",
+      "displayText": "That's pregnant.",
+      "style": "Calm confirmation.",
+      "actingNotes": "23:31 — Maya smiles."
+    },
+    "L12_s7_i1": {
+      "id": "L12_s7_i1",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "he, <short pause> he is",
+      "displayText": "he, he's",
+      "style": "Clear review tone.",
+      "actingNotes": "23:33 — Maya points to the male pronoun icon."
+    },
+    "L12_s7_q1": {
+      "id": "L12_s7_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Tap: he!",
+      "displayText": "Tap: he!",
+      "style": "Encouraging prompt.",
+      "actingNotes": "23:34 — Maya gestures toward the screen."
+    },
+    "L12_s7_ok1": {
+      "id": "L12_s7_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! <short pause> He! <short pause> Good job!",
+      "displayText": "Here! he! Good job!",
+      "style": "Upbeat validation.",
+      "actingNotes": "23:35 — Maya gives a thumbs up."
+    },
+    "L12_s7_tap1": {
+      "id": "L12_s7_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is he.",
+      "displayText": "That's he.",
+      "style": "Steady confirmation.",
+      "actingNotes": "23:36 — Maya smiles warmly."
+    },
+    "L12_s7_i2": {
+      "id": "L12_s7_i2",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "it, <short pause> it is",
+      "displayText": "it, it's",
+      "style": "Clear review delivery.",
+      "actingNotes": "23:37 — Maya points to the 'it' icon."
+    },
+    "L12_s7_q2": {
+      "id": "L12_s7_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Tap: it!",
+      "displayText": "Tap: it!",
+      "style": "Inquiring prompt tone.",
+      "actingNotes": "23:38 — Maya tilts her head encouragingly."
+    },
+    "L12_s7_ok2": {
+      "id": "L12_s7_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! <short pause> It! <short pause> Good job!",
+      "displayText": "Here! it! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "23:39 — Maya beams at the camera."
+    },
+    "L12_s7_tap2": {
+      "id": "L12_s7_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is it.",
+      "displayText": "That's it.",
+      "style": "Calm confirmation.",
+      "actingNotes": "23:40 — Maya nods gently."
+    },
+    "L12_s7_i3": {
+      "id": "L12_s7_i3",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "they, <short pause> they are",
+      "displayText": "they, they're",
+      "style": "Clear plural pronoun review.",
+      "actingNotes": "23:41 — Maya points to the plural icon."
+    },
+    "L12_s7_q3": {
+      "id": "L12_s7_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Tap: they!",
+      "displayText": "Tap: they!",
+      "style": "Inviting prompt.",
+      "actingNotes": "23:42 — Maya gestures outward."
+    },
+    "L12_s7_ok3": {
+      "id": "L12_s7_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! <short pause> They! <short pause> Good job!",
+      "displayText": "Here! they! Good job!",
+      "style": "Upbeat approval.",
+      "actingNotes": "23:43 — Maya smiles brightly."
+    },
+    "L12_s7_tap3": {
+      "id": "L12_s7_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is they.",
+      "displayText": "That's they.",
+      "style": "Steady confirmation.",
+      "actingNotes": "23:44 — Maya nods approvingly."
+    },
+    "L12_s7_i4": {
+      "id": "L12_s7_i4",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "apple, <short pause> apple tree, <short pause> flowering",
+      "displayText": "apple, apple tree, flowering",
+      "style": "Bright, descriptive vocabulary review.",
+      "actingNotes": "23:45 — Maya points to the apple and tree icons."
+    },
+    "L12_s7_q4": {
+      "id": "L12_s7_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where is the apple?",
+      "displayText": "Where's the apple?",
+      "style": "Curious questioning tone.",
+      "actingNotes": "23:46 — Maya looks expectantly at the screen."
+    },
+    "L12_s7_ok4": {
+      "id": "L12_s7_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! <short pause> Apple! <short pause> Good job!",
+      "displayText": "Here! apple! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "23:47 — Maya points sharply to the apple."
+    },
+    "L12_s7_tap4": {
+      "id": "L12_s7_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is apple.",
+      "displayText": "That's apple.",
+      "style": "Calm confirmation.",
+      "actingNotes": "23:48 — Maya smiles warmly."
+    },
+    "L12_s7_i5": {
+      "id": "L12_s7_i5",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "juice, <short pause> apple juice, <short pause> juice box",
+      "displayText": "juice, apple juice, juice box",
+      "style": "Refreshed, clear review tone.",
+      "actingNotes": "23:49 — Maya gestures to the juice items."
+    },
+    "L12_s7_q5": {
+      "id": "L12_s7_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where is the juice?",
+      "displayText": "Where's the juice?",
+      "style": "Inquiring prompt.",
+      "actingNotes": "23:50 — Maya tilts her head with a smile."
+    },
+    "L12_s7_ok5": {
+      "id": "L12_s7_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! <short pause> Juice! <short pause> Good job!",
+      "displayText": "Here! juice! Good job!",
+      "style": "Upbeat validation.",
+      "actingNotes": "23:51 — Maya points directly to the juice."
+    },
+    "L12_s7_tap5": {
+      "id": "L12_s7_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is juice.",
+      "displayText": "That's juice.",
+      "style": "Steady confirmation.",
+      "actingNotes": "23:52 — Maya nods gently."
+    },
+    "L12_s7_i6": {
+      "id": "L12_s7_i6",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "pizza or pizza box",
+      "displayText": "pizza or pizza box",
+      "style": "Fun, enthusiastic review tone.",
+      "actingNotes": "23:53 — Maya points to the pizza graphic."
+    },
+    "L12_s7_q6": {
+      "id": "L12_s7_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where is the pizza?",
+      "displayText": "Where's the pizza?",
+      "style": "Playful questioning tone.",
+      "actingNotes": "23:54 — Maya smiles eagerly."
+    },
+    "L12_s7_ok6": {
+      "id": "L12_s7_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! <short pause> Pizza! <short pause> Good job!",
+      "displayText": "Here! pizza! Good job!",
+      "style": "Enthusiastic approval.",
+      "actingNotes": "23:55 — Maya points to the pizza slice."
+    },
+    "L12_s7_tap6": {
+      "id": "L12_s7_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is pizza.",
+      "displayText": "That's pizza.",
+      "style": "Calm confirmation.",
+      "actingNotes": "23:56 — Maya nods with a warm smile."
+    },
+    "L12_s7_i7": {
+      "id": "L12_s7_i7",
+      "role": "review_item",
+      "slideIdx": 7,
+      "spoken": "elephant, <short pause> eat, <short pause> watch, <short pause> shop, <short pause> ride",
+      "displayText": "elephant, eat, watch, shop, ride",
+      "style": "Dynamic, comprehensive final review voice.",
+      "actingNotes": "23:57 — Maya gestures across all final review icons."
+    },
+    "L12_s7_q7": {
+      "id": "L12_s7_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 7,
+      "spoken": "Where is the elephant?",
+      "displayText": "Where's the elephant?",
+      "style": "Curious, cheerful prompt.",
+      "actingNotes": "23:58 — Maya points toward the elephant icon."
+    },
+    "L12_s7_ok7": {
+      "id": "L12_s7_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 7,
+      "spoken": "HERE! <short pause> Elephant! <short pause> Good job!",
+      "displayText": "Here! elephant! Good job!",
+      "style": "Excited celebratory praise.",
+      "actingNotes": "23:59 — Maya beams proudly at the camera."
+    },
+    "L12_s7_tap7": {
+      "id": "L12_s7_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 7,
+      "spoken": "That is elephant.",
+      "displayText": "That's elephant.",
+      "style": "Warm, final confirming smile.",
+      "actingNotes": "24:00 — Maya waves goodbye cheerfully as the lesson concludes."
+    }
+  }
+}

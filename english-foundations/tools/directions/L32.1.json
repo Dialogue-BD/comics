@@ -1,0 +1,588 @@
+{
+  "lessonId": "L32.1",
+  "youtubeId": "EErChV5rOrs",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:15:12Z",
+  "lessonSummary": "Lesson L32.1 introduces seven places including restaurants, hotels, airports, beaches, parks, fields, and malls along with related compound vocabulary.",
+  "usageMetadata": {
+    "initial_input_tokens": 27343,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 22733
+      },
+      {
+        "modality": "text",
+        "tokens": 4610
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 27343,
+    "total_output_tokens": 5189,
+    "total_thought_tokens": 0,
+    "total_tokens": 32532,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.02118,
+  "clips": {
+    "L32_1_s0_title": {
+      "id": "L32_1_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! <short pause> 7 new PLACES! <short pause> Restaurant, hotel, airport, beach, park, field, and mall, <short pause> let's go!",
+      "displayText": "Hi! 7 new PLACES! Restaurant, hotel, airport, beach, park, field, and mall, let's go!",
+      "style": "Bright, energetic, and welcoming tone with an enthusiastic pitch curve to hook beginners.",
+      "actingNotes": "00:00 — Coach Maya smiles brightly, gesturing outward with open arms on '7 new PLACES'."
+    },
+    "L32_1_s1_i0": {
+      "id": "L32_1_s1_i0",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "restaurant",
+      "displayText": "restaurant",
+      "style": "Clear, friendly, enunciated slowly with a slightly rising tone.",
+      "actingNotes": "00:06 — Tilts head towards slide visual with a warm inviting voice."
+    },
+    "L32_1_s1_i1": {
+      "id": "L32_1_s1_i1",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "hotel",
+      "displayText": "hotel",
+      "style": "Crisp and steady tone with a gentle downward pitch on the final syllable.",
+      "actingNotes": "01:07 — Gestures smoothly to the hotel image."
+    },
+    "L32_1_s1_i2": {
+      "id": "L32_1_s1_i2",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "airport",
+      "displayText": "airport",
+      "style": "Brisk, bright tone with crisp consonant pronunciation.",
+      "actingNotes": "02:01 — Emphasizes the starting 'air' sound with wide eyes."
+    },
+    "L32_1_s1_i3": {
+      "id": "L32_1_s1_i3",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "mall",
+      "displayText": "mall",
+      "style": "Warm, encouraging tone with a slightly elongated vowel.",
+      "actingNotes": "08:00 — Smiles broadly while indicating shopping."
+    },
+    "L32_1_s2_i0": {
+      "id": "L32_1_s2_i0",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "beach",
+      "displayText": "beach",
+      "style": "Relaxed, sunny tone with a stretched vowel.",
+      "actingNotes": "03:19 — Softens voice cheerfully as if feeling the ocean breeze."
+    },
+    "L32_1_s2_i1": {
+      "id": "L32_1_s2_i1",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "park",
+      "displayText": "park",
+      "style": "Upbeat, lively, and welcoming tone.",
+      "actingNotes": "04:57 — Nods affirmatively with an open, friendly smile."
+    },
+    "L32_1_s2_i2": {
+      "id": "L32_1_s2_i2",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "field",
+      "displayText": "field",
+      "style": "Clear, grounded voice with steady pacing.",
+      "actingNotes": "06:21 — Gestures wide across the screen."
+    },
+    "L32_1_s2_i3": {
+      "id": "L32_1_s2_i3",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "water park",
+      "displayText": "water park",
+      "style": "Playful and upbeat tone with extra energy on 'water'.",
+      "actingNotes": "05:50 — Chuckles slightly with excitement."
+    },
+    "L32_1_s3_q0": {
+      "id": "L32_1_s3_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the beach ball?",
+      "displayText": "Where's the beach ball?",
+      "style": "Curious, inquiring tone with rising inflection at the end.",
+      "actingNotes": "03:54 — Tilts head forward with playful curiosity."
+    },
+    "L32_1_s3_ok0": {
+      "id": "L32_1_s3_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! <short pause> beach ball! <short pause> Good job!",
+      "displayText": "HERE! beach ball! Good job!",
+      "style": "Triumphant, highly encouraging tone with strong stress on HERE.",
+      "actingNotes": "03:55 — Nods emphatically with a bright smile."
+    },
+    "L32_1_s3_tap0": {
+      "id": "L32_1_s3_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's beach ball.",
+      "displayText": "That's beach ball.",
+      "style": "Affirmative, gentle teaching tone.",
+      "actingNotes": "03:58 — Points clearly to the target image."
+    },
+    "L32_1_s3_i0": {
+      "id": "L32_1_s3_i0",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "beach ball",
+      "displayText": "beach ball",
+      "style": "Clear, rhythmic, and well-enunciated.",
+      "actingNotes": "03:54 — Pronounces each word distinctly."
+    },
+    "L32_1_s3_q1": {
+      "id": "L32_1_s3_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the beach volleyball?",
+      "displayText": "Where's the beach volleyball?",
+      "style": "Engaging, inquisitive tone.",
+      "actingNotes": "04:10 — Raises eyebrows playfully."
+    },
+    "L32_1_s3_ok1": {
+      "id": "L32_1_s3_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! <short pause> beach volleyball! <short pause> Good job!",
+      "displayText": "HERE! beach volleyball! Good job!",
+      "style": "Enthusiastic and celebratory.",
+      "actingNotes": "04:14 — Claps hands lightly."
+    },
+    "L32_1_s3_tap1": {
+      "id": "L32_1_s3_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's beach volleyball.",
+      "displayText": "That's beach volleyball.",
+      "style": "Calm, confirmatory tone.",
+      "actingNotes": "04:16 — Nods reassuringly."
+    },
+    "L32_1_s3_i1": {
+      "id": "L32_1_s3_i1",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "beach volleyball",
+      "displayText": "beach volleyball",
+      "style": "Clear, steady compound word phrasing.",
+      "actingNotes": "04:10 — Emphasizes 'volleyball' clearly."
+    },
+    "L32_1_s3_q2": {
+      "id": "L32_1_s3_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the beach chair?",
+      "displayText": "Where's the beach chair?",
+      "style": "Inquisitive, friendly tone.",
+      "actingNotes": "04:05 — Gestures toward the beach chair."
+    },
+    "L32_1_s3_ok2": {
+      "id": "L32_1_s3_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! <short pause> beach chair! <short pause> Good job!",
+      "displayText": "HERE! beach chair! Good job!",
+      "style": "Bright, rewarding tone.",
+      "actingNotes": "04:07 — Smiles warmly."
+    },
+    "L32_1_s3_tap2": {
+      "id": "L32_1_s3_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's beach chair.",
+      "displayText": "That's beach chair.",
+      "style": "Clear and encouraging.",
+      "actingNotes": "04:08 — Points to the item."
+    },
+    "L32_1_s3_i2": {
+      "id": "L32_1_s3_i2",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "beach chair",
+      "displayText": "beach chair",
+      "style": "Crisp and clear pronunciation.",
+      "actingNotes": "04:05 — Slows down slightly for clarity."
+    },
+    "L32_1_s3_q3": {
+      "id": "L32_1_s3_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the soccer field?",
+      "displayText": "Where's the soccer field?",
+      "style": "Playful, inquisitive tone.",
+      "actingNotes": "07:20 — Points inquiringly at the screen."
+    },
+    "L32_1_s3_ok3": {
+      "id": "L32_1_s3_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! <short pause> soccer field! <short pause> Good job!",
+      "displayText": "HERE! soccer field! Good job!",
+      "style": "Enthusiastic and upbeat.",
+      "actingNotes": "07:22 — Nods with high energy."
+    },
+    "L32_1_s3_tap3": {
+      "id": "L32_1_s3_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's soccer field.",
+      "displayText": "That's soccer field.",
+      "style": "Reassuring, clear teaching voice.",
+      "actingNotes": "07:23 — Smiles and gestures to the graphic."
+    },
+    "L32_1_s3_i3": {
+      "id": "L32_1_s3_i3",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "soccer field",
+      "displayText": "soccer field",
+      "style": "Clear, energetic pacing.",
+      "actingNotes": "07:20 — Pronounces both words distinctly."
+    },
+    "L32_1_s3_q4": {
+      "id": "L32_1_s3_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the football field?",
+      "displayText": "Where's the football field?",
+      "style": "Curious and engaging tone.",
+      "actingNotes": "07:15 — Tilts head towards the football field image."
+    },
+    "L32_1_s3_ok4": {
+      "id": "L32_1_s3_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! <short pause> football field! <short pause> Good job!",
+      "displayText": "HERE! football field! Good job!",
+      "style": "Bright, celebratory tone.",
+      "actingNotes": "07:17 — Gives an approving nod."
+    },
+    "L32_1_s3_tap4": {
+      "id": "L32_1_s3_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's football field.",
+      "displayText": "That's football field.",
+      "style": "Calm, supportive tone.",
+      "actingNotes": "07:18 — Points at the field."
+    },
+    "L32_1_s3_i4": {
+      "id": "L32_1_s3_i4",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "football field",
+      "displayText": "football field",
+      "style": "Clear and steady pronunciation.",
+      "actingNotes": "07:15 — Emphasizes 'football'."
+    },
+    "L32_1_s3_q5": {
+      "id": "L32_1_s3_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 3,
+      "spoken": "Where's the baseball field?",
+      "displayText": "Where's the baseball field?",
+      "style": "Inquisitive, warm tone.",
+      "actingNotes": "07:10 — Looks expectantly at the viewer."
+    },
+    "L32_1_s3_ok5": {
+      "id": "L32_1_s3_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 3,
+      "spoken": "HERE! <short pause> baseball field! <short pause> Good job!",
+      "displayText": "HERE! baseball field! Good job!",
+      "style": "Enthusiastic and rewarding.",
+      "actingNotes": "07:12 — Smiles brightly."
+    },
+    "L32_1_s3_tap5": {
+      "id": "L32_1_s3_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 3,
+      "spoken": "That's baseball field.",
+      "displayText": "That's baseball field.",
+      "style": "Clear, encouraging teaching voice.",
+      "actingNotes": "07:13 — Points directly to the image."
+    },
+    "L32_1_s3_i5": {
+      "id": "L32_1_s3_i5",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "baseball field",
+      "displayText": "baseball field",
+      "style": "Clear, rhythmic pronunciation.",
+      "actingNotes": "07:10 — Articulates clearly."
+    },
+    "L32_1_s4_intro": {
+      "id": "L32_1_s4_intro",
+      "role": "review_intro",
+      "slideIdx": 4,
+      "spoken": "Great progress! <short pause> Tap any picture below to hear it again, <short pause> or try Quick Practice.",
+      "displayText": "Great progress! Tap any picture below to hear it again, or try Quick Practice.",
+      "style": "Encouraging, bright, and instructional tone.",
+      "actingNotes": "08:55 — Smiles warmly, gesturing toward the review grid."
+    },
+    "L32_1_s4_i0": {
+      "id": "L32_1_s4_i0",
+      "role": "review_item",
+      "slideIdx": 4,
+      "spoken": "restaurant",
+      "displayText": "restaurant",
+      "style": "Clear and steady review tone.",
+      "actingNotes": "08:56 — Highlights the restaurant icon."
+    },
+    "L32_1_s4_q0": {
+      "id": "L32_1_s4_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the restaurant?",
+      "displayText": "Where's the restaurant?",
+      "style": "Playful and inquisitive prompt.",
+      "actingNotes": "08:58 — Points to the restaurant quadrant."
+    },
+    "L32_1_s4_ok0": {
+      "id": "L32_1_s4_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> restaurant! <short pause> Good job!",
+      "displayText": "HERE! restaurant! Good job!",
+      "style": "Enthusiastic and upbeat.",
+      "actingNotes": "08:59 — Nods with a positive smile."
+    },
+    "L32_1_s4_tap0": {
+      "id": "L32_1_s4_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's restaurant.",
+      "displayText": "That's restaurant.",
+      "style": "Calm and supportive confirmation.",
+      "actingNotes": "09:00 — Confirms with a gentle nod."
+    },
+    "L32_1_s4_i1": {
+      "id": "L32_1_s4_i1",
+      "role": "review_item",
+      "slideIdx": 4,
+      "spoken": "hotel",
+      "displayText": "hotel",
+      "style": "Clear and calm review voice.",
+      "actingNotes": "09:10 — Points to the hotel icon."
+    },
+    "L32_1_s4_q1": {
+      "id": "L32_1_s4_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the hotel?",
+      "displayText": "Where's the hotel?",
+      "style": "Inquisitive and engaging tone.",
+      "actingNotes": "09:11 — Raises eyebrows with curiosity."
+    },
+    "L32_1_s4_ok1": {
+      "id": "L32_1_s4_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> hotel! <short pause> Good job!",
+      "displayText": "HERE! hotel! Good job!",
+      "style": "Bright and rewarding.",
+      "actingNotes": "09:12 — Smiles and nods."
+    },
+    "L32_1_s4_tap1": {
+      "id": "L32_1_s4_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's hotel.",
+      "displayText": "That's hotel.",
+      "style": "Clear teaching voice.",
+      "actingNotes": "09:13 — Points to the image."
+    },
+    "L32_1_s4_i2": {
+      "id": "L32_1_s4_i2",
+      "role": "review_item",
+      "slideIdx": 4,
+      "spoken": "airport",
+      "displayText": "airport",
+      "style": "Crisp, energetic review tone.",
+      "actingNotes": "09:31 — Highlights the airport icon."
+    },
+    "L32_1_s4_q2": {
+      "id": "L32_1_s4_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the airport?",
+      "displayText": "Where's the airport?",
+      "style": "Curious and playful prompt.",
+      "actingNotes": "09:32 — Gestures toward the airport."
+    },
+    "L32_1_s4_ok2": {
+      "id": "L32_1_s4_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> airport! <short pause> Good job!",
+      "displayText": "HERE! airport! Good job!",
+      "style": "Enthusiastic and celebratory.",
+      "actingNotes": "09:33 — Gives an approving nod."
+    },
+    "L32_1_s4_tap2": {
+      "id": "L32_1_s4_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's airport.",
+      "displayText": "That's airport.",
+      "style": "Calm and reassuring confirmation.",
+      "actingNotes": "09:34 — Points clearly."
+    },
+    "L32_1_s4_i3": {
+      "id": "L32_1_s4_i3",
+      "role": "review_item",
+      "slideIdx": 4,
+      "spoken": "beach, <short pause> beach ball, <short pause> beach volleyball, <short pause> beach chair",
+      "displayText": "beach, beach ball, beach volleyball, beach chair",
+      "style": "Warm, sunny review pacing.",
+      "actingNotes": "09:23 — Points across the beach related items."
+    },
+    "L32_1_s4_q3": {
+      "id": "L32_1_s4_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the beach?",
+      "displayText": "Where's the beach?",
+      "style": "Inquisitive and bright tone.",
+      "actingNotes": "09:24 — Tilts head toward the beach image."
+    },
+    "L32_1_s4_ok3": {
+      "id": "L32_1_s4_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> beach! <short pause> Good job!",
+      "displayText": "HERE! beach! Good job!",
+      "style": "Enthusiastic and rewarding.",
+      "actingNotes": "09:25 — Smiles warmly."
+    },
+    "L32_1_s4_tap3": {
+      "id": "L32_1_s4_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's beach.",
+      "displayText": "That's beach.",
+      "style": "Clear teaching confirmation.",
+      "actingNotes": "09:26 — Points to the beach."
+    },
+    "L32_1_s4_i4": {
+      "id": "L32_1_s4_i4",
+      "role": "review_item",
+      "slideIdx": 4,
+      "spoken": "park or water park",
+      "displayText": "park or water park",
+      "style": "Upbeat and clear review tone.",
+      "actingNotes": "08:56 — Points to the park icon."
+    },
+    "L32_1_s4_q4": {
+      "id": "L32_1_s4_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the park?",
+      "displayText": "Where's the park?",
+      "style": "Curious and engaging prompt.",
+      "actingNotes": "08:57 — Looks expectantly at the viewer."
+    },
+    "L32_1_s4_ok4": {
+      "id": "L32_1_s4_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> park! <short pause> Good job!",
+      "displayText": "HERE! park! Good job!",
+      "style": "Bright and encouraging.",
+      "actingNotes": "08:58 — Nods happily."
+    },
+    "L32_1_s4_tap4": {
+      "id": "L32_1_s4_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's park.",
+      "displayText": "That's park.",
+      "style": "Calm and supportive confirmation.",
+      "actingNotes": "08:59 — Points to the park image."
+    },
+    "L32_1_s4_i5": {
+      "id": "L32_1_s4_i5",
+      "role": "review_item",
+      "slideIdx": 4,
+      "spoken": "field, <short pause> soccer field, <short pause> football field, <short pause> baseball field",
+      "displayText": "field, soccer field, football field, baseball field",
+      "style": "Clear, steady review pacing.",
+      "actingNotes": "09:03 — Gestures across the field options."
+    },
+    "L32_1_s4_q5": {
+      "id": "L32_1_s4_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the field?",
+      "displayText": "Where's the field?",
+      "style": "Inquisitive and friendly prompt.",
+      "actingNotes": "09:04 — Points to the field image."
+    },
+    "L32_1_s4_ok5": {
+      "id": "L32_1_s4_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> field! <short pause> Good job!",
+      "displayText": "HERE! field! Good job!",
+      "style": "Enthusiastic and upbeat.",
+      "actingNotes": "09:05 — Smiles with high energy."
+    },
+    "L32_1_s4_tap5": {
+      "id": "L32_1_s4_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's field.",
+      "displayText": "That's field.",
+      "style": "Reassuring confirmation tone.",
+      "actingNotes": "09:06 — Points directly to the graphic."
+    },
+    "L32_1_s4_i6": {
+      "id": "L32_1_s4_i6",
+      "role": "review_item",
+      "slideIdx": 4,
+      "spoken": "mall",
+      "displayText": "mall",
+      "style": "Warm and upbeat review voice.",
+      "actingNotes": "09:16 — Highlights the mall icon."
+    },
+    "L32_1_s4_q6": {
+      "id": "L32_1_s4_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the mall?",
+      "displayText": "Where's the mall?",
+      "style": "Playful and curious prompt.",
+      "actingNotes": "09:18 — Gestures toward the mall image."
+    },
+    "L32_1_s4_ok6": {
+      "id": "L32_1_s4_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 4,
+      "spoken": "HERE! <short pause> mall! <short pause> Good job!",
+      "displayText": "HERE! mall! Good job!",
+      "style": "Bright and celebratory tone.",
+      "actingNotes": "09:19 — Gives an approving nod."
+    },
+    "L32_1_s4_tap6": {
+      "id": "L32_1_s4_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's mall.",
+      "displayText": "That's mall.",
+      "style": "Clear and supportive teaching voice.",
+      "actingNotes": "09:20 — Points to the mall quadrant."
+    }
+  }
+}

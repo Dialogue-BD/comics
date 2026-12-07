@@ -1,0 +1,714 @@
+{
+  "lessonId": "L28",
+  "youtubeId": "KRrvO30CitE",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:14:36Z",
+  "lessonSummary": "Lesson 28 by Coach Maya covers new colors like orange, purple, and pink, as well as light, lighthouse, orange juice, sign language, and cultural terms like Thailand, Icelandic, Somali, and Hmong.",
+  "usageMetadata": {
+    "initial_input_tokens": 56594,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 5353
+      },
+      {
+        "modality": "video",
+        "tokens": 51241
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 56594,
+    "total_output_tokens": 6309,
+    "total_thought_tokens": 0,
+    "total_tokens": 62903,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03275,
+  "clips": {
+    "L28_s0_title": {
+      "id": "L28_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! <short pause> Look, LIGHT! <short pause> And look, COLORS! <short pause> Orange, purple, pink!",
+      "displayText": "Hi! Look, LIGHT! And look, COLORS! Orange, purple, pink!",
+      "style": "Warm, welcoming, and bright voice with an inviting smile and playful emphasis on LIGHT and COLORS.",
+      "actingNotes": "00:00 — Maya leans in smiling warmly, flicking fingers outward for LIGHT and sweeping hands wide for COLORS."
+    },
+    "L28_s1_i0": {
+      "id": "L28_s1_i0",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "color. <short pause> orange.",
+      "displayText": "color. orange.",
+      "style": "Clear, gentle, moderate pace with a friendly inquiring tone.",
+      "actingNotes": "00:10 — Maya tilts her head slightly, pointing down toward the slide graphics."
+    },
+    "L28_s1_i1": {
+      "id": "L28_s1_i1",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "purple",
+      "displayText": "purple",
+      "style": "Smooth and warm voice with soft emphasis on the first syllable.",
+      "actingNotes": "00:14 — Maya gestures gracefully with both hands open."
+    },
+    "L28_s1_i2": {
+      "id": "L28_s1_i2",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "pink",
+      "displayText": "pink",
+      "style": "Bright, friendly tone with a light, crisp vowel finish.",
+      "actingNotes": "00:15 — Maya smiles brightly, nodding gently."
+    },
+    "L28_s2_left": {
+      "id": "L28_s2_left",
+      "role": "compound_left",
+      "slideIdx": 2,
+      "spoken": "Look! <short pause> This is an orange.",
+      "displayText": "Look! This is an orange.",
+      "style": "Enthusiastic and clear, holding a real orange with a delightful expression.",
+      "actingNotes": "02:15 — Maya holds up a real yellow-orange fruit, smiling with playful curiosity."
+    },
+    "L28_s2_right": {
+      "id": "L28_s2_right",
+      "role": "compound_right",
+      "slideIdx": 2,
+      "spoken": "And this is a juice.",
+      "displayText": "And this is a juice.",
+      "style": "Warm, helpful tone introducing the second component.",
+      "actingNotes": "02:18 — Maya gestures toward the toy banana pouch representing juice or toy items."
+    },
+    "L28_s2_res": {
+      "id": "L28_s2_res",
+      "role": "compound_result",
+      "slideIdx": 2,
+      "spoken": "Yes! <short pause> Put them together: <short pause> orange juice!",
+      "displayText": "Yes! Put them together: orange juice!",
+      "style": "Excited and upbeat compound introduction with a cheerful pitch peak.",
+      "actingNotes": "02:22 — Maya beams with pride, clapping hands gently together."
+    },
+    "L28_s3_i0": {
+      "id": "L28_s3_i0",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "sign language <short pause> or signing",
+      "displayText": "sign language or signing",
+      "style": "Clear and deliberate instructional tone with rhythmic hand movement descriptions.",
+      "actingNotes": "02:46 — Maya moves her hands smoothly back and forth in a signing motion."
+    },
+    "L28_s3_i1": {
+      "id": "L28_s3_i1",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "light",
+      "displayText": "light",
+      "style": "Bright, crisp tone with emphasis on the single syllable.",
+      "actingNotes": "02:48 — Maya points upward toward the room lighting."
+    },
+    "L28_s3_i2": {
+      "id": "L28_s3_i2",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "lighthouse",
+      "displayText": "lighthouse",
+      "style": "Upbeat compound word tone with steady rhythm.",
+      "actingNotes": "02:50 — Maya rotates her hand like a revolving beacon light."
+    },
+    "L28_s4_q0": {
+      "id": "L28_s4_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the Thailand?",
+      "displayText": "Where's the Thailand?",
+      "style": "Playful, inquisitive tone with rising inflection at the end.",
+      "actingNotes": "07:52 — Maya points encouragingly toward the country map on screen."
+    },
+    "L28_s4_ok0": {
+      "id": "L28_s4_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! <short pause> Thailand! <short pause> Good job!",
+      "displayText": "Here! Thailand! Good job!",
+      "style": "Enthusiastic validation with high warmth and bright praise.",
+      "actingNotes": "07:55 — Maya nods vigorously with a wide, proud smile."
+    },
+    "L28_s4_tap0": {
+      "id": "L28_s4_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's Thailand.",
+      "displayText": "That's Thailand.",
+      "style": "Affirmative, clear, and reassuring instructional tone.",
+      "actingNotes": "07:58 — Maya gestures clearly toward the highlighted map region."
+    },
+    "L28_s4_i0": {
+      "id": "L28_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "Thailand",
+      "displayText": "Thailand",
+      "style": "Clean, crisp pronunciation with friendly cadence.",
+      "actingNotes": "08:00 — Maya smiles warmly at the camera."
+    },
+    "L28_s4_q1": {
+      "id": "L28_s4_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the Icelandic?",
+      "displayText": "Where's the Icelandic?",
+      "style": "Curious, bright quiz prompt with rising inflection.",
+      "actingNotes": "01:03 — Maya tilts her head toward the map of Iceland."
+    },
+    "L28_s4_ok1": {
+      "id": "L28_s4_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! <short pause> Icelandic! <short pause> Good job!",
+      "displayText": "Here! Icelandic! Good job!",
+      "style": "Cheerful and encouraging validation.",
+      "actingNotes": "01:06 — Maya claps hands gently in approval."
+    },
+    "L28_s4_tap1": {
+      "id": "L28_s4_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's Iceland. <short pause> Icelandic.",
+      "displayText": "That's Iceland. Icelandic.",
+      "style": "Calm, instructive confirmation.",
+      "actingNotes": "01:08 — Maya points smoothly to the screen."
+    },
+    "L28_s4_i1": {
+      "id": "L28_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "Iceland. <short pause> Icelandic.",
+      "displayText": "Iceland. Icelandic.",
+      "style": "Clear and deliberate pronunciation model.",
+      "actingNotes": "01:10 — Maya smiles warmly."
+    },
+    "L28_s4_q2": {
+      "id": "L28_s4_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the Somali?",
+      "displayText": "Where's the Somali?",
+      "style": "Inquisitive quiz prompt with bright rising pitch.",
+      "actingNotes": "01:40 — Maya gestures toward the map of Somalia."
+    },
+    "L28_s4_ok2": {
+      "id": "L28_s4_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! <short pause> Somali! <short pause> Good job!",
+      "displayText": "Here! Somali! Good job!",
+      "style": "Enthusiastic and supportive praise.",
+      "actingNotes": "01:43 — Maya nods with a bright smile."
+    },
+    "L28_s4_tap2": {
+      "id": "L28_s4_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's Somalia. <short pause> Somali.",
+      "displayText": "That's Somalia. Somali.",
+      "style": "Clear, steady confirmation.",
+      "actingNotes": "01:45 — Maya points to the country label."
+    },
+    "L28_s4_i2": {
+      "id": "L28_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "Somalia. <short pause> Somali.",
+      "displayText": "Somalia. Somali.",
+      "style": "Warm and articulate pronunciation.",
+      "actingNotes": "01:47 — Maya smiles gently."
+    },
+    "L28_s4_q3": {
+      "id": "L28_s4_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the Hmong?",
+      "displayText": "Where's the Hmong?",
+      "style": "Friendly quiz prompt with engaging curiosity.",
+      "actingNotes": "01:20 — Maya tilts head toward the map graphic."
+    },
+    "L28_s4_ok3": {
+      "id": "L28_s4_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! <short pause> Hmong! <short pause> Good job!",
+      "displayText": "Here! Hmong! Good job!",
+      "style": "Upbeat and encouraging praise.",
+      "actingNotes": "01:23 — Maya smiles brightly and nods."
+    },
+    "L28_s4_tap3": {
+      "id": "L28_s4_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's Hmong.",
+      "displayText": "That's Hmong.",
+      "style": "Clear, reassuring confirmation.",
+      "actingNotes": "01:25 — Maya points to the screen."
+    },
+    "L28_s4_i3": {
+      "id": "L28_s4_i3",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "Hmong",
+      "displayText": "Hmong",
+      "style": "Crisp pronunciation model with warm tone.",
+      "actingNotes": "01:27 — Maya looks directly at the camera."
+    },
+    "L28_s4_q4": {
+      "id": "L28_s4_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the lighthouse?",
+      "displayText": "Where's the lighthouse?",
+      "style": "Playful quiz prompt with rising curiosity.",
+      "actingNotes": "20:05 — Maya points toward the lighthouse image."
+    },
+    "L28_s4_ok4": {
+      "id": "L28_s4_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! <short pause> lighthouse! <short pause> Good job!",
+      "displayText": "Here! lighthouse! Good job!",
+      "style": "Enthusiastic affirmation with bright vocal energy.",
+      "actingNotes": "20:08 — Maya nods proudly with a warm smile."
+    },
+    "L28_s4_tap4": {
+      "id": "L28_s4_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's lighthouse.",
+      "displayText": "That's lighthouse.",
+      "style": "Clear and steady instructional confirmation.",
+      "actingNotes": "20:10 — Maya gestures toward the picture."
+    },
+    "L28_s4_i4": {
+      "id": "L28_s4_i4",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "lighthouse",
+      "displayText": "lighthouse",
+      "style": "Crisp, articulated pronunciation model.",
+      "actingNotes": "20:12 — Maya smiles warmly."
+    },
+    "L28_s4_q5": {
+      "id": "L28_s4_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the orange juice?",
+      "displayText": "Where's the orange juice?",
+      "style": "Inquisitive and playful tone.",
+      "actingNotes": "14:15 — Maya points to the glass of orange juice."
+    },
+    "L28_s4_ok5": {
+      "id": "L28_s4_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! <short pause> orange juice! <short pause> Good job!",
+      "displayText": "Here! orange juice! Good job!",
+      "style": "Enthusiastic and cheerful praise.",
+      "actingNotes": "14:18 — Maya beams with a wide smile."
+    },
+    "L28_s4_tap5": {
+      "id": "L28_s4_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's orange juice.",
+      "displayText": "That's orange juice.",
+      "style": "Clear, reassuring confirmation.",
+      "actingNotes": "14:20 — Maya nods gently."
+    },
+    "L28_s4_i5": {
+      "id": "L28_s4_i5",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "orange juice",
+      "displayText": "orange juice",
+      "style": "Warm, articulate pronunciation model.",
+      "actingNotes": "14:22 — Maya smiles brightly."
+    },
+    "L28_s5_main": {
+      "id": "L28_s5_main",
+      "role": "tpr",
+      "slideIdx": 5,
+      "spoken": "Where is a LIGHT? <short pause> Point up! <short pause> Where is PINK? <short pause> Where is BLUE? <short pause> Where is BLACK?",
+      "displayText": "Where is a LIGHT? Point up! Where is PINK? Where is BLUE? Where is BLACK?",
+      "style": "Interactive TPR prompt with playful pauses and energetic hand gestures.",
+      "actingNotes": "03:18 — Maya points upward for light and sweeps hands outward across classroom colors."
+    },
+    "L28_s6_intro": {
+      "id": "L28_s6_intro",
+      "role": "review_intro",
+      "slideIdx": 6,
+      "spoken": "Great progress! <short pause> Tap any picture below to hear it again, <short pause> or try Quick Practice.",
+      "displayText": "Great progress! Tap any picture below to hear it again, or try Quick Practice.",
+      "style": "Encouraging and welcoming review intro with an upbeat, friendly pace.",
+      "actingNotes": "21:20 — Maya smiles warmly, gesturing toward the review board."
+    },
+    "L28_s6_i0": {
+      "id": "L28_s6_i0",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "sign language <short pause> or signing",
+      "displayText": "sign language or signing",
+      "style": "Clear review pronunciation with steady cadence.",
+      "actingNotes": "21:26 — Maya demonstrates a brief signing hand gesture."
+    },
+    "L28_s6_q0": {
+      "id": "L28_s6_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the sign language?",
+      "displayText": "Where's the sign language?",
+      "style": "Inquisitive review prompt with friendly rising inflection.",
+      "actingNotes": "21:28 — Maya points to the review tile."
+    },
+    "L28_s6_ok0": {
+      "id": "L28_s6_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! <short pause> sign language! <short pause> Good job!",
+      "displayText": "Here! sign language! Good job!",
+      "style": "Enthusiastic and supportive praise.",
+      "actingNotes": "21:30 — Maya nods with a bright smile."
+    },
+    "L28_s6_tap0": {
+      "id": "L28_s6_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's sign language.",
+      "displayText": "That's sign language.",
+      "style": "Clear and steady confirmation.",
+      "actingNotes": "21:32 — Maya points clearly to the tile."
+    },
+    "L28_s6_i1": {
+      "id": "L28_s6_i1",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "color <short pause> or orange",
+      "displayText": "color or orange",
+      "style": "Warm, articulate review pronunciation.",
+      "actingNotes": "21:38 — Maya gestures toward the color wheel."
+    },
+    "L28_s6_q1": {
+      "id": "L28_s6_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the color?",
+      "displayText": "Where's the color?",
+      "style": "Engaging review prompt with bright curiosity.",
+      "actingNotes": "21:40 — Maya points to the color icon."
+    },
+    "L28_s6_ok1": {
+      "id": "L28_s6_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! <short pause> color! <short pause> Good job!",
+      "displayText": "Here! color! Good job!",
+      "style": "Enthusiastic validation and praise.",
+      "actingNotes": "21:42 — Maya beams with a proud nod."
+    },
+    "L28_s6_tap1": {
+      "id": "L28_s6_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's color.",
+      "displayText": "That's color.",
+      "style": "Calm, instructive confirmation.",
+      "actingNotes": "21:44 — Maya points to the screen."
+    },
+    "L28_s6_i2": {
+      "id": "L28_s6_i2",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "purple",
+      "displayText": "purple",
+      "style": "Smooth review pronunciation with warm tone.",
+      "actingNotes": "21:45 — Maya points to the purple sample."
+    },
+    "L28_s6_q2": {
+      "id": "L28_s6_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the purple?",
+      "displayText": "Where's the purple?",
+      "style": "Inquisitive review prompt.",
+      "actingNotes": "21:46 — Maya tilts her head smiling."
+    },
+    "L28_s6_ok2": {
+      "id": "L28_s6_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! <short pause> purple! <short pause> Good job!",
+      "displayText": "Here! purple! Good job!",
+      "style": "Enthusiastic and encouraging praise.",
+      "actingNotes": "21:47 — Maya nods warmly."
+    },
+    "L28_s6_tap2": {
+      "id": "L28_s6_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's purple.",
+      "displayText": "That's purple.",
+      "style": "Clear, steady confirmation.",
+      "actingNotes": "21:48 — Maya points to the screen."
+    },
+    "L28_s6_i3": {
+      "id": "L28_s6_i3",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "pink",
+      "displayText": "pink",
+      "style": "Bright review pronunciation.",
+      "actingNotes": "21:49 — Maya points to the pink tile."
+    },
+    "L28_s6_q3": {
+      "id": "L28_s6_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the pink?",
+      "displayText": "Where's the pink?",
+      "style": "Friendly review prompt with rising inflection.",
+      "actingNotes": "21:50 — Maya smiles brightly."
+    },
+    "L28_s6_ok3": {
+      "id": "L28_s6_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! <short pause> pink! <short pause> Good job!",
+      "displayText": "Here! pink! Good job!",
+      "style": "Enthusiastic validation.",
+      "actingNotes": "21:51 — Maya nods with a proud smile."
+    },
+    "L28_s6_tap3": {
+      "id": "L28_s6_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's pink.",
+      "displayText": "That's pink.",
+      "style": "Clear and reassuring confirmation.",
+      "actingNotes": "21:52 — Maya points to the screen."
+    },
+    "L28_s6_i4": {
+      "id": "L28_s6_i4",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "orange juice",
+      "displayText": "orange juice",
+      "style": "Warm, articulate review pronunciation.",
+      "actingNotes": "21:55 — Maya gestures toward the juice graphic."
+    },
+    "L28_s6_q4": {
+      "id": "L28_s6_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the orange juice?",
+      "displayText": "Where's the orange juice?",
+      "style": "Inquisitive review prompt.",
+      "actingNotes": "21:56 — Maya points inquiringly."
+    },
+    "L28_s6_ok4": {
+      "id": "L28_s6_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! <short pause> orange juice! <short pause> Good job!",
+      "displayText": "Here! orange juice! Good job!",
+      "style": "Enthusiastic and cheerful praise.",
+      "actingNotes": "21:57 — Maya nods warmly."
+    },
+    "L28_s6_tap4": {
+      "id": "L28_s6_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's orange juice.",
+      "displayText": "That's orange juice.",
+      "style": "Clear confirmation.",
+      "actingNotes": "21:58 — Maya points to the tile."
+    },
+    "L28_s6_i5": {
+      "id": "L28_s6_i5",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "light",
+      "displayText": "light",
+      "style": "Crisp and bright review pronunciation.",
+      "actingNotes": "22:00 — Maya points upward briefly."
+    },
+    "L28_s6_q5": {
+      "id": "L28_s6_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Find: <short pause> light!",
+      "displayText": "Find: light!",
+      "style": "Direct, engaging review prompt.",
+      "actingNotes": "22:02 — Maya gestures toward the light icon."
+    },
+    "L28_s6_ok5": {
+      "id": "L28_s6_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! <short pause> light! <short pause> Good job!",
+      "displayText": "Here! light! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "22:03 — Maya beams proudly."
+    },
+    "L28_s6_tap5": {
+      "id": "L28_s6_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's light.",
+      "displayText": "That's light.",
+      "style": "Clear confirmation.",
+      "actingNotes": "22:04 — Maya nods gently."
+    },
+    "L28_s6_i6": {
+      "id": "L28_s6_i6",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "lighthouse",
+      "displayText": "lighthouse",
+      "style": "Clear review pronunciation model.",
+      "actingNotes": "22:05 — Maya gestures toward the lighthouse icon."
+    },
+    "L28_s6_q6": {
+      "id": "L28_s6_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the lighthouse?",
+      "displayText": "Where's the lighthouse?",
+      "style": "Inquisitive review prompt.",
+      "actingNotes": "22:06 — Maya points inquiringly."
+    },
+    "L28_s6_ok6": {
+      "id": "L28_s6_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! <short pause> lighthouse! <short pause> Good job!",
+      "displayText": "Here! lighthouse! Good job!",
+      "style": "Enthusiastic affirmation.",
+      "actingNotes": "22:07 — Maya smiles brightly."
+    },
+    "L28_s6_tap6": {
+      "id": "L28_s6_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's lighthouse.",
+      "displayText": "That's lighthouse.",
+      "style": "Clear confirmation.",
+      "actingNotes": "22:08 — Maya points to the screen."
+    },
+    "L28_s6_i7": {
+      "id": "L28_s6_i7",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "Thailand <short pause> or Hmong",
+      "displayText": "Thailand or Hmong",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "22:09 — Maya points to the map."
+    },
+    "L28_s6_q7": {
+      "id": "L28_s6_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the Thailand?",
+      "displayText": "Where's the Thailand?",
+      "style": "Inquisitive review prompt.",
+      "actingNotes": "22:10 — Maya tilts head toward Thailand."
+    },
+    "L28_s6_ok7": {
+      "id": "L28_s6_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! <short pause> Thailand! <short pause> Good job!",
+      "displayText": "Here! Thailand! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "22:11 — Maya nods proudly."
+    },
+    "L28_s6_tap7": {
+      "id": "L28_s6_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's Thailand.",
+      "displayText": "That's Thailand.",
+      "style": "Clear confirmation.",
+      "actingNotes": "22:12 — Maya points to the screen."
+    },
+    "L28_s6_i8": {
+      "id": "L28_s6_i8",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "Iceland <short pause> or Icelandic",
+      "displayText": "Iceland or Icelandic",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "22:13 — Maya gestures toward Iceland."
+    },
+    "L28_s6_q8": {
+      "id": "L28_s6_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the Iceland?",
+      "displayText": "Where's the Iceland?",
+      "style": "Inquisitive review prompt.",
+      "actingNotes": "22:14 — Maya points inquiringly."
+    },
+    "L28_s6_ok8": {
+      "id": "L28_s6_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! <short pause> Iceland! <short pause> Good job!",
+      "displayText": "Here! Iceland! Good job!",
+      "style": "Enthusiastic validation.",
+      "actingNotes": "22:15 — Maya smiles brightly."
+    },
+    "L28_s6_tap8": {
+      "id": "L28_s6_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's Iceland.",
+      "displayText": "That's Iceland.",
+      "style": "Clear confirmation.",
+      "actingNotes": "22:16 — Maya nods gently."
+    },
+    "L28_s6_i9": {
+      "id": "L28_s6_i9",
+      "role": "review_item",
+      "slideIdx": 6,
+      "spoken": "Somalia <short pause> or Somali",
+      "displayText": "Somalia or Somali",
+      "style": "Clear review pronunciation.",
+      "actingNotes": "22:17 — Maya points to Somalia."
+    },
+    "L28_s6_q9": {
+      "id": "L28_s6_q9",
+      "role": "review_quiz_prompt",
+      "slideIdx": 6,
+      "spoken": "Where's the Somalia?",
+      "displayText": "Where's the Somalia?",
+      "style": "Inquisitive review prompt with friendly rise.",
+      "actingNotes": "22:18 — Maya points inquiringly."
+    },
+    "L28_s6_ok9": {
+      "id": "L28_s6_ok9",
+      "role": "review_quiz_hit",
+      "slideIdx": 6,
+      "spoken": "Here! <short pause> Somalia! <short pause> Good job!",
+      "displayText": "Here! Somalia! Good job!",
+      "style": "Enthusiastic and supportive praise.",
+      "actingNotes": "22:19 — Maya beams proudly with a nod."
+    },
+    "L28_s6_tap9": {
+      "id": "L28_s6_tap9",
+      "role": "review_quiz_tap",
+      "slideIdx": 6,
+      "spoken": "That's Somalia.",
+      "displayText": "That's Somalia.",
+      "style": "Clear and reassuring final review confirmation.",
+      "actingNotes": "22:20 — Maya smiles warmly and waves goodbye."
+    }
+  }
+}

@@ -1,0 +1,687 @@
+{
+  "lessonId": "L22",
+  "youtubeId": "EiYDyawCp4w",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:14:15Z",
+  "lessonSummary": "Lesson 22 explores relationships and states of being including single, dating, married, couple, friend, girlfriend, boyfriend, single mom, single dad, in love, robot, and still.",
+  "usageMetadata": {
+    "initial_input_tokens": 56326,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 50999
+      },
+      {
+        "modality": "text",
+        "tokens": 5327
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 56326,
+    "total_output_tokens": 5771,
+    "total_thought_tokens": 0,
+    "total_tokens": 62097,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.03133,
+  "clips": {
+    "L22_s0_title": {
+      "id": "L22_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! Remember Maya, Sam, Ben, and Sara? Today: SINGLE, DATING, or MARRIED, plus a ROBOT!",
+      "displayText": "Hi! Remember Maya, Sam, Ben, and Sara? Today: SINGLE, DATING, or MARRIED, plus a ROBOT!",
+      "style": "Bright, welcoming, and high-energy with friendly warmth.",
+      "actingNotes": "00:00 — Coach Maya smiles warmly at the camera, holding up fingers to introduce the relationship topics."
+    },
+    "L22_s1_i0": {
+      "id": "L22_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "Ben is single.",
+      "displayText": "Ben is single.",
+      "style": "Clear, informative tone with an emphasis on single.",
+      "actingNotes": "00:45 — Points to the image of Ben alone to illustrate being single."
+    },
+    "L22_s1_i1": {
+      "id": "L22_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "DATING or COUPLE. Sara and Alex are dating!",
+      "displayText": "DATING or COUPLE. Sara & Alex are dating!",
+      "style": "Enthusiastic and upbeat with emphasis on dating.",
+      "actingNotes": "01:27 — Smiles broadly, bringing two fingers together to show a couple dating."
+    },
+    "L22_s1_i2": {
+      "id": "L22_s1_i2",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "Maya and Sam are married!",
+      "displayText": "Maya & Sam are married!",
+      "style": "Warm and affectionate tone.",
+      "actingNotes": "01:50 — Taps ring finger gently while pointing to the married couple illustration."
+    },
+    "L22_s2_i0": {
+      "id": "L22_s2_i0",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "FRIENDS. Maya and her friend",
+      "displayText": "FRIENDS. Maya & her friend",
+      "style": "Friendly, upbeat, and conversational.",
+      "actingNotes": "02:15 — Gestures cheerfully to indicate friendship."
+    },
+    "L22_s2_i1": {
+      "id": "L22_s2_i1",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "a single mom and child",
+      "displayText": "a single mom & child",
+      "style": "Tender and gentle tone.",
+      "actingNotes": "02:40 — Softens voice slightly when presenting the single mom illustration."
+    },
+    "L22_s2_i2": {
+      "id": "L22_s2_i2",
+      "role": "contrast_item",
+      "slideIdx": 2,
+      "spoken": "a single dad and baby",
+      "displayText": "a single dad & baby",
+      "style": "Warm and supportive.",
+      "actingNotes": "03:05 — Nods approvingly while pointing to the single dad."
+    },
+    "L22_s3_main": {
+      "id": "L22_s3_main",
+      "role": "scene",
+      "slideIdx": 3,
+      "spoken": "What is THAT?! A ROBOT! Is a robot a real person? No! It is a machine, not real! And look at Ben: Ben played a video game before... and now look, Ben is STILL playing! STILL single! Is baby Leo STILL a baby? Yes, still!",
+      "displayText": "What’s THAT?! A ROBOT! Is a robot a real person? No! It’s a machine, not real! And look at Ben: Ben played a video game before... and now look, Ben is STILL playing! STILL single! Is baby Leo STILL a baby? Yes, still!",
+      "style": "Playful, curious, and theatrical with emphasis on robot and still.",
+      "actingNotes": "03:40 — Stiffens arms like a robot, then taps wrist firmly on 'STILL'."
+    },
+    "L22_s4_q0": {
+      "id": "L22_s4_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where is the single?",
+      "displayText": "Where's the single?",
+      "style": "Playful and inquiring with rising inflection.",
+      "actingNotes": "04:10 — Tilts head with curious expression, gesturing toward the quiz grid."
+    },
+    "L22_s4_ok0": {
+      "id": "L22_s4_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! single! Good job!",
+      "displayText": "Here! single! Good job!",
+      "style": "Enthusiastic and encouraging praise.",
+      "actingNotes": "04:15 — Nods brightly and gives a thumbs-up."
+    },
+    "L22_s4_tap0": {
+      "id": "L22_s4_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That is single.",
+      "displayText": "That's single.",
+      "style": "Clear and affirming.",
+      "actingNotes": "04:18 — Points clearly to the correct card."
+    },
+    "L22_s4_i0": {
+      "id": "L22_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "single",
+      "displayText": "single",
+      "style": "Clear, crisp vocabulary presentation.",
+      "actingNotes": "04:22 — Pronounces the word slowly and clearly."
+    },
+    "L22_s4_q1": {
+      "id": "L22_s4_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where is the couple?",
+      "displayText": "Where's the couple?",
+      "style": "Bright and questioning.",
+      "actingNotes": "04:26 — Raises eyebrows with an inviting smile."
+    },
+    "L22_s4_ok1": {
+      "id": "L22_s4_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! couple! Good job!",
+      "displayText": "Here! couple! Good job!",
+      "style": "Excited and upbeat.",
+      "actingNotes": "04:30 — Claps hands lightly in praise."
+    },
+    "L22_s4_tap1": {
+      "id": "L22_s4_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That is couple.",
+      "displayText": "That's couple.",
+      "style": "Reassuring and direct.",
+      "actingNotes": "04:33 — Nods approvingly."
+    },
+    "L22_s4_i1": {
+      "id": "L22_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "couple, dating, in love",
+      "displayText": "couple, dating, in love",
+      "style": "Warm and descriptive.",
+      "actingNotes": "04:37 — Smiles warmly while pointing to the couple images."
+    },
+    "L22_s4_q2": {
+      "id": "L22_s4_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where is the married?",
+      "displayText": "Where's the married?",
+      "style": "Curious and engaging.",
+      "actingNotes": "04:42 — Gestures toward the grid with a rising tone."
+    },
+    "L22_s4_ok2": {
+      "id": "L22_s4_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! married! Good job!",
+      "displayText": "Here! married! Good job!",
+      "style": "Encouraging and bright.",
+      "actingNotes": "04:46 — Gives an enthusiastic nod."
+    },
+    "L22_s4_tap2": {
+      "id": "L22_s4_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That is married.",
+      "displayText": "That's married.",
+      "style": "Clear and steady.",
+      "actingNotes": "04:49 — Points precisely at the screen."
+    },
+    "L22_s4_i2": {
+      "id": "L22_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "married",
+      "displayText": "married",
+      "style": "Clear, distinct articulation.",
+      "actingNotes": "04:53 — Highlights the ring finger."
+    },
+    "L22_s4_q3": {
+      "id": "L22_s4_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where is the friend?",
+      "displayText": "Where's the friend?",
+      "style": "Friendly and questioning.",
+      "actingNotes": "04:57 — Smiles with rising inflection."
+    },
+    "L22_s4_ok3": {
+      "id": "L22_s4_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! friend! Good job!",
+      "displayText": "Here! friend! Good job!",
+      "style": "Upbeat and supportive.",
+      "actingNotes": "05:01 — Smiles warmly with a nod."
+    },
+    "L22_s4_tap3": {
+      "id": "L22_s4_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That is friend.",
+      "displayText": "That's friend.",
+      "style": "Clear and affirming.",
+      "actingNotes": "05:05 — Gestures to the friend card."
+    },
+    "L22_s4_i3": {
+      "id": "L22_s4_i3",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "friend",
+      "displayText": "friend",
+      "style": "Friendly and warm.",
+      "actingNotes": "05:09 — Articulates the word clearly."
+    },
+    "L22_s4_q4": {
+      "id": "L22_s4_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where is the single mom?",
+      "displayText": "Where's the single mom?",
+      "style": "Gentle and inquiring.",
+      "actingNotes": "05:13 — Looks toward the card with curiosity."
+    },
+    "L22_s4_ok4": {
+      "id": "L22_s4_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! single mom! Good job!",
+      "displayText": "Here! single mom! Good job!",
+      "style": "Encouraging and tender.",
+      "actingNotes": "05:17 — Smiles softly with approval."
+    },
+    "L22_s4_tap4": {
+      "id": "L22_s4_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That is single mom.",
+      "displayText": "That's single mom.",
+      "style": "Clear and direct.",
+      "actingNotes": "05:21 — Points to the correct option."
+    },
+    "L22_s4_i4": {
+      "id": "L22_s4_i4",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "single mom",
+      "displayText": "single mom",
+      "style": "Warm and clear.",
+      "actingNotes": "05:25 — Pronounces clearly for learners."
+    },
+    "L22_s4_q5": {
+      "id": "L22_s4_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where is the robot?",
+      "displayText": "Where's the robot?",
+      "style": "Playful and animated.",
+      "actingNotes": "05:29 — Makes a mechanical robot gesture while speaking."
+    },
+    "L22_s4_ok5": {
+      "id": "L22_s4_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! robot! Good job!",
+      "displayText": "Here! robot! Good job!",
+      "style": "Enthusiastic and fun.",
+      "actingNotes": "05:33 — Laughs lightly with a thumbs-up."
+    },
+    "L22_s4_tap5": {
+      "id": "L22_s4_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That is robot.",
+      "displayText": "That's robot.",
+      "style": "Clear and firm.",
+      "actingNotes": "05:37 — Points directly at the robot image."
+    },
+    "L22_s4_i5": {
+      "id": "L22_s4_i5",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "robot",
+      "displayText": "robot",
+      "style": "Playful articulation.",
+      "actingNotes": "05:41 — Pronounces with crisp robotic inflection."
+    },
+    "L22_s5_intro": {
+      "id": "L22_s5_intro",
+      "role": "review_intro",
+      "slideIdx": 5,
+      "spoken": "Couple, friend, girlfriend, boyfriend, single, dating, married, single mom, single dad, in love, robot, still! Bye!",
+      "displayText": "Couple, friend, girlfriend, boyfriend, single, dating, married, single mom, single dad, in love, robot, still! Bye!",
+      "style": "Fast-paced, high-energy review with a cheerful goodbye.",
+      "actingNotes": "05:50 — Waves goodbye cheerfully with a bright smile."
+    },
+    "L22_s5_i0": {
+      "id": "L22_s5_i0",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "couple or in love",
+      "displayText": "couple or in love",
+      "style": "Upbeat review tone.",
+      "actingNotes": "05:55 — Points to the review item."
+    },
+    "L22_s5_q0": {
+      "id": "L22_s5_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the couple?",
+      "displayText": "Where's the couple?",
+      "style": "Inquiring review prompt.",
+      "actingNotes": "05:59 — Gestures toward the prompt."
+    },
+    "L22_s5_ok0": {
+      "id": "L22_s5_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! couple! Good job!",
+      "displayText": "Here! couple! Good job!",
+      "style": "Encouraging praise.",
+      "actingNotes": "06:03 — Nods brightly."
+    },
+    "L22_s5_tap0": {
+      "id": "L22_s5_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is couple.",
+      "displayText": "That's couple.",
+      "style": "Clear and direct.",
+      "actingNotes": "06:07 — Points to the card."
+    },
+    "L22_s5_i1": {
+      "id": "L22_s5_i1",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "friend",
+      "displayText": "friend",
+      "style": "Friendly review tone.",
+      "actingNotes": "06:11 — Smiles warmly."
+    },
+    "L22_s5_q1": {
+      "id": "L22_s5_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the friend?",
+      "displayText": "Where's the friend?",
+      "style": "Engaging prompt.",
+      "actingNotes": "06:15 — Raises eyebrows inquisitively."
+    },
+    "L22_s5_ok1": {
+      "id": "L22_s5_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! friend! Good job!",
+      "displayText": "Here! friend! Good job!",
+      "style": "Supportive and upbeat.",
+      "actingNotes": "06:19 — Gives a thumbs-up."
+    },
+    "L22_s5_tap1": {
+      "id": "L22_s5_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is friend.",
+      "displayText": "That's friend.",
+      "style": "Clear and steady.",
+      "actingNotes": "06:23 — Points to the correct image."
+    },
+    "L22_s5_i2": {
+      "id": "L22_s5_i2",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "boyfriend",
+      "displayText": "boyfriend",
+      "style": "Clear vocabulary presentation.",
+      "actingNotes": "06:27 — Articulates clearly."
+    },
+    "L22_s5_q2": {
+      "id": "L22_s5_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the boyfriend?",
+      "displayText": "Where's the boyfriend?",
+      "style": "Curious prompt.",
+      "actingNotes": "06:31 — Gestures toward the grid."
+    },
+    "L22_s5_ok2": {
+      "id": "L22_s5_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! boyfriend! Good job!",
+      "displayText": "Here! boyfriend! Good job!",
+      "style": "Encouraging and bright.",
+      "actingNotes": "06:35 — Nods approvingly."
+    },
+    "L22_s5_tap2": {
+      "id": "L22_s5_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is boyfriend.",
+      "displayText": "That's boyfriend.",
+      "style": "Direct and clear.",
+      "actingNotes": "06:39 — Points to the boyfriend card."
+    },
+    "L22_s5_i3": {
+      "id": "L22_s5_i3",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "girlfriend",
+      "displayText": "girlfriend",
+      "style": "Warm and clear.",
+      "actingNotes": "06:43 — Pronounces distinctly."
+    },
+    "L22_s5_q3": {
+      "id": "L22_s5_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the girlfriend?",
+      "displayText": "Where's the girlfriend?",
+      "style": "Inquiring tone.",
+      "actingNotes": "06:47 — Smiles with rising inflection."
+    },
+    "L22_s5_ok3": {
+      "id": "L22_s5_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! girlfriend! Good job!",
+      "displayText": "Here! girlfriend! Good job!",
+      "style": "Upbeat praise.",
+      "actingNotes": "06:51 — Claps hands lightly."
+    },
+    "L22_s5_tap3": {
+      "id": "L22_s5_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is girlfriend.",
+      "displayText": "That's girlfriend.",
+      "style": "Clear and affirming.",
+      "actingNotes": "06:55 — Points to the card."
+    },
+    "L22_s5_i4": {
+      "id": "L22_s5_i4",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "single or still",
+      "displayText": "single or still",
+      "style": "Informative review tone.",
+      "actingNotes": "06:59 — Gestures to the options."
+    },
+    "L22_s5_q4": {
+      "id": "L22_s5_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the single?",
+      "displayText": "Where's the single?",
+      "style": "Engaging prompt.",
+      "actingNotes": "07:03 — Tilts head with curiosity."
+    },
+    "L22_s5_ok4": {
+      "id": "L22_s5_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! single! Good job!",
+      "displayText": "Here! single! Good job!",
+      "style": "Encouraging affirmation.",
+      "actingNotes": "07:07 — Nods brightly."
+    },
+    "L22_s5_tap4": {
+      "id": "L22_s5_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is single.",
+      "displayText": "That's single.",
+      "style": "Clear and direct.",
+      "actingNotes": "07:11 — Points to the card."
+    },
+    "L22_s5_i5": {
+      "id": "L22_s5_i5",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "dating",
+      "displayText": "dating",
+      "style": "Warm vocabulary delivery.",
+      "actingNotes": "07:15 — Smiles warmly."
+    },
+    "L22_s5_q5": {
+      "id": "L22_s5_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Find: dating!",
+      "displayText": "Find: dating!",
+      "style": "Enthusiastic prompt.",
+      "actingNotes": "07:19 — Gestures excitedly."
+    },
+    "L22_s5_ok5": {
+      "id": "L22_s5_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! dating! Good job!",
+      "displayText": "Here! dating! Good job!",
+      "style": "Upbeat praise.",
+      "actingNotes": "07:23 — Gives a thumbs-up."
+    },
+    "L22_s5_tap5": {
+      "id": "L22_s5_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is dating.",
+      "displayText": "That's dating.",
+      "style": "Clear and steady.",
+      "actingNotes": "07:27 — Points to the image."
+    },
+    "L22_s5_i6": {
+      "id": "L22_s5_i6",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "married",
+      "displayText": "married",
+      "style": "Clear vocabulary presentation.",
+      "actingNotes": "07:31 — Taps ring finger."
+    },
+    "L22_s5_q6": {
+      "id": "L22_s5_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the married?",
+      "displayText": "Where's the married?",
+      "style": "Engaging prompt.",
+      "actingNotes": "07:35 — Smiles with rising inflection."
+    },
+    "L22_s5_ok6": {
+      "id": "L22_s5_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! married! Good job!",
+      "displayText": "Here! married! Good job!",
+      "style": "Encouraging and warm.",
+      "actingNotes": "07:39 — Nods approvingly."
+    },
+    "L22_s5_tap6": {
+      "id": "L22_s5_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is married.",
+      "displayText": "That's married.",
+      "style": "Clear and direct.",
+      "actingNotes": "07:43 — Points to the married card."
+    },
+    "L22_s5_i7": {
+      "id": "L22_s5_i7",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "single mom",
+      "displayText": "single mom",
+      "style": "Gentle and clear.",
+      "actingNotes": "07:47 — Articulates warmly."
+    },
+    "L22_s5_q7": {
+      "id": "L22_s5_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the single mom?",
+      "displayText": "Where's the single mom?",
+      "style": "Inquiring tone.",
+      "actingNotes": "07:51 — Gestures toward the option."
+    },
+    "L22_s5_ok7": {
+      "id": "L22_s5_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! single mom! Good job!",
+      "displayText": "Here! single mom! Good job!",
+      "style": "Supportive and bright.",
+      "actingNotes": "07:55 — Smiles warmly."
+    },
+    "L22_s5_tap7": {
+      "id": "L22_s5_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is single mom.",
+      "displayText": "That's single mom.",
+      "style": "Clear and affirming.",
+      "actingNotes": "07:59 — Points to the card."
+    },
+    "L22_s5_i8": {
+      "id": "L22_s5_i8",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "single dad",
+      "displayText": "single dad",
+      "style": "Warm and clear.",
+      "actingNotes": "08:03 — Pronounces distinctly."
+    },
+    "L22_s5_q8": {
+      "id": "L22_s5_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the single dad?",
+      "displayText": "Where's the single dad?",
+      "style": "Engaging prompt.",
+      "actingNotes": "08:07 — Tilts head with curiosity."
+    },
+    "L22_s5_ok8": {
+      "id": "L22_s5_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! single dad! Good job!",
+      "displayText": "Here! single dad! Good job!",
+      "style": "Enthusiastic praise.",
+      "actingNotes": "08:11 — Nods brightly."
+    },
+    "L22_s5_tap8": {
+      "id": "L22_s5_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is single dad.",
+      "displayText": "That's single dad.",
+      "style": "Clear and direct.",
+      "actingNotes": "08:15 — Points to the card."
+    },
+    "L22_s5_i9": {
+      "id": "L22_s5_i9",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "robot",
+      "displayText": "robot",
+      "style": "Playful vocabulary presentation.",
+      "actingNotes": "08:19 — Makes a robotic arm movement."
+    },
+    "L22_s5_q9": {
+      "id": "L22_s5_q9",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where is the robot?",
+      "displayText": "Where's the robot?",
+      "style": "Fun and inquiring.",
+      "actingNotes": "08:23 — Smiles with playful curiosity."
+    },
+    "L22_s5_ok9": {
+      "id": "L22_s5_ok9",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! robot! Good job!",
+      "displayText": "Here! robot! Good job!",
+      "style": "Enthusiastic and cheerful.",
+      "actingNotes": "08:27 — Laughs lightly with a thumbs-up."
+    },
+    "L22_s5_tap9": {
+      "id": "L22_s5_tap9",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That is robot.",
+      "displayText": "That's robot.",
+      "style": "Clear and firm.",
+      "actingNotes": "08:31 — Points directly to the final card to close the review."
+    }
+  }
+}

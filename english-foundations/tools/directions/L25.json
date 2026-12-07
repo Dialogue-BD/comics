@@ -1,0 +1,534 @@
+{
+  "lessonId": "L25",
+  "youtubeId": "J9N2DdNNmEc",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:14:16Z",
+  "lessonSummary": "Lesson 25 covers things from many countries, expressing likes and dislikes with good and bad, and introducing key vocabulary like sheep, panda bear, palm tree, and else.",
+  "usageMetadata": {
+    "initial_input_tokens": 53030,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 4279
+      },
+      {
+        "modality": "video",
+        "tokens": 48751
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 53030,
+    "total_output_tokens": 4654,
+    "total_thought_tokens": 0,
+    "total_tokens": 57684,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.02754,
+  "clips": {
+    "L25_s0_title": {
+      "id": "L25_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! GOOD! BAD! Do you LIKE pandas? <short pause> Let's see what Lily loves!",
+      "displayText": "Hi! GOOD! BAD! Do you LIKE pandas? Let's see what Lily loves!",
+      "style": "Warm, welcoming tone with high energy and an enthusiastic, friendly smile.",
+      "actingNotes": "00:09 — teacher welcomes viewers with a wide smile and gives animated thumbs up and down."
+    },
+    "L25_s1_i0": {
+      "id": "L25_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "GOOD, I LIKE IT! <short pause> Good. I like this!",
+      "displayText": "GOOD, I LIKE IT! good. I like this!",
+      "style": "Enthusiastic and positive voice with a big smile and a thumbs up gesture.",
+      "actingNotes": "08:55 — teacher smiles broadly, showing a thumbs up while pointing to the smiley icon."
+    },
+    "L25_s1_i1": {
+      "id": "L25_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "BAD, I DON’T LIKE IT. <short pause> Bad. I don't like this!",
+      "displayText": "BAD, I DON’T LIKE IT. bad. I don't like this!",
+      "style": "Slightly stern tone with a wrinkled nose and a thumbs down gesture.",
+      "actingNotes": "09:00 — teacher wrinkles nose in mild disgust, showing a thumbs down next to the sad icon."
+    },
+    "L25_s2_i0": {
+      "id": "L25_s2_i0",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "sheep",
+      "displayText": "sheep",
+      "style": "Clear, gentle tone with friendly elongation on the vowel.",
+      "actingNotes": "03:20 — teacher points to the sheep image with a calm, friendly expression."
+    },
+    "L25_s2_i1": {
+      "id": "L25_s2_i1",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "panda bear",
+      "displayText": "panda bear",
+      "style": "Upbeat and clear pronunciation with playful warmth.",
+      "actingNotes": "02:22 — teacher points to the panda bear graphic with an affectionate smile."
+    },
+    "L25_s2_i2": {
+      "id": "L25_s2_i2",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "palm tree",
+      "displayText": "palm tree",
+      "style": "Bright and airy tone, stretching slightly on palm.",
+      "actingNotes": "06:20 — teacher smiles warmly while introducing palm trees."
+    },
+    "L25_s3_main": {
+      "id": "L25_s3_main",
+      "role": "scene",
+      "slideIdx": 3,
+      "spoken": "Else! <short pause> Lily likes panda bears... she likes sheep... what ELSE does Lily like? <short pause> Oh, palm trees! What ELSE do you like? Tea, coffee, or what ELSE?",
+      "displayText": "Else! Lily likes panda bears... she likes sheep... what ELSE does Lily like? Oh, palm trees! What ELSE do you like? Tea, coffee, or what ELSE?",
+      "style": "Inquisitive and engaging tone with a raised eyebrow and gentle emphasis on else.",
+      "actingNotes": "06:08 — teacher tilts head with an inquisitive expression, holding up one finger for else."
+    },
+    "L25_s4_q0": {
+      "id": "L25_s4_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the panda bear?",
+      "displayText": "Where's the panda bear?",
+      "style": "Rising inflection with playful curiosity, encouraging student interaction.",
+      "actingNotes": "02:15 — teacher looks directly at camera with a curious expression and open palm."
+    },
+    "L25_s4_ok0": {
+      "id": "L25_s4_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! panda bear! Good job!",
+      "displayText": "Here! panda bear! Good job!",
+      "style": "Bright, rewarding tone with high energy and enthusiastic praise.",
+      "actingNotes": "02:18 — teacher nods affirmatively with a big smile."
+    },
+    "L25_s4_tap0": {
+      "id": "L25_s4_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's panda bear.",
+      "displayText": "That's panda bear.",
+      "style": "Calm, confirmatory tone.",
+      "actingNotes": "02:20 — teacher gestures clearly toward the target object."
+    },
+    "L25_s4_i0": {
+      "id": "L25_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "panda bear",
+      "displayText": "panda bear",
+      "style": "Clear and friendly vocabulary reinforcement.",
+      "actingNotes": "02:23 — teacher speaks with a warm, encouraging cadence."
+    },
+    "L25_s4_q1": {
+      "id": "L25_s4_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where are the sheep?",
+      "displayText": "Where are the sheep?",
+      "style": "Rising inflection with playful curiosity.",
+      "actingNotes": "03:15 — teacher gestures toward the sheep images with an inviting smile."
+    },
+    "L25_s4_ok1": {
+      "id": "L25_s4_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! sheep! Good job!",
+      "displayText": "Here! sheep! Good job!",
+      "style": "Bright, rewarding tone with high energy.",
+      "actingNotes": "03:18 — teacher nods with approval and an encouraging smile."
+    },
+    "L25_s4_tap1": {
+      "id": "L25_s4_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's sheep.",
+      "displayText": "That's sheep.",
+      "style": "Calm, confirmatory tone.",
+      "actingNotes": "03:22 — teacher points directly to the image."
+    },
+    "L25_s4_i1": {
+      "id": "L25_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "sheep",
+      "displayText": "sheep",
+      "style": "Clear and friendly vocabulary reinforcement.",
+      "actingNotes": "03:25 — teacher pronounces clearly with gentle warmth."
+    },
+    "L25_s4_q2": {
+      "id": "L25_s4_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the palm tree?",
+      "displayText": "Where's the palm tree?",
+      "style": "Rising inflection with playful curiosity.",
+      "actingNotes": "06:10 — teacher gestures toward the palm tree graphic."
+    },
+    "L25_s4_ok2": {
+      "id": "L25_s4_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! palm tree! Good job!",
+      "displayText": "Here! palm tree! Good job!",
+      "style": "Bright, rewarding tone with high energy.",
+      "actingNotes": "06:13 — teacher smiles and nods approvingly."
+    },
+    "L25_s4_tap2": {
+      "id": "L25_s4_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's palm tree.",
+      "displayText": "That's palm tree.",
+      "style": "Calm, confirmatory tone.",
+      "actingNotes": "06:16 — teacher points to the tree image."
+    },
+    "L25_s4_i2": {
+      "id": "L25_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "palm tree",
+      "displayText": "palm tree",
+      "style": "Clear and friendly vocabulary reinforcement.",
+      "actingNotes": "06:20 — teacher pronounces clearly with a smile."
+    },
+    "L25_s4_q3": {
+      "id": "L25_s4_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the chocolate?",
+      "displayText": "Where's the chocolate?",
+      "style": "Rising inflection with playful curiosity.",
+      "actingNotes": "13:34 — teacher tilts head with an inquisitive smile."
+    },
+    "L25_s4_ok3": {
+      "id": "L25_s4_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! chocolate! Good job!",
+      "displayText": "Here! chocolate! Good job!",
+      "style": "Bright, rewarding tone with high energy.",
+      "actingNotes": "13:38 — teacher smiles and nods."
+    },
+    "L25_s4_tap3": {
+      "id": "L25_s4_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's chocolate.",
+      "displayText": "That's chocolate.",
+      "style": "Calm, confirmatory tone.",
+      "actingNotes": "13:42 — teacher gestures toward the chocolate icon."
+    },
+    "L25_s4_i3": {
+      "id": "L25_s4_i3",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "chocolate",
+      "displayText": "chocolate",
+      "style": "Clear and friendly vocabulary reinforcement.",
+      "actingNotes": "13:46 — teacher speaks with a warm cadence."
+    },
+    "L25_s4_q4": {
+      "id": "L25_s4_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the ice cream?",
+      "displayText": "Where's the ice cream?",
+      "style": "Rising inflection with playful curiosity.",
+      "actingNotes": "13:14 — teacher smiles warmly with an inquiring tone."
+    },
+    "L25_s4_ok4": {
+      "id": "L25_s4_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! ice cream! Good job!",
+      "displayText": "Here! ice cream! Good job!",
+      "style": "Bright, rewarding tone with high energy.",
+      "actingNotes": "13:17 — teacher nods with an encouraging smile."
+    },
+    "L25_s4_tap4": {
+      "id": "L25_s4_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's ice cream.",
+      "displayText": "That's ice cream.",
+      "style": "Calm, confirmatory tone.",
+      "actingNotes": "13:20 — teacher points toward the image."
+    },
+    "L25_s4_i4": {
+      "id": "L25_s4_i4",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "ice cream",
+      "displayText": "ice cream",
+      "style": "Clear and friendly vocabulary reinforcement.",
+      "actingNotes": "13:24 — teacher speaks clearly and cheerfully."
+    },
+    "L25_s4_q5": {
+      "id": "L25_s4_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the hot dog?",
+      "displayText": "Where's the hot dog?",
+      "style": "Rising inflection with playful curiosity.",
+      "actingNotes": "12:55 — teacher looks at the screen with an inquisitive tilt."
+    },
+    "L25_s4_ok5": {
+      "id": "L25_s4_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! hot dog! Good job!",
+      "displayText": "Here! hot dog! Good job!",
+      "style": "Bright, rewarding tone with high energy.",
+      "actingNotes": "12:58 — teacher smiles and nods approvingly."
+    },
+    "L25_s4_tap5": {
+      "id": "L25_s4_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's hot dog.",
+      "displayText": "That's hot dog.",
+      "style": "Calm, confirmatory tone.",
+      "actingNotes": "13:02 — teacher gestures toward the item."
+    },
+    "L25_s4_i5": {
+      "id": "L25_s4_i5",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "hot dog",
+      "displayText": "hot dog",
+      "style": "Clear and friendly vocabulary reinforcement.",
+      "actingNotes": "13:06 — teacher pronounces clearly with a warm smile."
+    },
+    "L25_s5_intro": {
+      "id": "L25_s5_intro",
+      "role": "review_intro",
+      "slideIdx": 5,
+      "spoken": "Sheep, panda bear, palm tree, else, good, bad, like! <short pause> Bye!",
+      "displayText": "Sheep, panda bear, palm tree, else, good, bad, like! Bye!",
+      "style": "Upbeat, summary tone with a cheerful farewell wave.",
+      "actingNotes": "20:28 — teacher reviews vocabulary with quick pointing gestures and waves goodbye."
+    },
+    "L25_s5_i0": {
+      "id": "L25_s5_i0",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "sheep",
+      "displayText": "sheep",
+      "style": "Clear, concise vocabulary review tone.",
+      "actingNotes": "20:30 — teacher points to the sheep icon."
+    },
+    "L25_s5_q0": {
+      "id": "L25_s5_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where are the sheep?",
+      "displayText": "Where are the sheep?",
+      "style": "Inquisitive review prompt with rising inflection.",
+      "actingNotes": "20:32 — teacher gestures toward the review options."
+    },
+    "L25_s5_ok0": {
+      "id": "L25_s5_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! sheep! Good job!",
+      "displayText": "Here! sheep! Good job!",
+      "style": "Bright, encouraging reinforcement tone.",
+      "actingNotes": "20:34 — teacher nods with a smile."
+    },
+    "L25_s5_tap0": {
+      "id": "L25_s5_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's sheep.",
+      "displayText": "That's sheep.",
+      "style": "Calm confirmation tone.",
+      "actingNotes": "20:36 — teacher points to the correct icon."
+    },
+    "L25_s5_i1": {
+      "id": "L25_s5_i1",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "panda bear",
+      "displayText": "panda bear",
+      "style": "Clear, concise vocabulary review tone.",
+      "actingNotes": "20:31 — teacher points to the panda icon."
+    },
+    "L25_s5_q1": {
+      "id": "L25_s5_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the panda bear?",
+      "displayText": "Where's the panda bear?",
+      "style": "Inquisitive review prompt with rising inflection.",
+      "actingNotes": "20:33 — teacher points and questions."
+    },
+    "L25_s5_ok1": {
+      "id": "L25_s5_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! panda bear! Good job!",
+      "displayText": "Here! panda bear! Good job!",
+      "style": "Bright, encouraging reinforcement tone.",
+      "actingNotes": "20:35 — teacher smiles and nods."
+    },
+    "L25_s5_tap1": {
+      "id": "L25_s5_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's panda bear.",
+      "displayText": "That's panda bear.",
+      "style": "Calm confirmation tone.",
+      "actingNotes": "20:37 — teacher confirms the choice."
+    },
+    "L25_s5_i2": {
+      "id": "L25_s5_i2",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "palm tree",
+      "displayText": "palm tree",
+      "style": "Clear, concise vocabulary review tone.",
+      "actingNotes": "20:35 — teacher points to the palm tree icon."
+    },
+    "L25_s5_q2": {
+      "id": "L25_s5_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the palm tree?",
+      "displayText": "Where's the palm tree?",
+      "style": "Inquisitive review prompt with rising inflection.",
+      "actingNotes": "20:37 — teacher prompts student interaction."
+    },
+    "L25_s5_ok2": {
+      "id": "L25_s5_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! palm tree! Good job!",
+      "displayText": "Here! palm tree! Good job!",
+      "style": "Bright, encouraging reinforcement tone.",
+      "actingNotes": "20:39 — teacher smiles approvingly."
+    },
+    "L25_s5_tap2": {
+      "id": "L25_s5_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's palm tree.",
+      "displayText": "That's palm tree.",
+      "style": "Calm confirmation tone.",
+      "actingNotes": "20:41 — teacher points to the correct image."
+    },
+    "L25_s5_i3": {
+      "id": "L25_s5_i3",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "good or like",
+      "displayText": "good or like",
+      "style": "Clear, concise vocabulary review tone.",
+      "actingNotes": "20:40 — teacher gestures to the good icon."
+    },
+    "L25_s5_q3": {
+      "id": "L25_s5_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Find: good!",
+      "displayText": "Find: good!",
+      "style": "Enthusiastic review prompt.",
+      "actingNotes": "20:42 — teacher smiles brightly."
+    },
+    "L25_s5_ok3": {
+      "id": "L25_s5_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! good! Good job!",
+      "displayText": "Here! good! Good job!",
+      "style": "Bright, encouraging reinforcement tone.",
+      "actingNotes": "20:44 — teacher nods with enthusiasm."
+    },
+    "L25_s5_tap3": {
+      "id": "L25_s5_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's good.",
+      "displayText": "That's good.",
+      "style": "Calm confirmation tone.",
+      "actingNotes": "20:46 — teacher confirms selection."
+    },
+    "L25_s5_i4": {
+      "id": "L25_s5_i4",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "bad",
+      "displayText": "bad",
+      "style": "Clear, concise vocabulary review tone.",
+      "actingNotes": "20:45 — teacher points to the bad icon."
+    },
+    "L25_s5_q4": {
+      "id": "L25_s5_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Find: bad!",
+      "displayText": "Find: bad!",
+      "style": "Enthusiastic review prompt.",
+      "actingNotes": "20:47 — teacher prompts with a slight frown."
+    },
+    "L25_s5_ok4": {
+      "id": "L25_s5_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! bad! Good job!",
+      "displayText": "Here! bad! Good job!",
+      "style": "Bright, encouraging reinforcement tone.",
+      "actingNotes": "20:49 — teacher nods approvingly."
+    },
+    "L25_s5_tap4": {
+      "id": "L25_s5_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's bad.",
+      "displayText": "That's bad.",
+      "style": "Calm confirmation tone.",
+      "actingNotes": "20:51 — teacher points to the icon."
+    },
+    "L25_s5_i5": {
+      "id": "L25_s5_i5",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "else",
+      "displayText": "else",
+      "style": "Clear, concise vocabulary review tone.",
+      "actingNotes": "20:52 — teacher gestures with an open hand."
+    },
+    "L25_s5_q5": {
+      "id": "L25_s5_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the else?",
+      "displayText": "Where's the else?",
+      "style": "Inquisitive review prompt with rising inflection.",
+      "actingNotes": "20:53 — teacher tilts head with curiosity."
+    },
+    "L25_s5_ok5": {
+      "id": "L25_s5_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! else! Good job!",
+      "displayText": "Here! else! Good job!",
+      "style": "Bright, encouraging reinforcement tone.",
+      "actingNotes": "20:55 — teacher smiles and nods."
+    },
+    "L25_s5_tap5": {
+      "id": "L25_s5_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's else.",
+      "displayText": "That's else.",
+      "style": "Calm confirmation tone.",
+      "actingNotes": "20:57 — teacher gives a final confirmation gesture."
+    }
+  }
+}

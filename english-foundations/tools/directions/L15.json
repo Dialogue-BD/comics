@@ -1,0 +1,552 @@
+{
+  "lessonId": "L15",
+  "youtubeId": "29T4HxfBWqE",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 0.2,
+  "directedAt": "2026-12-07T16:13:32Z",
+  "lessonSummary": "Lesson 15 explores temperature, quantities, and treats including hot, cold, very much, so much, and chocolate.",
+  "usageMetadata": {
+    "initial_input_tokens": 58371,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 53911
+      },
+      {
+        "modality": "text",
+        "tokens": 4460
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 58371,
+    "total_output_tokens": 4877,
+    "total_thought_tokens": 0,
+    "total_tokens": 63248,
+    "total_tool_use_tokens": 0
+  },
+  "estimatedUsd": 0.0297,
+  "clips": {
+    "L15_s0_title": {
+      "id": "L15_s0_title",
+      "role": "title",
+      "slideIdx": 0,
+      "spoken": "Hi! I am Maya. Today: HOT, COLD, VERY MUCH, SO MUCH... CHOCOLATE!",
+      "displayText": "Hi! I am Maya. Today: HOT, COLD, VERY MUCH, SO MUCH... CHOCOLATE!",
+      "style": "Speak with a bright, welcoming tone, pausing slightly before listing keywords and showing excited emphasis on chocolate.",
+      "actingNotes": "00:03 — Maya smiles warmly at the camera, gesturing with open hands to introduce the lesson topics."
+    },
+    "L15_s1_i0": {
+      "id": "L15_s1_i0",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "It's hot!",
+      "displayText": "It's hot!",
+      "style": "Use an energetic and exaggerated tone while pretending to fan your face.",
+      "actingNotes": "19:15 — Maya fans her face with a red hand fan, widening her eyes playfully."
+    },
+    "L15_s1_i1": {
+      "id": "L15_s1_i1",
+      "role": "contrast_item",
+      "slideIdx": 1,
+      "spoken": "It's cold!",
+      "displayText": "It's cold!",
+      "style": "Deliver with a shivering, chilly vocal quality and tightened posture.",
+      "actingNotes": "19:26 — Maya wraps her arms around herself, shivering and making a chilly facial expression."
+    },
+    "L15_s2_left": {
+      "id": "L15_s2_left",
+      "role": "compound_left",
+      "slideIdx": 2,
+      "spoken": "Look! This is a hot.",
+      "displayText": "Look! This is a hot.",
+      "style": "Speak with a curious and clear pitch, emphasizing hot.",
+      "actingNotes": "17:18 — Maya points toward the screen with an inquisitive tilt of her head."
+    },
+    "L15_s2_right": {
+      "id": "L15_s2_right",
+      "role": "compound_right",
+      "slideIdx": 2,
+      "spoken": "And This is a chocolate.",
+      "displayText": "And This is a chocolate.",
+      "style": "Maintain an encouraging, steady tone introducing the second element.",
+      "actingNotes": "17:21 — Maya nods gently, keeping eye contact with the viewer."
+    },
+    "L15_s2_res": {
+      "id": "L15_s2_res",
+      "role": "compound_result",
+      "slideIdx": 2,
+      "spoken": "Yes! Put them together: hot chocolate!",
+      "displayText": "Yes! Put them together: hot chocolate!",
+      "style": "Speak with a triumphant and joyful delivery, stressing hot chocolate.",
+      "actingNotes": "17:25 — Maya claps her hands together with a big smile."
+    },
+    "L15_s3_i0": {
+      "id": "L15_s3_i0",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "a little chocolate",
+      "displayText": "a little chocolate",
+      "style": "Speak in a soft, playful whisper-like tone while pinching fingers together.",
+      "actingNotes": "10:52 — Maya holds up her thumb and index finger close together to show a small amount."
+    },
+    "L15_s3_i1": {
+      "id": "L15_s3_i1",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "VERY, REALLY. I love it VERY MUCH!",
+      "displayText": "VERY, REALLY. I love it VERY MUCH!",
+      "style": "Deliver with strong emotional emphasis and rising vocal energy.",
+      "actingNotes": "10:58 — Maya opens her eyes wide and gestures with both hands in excitement."
+    },
+    "L15_s3_i2": {
+      "id": "L15_s3_i2",
+      "role": "contrast_item",
+      "slideIdx": 3,
+      "spoken": "HOW MUCH?! SO MUCH!",
+      "displayText": "HOW MUCH?! SO MUCH!",
+      "style": "Use a questioning rise on how much followed by an expansive, booming tone on so much.",
+      "actingNotes": "11:05 — Maya spreads her arms wide to express a massive amount."
+    },
+    "L15_s4_q0": {
+      "id": "L15_s4_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the so much chocolate?",
+      "displayText": "Where's the so much chocolate?",
+      "style": "Speak with an inquisitive, playful tone and rising inflection.",
+      "actingNotes": "05:52 — Maya looks directly at the camera, tilting her head with a curious expression."
+    },
+    "L15_s4_ok0": {
+      "id": "L15_s4_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! so much chocolate!! Good job!",
+      "displayText": "Here! so much chocolate! Good job!",
+      "style": "Deliver with bright, enthusiastic praise.",
+      "actingNotes": "05:55 — Maya nods affirmatively with a wide, encouraging smile."
+    },
+    "L15_s4_tap0": {
+      "id": "L15_s4_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's so much chocolate.",
+      "displayText": "That's so much chocolate.",
+      "style": "Speak clearly and supportively.",
+      "actingNotes": "06:00 — Maya gestures toward the screen image approvingly."
+    },
+    "L15_s4_i0": {
+      "id": "L15_s4_i0",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "so much chocolate!",
+      "displayText": "so much chocolate!",
+      "style": "Use an excited, joyful tone.",
+      "actingNotes": "06:05 — Maya smiles brightly while pointing at the visual example."
+    },
+    "L15_s4_q1": {
+      "id": "L15_s4_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the hot chocolate?",
+      "displayText": "Where's the hot chocolate?",
+      "style": "Ask with an engaging, upbeat cadence.",
+      "actingNotes": "21:05 — Maya raises her eyebrows playfully, prompting the viewer."
+    },
+    "L15_s4_ok1": {
+      "id": "L15_s4_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! hot chocolate! Good job!",
+      "displayText": "Here! hot chocolate! Good job!",
+      "style": "Deliver with cheerful reinforcement.",
+      "actingNotes": "21:09 — Maya gives a warm nod of approval."
+    },
+    "L15_s4_tap1": {
+      "id": "L15_s4_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's hot chocolate.",
+      "displayText": "That's hot chocolate.",
+      "style": "Speak calmly and clearly.",
+      "actingNotes": "21:14 — Maya gestures toward the screen."
+    },
+    "L15_s4_i1": {
+      "id": "L15_s4_i1",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "hot chocolate",
+      "displayText": "hot chocolate",
+      "style": "Pronounce distinctly with cozy warmth.",
+      "actingNotes": "21:18 — Maya smiles softly as the word appears."
+    },
+    "L15_s4_q2": {
+      "id": "L15_s4_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the It's hot?",
+      "displayText": "Where's the It's hot?",
+      "style": "Deliver with an energetic, inquiring tone.",
+      "actingNotes": "19:10 — Maya fans herself briefly while asking the question."
+    },
+    "L15_s4_ok2": {
+      "id": "L15_s4_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! It's hot!! Good job!",
+      "displayText": "Here! It's hot! Good job!",
+      "style": "Speak with high energy and praise.",
+      "actingNotes": "19:13 — Maya smiles and claps lightly."
+    },
+    "L15_s4_tap2": {
+      "id": "L15_s4_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's It's hot.",
+      "displayText": "That's It's hot.",
+      "style": "Speak clearly with a friendly cadence.",
+      "actingNotes": "19:18 — Maya points toward the hot item."
+    },
+    "L15_s4_i2": {
+      "id": "L15_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "It's hot!",
+      "displayText": "It's hot!",
+      "style": "Deliver with lively warmth.",
+      "actingNotes": "19:22 — Maya nods with an expressive face."
+    },
+    "L15_s4_q3": {
+      "id": "L15_s4_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the It's cold?",
+      "displayText": "Where's the It's cold?",
+      "style": "Speak with a shivering, curious tone.",
+      "actingNotes": "19:25 — Maya hugs herself momentarily while asking."
+    },
+    "L15_s4_ok3": {
+      "id": "L15_s4_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! It's cold!! Good job!",
+      "displayText": "Here! It's cold! Good job!",
+      "style": "Deliver with enthusiastic encouragement.",
+      "actingNotes": "19:29 — Maya smiles brightly at the correct choice."
+    },
+    "L15_s4_tap3": {
+      "id": "L15_s4_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's It's cold.",
+      "displayText": "That's It's cold.",
+      "style": "Speak in a calm, clear teaching voice.",
+      "actingNotes": "19:35 — Maya gestures toward the cold item."
+    },
+    "L15_s4_i3": {
+      "id": "L15_s4_i3",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "It's cold!",
+      "displayText": "It's cold!",
+      "style": "Deliver with a chilly, playful shiver.",
+      "actingNotes": "19:40 — Maya shivers slightly with a smile."
+    },
+    "L15_s4_q4": {
+      "id": "L15_s4_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Find: really big!",
+      "displayText": "Find: really big!",
+      "style": "Speak with an inviting, curious rise.",
+      "actingNotes": "00:48 — Maya stretches her arms wide to prompt the concept of size."
+    },
+    "L15_s4_ok4": {
+      "id": "L15_s4_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! really big!! Good job!",
+      "displayText": "Here! really big! Good job!",
+      "style": "Deliver with upbeat praise.",
+      "actingNotes": "00:52 — Maya nods with an encouraging smile."
+    },
+    "L15_s4_tap4": {
+      "id": "L15_s4_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's really big.",
+      "displayText": "That's really big.",
+      "style": "Speak clearly and approvingly.",
+      "actingNotes": "00:58 — Maya gestures toward the screen."
+    },
+    "L15_s4_i4": {
+      "id": "L15_s4_i4",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "very, really big!",
+      "displayText": "very, really big!",
+      "style": "Emphasize size with a booming, joyful tone.",
+      "actingNotes": "01:03 — Maya expands her posture to emphasize bigness."
+    },
+    "L15_s4_q5": {
+      "id": "L15_s4_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 4,
+      "spoken": "Where's the chocolate?",
+      "displayText": "Where's the chocolate?",
+      "style": "Speak with a friendly, inquiring tone.",
+      "actingNotes": "05:50 — Maya smiles warmly, looking at the viewer."
+    },
+    "L15_s4_ok5": {
+      "id": "L15_s4_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 4,
+      "spoken": "Here! chocolate! Good job!",
+      "displayText": "Here! chocolate! Good job!",
+      "style": "Deliver with positive reinforcement.",
+      "actingNotes": "05:54 — Maya nods happily."
+    },
+    "L15_s4_tap5": {
+      "id": "L15_s4_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 4,
+      "spoken": "That's chocolate.",
+      "displayText": "That's chocolate.",
+      "style": "Speak clearly with an inviting cadence.",
+      "actingNotes": "05:58 — Maya points toward the correct picture."
+    },
+    "L15_s4_i5": {
+      "id": "L15_s4_i5",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "chocolate",
+      "displayText": "chocolate",
+      "style": "Pronounce clearly with a warm, sweet tone.",
+      "actingNotes": "06:01 — Maya smiles brightly."
+    },
+    "L15_s5_intro": {
+      "id": "L15_s5_intro",
+      "role": "review_intro",
+      "slideIdx": 5,
+      "spoken": "Very, really, so, how much, very much, so much, hot, cold, chocolate, hot chocolate, It’s cold, It’s hot! Bye!",
+      "displayText": "Very, really, so, how much, very much, so much, hot, cold, chocolate, hot chocolate, It's cold, It's hot! Bye!",
+      "style": "Deliver a fast-paced, energetic review summary with a cheerful farewell.",
+      "actingNotes": "23:10 — Maya smiles brightly, waving goodbye as background music swells."
+    },
+    "L15_s5_i0": {
+      "id": "L15_s5_i0",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "very, really, so",
+      "displayText": "very, really, so",
+      "style": "Speak with steady, crisp pacing.",
+      "actingNotes": "23:12 — Maya gestures rhythmically for each word."
+    },
+    "L15_s5_q0": {
+      "id": "L15_s5_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the so?",
+      "displayText": "Where's the so?",
+      "style": "Ask with a playful, inquiring tone.",
+      "actingNotes": "23:14 — Maya tilts her head curiously."
+    },
+    "L15_s5_ok0": {
+      "id": "L15_s5_ok0",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! so! Good job!",
+      "displayText": "Here! so! Good job!",
+      "style": "Deliver with upbeat praise.",
+      "actingNotes": "23:16 — Maya nods affirmatively."
+    },
+    "L15_s5_tap0": {
+      "id": "L15_s5_tap0",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's so.",
+      "displayText": "That's so.",
+      "style": "Speak clearly and calmly.",
+      "actingNotes": "23:18 — Maya points toward the screen."
+    },
+    "L15_s5_i1": {
+      "id": "L15_s5_i1",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "how much, very much, so much",
+      "displayText": "how much, very much, so much",
+      "style": "Speak with engaging clarity.",
+      "actingNotes": "23:20 — Maya opens her hands outward."
+    },
+    "L15_s5_q1": {
+      "id": "L15_s5_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the how much?",
+      "displayText": "Where's the how much?",
+      "style": "Deliver with a questioning rise.",
+      "actingNotes": "23:22 — Maya raises her eyebrows inquiringly."
+    },
+    "L15_s5_ok1": {
+      "id": "L15_s5_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! how much! Good job!",
+      "displayText": "Here! how much! Good job!",
+      "style": "Speak with cheerful reinforcement.",
+      "actingNotes": "23:24 — Maya smiles warmly."
+    },
+    "L15_s5_tap1": {
+      "id": "L15_s5_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's how much.",
+      "displayText": "That's how much.",
+      "style": "Speak in a steady teaching voice.",
+      "actingNotes": "23:26 — Maya gestures toward the visual."
+    },
+    "L15_s5_i2": {
+      "id": "L15_s5_i2",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "hot or It's hot",
+      "displayText": "hot or It's hot",
+      "style": "Speak with lively warmth.",
+      "actingNotes": "23:28 — Maya mimics fanning her face briefly."
+    },
+    "L15_s5_q2": {
+      "id": "L15_s5_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Find: hot!",
+      "displayText": "Find: hot!",
+      "style": "Deliver with an exciting, prompt tone.",
+      "actingNotes": "23:30 — Maya smiles eagerly."
+    },
+    "L15_s5_ok2": {
+      "id": "L15_s5_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! hot! Good job!",
+      "displayText": "Here! hot! Good job!",
+      "style": "Deliver with enthusiastic praise.",
+      "actingNotes": "23:32 — Maya nods happily."
+    },
+    "L15_s5_tap2": {
+      "id": "L15_s5_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's hot.",
+      "displayText": "That's hot.",
+      "style": "Speak clearly and positively.",
+      "actingNotes": "23:34 — Maya points to the screen."
+    },
+    "L15_s5_i3": {
+      "id": "L15_s5_i3",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "cold or It's cold",
+      "displayText": "cold or It's cold",
+      "style": "Speak with a chilly, shivering tone.",
+      "actingNotes": "23:36 — Maya hugs herself slightly."
+    },
+    "L15_s5_q3": {
+      "id": "L15_s5_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Find: cold!",
+      "displayText": "Find: cold!",
+      "style": "Ask with an engaging, curious voice.",
+      "actingNotes": "23:38 — Maya tilts her head."
+    },
+    "L15_s5_ok3": {
+      "id": "L15_s5_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! cold! Good job!",
+      "displayText": "Here! cold! Good job!",
+      "style": "Deliver with warm encouragement.",
+      "actingNotes": "23:40 — Maya smiles warmly."
+    },
+    "L15_s5_tap3": {
+      "id": "L15_s5_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's cold.",
+      "displayText": "That's cold.",
+      "style": "Speak clearly in a teaching cadence.",
+      "actingNotes": "23:42 — Maya gestures toward the screen."
+    },
+    "L15_s5_i4": {
+      "id": "L15_s5_i4",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "chocolate",
+      "displayText": "chocolate",
+      "style": "Pronounce with a sweet, friendly tone.",
+      "actingNotes": "23:44 — Maya smiles brightly."
+    },
+    "L15_s5_q4": {
+      "id": "L15_s5_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the chocolate?",
+      "displayText": "Where's the chocolate?",
+      "style": "Ask with an inviting rise.",
+      "actingNotes": "23:46 — Maya looks inquiringly at the viewer."
+    },
+    "L15_s5_ok4": {
+      "id": "L15_s5_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! chocolate! Good job!",
+      "displayText": "Here! chocolate! Good job!",
+      "style": "Deliver with upbeat praise.",
+      "actingNotes": "23:48 — Maya nods affirmatively."
+    },
+    "L15_s5_tap4": {
+      "id": "L15_s5_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's chocolate.",
+      "displayText": "That's chocolate.",
+      "style": "Speak clearly and calmly.",
+      "actingNotes": "23:50 — Maya points to the correct picture."
+    },
+    "L15_s5_i5": {
+      "id": "L15_s5_i5",
+      "role": "review_item",
+      "slideIdx": 5,
+      "spoken": "hot chocolate",
+      "displayText": "hot chocolate",
+      "style": "Deliver with cozy warmth and emphasis.",
+      "actingNotes": "23:52 — Maya smiles broadly."
+    },
+    "L15_s5_q5": {
+      "id": "L15_s5_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 5,
+      "spoken": "Where's the hot chocolate?",
+      "displayText": "Where's the hot chocolate?",
+      "style": "Ask with an engaging, playful tone.",
+      "actingNotes": "23:54 — Maya raises her eyebrows encouragingly."
+    },
+    "L15_s5_ok5": {
+      "id": "L15_s5_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 5,
+      "spoken": "Here! hot chocolate! Good job!",
+      "displayText": "Here! hot chocolate! Good job!",
+      "style": "Deliver with enthusiastic final praise.",
+      "actingNotes": "23:56 — Maya nods happily with a big smile."
+    },
+    "L15_s5_tap5": {
+      "id": "L15_s5_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 5,
+      "spoken": "That's hot chocolate.",
+      "displayText": "That's hot chocolate.",
+      "style": "Speak warmly and clearly to close the review.",
+      "actingNotes": "23:58 — Maya gestures toward the screen as the lesson concludes."
+    }
+  }
+}
