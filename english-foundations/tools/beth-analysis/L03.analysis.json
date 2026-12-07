@@ -1,0 +1,1905 @@
+{
+  "lessonId": "L03",
+  "youtubeId": "VxhXtgkEkNE",
+  "model": "gemini-4-hydrogen",
+  "fps": 1.0,
+  "analyzedAt": "2026-12-07T19:24:50Z",
+  "usage": {
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 7143
+      },
+      {
+        "modality": "video",
+        "tokens": 133539
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 15238
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 140682,
+    "total_output_tokens": 15238,
+    "total_thought_tokens": 16995,
+    "total_tokens": 172915,
+    "total_tool_use_tokens": 0,
+    "initial_input_tokens": 140682
+  },
+  "title": "Easy English Lesson 3 (English with Beth): Plurals, Demonstratives (this/that/these/those), is/are, and Basic Nouns & Prepositions",
+  "durationSeconds": 1322,
+  "oneParagraphSummary": "In Lesson 3, Beth greets learners and reviews earlier question-and-answer structures (Who is this/that?, What's this/that?, Is this/that a ...?, or-questions, and negative not) while introducing zebra, book, baby, water, glass, cold, and the preposition of (a glass of water, a photo of ...). The core of the lesson systematically teaches regular and irregular plural nouns (including pronunciation contrasts for man/men and woman/women, -s/-es/-ies endings, zero-plural fish, person/people, and kid/kids), the preposition for (a house/car for kids), the contraction Who is to Who's, the four-way demonstrative system (this/that/these/those) with voiced th ([ð]) articulation, and singular versus plural verb agreement (1 is vs. 2+ are), culminating in an interactive perspective-switching dialogue with Andrew and a real-world photo/video review montage.",
+  "segments": [
+    {
+      "start": "00:00",
+      "end": "00:09",
+      "name": "Greeting and Teacher Introduction",
+      "purpose": "Open Lesson 3, greet learners, and model Who am I? / I'm Beth!",
+      "language": [
+        "Lesson 3",
+        "Hello!",
+        "Who am I?",
+        "I'm Beth!"
+      ],
+      "exactUtterances": [
+        "Lesson 3.",
+        "Hello!",
+        "Who am I?",
+        "I'm Beth!"
+      ],
+      "visuals": "Beth on white background holding up three fingers for 'Lesson 3', waving for 'Hello!', pointing to herself with thumb for 'Who am I?'. On-screen text: 'Lesson 3', 'Hello!', 'Who am I?', 'I'm Beth!'.",
+      "teachingMoves": [
+        "Hold up fingers to signal lesson number",
+        "Wave to establish friendly greeting",
+        "Point to self to model Who am I? and contracted answer I'm Beth!",
+        "Display each phrase verbatim as on-screen text"
+      ]
+    },
+    {
+      "start": "00:09",
+      "end": "01:04",
+      "name": "Warm-Up Review and Introduction of Zebra",
+      "purpose": "Review Who is this/that?, What's that?, Is that ...?, and negative not while introducing zebra and baby zebra.",
+      "language": [
+        "Who is this?",
+        "This is Superman.",
+        "Superman",
+        "Who's that?",
+        "Is that Superman?",
+        "No, that's not Superman.",
+        "What's that?",
+        "Is that a horse?",
+        "No, that's not a horse.",
+        "That's a zebra.",
+        "Not a horse.",
+        "a baby zebra",
+        "It's a baby zebra."
+      ],
+      "exactUtterances": [
+        "Who is this?",
+        "Who is this?",
+        "This is Superman.",
+        "Superman.",
+        "Who's that?",
+        "Is that Superman?",
+        "Oh, mm, no, that's not Superman.",
+        "What's that?",
+        "What's that?",
+        "Is that a horse?",
+        "No, no, that's not a horse.",
+        "That's a zebra.",
+        "Not a horse.",
+        "Aww, a baby zebra.",
+        "It's a baby zebra."
+      ],
+      "visuals": "Close-up image of Superman flying (on-screen text: 'Superman'); backlit silhouette of a man with a red cape in a grassy field who turns around revealing he is an ordinary man; Beth pointing at a zebra grazing in a field (on-screen text: 'zebra'); close-up photo of a baby zebra beside an adult zebra (on-screen text: 'baby zebra').",
+      "teachingMoves": [
+        "Ask question twice and pause for learner guess before revealing answer",
+        "Create suspense/surprise with silhouette guessing game (Superman fake-out) to drill Is that ...? and negative that's not ...",
+        "Contrast known noun (horse) with new noun (zebra) using a wrong guess",
+        "Introduce modifier phrase (baby zebra) via photo"
+      ]
+    },
+    {
+      "start": "01:04",
+      "end": "01:33",
+      "name": "New Vocabulary: Book",
+      "purpose": "Introduce the noun book using a real prop and reinforce it across multiple real-world examples.",
+      "language": [
+        "What's this?",
+        "This is a book.",
+        "book"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "What's this?",
+        "This is a book.",
+        "book.",
+        "This is a book.",
+        "book.",
+        "book.",
+        "book.",
+        "book.",
+        "book.",
+        "book."
+      ],
+      "visuals": "Beth flipping pages of a green hardcover book (on-screen text: 'book'), followed by three stock video clips: a person holding an open black book, hands turning pages of a thick dictionary/reference book, and a man reading a green paperback book in a bookstore, each with 'book' centered on screen.",
+      "teachingMoves": [
+        "Use realia (flipping book pages) to make meaning unmistakable",
+        "Ask What's this? twice before answering",
+        "Repeat target word in full sentence and isolation",
+        "Show 3 varied real-world clips repeating the word twice per clip to build generalization"
+      ]
+    },
+    {
+      "start": "01:33",
+      "end": "02:22",
+      "name": "Question Drills and New Vocabulary: Baby",
+      "purpose": "Practice What's this?, alternative questions (Is this a X or a Y?), and Yes/No negation while introducing baby.",
+      "language": [
+        "What's this?",
+        "Is this a boy or a girl?",
+        "a boy",
+        "This is a boy.",
+        "Is this a fish or a bird?",
+        "a bird",
+        "This is a bird, not a fish.",
+        "Is this a bird?",
+        "No.",
+        "This is not a bird.",
+        "This is a baby.",
+        "Is this a baby girl or a baby boy?",
+        "This is a baby girl."
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "Is this a boy or a girl?",
+        "a boy.",
+        "This is a boy.",
+        "What's this?",
+        "Is this a fish or a bird?",
+        "a bird.",
+        "This is a bird, not a fish.",
+        "Is this a bird?",
+        "No.",
+        "This is not a bird.",
+        "This is a baby.",
+        "This is a baby.",
+        "Is this a baby girl or a baby boy?",
+        "This is a baby girl.",
+        "a baby girl."
+      ],
+      "visuals": "Beth holding a small boy doll (on-screen text: 'What's this?', 'Is this a boy or a girl?', 'a boy', 'This is a boy.'); Beth holding a red plush cardinal bird (on-screen text: 'What's this?', 'Is this a fish or a bird?', 'a bird', 'This is a bird, not a fish.'); Beth holding a pink toy dinosaur; Beth holding real toddler Naomi on her right and a pink-dressed baby doll on her left.",
+      "teachingMoves": [
+        "Display questions and answers on screen during initial drills",
+        "Use forced-choice or-questions to check known nouns",
+        "Test comprehension with an absurd Yes/No question (holding dinosaur and asking Is this a bird?)",
+        "Introduce baby using both a real child (Naomi) and a baby doll, then combine known words into baby girl / baby boy"
+      ]
+    },
+    {
+      "start": "02:22",
+      "end": "04:21",
+      "name": "Water, Glass of Water, Preposition of, and Desert Mirage Story",
+      "purpose": "Teach water, glass, cold, and the linking preposition of through props, real-world clips, and a humorous desert skit.",
+      "language": [
+        "What's this?",
+        "This is water.",
+        "water",
+        "This is a glass of water.",
+        "a glass of water",
+        "a photo of Zed and me",
+        "The water is cold.",
+        "Where's the water?",
+        "This is a photo of a glass of water."
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "What's this?",
+        "This is water.",
+        "water.",
+        "This is water.",
+        "This is a glass of water.",
+        "a glass of water.",
+        "A photo of Zed and me.",
+        "a glass of water.",
+        "This is a glass of water.",
+        "Mm, water.",
+        "water.",
+        "water.",
+        "water.",
+        "water.",
+        "water.",
+        "water.",
+        "glass.",
+        "glass of water.",
+        "This is water.",
+        "water.",
+        "water.",
+        "Ah! The water is cold.",
+        "Woo!",
+        "Oh, water.",
+        "Huh! What's that?",
+        "Is that water?",
+        "Oh, no.",
+        "No, that's not water.",
+        "Where's the water?",
+        "This is a photo of a glass of water.",
+        "a photo of a glass of water."
+      ],
+      "visuals": "Beth dipping finger into a tall glass of water (on-screen text: 'water'); tapping the glass (on-screen text: 'a glass of water', then 'a glass of water' with 'of' in pink); holding a printed photo of herself and her parrot Zed (on-screen text: 'a photo of Zed and me' with 'of' in pink); drinking from the glass; stock clips of ocean water, a forest stream, boiling water in a pot with a red arrow, and water pouring into a glass ('glass' then 'glass of water'); outdoor clip of Beth and Naomi touching river water (on-screen text: 'This is water.', shivering emoji + 'The water is cold.'); Beth in a patterned headscarf in a desert looking at a mirage; camera shutter sound and photo of a hand holding a glass of water ('a photo of a glass of water').",
+      "teachingMoves": [
+        "Dip finger into glass to isolate water (substance) from glass (container), then tap glass to introduce a glass of water",
+        "Highlight preposition of in pink and immediately show a second example (a photo of Zed and me) to clarify its linking function",
+        "Show water in multiple states/settings (drinking glass, ocean, stream, boiling pot, river) using a pointing arrow where needed",
+        "Act out temperature meaning (cold) by shivering at a cold river",
+        "Use a mini-story (desert mirage) to recycle What's that?, Is that water?, That's not water, and introduce Where's the water?"
+      ]
+    },
+    {
+      "start": "04:21",
+      "end": "07:55",
+      "name": "Plurals Presentation (Irregular, Regular, and Zero-Plural Nouns + Vowel Contrasts man/men, woman/women, and regular -s/-es/-ies endings plus zero-plural fish using props and pictures.)",
+      "purpose": "Explicitly teach how singular nouns become plural in English, highlighting irregular vowel shifts first, then regular -s/-es/-ies suffixes, and zero-plural fish.",
+      "language": [
+        "Plurals",
+        "man",
+        "men",
+        "woman",
+        "women",
+        "house",
+        "houses",
+        "photo",
+        "photos",
+        "car",
+        "cars",
+        "girl",
+        "girls",
+        "boy",
+        "boys",
+        "book",
+        "books",
+        "horse",
+        "horses",
+        "phone",
+        "phones",
+        "glass",
+        "glasses",
+        "dog",
+        "dogs",
+        "cat",
+        "cats",
+        "baby",
+        "babies",
+        "computer",
+        "computers",
+        "bird",
+        "birds",
+        "fish"
+      ],
+      "exactUtterances": [
+        "Plurals.",
+        "man.",
+        "man.",
+        "men.",
+        "men.",
+        "man, [æ], [æ], man.",
+        "men, [ɛ], men.",
+        "man, men.",
+        "man, men.",
+        "woman.",
+        "women.",
+        "woman.",
+        "women.",
+        "woman, [ʊ], [ʊ], woman.",
+        "women, [ɪ], women.",
+        "woman, women.",
+        "woman, women.",
+        "house.",
+        "houses.",
+        "house.",
+        "houses.",
+        "photo.",
+        "photos.",
+        "photo.",
+        "photos.",
+        "car.",
+        "cars.",
+        "car.",
+        "cars.",
+        "girl.",
+        "girls.",
+        "girls.",
+        "boy.",
+        "boys.",
+        "boys.",
+        "book.",
+        "books.",
+        "book.",
+        "books.",
+        "books.",
+        "books.",
+        "horse.",
+        "horses.",
+        "horses.",
+        "horse, horses.",
+        "phone.",
+        "phones.",
+        "phones.",
+        "phones.",
+        "glass.",
+        "glass.",
+        "glasses.",
+        "glasses.",
+        "glasses.",
+        "glasses.",
+        "dog.",
+        "dogs.",
+        "dogs.",
+        "dogs.",
+        "cat.",
+        "cats.",
+        "cats.",
+        "cats.",
+        "baby.",
+        "babies.",
+        "babies.",
+        "babies.",
+        "computer.",
+        "computers.",
+        "computers.",
+        "computers.",
+        "bird.",
+        "birds.",
+        "birds.",
+        "birds.",
+        "fish.",
+        "fish.",
+        "fish.",
+        "fish.",
+        "fish.",
+        "fish.",
+        "fish.",
+        "fish."
+      ],
+      "visuals": "Blue balloons title card with 'PLURALS' ('S' pops in pink); Beth holding 1 object in her right hand (viewer's left) and multiple objects in her left hand (viewer's right) or using pop-up images for dogs, cats, babies, computers, birds. On-screen text shows singular on left and plural on right with grammatical changes highlighted in pink: 'man' (pink a) / 'men' (pink e) with IPA '[æ]' and '[ɛ]'; 'woman' (pink o) / 'women' (pink o) with IPA '[ʊ]' and '[ɪ]'; pink '-s' on houses, photos, cars, girls, boys, books, horses, phones, dogs, cats, computers, birds; pink '-es' on glasses; pink '-ies' on babies; unchanged black text on fish/fish.",
+      "teachingMoves": [
+        "Introduce topic with an iconic visual pun (balloon popping with S appearing in PLURALS).",
+        "Use consistent spatial layout (1 item on left, 2+ items on right) throughout the entire drill",
+        "Color-code the exact orthographic/morphological change in pink",
+        "Explicitly isolate and drill vowel differences for irregulars man/men ([æ]/[ɛ]) and woman/women ([ʊ]/[ɪ])",
+        "Contrast multiple plural rules in rapid succession (irregular vowel shift, -s, -es, -ies, unchanged fish) with multiple repetitions"
+      ]
+    },
+    {
+      "start": "07:55",
+      "end": "09:18",
+      "name": "Plurals Real-World Video Montage",
+      "purpose": "Reinforce plural nouns in natural real-world contexts without teacher commentary.",
+      "language": [
+        "men",
+        "women",
+        "men and women",
+        "houses",
+        "computers",
+        "cars",
+        "phones",
+        "books",
+        "fish",
+        "photos"
+      ],
+      "exactUtterances": [
+        "men.",
+        "men.",
+        "men.",
+        "women.",
+        "women.",
+        "women.",
+        "men and women.",
+        "men and women.",
+        "men and women.",
+        "houses.",
+        "houses.",
+        "houses.",
+        "computers.",
+        "computers.",
+        "computers.",
+        "cars.",
+        "cars.",
+        "cars.",
+        "phones.",
+        "phones.",
+        "phones.",
+        "books.",
+        "books.",
+        "books.",
+        "fish.",
+        "fish.",
+        "fish.",
+        "photos.",
+        "photos.",
+        "photos."
+      ],
+      "visuals": "10 real-world video clips with large plural labels on screen: 3 men looking at a tablet ('men'), 3 women talking ('women'), 2 men and 2 women talking together ('men and women'), aerial street of suburban houses ('houses'), row of desktop monitors ('computers'), highway traffic ('cars'), 4 smartphones ('phones'), stacks of books ('books'), school of yellow-and-blue fish ('fish'), person flipping through a photo album ('photos').",
+      "teachingMoves": [
+        "Repeat each plural noun three times per clip while learners view authentic groups of objects/people",
+        "Combine two just-taught irregular plurals (men and women)"
+      ]
+    },
+    {
+      "start": "09:18",
+      "end": "11:25",
+      "name": "Person vs. People and Who's This/That Person?",
+      "purpose": "Teach the singular noun person and its irregular plural people, then practice Who is/Who's this/that person? including a humorous clone gag.",
+      "language": [
+        "A man is a person.",
+        "A woman is a person.",
+        "A boy is a person.",
+        "A girl is a person.",
+        "A baby is a person.",
+        "person",
+        "people",
+        "people and phones",
+        "people and computers",
+        "Who is this person?",
+        "Who's this person?",
+        "Who's this man?",
+        "This is Abraham Lincoln.",
+        "Who is that person?",
+        "Who's that person?",
+        "That's Andrew.",
+        "Who is that?",
+        "That's me!",
+        "I'm here, and that's me?",
+        "What?"
+      ],
+      "exactUtterances": [
+        "A man is a person.",
+        "A woman is a person.",
+        "A boy is a person.",
+        "A girl is a person.",
+        "A baby is a person.",
+        "person, person, person, person, person.",
+        "people.",
+        "people.",
+        "people.",
+        "person, person, person, person, person, person.",
+        "people.",
+        "people.",
+        "people.",
+        "people.",
+        "people.",
+        "people.",
+        "people and phones.",
+        "people and phones.",
+        "people and phones.",
+        "people and computers.",
+        "people and computers.",
+        "people and computers.",
+        "Who is this person?",
+        "Who's this person?",
+        "Who's this man?",
+        "This is Abraham Lincoln.",
+        "Abraham Lincoln.",
+        "Abraham Lincoln.",
+        "Who is that person?",
+        "Who's that person?",
+        "That's Andrew.",
+        "Who's that person?",
+        "Who is that?",
+        "That's me!",
+        "Huh! I'm here, and that's me?",
+        "What?"
+      ],
+      "visuals": "5 photos pop up sequentially (man, woman, boy, girl, baby) labeled 'person', then 'people' appears across all 5; 6 wooden dolls on blue table pointed to one-by-one ('person') then waved over as a group ('people'); stock clips of a walking crowd ('people'), 3-panel split screen of people using phones ('people and phones'), 9-panel grid of people at laptops ('people and computers'); Beth holding a $5 bill (on-screen: 'Who is this person?', 'Who's this person?', 'Who's this man?', 'This is Abraham Lincoln.'); Beth pointing at Andrew hiking in green mountains; Beth pointing at a second Beth walking on a rocky trail.",
+      "teachingMoves": [
+        "Define superordinate noun person inductively by equating all 5 human categories (man, woman, boy, girl, baby) to person",
+        "Transition from individual pointing (person) to group gesture (people) twice—first with photos, then with 3D dolls",
+        "Reinforce people with compound phrases recycling earlier plurals (people and phones, people and computers).",
+        "Model full and contracted question forms side by side (Who is this person? / Who's this person?) using a $5 bill",
+        "Add humor via visual trick (Beth seeing herself walking in the background and acting confused)"
+      ]
+    },
+    {
+      "start": "11:25",
+      "end": "13:32",
+      "name": "Kid / Kids, Contraction Who is to Who's, and Preposition for",
+      "purpose": "Teach kid/kids, explicitly animate the contraction Who is -> Who's, review boy/girl questions, and teach the preposition for (a house/car for kids).",
+      "language": [
+        "people",
+        "boy",
+        "girl",
+        "kids",
+        "kid",
+        "kids and a baby bird",
+        "a baby bird and kids",
+        "girls and boys",
+        "Who's that kid?",
+        "Who is",
+        "Who's",
+        "That's Naomi.",
+        "That kid is Naomi.",
+        "Naomi is a kid.",
+        "Is Naomi a boy or a girl?",
+        "A girl!",
+        "Naomi is a girl, not a boy.",
+        "This is a house for kids.",
+        "a house for kids",
+        "This is a car for kids.",
+        "a car for kids"
+      ],
+      "exactUtterances": [
+        "people.",
+        "boy, girl, boy, girl.",
+        "kids.",
+        "kids.",
+        "kid, kid, kid, kid.",
+        "kids.",
+        "kids.",
+        "kids.",
+        "kids and a baby bird.",
+        "a baby bird and kids.",
+        "girls and boys, or kids.",
+        "kids.",
+        "kids.",
+        "kids.",
+        "kids.",
+        "kids.",
+        "Who's that kid?",
+        "Who's that kid?",
+        "Who is... Who's.",
+        "Who's.",
+        "Who's that kid?",
+        "That's Naomi.",
+        "That kid is Naomi.",
+        "Naomi is a kid.",
+        "Naomi is a kid.",
+        "Is Naomi a boy or a girl?",
+        "A girl!",
+        "Naomi is a girl, not a boy.",
+        "Wow!",
+        "This is a house for kids.",
+        "a house for kids.",
+        "a house for kids.",
+        "a house for kids.",
+        "a house for kids.",
+        "This is a car for kids.",
+        "a car for kids.",
+        "a car for kids.",
+        "a car for kids."
+      ],
+      "visuals": "6 wooden dolls on blue table ('people'), Beth removes the 2 adults leaving 2 boys and 2 girls ('boy girl boy girl', 'kids', 'kid kid kid kid', 'kids' with pink 's'); wind-up yellow chick toy walks past the 4 kid dolls ('kids and a baby bird'); stock clips of kids running in a park ('girls and boys', 'kids') and close-ups of smiling kids ('kids'); Naomi playing on a dirt mound in a field with animated text 'Who is' collapsing into 'Who's'; Beth with Naomi holding the red plush bird; 4 stock clips of child-sized houses and cars (plastic playhouse with red arrow, cardboard playhouse, indoor toy car with red arrow, outdoor electric toy car) with 'for' highlighted in red in 'a house for kids' and 'a car for kids'.",
+      "teachingMoves": [
+        "Separate subset of 4 child dolls from 6-person group to establish kids as boys + girls",
+        "Use playful wind-up toy chick to create a memorable phrase (kids and a baby bird).",
+        "Explicitly animate contraction formation (Who is -> Who's) on screen while pronouncing both",
+        "Check comprehension using real child Naomi (Is Naomi a boy or a girl?)",
+        "Highlight preposition for in red across multiple authentic toy examples (a house for kids, a car for kids)"
+      ]
+    },
+    {
+      "start": "13:32",
+      "end": "15:26",
+      "name": "Demonstratives (this, that, these, those) and Voiced th [ð] Pronunciation",
+      "purpose": "Introduce the four-way demonstrative contrast (near/far x singular/plural) and explicitly teach the pronunciation of voiced th [ð].",
+      "language": [
+        "this",
+        "that",
+        "these",
+        "those",
+        "This is a bird.",
+        "That's a fish.",
+        "this man",
+        "that man",
+        "these men",
+        "those men",
+        "this woman",
+        "that woman",
+        "these women",
+        "those women",
+        "these horses",
+        "those horses"
+      ],
+      "exactUtterances": [
+        "this, that, these, those.",
+        "this.",
+        "that.",
+        "This is a bird.",
+        "That's a fish.",
+        "this, this, this.",
+        "these.",
+        "these.",
+        "these.",
+        "these.",
+        "that, that, that.",
+        "those.",
+        "those.",
+        "these.",
+        "those.",
+        "these.",
+        "those.",
+        "those.",
+        "this, that, these, those.",
+        "[ð], [ð].",
+        "these, those.",
+        "this man.",
+        "that man.",
+        "these men.",
+        "those men.",
+        "these men.",
+        "those men.",
+        "this woman.",
+        "that woman.",
+        "this woman.",
+        "that woman.",
+        "these women.",
+        "those women.",
+        "these women.",
+        "those women.",
+        "these women.",
+        "those women.",
+        "these horses.",
+        "those horses.",
+        "these horses.",
+        "those horses."
+      ],
+      "visuals": "Split-screen intro graphic of a young man in a gray hoodie pointing down near him ('this', 'these') and pointing far away ('that', 'those'); Beth at blue table with red plush bird near her ('this') and clownfish far away ('that'); groups of 3 items near (glass, bird, horse) vs 3 items far (fish, book, boy) labeled 'this/these' vs 'that/those'; extreme close-up of Beth's mouth showing tongue tip between teeth with on-screen '[ð] th', then 'these' and 'those' with pink 'th'; rapid 1-vs-2+ near/far props with men dolls, women dolls, and horses.",
+      "teachingMoves": [
+        "Establish spatial anchor visually using near pointing (down/close) vs far pointing (across table) on a blue cloth",
+        "Build from single near/far (this/that) to counting single items into a near/far group (this, this, this -> these; that, that, that -> those).",
+        "Provide explicit articulatory pronunciation focus on [ð] with close-up mouth view and pink 'th' highlighting",
+        "Drill minimal pairs contrasting singular/plural and near/far across men, women, and horses"
+      ]
+    },
+    {
+      "start": "15:26",
+      "end": "17:19",
+      "name": "Subject-Verb Agreement: is vs. are (1 is, 2+ are) with Demonstratives",
+      "purpose": "Explicitly contrast singular is and plural are with this/that and these/those across multiple noun sets.",
+      "language": [
+        "This is a girl.",
+        "That is a boy.",
+        "is",
+        "These are girls.",
+        "Those are boys.",
+        "are",
+        "1 is",
+        "2+ are",
+        "These are houses.",
+        "Those are men.",
+        "These are dogs.",
+        "Those are women.",
+        "These are phones.",
+        "Those are photos.",
+        "These are kids.",
+        "Those are books.",
+        "These are fish.",
+        "Those are people."
+      ],
+      "exactUtterances": [
+        "This is a girl.",
+        "This is a girl.",
+        "That is a boy.",
+        "is.",
+        "is.",
+        "These are girls.",
+        "These are girls.",
+        "Those are boys.",
+        "Those are boys.",
+        "are.",
+        "is, are.",
+        "is, are.",
+        "are.",
+        "These are girls, those are boys.",
+        "These are houses.",
+        "Those are men.",
+        "These are houses.",
+        "Those are men.",
+        "These are dogs.",
+        "These are dogs.",
+        "Those are women.",
+        "Those are women.",
+        "These are dogs, those are women.",
+        "These are phones.",
+        "These are phones.",
+        "Those are photos.",
+        "Those are photos.",
+        "These are kids.",
+        "These are kids.",
+        "Those are books.",
+        "Those are books.",
+        "These are kids, those are books.",
+        "These are fish.",
+        "These are fish.",
+        "Those are people.",
+        "Those are people.",
+        "These are fish, those are people."
+      ],
+      "visuals": "Beth at blue table with 1 girl doll near and 1 boy doll far ('This is a girl.', 'That is a boy.' with 'is' in blue); 2 girl dolls near and 2 boy dolls far ('These are girls.', 'Those are boys.' with 'are' in pink); summary rule graphic showing 1 stick figure + '1 is' (blue) above 2 stick figures + '2+ are' (pink); 5 alternating near/far plural object pairs on the table: houses/men, dogs/women, phones/photos, kids/books, fish/people.",
+      "teachingMoves": [
+        "Color-code verb forms (is in blue, are in pink) in full sentences",
+        "Distill rule visually with an iconic diagram (1 stick figure = 1 is vs. 2 stick figures = 2+ are) while gesturing with palm",
+        "Drill 5 distinct plural pairs (10 noun groups total) contrasting These are ... and Those are ... across regular, irregular, and zero-plural nouns"
+      ]
+    },
+    {
+      "start": "17:19",
+      "end": "18:45",
+      "name": "Interactive Dialogue Practice with Andrew",
+      "purpose": "Model and practice live two-speaker Q&A where this/these and that/those invert based on speaker proximity.",
+      "language": [
+        "Andrew, what are these?",
+        "Those are people.",
+        "What are those?",
+        "These are houses.",
+        "What's this?",
+        "That's a baby.",
+        "And what's that?",
+        "This is a glass.",
+        "Who's this?",
+        "That's Abraham Lincoln.",
+        "What are these?",
+        "Those are men.",
+        "These are women.",
+        "Beth, what are these?",
+        "Those are kids.",
+        "What are those?",
+        "These are fish.",
+        "Those are books.",
+        "What's that?",
+        "This is a glass of water.",
+        "Those are horses.",
+        "These are glasses of water.",
+        "And those?",
+        "These are birds."
+      ],
+      "exactUtterances": [
+        "Andrew, what are these?",
+        "Those are people.",
+        "Mm, what are those?",
+        "These are houses.",
+        "What's this?",
+        "That's a baby.",
+        "And what's that?",
+        "This is a glass.",
+        "Who's this?",
+        "That's Abraham Lincoln.",
+        "Mm.",
+        "What are these?",
+        "Those are men.",
+        "Right.",
+        "What are those?",
+        "These are women.",
+        "Yes.",
+        "Beth, what are these?",
+        "Those are kids.",
+        "What are those?",
+        "These are fish.",
+        "What are these?",
+        "Those are books.",
+        "What's that?",
+        "This is a glass of water.",
+        "Beth, what are these?",
+        "Those are horses.",
+        "What are those?",
+        "These are glasses of water.",
+        "Mhm.",
+        "And those?",
+        "These are birds."
+      ],
+      "visuals": "Andrew sitting on the left and Beth on the right at the blue table with objects placed in front of one or the other speaker: people dolls & houses; baby doll, glass & $5 bill; women dolls & men dolls; kids dolls & plush fish; stacked books & glass of water (Beth drinks at end); toy horses & 2 glasses of water + birds (1 big plush cardinal + tiny toy birds).",
+      "teachingMoves": [
+        "Use two speakers across a table so every question-answer pair forces demonstrative perspective switching (these <-> those, this <-> that).",
+        "Alternate who asks the questions (Beth asks Andrew in turns 1-3; Andrew asks Beth in turns 4-6).",
+        "Mix singular (What's this/that?, Who's this?) and plural (What are these/those?) questions, plus elliptical follow-up (And those?).",
+        "Provide brief natural confirmation (Mm, Right, Yes, Mhm) after partner answers"
+      ]
+    },
+    {
+      "start": "18:45",
+      "end": "21:41",
+      "name": "Cumulative Real-World Review Montage",
+      "purpose": "Consolidate all Lesson 3 nouns, plurals, prepositions, and Who/I'm frames through real-world photos and clips.",
+      "language": [
+        "Who are those people?",
+        "That's Andrew and Naomi.",
+        "I'm Superman!",
+        "A bird and water.",
+        "Who is this bird?",
+        "This is Zed.",
+        "Zed is a bird.",
+        "Naomi and water.",
+        "Women and horses and water.",
+        "A girl and a book.",
+        "People and horses.",
+        "A boy and a glass of water.",
+        "People and cars.",
+        "Men and glasses of water.",
+        "Kids and phones.",
+        "Kids and books.",
+        "People and water.",
+        "A girl and a baby and a book.",
+        "Kids and water.",
+        "Kids and horses.",
+        "This is a photo of a baby and water.",
+        "Naomi and the baby bird."
+      ],
+      "exactUtterances": [
+        "Who are those people?",
+        "Who are those people?",
+        "That's Andrew and Naomi.",
+        "Andrew and Naomi.",
+        "I'm Superman!",
+        "I'm Superman!",
+        "A bird and water.",
+        "Who is this bird?",
+        "This is Zed.",
+        "Zed is a bird.",
+        "Naomi and water.",
+        "Naomi and water.",
+        "Naomi and water.",
+        "Women and horses and water.",
+        "Women and horses and water.",
+        "A girl and a book.",
+        "A girl and a book.",
+        "People and horses.",
+        "People and horses.",
+        "A boy and a glass of water.",
+        "A boy and a glass of water.",
+        "People and cars.",
+        "People and cars.",
+        "Men and glasses of water.",
+        "Men and glasses of water.",
+        "Kids and phones.",
+        "Kids and phones.",
+        "Kids and books.",
+        "Kids and books.",
+        "People and water.",
+        "People and water.",
+        "A girl and a baby and a book.",
+        "A girl and a baby and a book.",
+        "Kids and water.",
+        "Kids and water.",
+        "Kids and horses.",
+        "Kids and horses.",
+        "This is a photo of a baby and water.",
+        "This is a photo of a baby and water.",
+        "Naomi and the baby bird.",
+        "Naomi and the baby bird."
+      ],
+      "visuals": "19 short clips/photos with no on-screen text except speech bubble 'I'm Superman!' on the boy in a red cape: Andrew and Naomi walking in a dry field; boy in red cape running in sunset meadow; green parrot Zed drinking from a plastic tub; Naomi splashing lake/pond water; 2 women riding horses on a beach; girl reading a book on grass; 4 people riding horses in mist; boy drinking from a ribbed glass of water; people walking by classic cars; 3 businessmen at a table with glasses of water; kids looking at phones; 6 kids reading books against a wall; aerial swimmers in turquoise water; girl reading a book to a baby; 2 kids swimming underwater; 2 kids riding horses; framed photo of a laughing baby in a kiddie pool; toddler Naomi winding up and chasing the yellow toy chick (with baby doll visible on bed behind her) laughing at the end.",
+      "teachingMoves": [
+        "Introduce one new plural Wh-question in context (Who are those people? -> That's Andrew and Naomi.)",
+        "Use rapid visual recombination (X and Y, X and Y and Z) without on-screen text to test listening comprehension",
+        "Revisit lesson characters (Superman, Zed, Naomi, baby bird) to create a cohesive ending"
+      ]
+    },
+    {
+      "start": "21:41",
+      "end": "22:02",
+      "name": "Lesson Outro / End Screen",
+      "purpose": "Signal end of lesson and direct viewers to upcoming lessons and playlist.",
+      "language": [
+        "Next lesson!",
+        "Coming soon!",
+        "Playlist of lessons",
+        "Subscribe"
+      ],
+      "exactUtterances": [],
+      "visuals": "Slow-motion video of water pouring into a tall glass with instrumental music and on-screen links: 'Next lesson!', 'Coming soon!', 'Playlist of lessons', 'Subscribe'.",
+      "teachingMoves": [
+        "Close with thematic visual callback (pouring glass of water) and navigation links"
+      ]
+    }
+  ],
+  "grammarPoints": [
+    {
+      "point": "Plural nouns: regular (-s, -es, -ies) and irregular (man/men, woman/women, person/people, fish/fish), plus vowel pronunciation shifts",
+      "emphasis": "central",
+      "approxSecondsSpent": 440,
+      "timestamps": [
+        "04:21",
+        "09:18",
+        "09:18",
+        "10:31",
+        "11:26",
+        "12:14",
+        "14:39",
+        "17:19",
+        "18:45",
+        "21:41"
+      ],
+      "howTaught": "Introduced with a dedicated 'PLURALS' title card where a pink 'S' pops onto balloons. Beth first teaches the two high-frequency irregular vowel-shift plurals (man/men, woman/women) using physical dolls on opposite hands (1 on viewer's left, 3 on viewer's right), zooming in on the changed letter in pink and explicitly drilling IPA vowel sounds ([æ] vs [ɛ]; [ʊ] vs [ɪ]). She then drills 14 additional singular/plural pairs (11 regular -s, 1 -es, 1 consonant+y -> -ies, and 1 zero-plural fish), followed by a 10-clip real-world video montage repeating plural forms 3x each. Next she teaches person -> people inductively across 5 categories (man, woman, boy, girl, baby) and 6 dolls, plus real-world clips, and later isolates kid -> kids from the group of dolls. Finally, plurals are continuously recycled in the these/those drills, Andrew dialogue, and closing montage.",
+      "formsContrasted": [
+        "man → men ([æ] → [ɛ])",
+        "woman → women ([ʊ] → [ɪ])",
+        "house → houses",
+        "photo → photos",
+        "car → cars",
+        "girl → girls",
+        "boy → boys",
+        "book → books",
+        "horse → horses",
+        "phone → phones",
+        "glass → glasses",
+        "dog → dogs",
+        "cat → cats",
+        "baby → babies",
+        "computer → computers",
+        "bird → birds",
+        "fish → fish",
+        "person → people",
+        "kid → kids"
+      ],
+      "onScreenText": [
+        "PLURALS",
+        "man / men",
+        "[æ] / [ɛ]",
+        "woman / women",
+        "[ʊ] / [ɪ]",
+        "house / houses",
+        "photo / photos",
+        "car / cars",
+        "girl / girls",
+        "boy / boys",
+        "book / books",
+        "horse / horses",
+        "phone / phones",
+        "glass / glasses",
+        "dog / dogs",
+        "cat / cats",
+        "baby / babies",
+        "computer / computers",
+        "bird / birds",
+        "fish / fish",
+        "men and women",
+        "person / people",
+        "people and phones",
+        "people and computers",
+        "kid / kids",
+        "girls and boys"
+      ],
+      "allExamples": [
+        "man / men",
+        "woman / women",
+        "house / houses",
+        "photo / photos",
+        "car / cars",
+        "girl / girls",
+        "boy / boys",
+        "book / books",
+        "horse / horses",
+        "phone / phones",
+        "glass / glasses",
+        "dog / dogs",
+        "cat / cats",
+        "baby / babies",
+        "computer / computers",
+        "bird / birds",
+        "fish / fish",
+        "men and women",
+        "A man is a person. / people",
+        "A woman is a person.",
+        "A boy is a person.",
+        "A girl is a person.",
+        "A baby is a person.",
+        "people and phones",
+        "people and computers",
+        "kid / kids",
+        "kids and a baby bird",
+        "girls and boys, or kids"
+      ],
+      "exampleCount": 28
+    },
+    {
+      "point": "Demonstratives: singular vs. plural and near vs. far (this / that / these / those) + voiced th ([ð]) articulation",
+      "emphasis": "central",
+      "approxSecondsSpent": 310,
+      "timestamps": [
+        "13:33",
+        "15:26",
+        "15:26",
+        "18:45"
+      ],
+      "howTaught": "Begins with a 4-way visual gesture overview (boy pointing near for this/these, far for that/those). Beth then isolates near vs far singular (this bird, that fish), builds up from 3 singular points ('this, this, this') to plural 'these' and from 'that, that, that' to 'those', and follows with an extreme close-up mouth demonstration of voiced 'th' ([ð]) with tongue between teeth and pink 'th' highlighting on 'these' and 'those'. She drills the 4-way contrast explicitly with men and women (this/that/these/those), plural horses, and 5 paired plural sets on the table, then practices live perspective-switching (Beth's 'these' = Andrew's 'those') in a 6-round dialogue with Andrew.",
+      "formsContrasted": [
+        "this → that",
+        "this → these",
+        "that → those",
+        "these → those",
+        "this man → that man",
+        "these men → those men",
+        "this woman → that woman",
+        "these women → those women"
+      ],
+      "onScreenText": [
+        "this",
+        "that",
+        "these",
+        "those",
+        "[ð] th",
+        "these / those (pink th)"
+      ],
+      "allExamples": [
+        "This is a bird.",
+        "That's a fish.",
+        "this man / that man",
+        "these men / those men",
+        "this woman / that woman",
+        "these women / those women",
+        "these horses / those horses",
+        "These are girls. / Those are boys.",
+        "These are houses. / Those are men.",
+        "These are dogs. / Those are women.",
+        "These are phones. / Those are photos.",
+        "These are kids. / Those are books.",
+        "These are fish. / Those are people.",
+        "Andrew, what are these? / Those are people.",
+        "What are those? / These are houses.",
+        "What's this? / That's a baby.",
+        "And what's that? / This is a glass.",
+        "Who's this? / That's Abraham Lincoln.",
+        "What are these? / Those are men.",
+        "What are those? / These are women.",
+        "Beth, what are these? / Those are kids.",
+        "What are those? / These are fish.",
+        "What are these? / Those are books.",
+        "What's that? / This is a glass of water.",
+        "Beth, what are these? / Those are horses.",
+        "What are those? / These are glasses of water.",
+        "And those? / These are birds.",
+        "Who are those people? / That's Andrew and Naomi."
+      ],
+      "exampleCount": 28
+    },
+    {
+      "point": "Subject-verb agreement with be (is vs. are for 1 vs. 2+ subjects) in statements and questions",
+      "emphasis": "major",
+      "approxSecondsSpent": 115,
+      "timestamps": [
+        "15:26",
+        "17:19",
+        "17:19",
+        "18:59"
+      ],
+      "howTaught": "Directly follows the demonstratives intro. Beth displays 1 girl near and 1 boy far with 'This is a girl.' and 'That is a boy.' ('is' highlighted in blue), then switches to 2 girls near and 2 boys far with 'These are girls.' and 'Those are boys.' ('are' highlighted in pink). She displays an explicit summary graphic contrasting 1 stick figure + '1 is' (blue) vs. 2 stick figures + '2+ are' (pink), drills 5 near/far plural pairs (10 sentences), and reinforces is vs are throughout the interactive Andrew Q&A and closing clip ('Who are those people?').",
+      "formsContrasted": [
+        "This is a girl. → These are girls.",
+        "That is a boy. → Those are boys.",
+        "1 is → 2+ are",
+        "What's this/that? → What are these/those?"
+      ],
+      "onScreenText": [
+        "This is a girl. (blue is) / That is a boy. (blue is) / These are girls. (pink are) / Those are boys. (pink are) / 1 is (blue) / 2+ are (pink) / These are houses. / Those are men. / These are dogs. / Those are women."
+      ],
+      "allExamples": [
+        "This is a girl.",
+        "That is a boy.",
+        "These are girls.",
+        "Those are boys.",
+        "These are houses.",
+        "Those are men.",
+        "These are dogs.",
+        "Those are women.",
+        "These are phones.",
+        "Those are photos.",
+        "These are kids.",
+        "Those are books.",
+        "These are fish.",
+        "Those are people.",
+        "Who are those people?"
+      ],
+      "exampleCount": 15
+    },
+    {
+      "point": "Wh-questions (Who/What/Where) and Yes/No & Alternative (or) questions with negative not (mostly review extended to Lesson 3 vocabulary & plurals plus new Who are those people?)",
+      "emphasis": "major",
+      "approxSecondsSpent": 220,
+      "timestamps": [
+        "00:05",
+        "01:58",
+        "02:11",
+        "02:26",
+        "03:54",
+        "04:08",
+        "10:32",
+        "11:25",
+        "12:15",
+        "12:52",
+        "17:22",
+        "19:16"
+      ],
+      "howTaught": "Recycled throughout the entire lesson to elicit identification and check understanding before revealing answers. Beth models Who am I?, Who is/Who's this/that?, What's this/that?, Is this/that a X?, Is this a X or a Y?, and negative answers with not ('that's not...', 'not a...', 'This is not a bird.'). She extends Who is this/that? to 'Who is/Who's this/that person?', 'Who's this man?', 'Who's that kid?', introduces 'What are these/those?' in the Andrew dialogue, and introduces 'Who are those people?' in the final montage.",
+      "formsContrasted": [
+        "This is Superman. → Who is this?",
+        "Is that Superman? → No, that's not Superman.",
+        "Is this a bird? → No. This is not a bird.",
+        "Who is this person? → Who's this person?",
+        "What's this/that? → What are these/those?"
+      ],
+      "onScreenText": [
+        "Who am I?",
+        "I'm Beth!",
+        "What's this?",
+        "Is this a boy or a girl?",
+        "This is a boy.",
+        "Is this a fish or a bird?",
+        "This is a bird, not a fish.",
+        "Who is this person?",
+        "Who's this person?",
+        "Who's this man?",
+        "This is Abraham Lincoln."
+      ],
+      "allExamples": [
+        "Who am I? / I'm Beth!",
+        "Who is this? / This is Superman.",
+        "Who's that? Is that Superman? / No, that's not Superman.",
+        "What's that? Is that a horse? / No, that's not a horse. That's a zebra.",
+        "What's this? / This is a book.",
+        "What's this? Is this a boy or a girl? / This is a boy.",
+        "What's this? Is this a fish or a bird? / This is a bird, not a fish.",
+        "Is this a bird? / No. This is not a bird.",
+        "Is this a baby girl or a baby boy? / This is a baby girl.",
+        "What's this? / This is water.",
+        "What's that? Is that water? / No, that's not water.",
+        "Where's the water?",
+        "Who is this person? / Who's this person? / Who's this man? / This is Abraham Lincoln.",
+        "Who is that person? / Who's that person? / That's Andrew.",
+        "Who's that person? / Who is that? / That's me!",
+        "Who's that kid? / That's Naomi.",
+        "Is Naomi a boy or a girl? / Naomi is a girl, not a boy.",
+        "Andrew, what are these? / What are those?",
+        "Who are those people? / That's Andrew and Naomi.",
+        "Who is this bird? / This is Zed."
+      ],
+      "exampleCount": 20
+    },
+    {
+      "point": "Prepositions of and for (noun phrases: a glass of water, a photo of ..., a house/car for kids) and simple conjunction and",
+      "emphasis": "minor",
+      "approxSecondsSpent": 70,
+      "timestamps": [
+        "02:37",
+        "02:58",
+        "04:12",
+        "04:20",
+        "12:56",
+        "13:31",
+        "21:18",
+        "21:26"
+      ],
+      "howTaught": "Taught visually through color-coded text and paired examples without grammatical terminology. For 'of', Beth highlights 'of' in pink in 'a glass of water' and immediately holds up a photo saying 'a photo of Zed and me' (with 'of' in pink), later combining both in 'a photo of a glass of water' and 'a photo of a baby and water'. For 'for', Beth highlights 'for' in red across two clips each of 'a house for kids' and 'a car for kids'.",
+      "formsContrasted": [
+        "water → a glass of water",
+        "a photo of Zed and me → a photo of a glass of water",
+        "a house → a house for kids",
+        "a car → a car for kids"
+      ],
+      "onScreenText": [
+        "a glass of water (pink of) / a photo of Zed and me (pink of) / a photo of a glass of water / a house for kids (red for) / a car for kids (red for)"
+      ],
+      "allExamples": [
+        "a glass of water",
+        "a photo of Zed and me",
+        "This is a glass of water.",
+        "a photo of a glass of water",
+        "a house for kids",
+        "This is a house for kids.",
+        "a car for kids",
+        "This is a car for kids.",
+        "These are glasses of water.",
+        "This is a photo of a baby and water."
+      ],
+      "exampleCount": 10
+    },
+    {
+      "point": "Contractions with be (Who is → Who's explicitly animated; I'm, What's, That's, It's, Where's modeled in speech/text) and basic declarative word order (The water is cold.)",
+      "emphasis": "minor",
+      "approxSecondsSpent": 25,
+      "timestamps": [
+        "00:06",
+        "00:09",
+        "00:22",
+        "01:02",
+        "04:07",
+        "10:33",
+        "10:40",
+        "12:22",
+        "12:29"
+      ],
+      "howTaught": "Explicitly taught once at 12:22-12:29 when Beth displays 'Who is', pauses, animates the 'i' dropping out and sliding together into 'Who's', and pronounces 'Who is... Who's.' Earlier at 10:33-10:37 she displays 'Who is this person?' immediately followed by 'Who's this person?'. Other contractions (I'm, What's, That's, It's, Where's) are modeled naturally throughout.",
+      "formsContrasted": [
+        "Who is → Who's",
+        "Who is this person? → Who's this person?",
+        "I am → I'm (modeled as I'm Beth / I'm Superman)"
+      ],
+      "onScreenText": [
+        "Who am I? / I'm Beth! / Who is this person? / Who's this person? / Who's this man? / Who is → Who's / I'm Superman!"
+      ],
+      "allExamples": [
+        "I'm Beth!",
+        "Who's that?",
+        "that's not Superman",
+        "What's that?",
+        "That's a zebra.",
+        "It's a baby zebra.",
+        "What's this?",
+        "Where's the water?",
+        "Who's this person?",
+        "Who's this man?",
+        "That's Andrew.",
+        "That's me!",
+        "Who's that kid?",
+        "That's Naomi.",
+        "That's a fish.",
+        "That's a baby.",
+        "That's Abraham Lincoln.",
+        "That's Andrew and Naomi.",
+        "I'm Superman!"
+      ],
+      "exampleCount": 19
+    },
+    {
+      "point": "Articles: indefinite a with singular countable nouns vs. zero article with uncountable water and plural nouns",
+      "emphasis": "incidental",
+      "approxSecondsSpent": 30,
+      "timestamps": [
+        "00:44",
+        "01:17",
+        "02:29",
+        "03:04",
+        "04:27",
+        "07:55",
+        "15:28",
+        "15:55"
+      ],
+      "howTaught": "Never explicitly named or explained as a grammar rule, but consistently modeled and visually contrasted: 'This is water.' (no 'a') vs. 'This is a glass of water.' (with 'a'), and 'This is a girl.' / 'That is a boy.' vs. 'These are girls.' / 'Those are boys.' (no 'a'). Also 'The water is cold.' uses definite 'the' once.",
+      "formsContrasted": [
+        "This is water. ↔ This is a glass of water.",
+        "This is a girl. ↔ These are girls.",
+        "That is a boy. ↔ Those are boys."
+      ],
+      "onScreenText": [
+        "This is a boy. / This is a bird, not a fish. / water / a glass of water / This is water. / The water is cold. / This is a girl. / These are girls."
+      ],
+      "allExamples": [
+        "Is that a horse?",
+        "That's a zebra.",
+        "a baby zebra",
+        "This is a book.",
+        "This is a boy.",
+        "This is a bird, not a fish.",
+        "This is a baby.",
+        "This is water.",
+        "This is a glass of water.",
+        "The water is cold.",
+        "This is a girl.",
+        "These are girls.",
+        "That is a boy.",
+        "Those are boys."
+      ],
+      "exampleCount": 14
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "Superman",
+      "firstAt": "00:15",
+      "howShown": "Flying Superman illustration with on-screen text, later boy in red cape",
+      "timesSaid": 6,
+      "newOrReview": "new"
+    },
+    {
+      "word": "horse (horses: 15, horse: 5) (Review singular / Plural new in L3; singular is review from earlier lessons or assumed known in 'Is that a horse?')",
+      "firstAt": "00:44",
+      "howShown": "Wrong guess contrasted with zebra, then toy horse props and beach/riding clips",
+      "timesSaid": 20,
+      "newOrReview": "review"
+    },
+    {
+      "word": "zebra",
+      "firstAt": "00:52",
+      "howShown": "Wild zebra in field and close-up of baby zebra with on-screen text",
+      "timesSaid": 3,
+      "newOrReview": "new"
+    },
+    {
+      "word": "baby (babies: 3, baby: 19) (Note: 'baby' in 'baby zebra', 'This is a baby', and 'baby/babies' is introduced in L3.)",
+      "firstAt": "00:58",
+      "howShown": "Baby zebra photo, real toddler Naomi, pink-dressed baby doll, baby photos",
+      "timesSaid": 22,
+      "newOrReview": "new"
+    },
+    {
+      "word": "book (books: 13, book: 13) (Singular 'book' introduced in L3; plural 'books' in Plurals section.)",
+      "firstAt": "01:11",
+      "howShown": "Beth flipping green hardcover book, 3 stock reading clips, stacks of books",
+      "timesSaid": 26,
+      "newOrReview": "new"
+    },
+    {
+      "word": "boy (boys: 7, boy: 13) (Singular review; plural 'boys' introduced in L3 Plurals.)",
+      "firstAt": "01:37",
+      "howShown": "Small boy doll, 2 boy dolls, kids running, boy drinking water",
+      "timesSaid": 20,
+      "newOrReview": "review"
+    },
+    {
+      "word": "girl (girls: 7, girl: 17) (Singular review; plural 'girls' introduced in L3 Plurals.)",
+      "firstAt": "01:38",
+      "howShown": "Contrasted in question, baby girl doll, girl dolls, girl reading book",
+      "timesSaid": 24,
+      "newOrReview": "review"
+    },
+    {
+      "word": "fish (singular and plural identical: 18) (Singular review; zero-plural 'fish' taught in L3 Plurals.)",
+      "firstAt": "01:48",
+      "howShown": "Contrasted with bird, plush fish props, underwater school of fish",
+      "timesSaid": 18,
+      "newOrReview": "review"
+    },
+    {
+      "word": "bird (birds: 4, bird: 14) (Singular review; plural 'birds' taught in L3 Plurals.)",
+      "firstAt": "01:49",
+      "howShown": "Red plush cardinal, pop-up flying bird & flock, wind-up yellow chick, parrot Zed",
+      "timesSaid": 18,
+      "newOrReview": "review"
+    },
+    {
+      "word": "water",
+      "firstAt": "02:30",
+      "howShown": "Glass of water (dipping finger & drinking), ocean, stream, boiling pot, river, beach, pool",
+      "timesSaid": 44,
+      "newOrReview": "new"
+    },
+    {
+      "word": "glass (glasses: 7, glass: 14) (Both 'a glass of water' and 'glass / glasses' introduced in L3.)",
+      "firstAt": "02:39",
+      "howShown": "Tall glass tapped/held, water poured into glass, 2 short tumblers, conference table glasses",
+      "timesSaid": 21,
+      "newOrReview": "new"
+    },
+    {
+      "word": "of",
+      "firstAt": "02:39",
+      "howShown": "Highlighted in pink in on-screen phrases 'a glass of water' and 'a photo of Zed and me'",
+      "timesSaid": 18,
+      "newOrReview": "new"
+    },
+    {
+      "word": "Zed",
+      "firstAt": "02:47",
+      "howShown": "Printed photo of Beth with parrot Zed, then video of Zed drinking water",
+      "timesSaid": 4,
+      "newOrReview": "review"
+    },
+    {
+      "word": "photo (photos: 7, photo: 7) (Singular review; plural 'photos' taught in L3 Plurals.)",
+      "firstAt": "02:46",
+      "howShown": "Printed photo held by Beth, camera shutter + framed photo, photo album",
+      "timesSaid": 14,
+      "newOrReview": "review"
+    },
+    {
+      "word": "cold",
+      "firstAt": "03:44",
+      "howShown": "Beth shivering at river with freezing-face emoji and text 'The water is cold.'",
+      "timesSaid": 1,
+      "newOrReview": "new"
+    },
+    {
+      "word": "where (Where's: 1) (Incidental in desert mirage skit.)",
+      "firstAt": "04:07",
+      "howShown": "Beth shrugging in desert looking for mirage water",
+      "timesSaid": 1,
+      "newOrReview": "new"
+    },
+    {
+      "word": "man (men: 20, man: 9) (Singular review; irregular plural 'men' and [æ]/[ɛ] contrast taught in L3.)",
+      "firstAt": "04:27",
+      "howShown": "Wooden male dolls, 3 men looking at tablet, $5 bill, businessmen",
+      "timesSaid": 29,
+      "newOrReview": "review"
+    },
+    {
+      "word": "woman (women: 24, woman: 10) (Singular review; irregular plural 'women' and [ʊ]/[ɪ] contrast taught in L3.)",
+      "firstAt": "04:55",
+      "howShown": "Wooden female dolls, 3 women talking, women riding horses on beach",
+      "timesSaid": 34,
+      "newOrReview": "review"
+    },
+    {
+      "word": "house (houses: 8, house: 7) (Singular review; plural 'houses' and 'a house for kids' taught in L3.)",
+      "firstAt": "05:23",
+      "howShown": "Miniature toy houses, aerial street of houses, children's playhouses",
+      "timesSaid": 15,
+      "newOrReview": "review"
+    },
+    {
+      "word": "car (cars: 7, car: 6) (Singular review; plural 'cars' and 'a car for kids' taught in L3.)",
+      "firstAt": "05:41",
+      "howShown": "Toy cars, highway traffic, children's ride-on toy cars, parked cars",
+      "timesSaid": 13,
+      "newOrReview": "review"
+    },
+    {
+      "word": "phone (phones: 13, phone: 1) (Singular review; plural 'phones' taught in L3.)",
+      "firstAt": "06:26",
+      "howShown": "Smartphones held by Beth, 4 phones on table, people/kids using phones",
+      "timesSaid": 14,
+      "newOrReview": "review"
+    },
+    {
+      "word": "dog (dogs: 6, dog: 1) (Singular review; plural 'dogs' taught in L3.)",
+      "firstAt": "06:49",
+      "howShown": "Pop-up dog photos and toy/plush dog props on blue table",
+      "timesSaid": 7,
+      "newOrReview": "review"
+    },
+    {
+      "word": "cat (cats: 3, cat: 1) (Singular review; plural 'cats' taught in L3.)",
+      "firstAt": "06:58",
+      "howShown": "Pop-up cat photos (1 cat on left, 4 cats on right) with pink '-s'",
+      "timesSaid": 4,
+      "newOrReview": "review"
+    },
+    {
+      "word": "computer (computers: 9, computer: 1) (Singular review; plural 'computers' taught in L3.)",
+      "firstAt": "07:18",
+      "howShown": "Pop-up laptop vs desktop computers, office monitors, 9-grid laptop users",
+      "timesSaid": 10,
+      "newOrReview": "review"
+    },
+    {
+      "word": "person",
+      "firstAt": "09:20",
+      "howShown": "5 portraits (man, woman, boy, girl, baby) labeled 'person', individual dolls, Abraham Lincoln, hiker",
+      "timesSaid": 21,
+      "newOrReview": "new"
+    },
+    {
+      "word": "people",
+      "firstAt": "09:44",
+      "howShown": "5 portraits grouped together, 6 wooden dolls, walking crowd, people with phones/computers/cars/horses/water",
+      "timesSaid": 28,
+      "newOrReview": "new"
+    },
+    {
+      "word": "Abraham Lincoln",
+      "firstAt": "10:45",
+      "howShown": "Beth pointing to Lincoln portrait on $5 bill with on-screen text",
+      "timesSaid": 4,
+      "newOrReview": "new"
+    },
+    {
+      "word": "Andrew",
+      "firstAt": "11:03",
+      "howShown": "Andrew hiking in mountains, sitting at table in Q&A dialogue, walking with Naomi",
+      "timesSaid": 5,
+      "newOrReview": "review"
+    },
+    {
+      "word": "kid (kids: 37, kid: 10) ('kid' and 'kids' taught in L3.)",
+      "firstAt": "11:37",
+      "howShown": "4 child dolls separated from adults, kids running/smiling, Naomi in field, kids with books/phones/horses/water",
+      "timesSaid": 47,
+      "newOrReview": "new"
+    },
+    {
+      "word": "Naomi",
+      "firstAt": "12:31",
+      "howShown": "Real toddler/child in field, with Beth & red bird, splashing water, playing with wind-up chick",
+      "timesSaid": 9,
+      "newOrReview": "new"
+    },
+    {
+      "word": "for",
+      "firstAt": "12:58",
+      "howShown": "Highlighted in red in on-screen text 'a house for kids' and 'a car for kids'",
+      "timesSaid": 9,
+      "newOrReview": "new"
+    },
+    {
+      "word": "these",
+      "firstAt": "13:35",
+      "howShown": "Pointing near multiple objects, mouth close-up for [ð], near plural props and Andrew dialogue",
+      "timesSaid": 42,
+      "newOrReview": "new"
+    },
+    {
+      "word": "those",
+      "firstAt": "13:36",
+      "howShown": "Pointing far at multiple objects, mouth close-up for [ð], far plural props and Andrew dialogue",
+      "timesSaid": 43,
+      "newOrReview": "new"
+    },
+    {
+      "word": "are",
+      "firstAt": "15:41",
+      "howShown": "Highlighted in pink in 'These are girls.' / 'Those are boys.', '2+ are' diagram, plural drills & Q&A",
+      "timesSaid": 42,
+      "newOrReview": "new"
+    }
+  ],
+  "questionAnswerPatterns": [
+    {
+      "question": "Who am I?",
+      "answers": [
+        "I'm Beth!"
+      ],
+      "timestamps": [
+        "00:05",
+        "00:09"
+      ]
+    },
+    {
+      "question": "Who is this? / Who's this?",
+      "answers": [
+        "This is Superman.",
+        "That's Abraham Lincoln."
+      ],
+      "timestamps": [
+        "00:10",
+        "00:16",
+        "17:46",
+        "17:50"
+      ]
+    },
+    {
+      "question": "Who's that? / Is that Superman?",
+      "answers": [
+        "No, that's not Superman."
+      ],
+      "timestamps": [
+        "00:22",
+        "00:36"
+      ]
+    },
+    {
+      "question": "What's that? / Is that a horse?",
+      "answers": [
+        "No, no, that's not a horse. That's a zebra."
+      ],
+      "timestamps": [
+        "00:38",
+        "00:55"
+      ]
+    },
+    {
+      "question": "What's this?",
+      "answers": [
+        "This is a book.",
+        "This is water.",
+        "That's a baby."
+      ],
+      "timestamps": [
+        "01:05",
+        "01:17",
+        "02:23",
+        "02:35",
+        "17:34",
+        "17:37"
+      ]
+    },
+    {
+      "question": "What's this? Is this a boy or a girl?",
+      "answers": [
+        "a boy. This is a boy."
+      ],
+      "timestamps": [
+        "01:34",
+        "01:42"
+      ]
+    },
+    {
+      "question": "What's this? Is this a fish or a bird?",
+      "answers": [
+        "a bird. This is a bird, not a fish."
+      ],
+      "timestamps": [
+        "01:44",
+        "01:56"
+      ]
+    },
+    {
+      "question": "Is this a bird?",
+      "answers": [
+        "No. This is not a bird."
+      ],
+      "timestamps": [
+        "01:57",
+        "02:04"
+      ]
+    },
+    {
+      "question": "Is this a baby girl or a baby boy?",
+      "answers": [
+        "This is a baby girl."
+      ],
+      "timestamps": [
+        "02:11",
+        "02:20"
+      ]
+    },
+    {
+      "question": "What's that? Is that water?",
+      "answers": [
+        "Oh, no. No, that's not water."
+      ],
+      "timestamps": [
+        "03:54",
+        "04:05"
+      ]
+    },
+    {
+      "question": "Where's the water?",
+      "answers": [
+        "(no verbal answer; desert mirage joke)"
+      ],
+      "timestamps": [
+        "04:06",
+        "04:10"
+      ]
+    },
+    {
+      "question": "Who is this person? / Who's this person? / Who's this man?",
+      "answers": [
+        "This is Abraham Lincoln."
+      ],
+      "timestamps": [
+        "10:33",
+        "10:53"
+      ]
+    },
+    {
+      "question": "Who is that person? / Who's that person? / Who is that?",
+      "answers": [
+        "That's Andrew.",
+        "That's me!"
+      ],
+      "timestamps": [
+        "10:56",
+        "11:04",
+        "11:05",
+        "11:14"
+      ]
+    },
+    {
+      "question": "Who's that kid?",
+      "answers": [
+        "That's Naomi. That kid is Naomi."
+      ],
+      "timestamps": [
+        "12:15",
+        "12:35"
+      ]
+    },
+    {
+      "question": "Is Naomi a boy or a girl?",
+      "answers": [
+        "A girl! Naomi is a girl, not a boy."
+      ],
+      "timestamps": [
+        "12:43",
+        "12:52"
+      ]
+    },
+    {
+      "question": "What are these?",
+      "answers": [
+        "Those are people.",
+        "Those are men.",
+        "Those are kids.",
+        "Those are books.",
+        "Those are horses."
+      ],
+      "timestamps": [
+        "17:23",
+        "17:26",
+        "17:53",
+        "17:57",
+        "18:08",
+        "18:11",
+        "18:17",
+        "18:20",
+        "18:28",
+        "18:32"
+      ]
+    },
+    {
+      "question": "What are those? / And those?",
+      "answers": [
+        "These are houses.",
+        "These are women.",
+        "These are fish.",
+        "These are glasses of water.",
+        "These are birds."
+      ],
+      "timestamps": [
+        "17:28",
+        "17:32",
+        "17:59",
+        "18:03",
+        "18:13",
+        "18:15",
+        "18:33",
+        "18:37",
+        "18:39",
+        "18:42"
+      ]
+    },
+    {
+      "question": "What's that?",
+      "answers": [
+        "This is a glass.",
+        "This is a glass of water."
+      ],
+      "timestamps": [
+        "17:39",
+        "17:43",
+        "18:21",
+        "18:25"
+      ]
+    },
+    {
+      "question": "Who are those people?",
+      "answers": [
+        "That's Andrew and Naomi."
+      ],
+      "timestamps": [
+        "18:47",
+        "18:58"
+      ]
+    },
+    {
+      "question": "Who is this bird?",
+      "answers": [
+        "This is Zed."
+      ],
+      "timestamps": [
+        "19:13",
+        "19:16"
+      ]
+    }
+  ],
+  "practiceAndChecks": [
+    {
+      "at": "00:05",
+      "prompt": "Who am I?",
+      "expectedAnswer": "I'm Beth!",
+      "type": "greeting / self-identification check"
+    },
+    {
+      "at": "00:10",
+      "prompt": "Who is this? Who is this? (Superman image shown without text initially, pause before reveal at 00:14-00:15).",
+      "expectedAnswer": "This is Superman.",
+      "type": "identification guess"
+    },
+    {
+      "at": "00:22",
+      "prompt": "Who's that? Is that Superman? (backlit silhouette in cape turning slowly).",
+      "expectedAnswer": "No, that's not Superman.",
+      "type": "Yes/No guess with suspense"
+    },
+    {
+      "at": "00:38",
+      "prompt": "What's that? What's that? Is that a horse? (zebra grazing in distance).",
+      "expectedAnswer": "No, that's not a horse. That's a zebra.",
+      "type": "Yes/No guess and correction"
+    },
+    {
+      "at": "01:05",
+      "prompt": "What's this? What's this? (holding and flipping a book, pause before text appears).",
+      "expectedAnswer": "This is a book.",
+      "type": "identification check"
+    },
+    {
+      "at": "01:34",
+      "prompt": "What's this? Is this a boy or a girl? (holding boy doll).",
+      "expectedAnswer": "a boy / This is a boy.",
+      "type": "alternative choice check"
+    },
+    {
+      "at": "01:44",
+      "prompt": "What's this? Is this a fish or a bird? (holding red cardinal plush).",
+      "expectedAnswer": "a bird / This is a bird, not a fish.",
+      "type": "alternative choice check"
+    },
+    {
+      "at": "01:57",
+      "prompt": "Is this a bird? (holding pink toy dinosaur, raised skeptical eyebrows).",
+      "expectedAnswer": "No. This is not a bird.",
+      "type": "absurd Yes/No comprehension check"
+    },
+    {
+      "at": "02:11",
+      "prompt": "Is this a baby girl or a baby boy? (holding pink-dressed baby doll).",
+      "expectedAnswer": "This is a baby girl.",
+      "type": "alternative choice check"
+    },
+    {
+      "at": "02:24",
+      "prompt": "What's this? What's this? (pointing inside glass of water).",
+      "expectedAnswer": "This is water.",
+      "type": "identification check"
+    },
+    {
+      "at": "03:54",
+      "prompt": "What's that? Is that water? (desert mirage in distance).",
+      "expectedAnswer": "No, that's not water.",
+      "type": "Yes/No comprehension check"
+    },
+    {
+      "at": "10:33",
+      "prompt": "Who is this person? Who's this person? Who's this man? (holding $5 bill).",
+      "expectedAnswer": "This is Abraham Lincoln.",
+      "type": "identification check"
+    },
+    {
+      "at": "10:56",
+      "prompt": "Who is that person? Who's that person? (distant hiker turning around).",
+      "expectedAnswer": "That's Andrew.",
+      "type": "identification check"
+    },
+    {
+      "at": "11:05",
+      "prompt": "Who's that person? Who is that? (distant hiker in red coat walking toward camera).",
+      "expectedAnswer": "That's me! (Beth).",
+      "type": "identification guess / surprise"
+    },
+    {
+      "at": "12:15",
+      "prompt": "Who's that kid? Who's that kid? (toddler Naomi on dirt mound).",
+      "expectedAnswer": "That's Naomi. / That kid is Naomi.",
+      "type": "identification check"
+    },
+    {
+      "at": "12:43",
+      "prompt": "Is Naomi a boy or a girl? (Beth sitting with toddler Naomi).",
+      "expectedAnswer": "A girl! Naomi is a girl, not a boy.",
+      "type": "alternative choice check"
+    },
+    {
+      "at": "17:23",
+      "prompt": "Beth and Andrew take turns asking 12 rapid-fire questions across the table ('What are these?', 'What are those?', 'What's this?', 'What's that?', 'Who's this?', 'And those?').",
+      "expectedAnswer": "Inverted demonstrative responses ('Those are people.', 'These are houses.', 'That's a baby.', 'This is a glass.', 'That's Abraham Lincoln.', 'Those are men.', 'These are women.', 'Those are kids.', 'These are fish.', 'Those are books.', 'This is a glass of water.', 'Those are horses.', 'These are glasses of water.', 'These are birds.')",
+      "type": "two-speaker interactive dialogue drill"
+    },
+    {
+      "at": "18:47",
+      "prompt": "Who are those people? Who are those people? (Andrew and Naomi walking in field).",
+      "expectedAnswer": "That's Andrew and Naomi.",
+      "type": "plural identification check"
+    },
+    {
+      "at": "19:13",
+      "prompt": "Who is this bird? (green parrot drinking water).",
+      "expectedAnswer": "This is Zed.",
+      "type": "identification check"
+    }
+  ],
+  "reviewOfEarlierLessons": [
+    "Greetings and self-ID: 'Hello!', 'Who am I?', 'I'm Beth!' (00:03-00:09).",
+    "Singular identification questions and answers: 'Who is this?', 'Who's that?', 'What's this?', 'What's that?', 'This is...', 'That's...', 'It's...' (00:10-02:35, 10:33-11:14, 17:34-18:25).",
+    "Yes/No questions, 'or' alternative questions, and negative 'not': 'Is that Superman? / No, that's not Superman.', 'Is that a horse? / No, that's not a horse.', 'Is this a boy or a girl?', 'Is this a fish or a bird? / not a fish.', 'Is this a bird? / No. This is not a bird.' (00:24-02:04).",
+    "Previously learned nouns recycled into new plurals, 'or'-questions, and 'X and Y' phrases: horse, boy, girl, fish, bird, photo, man, woman, house, car, phone, dog, cat, computer, Zed, Andrew (00:44-21:17).",
+    "Name of Beth's parrot Zed (shown in 'a photo of Zed and me' at 02:46 and drinking water at 19:15) and co-host Andrew (11:03, 17:20, 18:54)."
+  ],
+  "humorAndStory": [
+    "00:21-00:37 (Superman cape fake-out): Dramatic superhero music plays over a backlit caped figure in a field; Beth gasps excitedly thinking it is Superman, then deflates with 'Oh, mm, no, that's not Superman' when the ordinary man turns around.",
+    "01:57-02:05 (Dinosaur joke): Beth holds up a bright pink toy dinosaur and deadpans 'Is this a bird? ... No. This is not a bird.'",
+    "03:49-04:10 (Desert mirage mini-story): Dressed in a makeshift headscarf in an arid desert, Beth pants dramatically for 'water!', spots a shimmering lake on the horizon ('What's that? Is that water?'), then realizes it is a mirage and shrugs bewildered ('Where's the water?').",
+    "04:22-04:26 (Plurals balloon pop): A floating blue balloon pops on the exact beat the pink 'S' appears in 'PLURALS'.",
+    "11:05-11:25 (Clone gag): Beth spots a distant hiker on a trail and realizes 'That's me!', then looks down at herself and back at the screen in comedic confusion ('I'm here, and that's me? What?').",
+    "11:51-11:58 (Wind-up toy chick): A yellow wind-up chick noisily hops right across the table in front of the four kid dolls.",
+    "19:00-19:09 (Kid Superman callback): A young boy in a red cape runs across a sunset field shouting 'I'm Superman!' with whooshing sound effects.",
+    "21:27-21:41 (Blooper/candid ending): Toddler Naomi plays with the wind-up chick, knocks it over, and bursts into laughter while walking toward the camera."
+  ],
+  "uncertain": [
+    "Exact lesson boundary from Lessons 1-2 for 'zebra' and 'cold': both appear new here based on dedicated introduction/visual emphasis, whereas 'horse', 'boy', 'girl', 'fish', 'bird', 'man', 'woman', 'house', 'photo', 'car', 'phone', 'dog', 'cat', 'computer', 'Zed', and 'Andrew' are treated as already familiar.",
+    "In the final end screen (21:41-22:02), Beth does not speak; instrumental music plays over water pouring into a glass."
+  ]
+}

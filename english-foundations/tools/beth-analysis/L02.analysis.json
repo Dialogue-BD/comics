@@ -1,0 +1,1606 @@
+{
+  "lessonId": "L02",
+  "youtubeId": "jOuNG7ev8VE",
+  "model": "gemini-4-hydrogen",
+  "fps": 1.0,
+  "analyzedAt": "2026-12-07T19:25:15Z",
+  "usage": {
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 6853
+      },
+      {
+        "modality": "video",
+        "tokens": 126246
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 19286
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 133099,
+    "total_output_tokens": 19286,
+    "total_thought_tokens": 15244,
+    "total_tokens": 167629,
+    "total_tool_use_tokens": 0,
+    "initial_input_tokens": 133099
+  },
+  "title": "Easy English Lesson 2 (English with Beth)",
+  "durationSeconds": 1249,
+  "oneParagraphSummary": "In Lesson 2 of Easy English, Beth builds on eight Lesson 1 nouns (dog, cat, car, house, phone, woman, computer, man) to teach yes/no questions and negation with 'be' (Is this a...?, Is Andrew a...?, Am I a...?, not), affirmative and negative responses (yes/no), eight core new nouns and compounds (girl, boy, baby, bird, horse, fish, photo/photograph, doghouse, birdhouse), demonstratives (this vs. that), WH-question words (what, where, who), contractions (I'm, What's, Where's, It's, That's), conjunctions (or, and), the preposition 'of', the object pronoun 'me', and targeted pronunciation contrasts (house vs. horse, [f] for ph, [ð] for th), concluding with a review montage and a live comprehension check with toddler Naomi.",
+  "segments": [
+    {
+      "start": "00:00",
+      "end": "00:06",
+      "name": "Lesson Introduction and Greeting",
+      "purpose": "Open Lesson 2, greet learners, and re-establish Beth's name.",
+      "language": [
+        "Lesson 2",
+        "Hi",
+        "I'm Beth"
+      ],
+      "exactUtterances": [
+        "Lesson two.",
+        "Hi.",
+        "I'm Beth."
+      ],
+      "visuals": "Beth smiling against a white background; holds up two fingers; waves; points thumb at herself; on-screen text 'Lesson 2'.",
+      "teachingMoves": [
+        "Use finger gesture for lesson number",
+        "Greet and self-introduce with contracted 'I'm'"
+      ]
+    },
+    {
+      "start": "00:06",
+      "end": "02:08",
+      "name": "Yes/No Questions and Negation with 'Be'",
+      "purpose": "Teach subject-verb inversion for 'Is this/Andrew a...?' questions and negative statements using 'not' across objects and people.",
+      "language": [
+        "Is this a dog?",
+        "This is a dog",
+        "No",
+        "This is not a dog",
+        "This is a cat",
+        "Is this a car?",
+        "This is not a car",
+        "This is a house",
+        "Where's the car?",
+        "Here it is",
+        "This is a car",
+        "Is this a phone?",
+        "This is not a phone",
+        "This is a woman",
+        "Where's the phone?",
+        "This is a phone",
+        "Is this a computer?",
+        "This is not a computer",
+        "This is a man",
+        "This is Andrew",
+        "Is Andrew a cat?",
+        "Andrew is a cat",
+        "Andrew is not a cat",
+        "Andrew is a man",
+        "I'm a man",
+        "I'm not a cat",
+        "I'm not a dog",
+        "I'm not a computer"
+      ],
+      "exactUtterances": [
+        "Is this a dog? Is this a dog?",
+        "This is a dog. Is this a dog?",
+        "Is this a dog? No! No. This is not a dog. This is a cat. Not a dog.",
+        "Is this a car? No! This is not a car. This is a house. Not a car. Where's the car? Hmm. Oh, here it is. This is a car. This is a car.",
+        "Hello? Is this a phone? No! This is not a phone. This is a woman. Where's the phone? Hmm. Where's the phone? Oh. This is a phone. Hello? Oh, hi Andrew.",
+        "Is this a computer? No! This is not a computer. This is a man.",
+        "This is Andrew. Is Andrew a cat?",
+        "Andrew is a cat. Is Andrew a cat?",
+        "Is Andrew a cat? No. Andrew is not a cat. Andrew is a man. Not a cat.",
+        "I'm a man. I'm not a cat. I'm not a dog. I'm not a computer. I'm a man."
+      ],
+      "visuals": "Plush white cat, miniature house, toy car, woman doll held to ear as phone rings, real smartphone, man doll, Andrew in person; two chalkboard animations showing 'this' and 'is' / 'Andrew' and 'is' swapping positions with green '?'; on-screen text with 'not' in red; cat, dog, and laptop icons with red X marks over Andrew's shoulder.",
+      "teachingMoves": [
+        "Create playful mismatch between question and prop to elicit 'No'",
+        "Animate subject-verb inversion on chalkboard",
+        "Highlight 'not' in red on screen",
+        "Embed brief natural dialogue ('Where's the...?', 'Hello?')",
+        "Have second speaker (Andrew) model first-person negation 'I'm not a...'"
+      ]
+    },
+    {
+      "start": "02:08",
+      "end": "02:35",
+      "name": "Affirmative Answer and Explicit 'Yes' / 'No' Drill",
+      "purpose": "Model an affirmative 'Yes' response to 'Is this a...?' and drill 'yes' and 'no' with clear gestures and symbols.",
+      "language": [
+        "Is this a dog?",
+        "Yes",
+        "Yes, this is a dog",
+        "no",
+        "yes"
+      ],
+      "exactUtterances": [
+        "Is this a dog? Yes. Yes, this is a dog.",
+        "No. No. No.",
+        "Yes. Yes. Yes.",
+        "No. No.",
+        "Yes. Yes."
+      ],
+      "visuals": "Plastic dog figurine; on-screen text 'no' with red X and 'yes' with green checkmark; Beth shakes head, wags index finger, and crosses arms for 'no', and nods with single and double thumbs-up for 'yes'.",
+      "teachingMoves": [
+        "Contrast negative examples with a true affirmative match",
+        "Pair 'yes' and 'no' with universal gestures and color-coded symbols",
+        "Repeat each word three times then alternate for contrast"
+      ]
+    },
+    {
+      "start": "02:35",
+      "end": "03:07",
+      "name": "First-Person Questions and Statements ('Am I...?')",
+      "purpose": "Teach subject-verb inversion with first-person 'I am' -> 'Am I...?' and affirmative/negative answers.",
+      "language": [
+        "Am I a woman?",
+        "I am a woman",
+        "Yes, I'm a woman",
+        "Am I a car?",
+        "No",
+        "I'm not a car",
+        "I'm a woman"
+      ],
+      "exactUtterances": [
+        "Am I a woman? Am I a woman?",
+        "I am a woman. Am I a woman?",
+        "Am I a woman? Yes. Yes, I'm a woman.",
+        "Am I a car? No. I'm not a car. I'm a woman."
+      ],
+      "visuals": "Beth pointing to herself and shrugging for questions; chalkboard animation swapping 'I' (pink) and 'am' (blue) to form 'am I a woman?' with green '?'.",
+      "teachingMoves": [
+        "Animate 'I am' to 'am I' inversion on chalkboard",
+        "Contrast full 'I am' on board with contracted 'I'm' in natural speech",
+        "Ask an absurd question ('Am I a car?') to prompt negative response"
+      ]
+    },
+    {
+      "start": "03:07",
+      "end": "04:01",
+      "name": "New Vocabulary: 'girl' (Contrast with 'woman')",
+      "purpose": "Introduce 'girl', contrast it with 'woman' using Naomi and dolls, and show diverse real-world examples.",
+      "language": [
+        "This is Naomi",
+        "Is Naomi a woman?",
+        "Naomi is not a woman",
+        "Naomi is a girl",
+        "I'm a woman, and Naomi is a girl",
+        "This is a woman, and this is a girl",
+        "girl",
+        "I'm a girl"
+      ],
+      "exactUtterances": [
+        "This is Naomi.",
+        "Is Naomi a woman? No, Naomi is not a woman. Naomi is a girl. Girl. Naomi is a girl. I'm a woman, and Naomi is a girl.",
+        "This is a woman, and this is a girl. Girl. This is a girl. Girl.",
+        "Girl. Girl. Girl. Girl. Girl. Girl.",
+        "I'm a girl. I'm a girl."
+      ],
+      "visuals": "Beth holding toddler Naomi; woman doll in red dress next to girl doll in yellow dress with on-screen labels 'woman' and 'girl'; three stock clips of girls of varying ages labeled 'girl'; clip of young girl pointing to herself with text 'I'm a girl.'.",
+      "teachingMoves": [
+        "Contrast age/category using real person (Beth vs. Naomi) and matching dolls",
+        "Use multiple diverse video exemplars with slow repetition",
+        "Include learner-voiced 'I'm a girl' clip for first-person modeling"
+      ]
+    },
+    {
+      "start": "04:01",
+      "end": "04:42",
+      "name": "New Question 'What is this?' and Vocabulary: 'boy' (Four-Person Review)",
+      "purpose": "Introduce the WH-question 'What is this?' and the noun 'boy', then review man, woman, girl, and boy together.",
+      "language": [
+        "What is this?",
+        "This is a boy",
+        "boy",
+        "I'm a boy",
+        "man",
+        "woman",
+        "girl"
+      ],
+      "exactUtterances": [
+        "What is this? This is a boy. This is a boy. Boy. Boy. Boy.",
+        "Boy. Boy. Boy. Boy. Boy. Boy.",
+        "I'm a boy. I'm a boy. I'm a boy.",
+        "Man, woman, girl, boy."
+      ],
+      "visuals": "Boy doll in blue shirt with text 'What is this?' and 'This is a boy.'; three stock clips of boys labeled 'boy'; three real boys pointing to themselves saying 'I'm a boy'; table-top line-up of man, boy, woman, and girl dolls while Beth's finger points to each.",
+      "teachingMoves": [
+        "Shift from yes/no questions to 'What is this?'",
+        "Model 'boy' across dolls, stock clips, and self-identifying children",
+        "Consolidate four people nouns in a single table-top pointing review"
+      ]
+    },
+    {
+      "start": "04:42",
+      "end": "06:15",
+      "name": "Contracted 'What's this?', 'baby', 'baby boy/girl', and 'or'",
+      "purpose": "Introduce 'What's this?', 'baby', noun-noun combinations ('baby boy', 'baby girl'), and 'or' via a gender-reveal mini-story.",
+      "language": [
+        "What's this?",
+        "This is a baby",
+        "baby",
+        "boy",
+        "girl",
+        "baby boy",
+        "This is a baby boy",
+        "baby girl",
+        "This is a baby girl",
+        "girl or boy?",
+        "Is the baby a girl or a boy?",
+        "It's a boy!",
+        "It's a girl!"
+      ],
+      "exactUtterances": [
+        "What's this? This is a baby. This is a baby. Baby. Baby.",
+        "Baby. Baby. Baby. Baby. Baby. Baby.",
+        "Boy, girl, baby.",
+        "Baby boy. Baby boy. This is a baby boy.",
+        "Baby girl. Baby girl. Baby girl. This is a baby girl. Baby girl.",
+        "Baby boy.",
+        "Girl or boy? Girl or boy?",
+        "Is the baby a girl or a boy? Is the baby a girl or a boy?",
+        "Girl or boy? It's a boy! It's a boy!",
+        "It's a girl! It's a girl!"
+      ],
+      "visuals": "Tiny baby doll with text 'What's this?' and 'This is a baby.'; three stock baby clips; table-top trio (boy, girl, baby); clips of baby boys and baby girls (including blocks spelling BABY GIRL and pink shoes); pregnant bellies with 'girl or boy?' and 'Is the baby a girl or a boy?'; gender reveal balloon popping blue confetti ('It's a boy!') and confetti popper releasing pink confetti ('It's a girl!').",
+      "teachingMoves": [
+        "Introduce contracted 'What's this?'",
+        "Combine previously learned words ('baby' + 'boy'/'girl')",
+        "Teach 'or' through an engaging, suspenseful gender-reveal narrative"
+      ]
+    },
+    {
+      "start": "06:15",
+      "end": "07:37",
+      "name": "Introducing Zed and New Vocabulary: 'bird' / 'baby bird'",
+      "purpose": "Introduce Beth's pet bird Zed, review negation with 'What is Zed?', teach 'bird', and introduce 'baby bird'.",
+      "language": [
+        "This is Zed",
+        "What is Zed?",
+        "Is Zed a man?",
+        "No, Zed is not a man",
+        "Is Zed a boy?",
+        "No",
+        "Is Zed a cat?",
+        "No, Zed is not a cat",
+        "Zed is a bird",
+        "This is a bird",
+        "bird",
+        "girl",
+        "boy",
+        "baby",
+        "a baby bird"
+      ],
+      "exactUtterances": [
+        "This is Zed. What is Zed? Is Zed a man? No, Zed is not a man. Is Zed a boy? No. Is Zed a cat? No, Zed is not a cat! What is Zed? Zed is a bird! Zed is a bird.",
+        "This is a bird. Bird. Bird. Bird.",
+        "Bird. Bird. Bird. Bird. Bird. Bird.",
+        "Girl, boy, baby, bird.",
+        "Aww, a baby bird. A baby bird. Aww."
+      ],
+      "visuals": "Video of green conure parrot (Zed) on perch with on-screen Q&A text; Beth holding small bird figurine with text 'bird'; five stock clips of diverse birds (seagull, white-eye, pigeon, snowy owl, peacock) labeled 'bird'; table-top 4-item review; Beth beside green-screen nest with hungry baby bird chick.",
+      "teachingMoves": [
+        "Use a named pet (Zed) to recycle 'Is [Name] a...?' and 'What is [Name]?'",
+        "Broaden category understanding with five varied bird species",
+        "Recycle 'baby' modifier with 'a baby bird'"
+      ]
+    },
+    {
+      "start": "07:37",
+      "end": "08:46",
+      "name": "New Vocabulary: 'horse', 'house vs. horse' Pronunciation, and 'baby horse'",
+      "purpose": "Teach 'horse', explicitly contrast pronunciation and spelling of 'house' vs. 'horse', review five nouns, and practice 'baby horse'.",
+      "language": [
+        "What's this?",
+        "This is a horse",
+        "horse",
+        "Naomi, this is a horse",
+        "Hi, horse",
+        "house",
+        "boy",
+        "girl",
+        "bird",
+        "baby",
+        "a baby horse"
+      ],
+      "exactUtterances": [
+        "What's this? This is a horse. Horse. Horse. Horse.",
+        "Horse. Horse. Horse. Horse. Horse. Horse.",
+        "Naomi, this is a horse. This is a horse. Hi, horse.",
+        "House, horse. House, horse. Ow, or. House, horse.",
+        "Boy, girl, bird, baby, horse.",
+        "Aww, a baby horse. A baby horse."
+      ],
+      "visuals": "Horse figurine with text 'What's this?' and 'This is a horse.'; three stock horse clips; outdoor clip of Beth holding Naomi while petting a real horse; split screen with cartoon house and horse image, text 'house' and 'horse' with 'ou' and 'or' highlighted in red; table-top 5-item review; green-screen mare and foal.",
+      "teachingMoves": [
+        "Connect vocabulary to real-world family clip with Naomi",
+        "Explicitly isolate and contrast minimal-pair vowel/r-colored sounds ('ou' vs 'or')",
+        "Recycle cumulative table-top review and 'baby' modifier"
+      ]
+    },
+    {
+      "start": "08:47",
+      "end": "09:27",
+      "name": "New Vocabulary: 'fish' and Six-Item Table Review",
+      "purpose": "Teach 'fish', introduce simple 'and' phrase ('a boy and a fish'), and review six nouns on the table.",
+      "language": [
+        "What's this?",
+        "This is a fish",
+        "fish",
+        "a boy and a fish",
+        "horse",
+        "baby",
+        "girl",
+        "bird",
+        "boy"
+      ],
+      "exactUtterances": [
+        "What's this? This is a fish. Fish. Fish. Fish.",
+        "Fish. Fish. Fish. Fish.",
+        "A boy and a fish. A boy and a fish.",
+        "Horse, baby, girl, bird, boy, fish."
+      ],
+      "visuals": "Stuffed realistic fish prop with text 'What's this?' and 'This is a fish.'; two stock clips of fish; clip of boy holding a fish with text 'a boy and a fish'; table-top line-up of six items pointed to in sequence.",
+      "teachingMoves": [
+        "Elicit with 'What's this?' and repeat target noun",
+        "Preview 'and' phrase combining 'boy' and 'fish'",
+        "Run cumulative 6-item identification drill"
+      ]
+    },
+    {
+      "start": "09:27",
+      "end": "10:39",
+      "name": "New Vocabulary: 'photo'/'photograph', '[f]' Phonics, and Humor Check",
+      "purpose": "Teach 'photo' and 'photograph', focus on 'ph' = [f] sound, review seven items, and check comprehension with a playful fish-as-baby joke.",
+      "language": [
+        "What's this?",
+        "This is a photo",
+        "photo",
+        "photograph",
+        "phone",
+        "boy",
+        "fish",
+        "bird",
+        "girl",
+        "baby",
+        "horse",
+        "Is this a baby?",
+        "No, this is not a baby",
+        "This is a fish",
+        "Not a baby",
+        "Is this a bird?",
+        "Yes, this is a bird"
+      ],
+      "exactUtterances": [
+        "What's this? This is a photo. Photo. Photo. Photograph, or photo. Photo.",
+        "Photo. Photo.",
+        "Phone, photo, photograph. [f], [f]. Photo. Photo.",
+        "Boy, fish, bird, girl, baby, horse, photo.",
+        "Is this a baby? No, this is not a baby. This is a fish. Not a baby.",
+        "Is this a bird? Yes, this is a bird."
+      ],
+      "visuals": "Printed landscape photo, pop-up camera graphic with shutter sound, framed photo clip; on-screen phonics list 'phone', 'photo', 'photograph' with 'ph' in red and phonetic symbol '[f]'; table-top 7-item review; Beth cradling the toy fish in her arms like a baby, then holding the bird figurine.",
+      "teachingMoves": [
+        "Present short and full word variants ('photograph, or photo')",
+        "Teach spelling-to-sound rule ('ph' = [f]) across three lesson words",
+        "Use physical comedy (rocking a fish like a baby) to check 'Is this a...?' negation"
+      ]
+    },
+    {
+      "start": "10:40",
+      "end": "11:54",
+      "name": "Demonstratives 'this' vs. 'that' and [ð] Pronunciation",
+      "purpose": "Contrast 'this' (near) and 'that' (far) physically, drill the voiced 'th' [ð] sound, and practice full contrast sentences.",
+      "language": [
+        "this",
+        "that",
+        "this photo",
+        "that photo",
+        "this horse",
+        "that horse",
+        "this man",
+        "that man",
+        "this girl",
+        "that girl",
+        "this fish",
+        "that fish",
+        "This is a horse, that is a boy",
+        "This is a baby, that is a bird",
+        "This is a fish, that is a girl",
+        "This is a boy, that is a phone",
+        "This is a computer, and that is a car"
+      ],
+      "exactUtterances": [
+        "This, this, this, this, this.",
+        "That, that, that, that, that.",
+        "This photo, that photo. This horse, that horse. This man, that man. This girl, that girl. This fish, that fish.",
+        "This, that. [ð], [ð]. This, that.",
+        "This, that. This is a horse, that is a boy.",
+        "This is a baby, that is a bird.",
+        "This is a fish, that is a girl.",
+        "This is a boy, that is a phone.",
+        "This is a computer, and that is a car."
+      ],
+      "visuals": "Two groups of props on blue table (near Beth vs. far left of frame) with labels 'this' and 'that'; close-up of Beth's mouth with text 'this', 'that' ('th' in red), and '[ð]'; five individual near/far sentence pairings (horse/boy, baby/bird, fish/girl, boy/phone, laptop/car).",
+      "teachingMoves": [
+        "Establish spatial contrast visually before adding full sentences",
+        "Pair identical nouns first ('this photo, that photo') then mixed nouns",
+        "Isolate voiced 'th' [ð] phoneme with close-up articulation modeling"
+      ]
+    },
+    {
+      "start": "11:55",
+      "end": "14:38",
+      "name": "WH-Questions ('what', 'where', 'who') and Contraction 'That's'",
+      "purpose": "Introduce 'what', 'where', and 'who' with icons, drill Q&A for near subjects ('Who is this?'), and teach 'Who is that?' with the contraction 'That's'.",
+      "language": [
+        "what?",
+        "where?",
+        "who?",
+        "Who is this?",
+        "This is Andrew",
+        "What is Andrew?",
+        "Andrew is a man",
+        "Where is Andrew?",
+        "Here!",
+        "This is Naomi",
+        "What is Naomi?",
+        "Naomi is a girl",
+        "Where is Naomi?",
+        "Here is Naomi",
+        "This is Zed",
+        "What is Zed?",
+        "Zed is a bird",
+        "This is George Washington",
+        "Who is that?",
+        "That is Andrew",
+        "That's Andrew",
+        "That is",
+        "That's",
+        "That's Naomi",
+        "That's George Washington",
+        "That's Abraham Lincoln",
+        "That's Martin Luther King Jr."
+      ],
+      "exactUtterances": [
+        "What? Where? Who? What, where, who. Who.",
+        "Who is this? This is Andrew. What is Andrew? Andrew is a man. Where is Andrew? Here! Here.",
+        "Who is this? This is Naomi. What is Naomi? Naomi is a girl. A baby girl. Where is Naomi? Here! Here is Naomi.",
+        "Who is this? Who is this? This is Zed. What is Zed? Zed is a bird. Zed is a bird.",
+        "Who is this? Who is this? This is George Washington. This is George Washington.",
+        "Who is that? Who is that? That is Andrew. That's Andrew. That is, that's. That's Andrew. Who is that? That's Andrew.",
+        "Who is that? That's Naomi. That's Naomi.",
+        "Who is that? That's George Washington. That's George Washington.",
+        "Who is that? That's Abraham Lincoln. That's Abraham Lincoln.",
+        "Who is that? Who is that? That's Martin Luther King Jr. That's Martin Luther King Jr."
+      ],
+      "visuals": "Three icons (box with '?', map with '?', woman silhouette with '?'); live Q&A with Andrew and Naomi; video of Zed; $1 bill pointing to Washington portrait; green-screen distant views of Andrew walking, Naomi walking, Washington statue, Lincoln Memorial, MLK Jr. Memorial; animated text 'That is' contracting into 'That's'.",
+      "teachingMoves": [
+        "Pair WH-words with semantic icons (thing/place/person)",
+        "Cycle all three WH-questions on the same person for clear contrast",
+        "Demonstrate 'Who is that?' with distant green-screen scenes",
+        "Animate contraction of 'That is' to 'That's' on screen"
+      ]
+    },
+    {
+      "start": "14:38",
+      "end": "15:02",
+      "name": "Compound Nouns: 'house', 'doghouse', 'birdhouse'",
+      "purpose": "Show how known nouns combine into transparent compound nouns.",
+      "language": [
+        "This is a house",
+        "and this is a doghouse",
+        "and this is a birdhouse",
+        "birdhouse"
+      ],
+      "exactUtterances": [
+        "This is a house, and this is a doghouse, and this is a birdhouse. Birdhouse. Birdhouse.",
+        "Birdhouse. Birdhouse. Birdhouse."
+      ],
+      "visuals": "Photos of a white house, wooden doghouse with kibble bowl, and three birdhouses next to Beth; two stock video clips of birdhouses labeled 'birdhouse'.",
+      "teachingMoves": [
+        "Scaffold from base word 'house' to compound nouns 'doghouse' and 'birdhouse'",
+        "Reinforce 'birdhouse' with varied photo and video clips"
+      ]
+    },
+    {
+      "start": "15:02",
+      "end": "17:28",
+      "name": "Preposition 'of' and Object Pronoun 'me' with Photos",
+      "purpose": "Teach 'a photo of [person/pet]' and introduce object pronoun 'me' ('This is me', 'a photo of me').",
+      "language": [
+        "What's this?",
+        "This is a photo",
+        "A photo of who?",
+        "Who is this?",
+        "This is Naomi",
+        "This is a photo of Naomi",
+        "This is a photo of baby Naomi",
+        "This is a photo of Andrew and Naomi",
+        "This is me",
+        "This is a photo of me",
+        "This is a photo of me and baby Naomi",
+        "This is a photo of Andrew and me",
+        "This is a photo of Zed",
+        "This is baby Zed",
+        "This is a photo of Andrew and Zed",
+        "This is a photo of me and Zed",
+        "This is a photo of Andrew, and me, and baby Naomi, and Zed"
+      ],
+      "exactUtterances": [
+        "What's this? This is a photo. A photo of who? Who is this? This is Naomi. This is a photo of Naomi. Baby Naomi.",
+        "This is a photo of baby Naomi. Baby Naomi.",
+        "This is a photo of Andrew and Naomi. This is a photo of Andrew and Naomi.",
+        "Who is this? This is me. Beth. Me. This is a photo of me. This is me.",
+        "This is a photo of me and baby Naomi.",
+        "This is a photo of Andrew and me.",
+        "Who is this? This is Zed. Zed is a bird. This is a photo of Zed. And this is baby Zed. Aww, baby Zed.",
+        "This is a photo of Andrew and Zed. This is a photo of Andrew and Zed.",
+        "This is a photo of me and Zed. This is a photo of me and Zed.",
+        "And this is a photo of Andrew, and me, and baby Naomi, and Zed. Andrew, and me, and baby Naomi, and Zed."
+      ],
+      "visuals": "Beth flipping through physical printed family photos (newborn Naomi, baby Naomi, Andrew and Naomi, Beth in sunhat, Beth and baby Naomi, Andrew and Beth, Zed, baby Zed, Andrew and Zed, Beth and Zed, full family portrait); on-screen text highlighting 'of' in pink.",
+      "teachingMoves": [
+        "Build from 'Who is this?' to 'This is a photo of...'",
+        "Highlight preposition 'of' in pink on screen",
+        "Introduce 'me' naturally in object position and coordinated phrases ('Andrew and me', 'me and Zed')",
+        "Culminate in a four-member family photo sentence"
+      ]
+    },
+    {
+      "start": "17:29",
+      "end": "19:33",
+      "name": "Cumulative Montage: 'and' Phrases and 'a photo of...'",
+      "purpose": "Consolidate all Lesson 1 and 2 nouns using 'X and Y' phrases and framed 'a photo of...' slides.",
+      "language": [
+        "A girl and a cat",
+        "A boy and a dog",
+        "A girl and a phone",
+        "A baby bird",
+        "A boy and a car",
+        "A girl and a dog",
+        "A boy and a phone",
+        "A girl and a horse",
+        "Andrew and Naomi and a horse",
+        "A bird and a cat",
+        "A dog and a doghouse",
+        "A bird and a birdhouse",
+        "This is a photo of a baby boy and a baby girl",
+        "This is a photo of a boy and a fish",
+        "A photo of a boy and a baby",
+        "A photo of a bird and a fish",
+        "A photo of a baby horse",
+        "A photo of a girl and a fish",
+        "A photo of a horse and a bird"
+      ],
+      "exactUtterances": [
+        "A girl and a cat. A girl and a cat.",
+        "A boy and a dog. A boy and a dog.",
+        "A girl and a phone. A girl and a phone.",
+        "A baby bird. A baby bird.",
+        "A boy and a car. A boy and a car.",
+        "A girl and a dog. A girl and a dog.",
+        "A boy and a phone. A boy and a phone.",
+        "A girl and a horse. A girl and a horse.",
+        "Andrew and Naomi and a horse. Andrew and Naomi and a horse.",
+        "A bird and a cat. A bird and a cat.",
+        "A dog and a doghouse. A dog and a doghouse.",
+        "A bird and a birdhouse. A bird and a birdhouse.",
+        "This is a photo of a baby boy and a baby girl.",
+        "This is a photo of a boy and a fish.",
+        "A photo of a boy and a baby.",
+        "A photo of a bird and a fish.",
+        "A photo of a baby horse.",
+        "A photo of a girl and a fish.",
+        "A photo of a horse and a bird."
+      ],
+      "visuals": "Twelve stock/personal video clips showing pairings, followed by seven framed photo slides sliding onto a textured white background.",
+      "teachingMoves": [
+        "Pair every clip with two spoken repetitions of the noun phrase",
+        "Transition from live action pairings to 'a photo of...' visual frames"
+      ]
+    },
+    {
+      "start": "19:34",
+      "end": "20:31",
+      "name": "Live Comprehension Check with Naomi",
+      "purpose": "Demonstrate receptive comprehension of Lesson 2 nouns via a pointing/identification game using 'Where's the...?'.",
+      "language": [
+        "Where's the baby?",
+        "Where's the girl?",
+        "Where's the photo?",
+        "Where's the fish?",
+        "Where's the boy?",
+        "Here's the boy",
+        "That's the girl",
+        "Where's the horse?",
+        "That's the baby",
+        "This is the girl",
+        "That's the horse"
+      ],
+      "exactUtterances": [
+        "Where's the baby? Yeah, good!",
+        "Where's the girl? Good job!",
+        "Where's the photo? Good!",
+        "Where's the fish? Yeah!",
+        "Where's the boy? Where's the boy? Here's the boy.",
+        "Girl, that's the girl. Girl.",
+        "Where's the horse? Where's the horse? Yeah, that's right!",
+        "Where's the baby? Where's the baby? Yeah! Yeah, that's the baby, this is the girl. That's the horse."
+      ],
+      "visuals": "Beth sitting on floor with Naomi on her lap in front of a wooden tray holding the baby doll, bird, boy doll, horse, girl doll, photo, and fish; Naomi points to and picks up items, then kisses/nibbles the horse figurine.",
+      "teachingMoves": [
+        "Model a low-stress 'point to the item' comprehension check",
+        "Scaffold gently when learner misses ('Here's the boy')",
+        "Recast spontaneously when learner picks another object ('Girl, that's the girl')"
+      ]
+    },
+    {
+      "start": "20:31",
+      "end": "20:49",
+      "name": "Sign-Off and End Screen",
+      "purpose": "Close the lesson warmly and direct viewers to the playlist and next lesson.",
+      "language": [
+        "Bye!"
+      ],
+      "exactUtterances": [
+        "Bye!"
+      ],
+      "visuals": "Beth and Andrew waving goodbye; end screen with swimming goldfish animation and text 'Next lesson! Coming soon!', 'Playlist of lessons', 'Subscribe'.",
+      "teachingMoves": [
+        "Say goodbye together to close the lesson"
+      ]
+    }
+  ],
+  "grammarPoints": [
+    {
+      "point": "WH-questions ('What', 'Where', 'Who') and declarative answers",
+      "emphasis": "central",
+      "approxSecondsSpent": 265,
+      "timestamps": [
+        "00:45",
+        "01:11",
+        "04:01-04:08",
+        "04:43-04:46",
+        "06:19-06:21",
+        "06:42-06:48",
+        "07:38-07:42",
+        "08:47-08:51",
+        "09:29-09:33",
+        "11:55-14:38",
+        "15:03-15:15",
+        "15:53-15:57",
+        "16:29-16:33",
+        "19:34-20:20"
+      ],
+      "howTaught": "First used naturally ('Where's the car/phone?', 'What is this?', 'What's this?', 'What is Zed?') to introduce new nouns. At 11:55 she explicitly introduces 'what?', 'where?', and 'who?' with semantic icons (box, map, person). She then drills all three in sequence on Andrew and Naomi, practices 'Who/What' on Zed and George Washington, shifts to distant 'Who is that?' scenes (Andrew, Naomi, Washington, Lincoln, MLK Jr.), uses 'A photo of who?' at 15:08, and ends with a live 'Where's the...?' check with Naomi.",
+      "formsContrasted": [
+        "what? (thing/category) vs. where? (place) vs. who? (person/identity)",
+        "What is this? → What's this?",
+        "Who is this? → Who is that?"
+      ],
+      "onScreenText": [
+        "What is this?",
+        "What's this?",
+        "What is Zed?",
+        "what?",
+        "where?",
+        "who?",
+        "Who is this? This is Andrew.",
+        "What is Andrew? Andrew is a man.",
+        "Where is Andrew? Here!",
+        "Who is this? This is Naomi.",
+        "What is Naomi? Naomi is a girl.",
+        "Where is Naomi? Here!",
+        "Who is this? This is Zed.",
+        "What is Zed? Zed is a bird.",
+        "Who is this?",
+        "Who is that?",
+        "A photo of who?"
+      ],
+      "allExamples": [
+        "Where's the car?",
+        "Where's the phone?",
+        "What is this? This is a boy.",
+        "What's this? This is a baby.",
+        "What is Zed?",
+        "What is Zed? Zed is a bird!",
+        "What's this? This is a horse.",
+        "What's this? This is a fish.",
+        "What's this? This is a photo.",
+        "Who is this? This is Andrew.",
+        "What is Andrew? Andrew is a man.",
+        "Where is Andrew? Here!",
+        "Who is this? This is Naomi.",
+        "What is Naomi? Naomi is a girl.",
+        "Where is Naomi? Here! Here is Naomi.",
+        "Who is this? This is Zed.",
+        "What is Zed? Zed is a bird.",
+        "Who is this? This is George Washington.",
+        "Who is that? That is Andrew. That's Andrew.",
+        "Who is that? That's Naomi.",
+        "Who is that? That's George Washington.",
+        "Who is that? That's Abraham Lincoln.",
+        "Who is that? That's Martin Luther King Jr.",
+        "A photo of who?",
+        "Where's the baby?",
+        "Where's the girl?",
+        "Where's the photo?",
+        "Where's the fish?",
+        "Where's the boy?",
+        "Where's the horse?"
+      ],
+      "exampleCount": 30
+    },
+    {
+      "point": "Yes/No questions with 'be' (subject-verb inversion) and negation with 'not'",
+      "emphasis": "central",
+      "approxSecondsSpent": 213,
+      "timestamps": [
+        "00:06-02:15",
+        "02:35-03:07",
+        "03:14-03:22",
+        "05:50-05:58",
+        "06:22-06:41",
+        "10:21-10:39"
+      ],
+      "howTaught": "Introduced immediately at 00:06 by holding a cat and asking 'Is this a dog?'. Explicitly shown with three chalkboard animations where the subject (pink) and 'be' verb (blue) swap positions and a green '?' appears ('this is a dog -> is this a dog?', 'Andrew is a cat -> is Andrew a cat?', 'I am a woman -> am I a woman?'). Negation is modeled with 'No!' and 'not' highlighted in red on screen, followed by the true affirmative statement. Reinforced via Andrew ('I'm not a...'), Naomi, Zed, and a humorous fish-as-baby check.",
+      "formsContrasted": [
+        "this is a dog → is this a dog?",
+        "Andrew is a cat → is Andrew a cat?",
+        "I am a woman → am I a woman?",
+        "This is not a [X]. → This is a [Y].",
+        "I'm a [X]. → I'm not a [Y]."
+      ],
+      "onScreenText": [
+        "Is this a dog?",
+        "this is a dog / is this a dog?",
+        "No!",
+        "This is not a dog.",
+        "Is this a car?",
+        "This is not a car.",
+        "Is this a phone?",
+        "This is not a phone.",
+        "Is this a computer?",
+        "This is not a computer.",
+        "Andrew is a cat / is Andrew a cat?",
+        "I am a woman / am I a woman?",
+        "Is the baby a girl or a boy?",
+        "Is Zed a man?",
+        "No, Zed is not a man.",
+        "Is Zed a boy?",
+        "Is Zed a cat?",
+        "No, Zed is not a cat!"
+      ],
+      "allExamples": [
+        "Is this a dog? No! This is not a dog. This is a cat.",
+        "Is this a car? No! This is not a car. This is a house.",
+        "Is this a phone? No! This is not a phone. This is a woman.",
+        "Is this a computer? No! This is not a computer. This is a man.",
+        "Is Andrew a cat? No. Andrew is not a cat. Andrew is a man.",
+        "I'm a man. I'm not a cat. I'm not a dog. I'm not a computer.",
+        "Is this a dog? Yes. Yes, this is a dog.",
+        "Am I a woman? Yes. Yes, I'm a woman.",
+        "Am I a car? No. I'm not a car. I'm a woman.",
+        "Is Naomi a woman? No, Naomi is not a woman. Naomi is a girl.",
+        "Is the baby a girl or a boy?",
+        "Is Zed a man? No, Zed is not a man.",
+        "Is Zed a boy? No.",
+        "Is Zed a cat? No, Zed is not a cat!",
+        "Is this a baby? No, this is not a baby. This is a fish.",
+        "Is this a bird? Yes, this is a bird."
+      ],
+      "exampleCount": 16
+    },
+    {
+      "point": "Preposition 'of' and object pronoun 'me' ('This is me', 'a photo of...')",
+      "emphasis": "major",
+      "approxSecondsSpent": 193,
+      "timestamps": [
+        "15:02-17:28",
+        "18:46-19:33"
+      ],
+      "howTaught": "Introduced using physical printed family photos. Beth first asks 'What's this? This is a photo.' then 'A photo of who?' and builds 'This is a photo of [Name]' with 'of' highlighted in pink on screen. She then introduces 'me' with a selfie ('Who is this? This is me.') and contrasts subject/object forms implicitly across 'This is me', 'This is a photo of me', 'Andrew and me', and multi-person coordinates, followed by 7 framed review slides.",
+      "formsContrasted": [
+        "I (subject, earlier segments) → me (after 'This is' and 'of')",
+        "This is me. → This is a photo of me."
+      ],
+      "onScreenText": [
+        "A photo of who?",
+        "This is a photo of Naomi.",
+        "This is a photo of baby Naomi.",
+        "This is a photo of Andrew and Naomi.",
+        "This is me.",
+        "This is a photo of me.",
+        "This is a photo of Zed."
+      ],
+      "allExamples": [
+        "This is a photo of Naomi.",
+        "This is a photo of baby Naomi.",
+        "This is a photo of Andrew and Naomi.",
+        "This is me.",
+        "This is a photo of me.",
+        "This is a photo of me and baby Naomi.",
+        "This is a photo of Andrew and me.",
+        "This is a photo of Zed.",
+        "This is a photo of Andrew and Zed.",
+        "This is a photo of me and Zed.",
+        "And this is a photo of Andrew, and me, and baby Naomi, and Zed.",
+        "This is a photo of a baby boy and a baby girl.",
+        "This is a photo of a boy and a fish.",
+        "A photo of a boy and a baby.",
+        "A photo of a bird and a fish.",
+        "A photo of a baby horse.",
+        "A photo of a girl and a fish.",
+        "A photo of a horse and a bird."
+      ],
+      "exampleCount": 18
+    },
+    {
+      "point": "Demonstratives 'this' (near) vs. 'that' (far)",
+      "emphasis": "major",
+      "approxSecondsSpent": 141,
+      "timestamps": [
+        "10:40-11:54",
+        "13:30-14:38"
+      ],
+      "howTaught": "Taught spatially on a table with identical/matched objects placed close to Beth ('this') and far from Beth ('that'). First drilled as bare words ('this, this...' / 'that, that...'), then determiner + noun pairs ('this photo, that photo'), then voiced 'th' [ð] pronunciation drill, then full paired clauses ('This is a X, that is a Y'). Later extended to people and monuments in the distance ('Who is that? That's...').",
+      "formsContrasted": [
+        "this (near) ↔ that (far)",
+        "this [noun] ↔ that [noun]",
+        "This is a [X] ↔ that is a [Y]"
+      ],
+      "onScreenText": [
+        "this",
+        "that",
+        "this / that [ð]",
+        "Who is that?",
+        "That's George Washington",
+        "That's Abraham Lincoln",
+        "That's Martin Luther King Jr."
+      ],
+      "allExamples": [
+        "This, this, this, this, this. That, that, that, that, that.",
+        "This photo, that photo.",
+        "This horse, that horse.",
+        "This man, that man.",
+        "This girl, that girl.",
+        "This fish, that fish.",
+        "This is a horse, that is a boy.",
+        "This is a baby, that is a bird.",
+        "This is a fish, that is a girl.",
+        "This is a boy, that is a phone.",
+        "This is a computer, and that is a car.",
+        "Who is that? That is Andrew. That's Andrew.",
+        "Who is that? That's Naomi.",
+        "Who is that? That's George Washington.",
+        "Who is that? That's Abraham Lincoln.",
+        "Who is that? That's Martin Luther King Jr."
+      ],
+      "exampleCount": 16
+    },
+    {
+      "point": "Contractions ('That is → That's', 'I'm', 'What's', 'Where's', 'It's')",
+      "emphasis": "minor",
+      "approxSecondsSpent": 45,
+      "timestamps": [
+        "00:04",
+        "00:45",
+        "01:11",
+        "01:58-02:06",
+        "02:55-03:05",
+        "03:58-04:00",
+        "04:30-04:36",
+        "04:43",
+        "06:04-06:13",
+        "13:38-14:37",
+        "19:34-20:26"
+      ],
+      "howTaught": "'I'm', 'Where's', 'What's', and 'It's' are modeled naturally in speech and on-screen captions ('I'm a girl', 'I'm a boy', 'What's this?', 'It's a boy!', 'It's a girl!'). 'That is → That's' is taught explicitly via an animated on-screen contraction at 13:41 where 'i' drops out and an apostrophe slides in.",
+      "formsContrasted": [
+        "That is → That's",
+        "I am (chalkboard, 02:44) → I'm (02:55, 03:58, 04:30)",
+        "What is this? (04:02) → What's this? (04:43)",
+        "Where is (12:22) → Where's (00:45, 19:34)"
+      ],
+      "onScreenText": [
+        "I'm a girl.",
+        "I'm a boy",
+        "What's this?",
+        "It's a boy!",
+        "It's a girl!",
+        "That is → That's"
+      ],
+      "allExamples": [
+        "I'm Beth.",
+        "Where's the car?",
+        "Where's the phone?",
+        "I'm a man. I'm not a cat.",
+        "Yes, I'm a woman. I'm not a car.",
+        "I'm a girl.",
+        "I'm a boy.",
+        "What's this? This is a baby.",
+        "It's a boy!",
+        "It's a girl!",
+        "What's this? This is a horse.",
+        "What's this? This is a fish.",
+        "What's this? This is a photo.",
+        "That is Andrew. That's Andrew.",
+        "That's Naomi.",
+        "That's George Washington.",
+        "That's Abraham Lincoln.",
+        "That's Martin Luther King Jr.",
+        "Where's the baby?",
+        "Here's the boy."
+      ],
+      "exampleCount": 20
+    },
+    {
+      "point": "Conjunctions 'and' and 'or'",
+      "emphasis": "minor",
+      "approxSecondsSpent": 100,
+      "timestamps": [
+        "03:26-03:35",
+        "05:42-06:03",
+        "09:08-09:15",
+        "09:40",
+        "11:51",
+        "14:40-14:49",
+        "15:40-19:33"
+      ],
+      "howTaught": "'or' is introduced via the gender-reveal question 'girl or boy?' / 'Is the baby a girl or a boy?' and briefly for word equivalence ('photograph, or photo'). 'and' is modeled first to join clauses ('I'm a woman, and Naomi is a girl'), then heavily practiced in noun phrases ('a boy and a fish', 'Andrew and Naomi', 'Andrew and me') and an entire 19-clip review montage.",
+      "formsContrasted": [
+        "girl or boy? (choice between alternatives)",
+        "[X] and [Y] (pairing/addition)"
+      ],
+      "onScreenText": [
+        "girl or boy?",
+        "Is the baby a girl or a boy?",
+        "a boy and a fish"
+      ],
+      "allExamples": [
+        "I'm a woman, and Naomi is a girl.",
+        "This is a woman, and this is a girl.",
+        "Girl or boy?",
+        "Is the baby a girl or a boy?",
+        "A boy and a fish.",
+        "Photograph, or photo.",
+        "This is a computer, and that is a car.",
+        "This is a house, and this is a doghouse, and this is a birdhouse.",
+        "This is a photo of Andrew and Naomi.",
+        "This is a photo of me and baby Naomi.",
+        "This is a photo of Andrew and me.",
+        "This is a photo of Andrew and Zed.",
+        "This is a photo of me and Zed.",
+        "And this is a photo of Andrew, and me, and baby Naomi, and Zed.",
+        "A girl and a cat.",
+        "A boy and a dog.",
+        "A girl and a phone.",
+        "A boy and a car.",
+        "A girl and a dog.",
+        "A boy and a phone.",
+        "A girl and a horse.",
+        "Andrew and Naomi and a horse.",
+        "A bird and a cat.",
+        "A dog and a doghouse.",
+        "A bird and a birdhouse.",
+        "This is a photo of a baby boy and a baby girl.",
+        "This is a photo of a boy and a fish.",
+        "A photo of a boy and a baby.",
+        "A photo of a bird and a fish.",
+        "A photo of a girl and a fish.",
+        "A photo of a horse and a bird."
+      ],
+      "exampleCount": 31
+    },
+    {
+      "point": "Compound nouns ('doghouse', 'birdhouse') and noun modifiers ('baby boy/girl/bird/horse')",
+      "emphasis": "minor",
+      "approxSecondsSpent": 45,
+      "timestamps": [
+        "05:12-05:40",
+        "07:28-07:35",
+        "08:38-08:45",
+        "14:38-15:02",
+        "16:41-16:46",
+        "17:46-17:49",
+        "18:31-18:45",
+        "19:14-19:18"
+      ],
+      "howTaught": "Shown transparently by placing 'baby' before 'boy', 'girl', 'bird', 'horse', and 'Naomi'/'Zed', and by pairing 'house' with 'doghouse' and 'birdhouse' alongside clear photos of each.",
+      "formsContrasted": [
+        "boy / girl / bird / horse → baby boy / baby girl / baby bird / baby horse",
+        "house → doghouse / birdhouse"
+      ],
+      "onScreenText": [
+        "baby boy",
+        "This is a baby boy.",
+        "baby girl",
+        "This is a baby girl.",
+        "house",
+        "doghouse",
+        "birdhouse"
+      ],
+      "allExamples": [
+        "This is a baby boy.",
+        "This is a baby girl.",
+        "A baby bird.",
+        "A baby horse.",
+        "This is a house, and this is a doghouse, and this is a birdhouse.",
+        "Baby Naomi.",
+        "And this is baby Zed.",
+        "A dog and a doghouse.",
+        "A bird and a birdhouse."
+      ],
+      "exampleCount": 9
+    },
+    {
+      "point": "Indefinite article 'a' vs. zero article before proper names and 'me'",
+      "emphasis": "incidental",
+      "approxSecondsSpent": 20,
+      "timestamps": [
+        "01:35",
+        "03:08",
+        "06:16",
+        "12:11-14:36",
+        "15:15-17:27"
+      ],
+      "howTaught": "Modeled consistently without explicit explanation: 'a' precedes singular countable nouns ('This is a man', 'This is a girl', 'This is a baby bird'), while proper names and 'me' take no article ('This is Andrew', 'This is Naomi', 'This is Zed', 'This is George Washington', 'This is me').",
+      "formsContrasted": [
+        "This is a [noun] ↔ This is [Name] / This is me"
+      ],
+      "onScreenText": [
+        "This is Zed.",
+        "This is Andrew.",
+        "This is Naomi.",
+        "This is George Washington",
+        "This is me."
+      ],
+      "allExamples": [
+        "This is Andrew. Andrew is a man.",
+        "This is Naomi. Naomi is a girl.",
+        "This is Zed. Zed is a bird.",
+        "This is George Washington.",
+        "This is me."
+      ],
+      "exampleCount": 5
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "dog",
+      "firstAt": "00:07",
+      "howShown": "Contrasted with plush cat, red X over dog photo, plastic dog figurine, stock clips with boy and doghouse",
+      "timesSaid": 16,
+      "newOrReview": "review"
+    },
+    {
+      "word": "cat",
+      "firstAt": "00:29",
+      "howShown": "Plush white cat prop, red X over cat photo, stock clips with girl and caged bird",
+      "timesSaid": 14,
+      "newOrReview": "review"
+    },
+    {
+      "word": "car",
+      "firstAt": "00:34",
+      "howShown": "Contrasted with toy house, miniature metal car prop, far object in 'this/that' drill, stock clip with boy",
+      "timesSaid": 11,
+      "newOrReview": "review"
+    },
+    {
+      "word": "house",
+      "firstAt": "00:41",
+      "howShown": "Miniature toy house, cartoon house in 'house vs. horse' contrast, white house photo",
+      "timesSaid": 5,
+      "newOrReview": "review"
+    },
+    {
+      "word": "phone",
+      "firstAt": "01:03",
+      "howShown": "Contrasted with woman doll, real smartphone, 'ph' [f] word list, near/far drill, stock clips",
+      "timesSaid": 11,
+      "newOrReview": "review"
+    },
+    {
+      "word": "woman",
+      "firstAt": "01:09",
+      "howShown": "Woman doll in red dress, Beth pointing to herself, contrasted with girl doll and Naomi",
+      "timesSaid": 13,
+      "newOrReview": "review"
+    },
+    {
+      "word": "computer",
+      "firstAt": "01:27",
+      "howShown": "Contrasted with man doll, red X over laptop icon, real laptop on table",
+      "timesSaid": 4,
+      "newOrReview": "review"
+    },
+    {
+      "word": "man",
+      "firstAt": "01:33",
+      "howShown": "Man doll, Andrew in person, table-top review, 'this man / that man' contrast",
+      "timesSaid": 10,
+      "newOrReview": "review"
+    },
+    {
+      "word": "no",
+      "firstAt": "00:24",
+      "howShown": "Spoken in negative answers, explicit drill with text 'no', red X, head shake, finger wag, crossed arms",
+      "timesSaid": 17,
+      "newOrReview": "new"
+    },
+    {
+      "word": "not",
+      "firstAt": "00:26",
+      "howShown": "Highlighted in red in on-screen negative sentences ('This is not a...')",
+      "timesSaid": 17,
+      "newOrReview": "new"
+    },
+    {
+      "word": "yes",
+      "firstAt": "02:12",
+      "howShown": "Affirmative answer with dog prop, explicit drill with text 'yes', green checkmark, thumbs-up gestures",
+      "timesSaid": 10,
+      "newOrReview": "new"
+    },
+    {
+      "word": "girl",
+      "firstAt": "03:21",
+      "howShown": "Toddler Naomi, girl doll in yellow dress, 3 stock clips, girl saying 'I'm a girl', baby girl clips, table reviews",
+      "timesSaid": 54,
+      "newOrReview": "new"
+    },
+    {
+      "word": "boy",
+      "firstAt": "04:05",
+      "howShown": "Boy doll in blue shirt, 3 stock clips, 3 boys saying 'I'm a boy', baby boy clips, table reviews",
+      "timesSaid": 49,
+      "newOrReview": "new"
+    },
+    {
+      "word": "baby",
+      "firstAt": "04:45",
+      "howShown": "Tiny baby doll, 3 stock clips, baby boy/girl/bird/horse clips, table reviews, Naomi's comprehension tray",
+      "timesSaid": 52,
+      "newOrReview": "new"
+    },
+    {
+      "word": "or",
+      "firstAt": "05:42",
+      "howShown": "Pregnant belly and gender-reveal balloon with text 'girl or boy?' and 'Is the baby a girl or a boy?'",
+      "timesSaid": 7,
+      "newOrReview": "new"
+    },
+    {
+      "word": "bird",
+      "firstAt": "06:47",
+      "howShown": "Pet parrot Zed, bird figurine, 5 stock bird clips, baby bird clip, table reviews",
+      "timesSaid": 32,
+      "newOrReview": "new"
+    },
+    {
+      "word": "horse",
+      "firstAt": "07:41",
+      "howShown": "Horse figurine, 3 stock clips, real horse with Beth and Naomi, 'house vs. horse' minimal pair, baby horse clip",
+      "timesSaid": 33,
+      "newOrReview": "new"
+    },
+    {
+      "word": "fish",
+      "firstAt": "08:50",
+      "howShown": "Stuffed fish prop, 2 stock clips, boy holding fish, table reviews, humor check cradled like a baby",
+      "timesSaid": 20,
+      "newOrReview": "new"
+    },
+    {
+      "word": "photo",
+      "firstAt": "09:31",
+      "howShown": "Landscape photo, camera icon with shutter sound, framed photo, 'ph' [f] list, family photos, montage slides",
+      "timesSaid": 36,
+      "newOrReview": "new"
+    },
+    {
+      "word": "photograph",
+      "firstAt": "09:39",
+      "howShown": "On-screen text 'photograph' with camera/photo prop and 'ph' [f] phonics highlight",
+      "timesSaid": 2,
+      "newOrReview": "new"
+    },
+    {
+      "word": "this",
+      "firstAt": "00:07",
+      "howShown": "Used in questions/statements from start, then contrasted spatially with 'that' on near table items and [ð] drill",
+      "timesSaid": 111,
+      "newOrReview": "review"
+    },
+    {
+      "word": "that",
+      "firstAt": "10:46",
+      "howShown": "Far objects on table, [ð] pronunciation drill, distant green-screen 'Who is that?' scenes, 'That's' animation",
+      "timesSaid": 45,
+      "newOrReview": "new"
+    },
+    {
+      "word": "what",
+      "firstAt": "04:02",
+      "howShown": "'What is this?' / 'What's this?', 'What is Zed?', box-with-? icon, Q&A with Andrew, Naomi, Zed",
+      "timesSaid": 13,
+      "newOrReview": "new"
+    },
+    {
+      "word": "where",
+      "firstAt": "00:45",
+      "howShown": "'Where's the car/phone?', map-with-? icon, 'Where is Andrew/Naomi?', live tray check with Naomi",
+      "timesSaid": 18,
+      "newOrReview": "new"
+    },
+    {
+      "word": "who",
+      "firstAt": "12:00",
+      "howShown": "Woman-with-? icon, 'Who is this?', 'Who is that?', 'A photo of who?'",
+      "timesSaid": 21,
+      "newOrReview": "new"
+    },
+    {
+      "word": "here",
+      "firstAt": "00:49",
+      "howShown": "'Here it is' finding toy car, 'Here!' answering 'Where is Andrew/Naomi?', 'Here's the boy'",
+      "timesSaid": 6,
+      "newOrReview": "new"
+    },
+    {
+      "word": "doghouse",
+      "firstAt": "14:43",
+      "howShown": "Photo of wooden doghouse with food bowl, stock clip of dog beside doghouse",
+      "timesSaid": 3,
+      "newOrReview": "new"
+    },
+    {
+      "word": "birdhouse",
+      "firstAt": "14:47",
+      "howShown": "Three birdhouse photos beside Beth, three stock clips of birds at birdhouses",
+      "timesSaid": 8,
+      "newOrReview": "new"
+    },
+    {
+      "word": "of",
+      "firstAt": "15:08",
+      "howShown": "Highlighted in pink on screen in 'This is a photo of...' captions with family photos and montage slides",
+      "timesSaid": 21,
+      "newOrReview": "new"
+    },
+    {
+      "word": "me",
+      "firstAt": "15:56",
+      "howShown": "Beth holding photo of herself ('This is me', 'This is a photo of me') and group photos ('Andrew and me')",
+      "timesSaid": 10,
+      "newOrReview": "new"
+    },
+    {
+      "word": "and",
+      "firstAt": "03:27",
+      "howShown": "Joining clauses, people, objects, and animals across family photos and 19-clip review montage",
+      "timesSaid": 53,
+      "newOrReview": "new"
+    }
+  ],
+  "questionAnswerPatterns": [
+    {
+      "question": "Is this a [noun]?",
+      "answers": [
+        "No! This is not a [noun]. This is a [correct noun].",
+        "Yes. Yes, this is a [noun]."
+      ],
+      "timestamps": [
+        "00:07",
+        "00:21",
+        "00:34",
+        "01:03",
+        "01:27",
+        "02:09",
+        "10:21",
+        "10:32"
+      ]
+    },
+    {
+      "question": "Is [Name] a [noun]?",
+      "answers": [
+        "No, [Name] is not a [noun]. [Name] is a [correct noun]."
+      ],
+      "timestamps": [
+        "01:38",
+        "01:48",
+        "03:14",
+        "06:22",
+        "06:30",
+        "06:35"
+      ]
+    },
+    {
+      "question": "Am I a [noun]?",
+      "answers": [
+        "Yes, I'm a [noun].",
+        "No. I'm not a [noun]. I'm a [correct noun]."
+      ],
+      "timestamps": [
+        "02:37",
+        "02:51",
+        "02:58"
+      ]
+    },
+    {
+      "question": "What is this? / What's this?",
+      "answers": [
+        "This is a [noun]."
+      ],
+      "timestamps": [
+        "04:02",
+        "04:43",
+        "07:38",
+        "08:47",
+        "09:29",
+        "15:03"
+      ]
+    },
+    {
+      "question": "Is the baby a girl or a boy?",
+      "answers": [
+        "It's a boy!",
+        "It's a girl!"
+      ],
+      "timestamps": [
+        "05:50",
+        "06:04",
+        "06:09"
+      ]
+    },
+    {
+      "question": "What is [Name]?",
+      "answers": [
+        "[Name] is a [noun]."
+      ],
+      "timestamps": [
+        "06:19",
+        "06:42",
+        "12:17",
+        "12:36",
+        "13:06"
+      ]
+    },
+    {
+      "question": "Who is this?",
+      "answers": [
+        "This is [Name].",
+        "This is me."
+      ],
+      "timestamps": [
+        "12:11",
+        "12:31",
+        "12:57",
+        "13:16",
+        "15:12",
+        "15:54",
+        "16:29"
+      ]
+    },
+    {
+      "question": "Where is [Name]? / Where's the [noun]?",
+      "answers": [
+        "Here!",
+        "Here it is.",
+        "Here is [Name]. / Here's the [noun]."
+      ],
+      "timestamps": [
+        "00:45",
+        "01:11",
+        "12:22",
+        "12:44",
+        "19:34"
+      ]
+    },
+    {
+      "question": "Who is that?",
+      "answers": [
+        "That is [Name]. / That's [Name]."
+      ],
+      "timestamps": [
+        "13:31",
+        "13:48",
+        "13:54",
+        "14:03",
+        "14:14",
+        "14:25"
+      ]
+    },
+    {
+      "question": "A photo of who?",
+      "answers": [
+        "This is a photo of [Name]."
+      ],
+      "timestamps": [
+        "15:08"
+      ]
+    }
+  ],
+  "practiceAndChecks": [
+    {
+      "at": "00:21",
+      "prompt": "Is this a dog? (holding plush white cat, pausing for learner response)",
+      "expectedAnswer": "No! This is not a dog. This is a cat.",
+      "type": "yes/no identification check"
+    },
+    {
+      "at": "00:34",
+      "prompt": "Is this a car? (holding toy house, pausing)",
+      "expectedAnswer": "No! This is not a car. This is a house.",
+      "type": "yes/no identification check"
+    },
+    {
+      "at": "01:03",
+      "prompt": "Is this a phone? (holding woman doll, pausing)",
+      "expectedAnswer": "No! This is not a phone. This is a woman.",
+      "type": "yes/no identification check"
+    },
+    {
+      "at": "01:27",
+      "prompt": "Is this a computer? (holding man doll, pausing)",
+      "expectedAnswer": "No! This is not a computer. This is a man.",
+      "type": "yes/no identification check"
+    },
+    {
+      "at": "01:48",
+      "prompt": "Is Andrew a cat? (standing beside Andrew, pausing)",
+      "expectedAnswer": "No. Andrew is not a cat. Andrew is a man.",
+      "type": "yes/no identification check"
+    },
+    {
+      "at": "02:09",
+      "prompt": "Is this a dog? (holding dog figurine, pausing)",
+      "expectedAnswer": "Yes. Yes, this is a dog.",
+      "type": "affirmative yes/no check"
+    },
+    {
+      "at": "02:16",
+      "prompt": "Gesture and repetition drill for 'no' and 'yes'",
+      "expectedAnswer": "No / Yes (with head shake/crossed arms and thumbs up)",
+      "type": "listen and repeat with gestures"
+    },
+    {
+      "at": "02:51",
+      "prompt": "Am I a woman? / Am I a car? (pointing to self with pauses)",
+      "expectedAnswer": "Yes, I'm a woman. / No. I'm not a car. I'm a woman.",
+      "type": "first-person yes/no check"
+    },
+    {
+      "at": "03:14",
+      "prompt": "Is Naomi a woman? (holding toddler Naomi, pausing)",
+      "expectedAnswer": "No, Naomi is not a woman. Naomi is a girl.",
+      "type": "yes/no contrast check"
+    },
+    {
+      "at": "04:02",
+      "prompt": "What is this? (holding boy doll, pausing)",
+      "expectedAnswer": "This is a boy.",
+      "type": "WH identification check"
+    },
+    {
+      "at": "04:37",
+      "prompt": "Table-top pointing review of 4 dolls",
+      "expectedAnswer": "man, woman, girl, boy",
+      "type": "cumulative recall/repeat"
+    },
+    {
+      "at": "04:43",
+      "prompt": "What's this? (holding baby doll, pausing)",
+      "expectedAnswer": "This is a baby.",
+      "type": "WH identification check"
+    },
+    {
+      "at": "05:59",
+      "prompt": "Girl or boy? (gender reveal balloon and popper)",
+      "expectedAnswer": "It's a boy! / It's a girl!",
+      "type": "choice/guess"
+    },
+    {
+      "at": "06:19",
+      "prompt": "What is Zed? Is Zed a man / boy / cat? What is Zed?",
+      "expectedAnswer": "No, Zed is not a man/boy/cat. Zed is a bird.",
+      "type": "multi-step guessing check"
+    },
+    {
+      "at": "07:38",
+      "prompt": "What's this? (holding horse figurine, pausing)",
+      "expectedAnswer": "This is a horse.",
+      "type": "WH identification check"
+    },
+    {
+      "at": "08:16",
+      "prompt": "Minimal-pair pronunciation drill: house vs. horse ('ou' vs 'or')",
+      "expectedAnswer": "house / horse",
+      "type": "pronunciation contrast drill"
+    },
+    {
+      "at": "08:47",
+      "prompt": "What's this? (holding stuffed fish, pausing)",
+      "expectedAnswer": "This is a fish.",
+      "type": "WH identification check"
+    },
+    {
+      "at": "09:29",
+      "prompt": "What's this? (holding printed photo, pausing)",
+      "expectedAnswer": "This is a photo.",
+      "type": "WH identification check"
+    },
+    {
+      "at": "09:51",
+      "prompt": "Phonics drill for 'ph' = [f] (phone, photo, photograph)",
+      "expectedAnswer": "phone, photo, photograph [f]",
+      "type": "phonics repetition drill"
+    },
+    {
+      "at": "10:06",
+      "prompt": "Table-top pointing review of 7 items",
+      "expectedAnswer": "boy, fish, bird, girl, baby, horse, photo",
+      "type": "cumulative recall/repeat"
+    },
+    {
+      "at": "10:21",
+      "prompt": "Is this a baby? (cradling fish) / Is this a bird? (holding bird)",
+      "expectedAnswer": "No, this is not a baby. This is a fish. / Yes, this is a bird.",
+      "type": "humor comprehension check"
+    },
+    {
+      "at": "11:15",
+      "prompt": "Pronunciation drill for voiced 'th' [ð] (this, that)",
+      "expectedAnswer": "this, that [ð]",
+      "type": "pronunciation drill"
+    },
+    {
+      "at": "13:16",
+      "prompt": "Who is this? ($1 bill) and Who is that? (Andrew, Naomi, Washington, Lincoln, MLK Jr.)",
+      "expectedAnswer": "This is George Washington. / That's [Name].",
+      "type": "WH identity check"
+    },
+    {
+      "at": "15:08",
+      "prompt": "A photo of who? Who is this? (holding baby Naomi photo)",
+      "expectedAnswer": "This is a photo of Naomi.",
+      "type": "WH + preposition check"
+    },
+    {
+      "at": "19:34",
+      "prompt": "Live tray identification game with Naomi: 'Where's the baby / girl / photo / fish / boy / horse?'",
+      "expectedAnswer": "Learner points to or picks up the named object",
+      "type": "receptive TPR / pointing check"
+    }
+  ],
+  "reviewOfEarlierLessons": [
+    "Lesson 1 nouns recycled throughout without full introductory montages: dog, cat, car, house, phone, woman, computer, man.",
+    "Lesson 1 greeting and self-introduction recycled at 00:03 ('Hi. I'm Beth.').",
+    "Lesson 1 statement pattern 'This is a [noun]' and 'I'm [Name] / I'm a [noun]' used as the base structure for Lesson 2 inversion and negation."
+  ],
+  "humorAndStory": [
+    "00:34-00:55: Beth asks if a tiny house is a car, then searches around confused ('Where's the car?') before finding the toy car.",
+    "00:56-01:25: A phone rings and Beth holds a woman doll to her ear saying 'Hello?', then looks bewildered ('Is this a phone?') before finding her real phone and greeting Andrew.",
+    "01:37-02:07: Beth asks 'Is Andrew a cat?' while Andrew pulls a deadpan face, then Andrew emphatically denies being a cat, dog, or laptop with red X icons popping over his head.",
+    "05:42-06:14: Mini-story of expecting a baby ('Is the baby a girl or a boy?') resolved with two gender-reveal confetti celebrations ('It's a boy!', 'It's a girl!').",
+    "06:15-06:52: Beth introduces pet parrot Zed as a mystery guessing game ('Is Zed a man? ... a boy? ... a cat?').",
+    "10:18-10:30: Beth cradles a stuffed fish in her arms like an infant and asks 'Is this a baby?' before laughing 'No, this is not a baby. This is a fish.'",
+    "15:02-17:28: Family photo album mini-story tracing Naomi and Zed from babies to a full family portrait of Andrew, Beth, Naomi, and Zed.",
+    "20:26-20:30: At the end of the tray check, toddler Naomi tries to put the toy horse in her mouth / kisses it."
+  ],
+  "uncertain": [
+    "Naomi's vocalizations at 03:16 ('uh oh' / babble) and 12:42 / 12:54 are pre-verbal toddler babbles rather than distinct target words and are excluded from vocabulary counts.",
+    "Exact contents of Lesson 1 are inferred from how Beth treats 'dog, cat, car, house, phone, woman, computer, man' as already known; only items visible in this video are attested here."
+  ]
+}

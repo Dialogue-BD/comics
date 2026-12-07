@@ -1,0 +1,1481 @@
+{
+  "lessonId": "L05",
+  "youtubeId": "LvqQzvgYcwg",
+  "model": "gemini-4-hydrogen",
+  "fps": 1.0,
+  "analyzedAt": "2026-12-07T19:28:38Z",
+  "usage": {
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 7755
+      },
+      {
+        "modality": "video",
+        "tokens": 148983
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 19038
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 156738,
+    "total_output_tokens": 19038,
+    "total_thought_tokens": 9227,
+    "total_tokens": 185003,
+    "total_tool_use_tokens": 0,
+    "initial_input_tokens": 156738
+  },
+  "title": "Easy English Lesson 5",
+  "durationSeconds": 1475,
+  "oneParagraphSummary": "In Lesson 5 of Easy English, Beth reviews numbers 1 to 3 while emphasizing 4 and 5, counts singular and plural nouns, and introduces new vocabulary including bicycle/bike, boat, glasses (both drinking glasses and eyeglasses), boathouse, and houseboat. The central grammatical focus of the lesson is the verb 'have/has' across affirmative, negative, and question forms: contrasting 'I/we/people have' with third-person singular 'a person has', introducing 'do/does' and contracted negatives 'don't/doesn't' with explicit blackboard transformations and vowel pronunciation drills, and introducing the subject pronoun 'we' ('we are/we're', 'we have/we don't have'). The lesson concludes with extended situational roleplays and real-world clips practicing the quantifiers 'don't have any', 'have no', and 'have some' with glasses, water, food, clothes, and money.",
+  "segments": [
+    {
+      "start": "00:00",
+      "end": "00:06",
+      "name": "Lesson Title and Greeting",
+      "purpose": "Open Lesson 5 and greet learners using previously learned introduction phrase.",
+      "language": [
+        "Lesson 5",
+        "Hi",
+        "Beth here"
+      ],
+      "exactUtterances": [
+        "Lesson 5.",
+        "Hi, Beth here."
+      ],
+      "visuals": "Beth on white background holding up 5 fingers next to on-screen text 'Lesson 5', then waving.",
+      "teachingMoves": [
+        "Hold up five fingers to visually link 'Lesson 5' to the number 5.",
+        "Wave and greet learners warmly."
+      ]
+    },
+    {
+      "start": "00:06",
+      "end": "00:33",
+      "name": "Numbers 1 to 5 Review and Focus on 4 and 5",
+      "purpose": "Review numbers 1-3 and explicitly drill numbers 4 and 5 with fingers, numerals, and written words.",
+      "language": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "exactUtterances": [
+        "One, two, three, four, five.",
+        "Five.",
+        "One, two, three.",
+        "Four. Four.",
+        "Five. Five.",
+        "Four, five."
+      ],
+      "visuals": "Beth counts on her fingers 1 to 5 with cumulative list '1 - one' through '5 - five' on the left, then individual words on the left and large numerals '4' and '5' on the right.",
+      "teachingMoves": [
+        "Count 1 to 5 sequentially on fingers with numeral-word pairs on screen.",
+        "Speed through 1-3 quickly as review, then slow down and repeat 'four' and 'five' twice each.",
+        "Contrast 'four' and 'five' back-to-back while showing finger counts and numerals."
+      ]
+    },
+    {
+      "start": "00:33",
+      "end": "01:26",
+      "name": "Counting Singular and Plural Nouns (1 to 5)",
+      "purpose": "Practice counting 1-5 with known nouns, reinforcing regular plural -s and irregular plural 'person -> people'.",
+      "language": [
+        "one egg",
+        "two eggs",
+        "three eggs",
+        "four eggs",
+        "five eggs",
+        "one rock",
+        "two rocks",
+        "three rocks",
+        "four rocks",
+        "five rocks",
+        "one person",
+        "two people",
+        "three people",
+        "four people",
+        "five people",
+        "one star",
+        "two",
+        "three",
+        "four",
+        "five stars"
+      ],
+      "exactUtterances": [
+        "One egg, two eggs, three eggs, four eggs, five eggs.",
+        "One rock, two rocks, three rocks, four rocks, five rocks.",
+        "One person, two people, three people, four people, five people.",
+        "One star, two, three, four, five stars.",
+        "Five stars.",
+        "Five stars.",
+        "Five stars."
+      ],
+      "visuals": "Beth holds out her left palm as animated images (brown eggs, gray rocks, illustrated people, yellow stars) drop into a row above her hand with matching text below; at 01:22 a finger taps 5 glowing stars on a black background.",
+      "teachingMoves": [
+        "Drop items one by one onto open palm while counting aloud.",
+        "Implicitly contrast singular ('one egg', 'one rock', 'one person', 'one star') with plural ('two eggs', 'two people', 'five stars').",
+        "Repeat the final count ('five stars') four times across studio and graphic clips."
+      ]
+    },
+    {
+      "start": "01:26",
+      "end": "02:24",
+      "name": "New Vocabulary: Bicycle / Bike",
+      "purpose": "Introduce 'bicycle' and its common synonym 'bike' using Q&A and real-world photos/videos.",
+      "language": [
+        "What's this?",
+        "This is a bicycle.",
+        "bicycle",
+        "bike",
+        "bikes for kids",
+        "four kids and four bikes"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is a bicycle.",
+        "Bicycle.",
+        "Bicycle, or bike.",
+        "Bike.",
+        "Bicycle, or bike.",
+        "Bicycle. Bicycle, or bike. Bike.",
+        "Bicycle. Bicycle.",
+        "Bike. Bike.",
+        "Bikes for kids. Bikes for kids.",
+        "Four kids and four bikes. Four kids and four bikes."
+      ],
+      "visuals": "Blue mountain bike graphic over Beth's palm with text 'bicycle' then 'bike'; followed by video of person pedaling teal bike, red bike animation, first-person POV bike ride, photo of colorful kids' bikes, and video of 4 kids riding on a gravel path with '4' and text.",
+      "teachingMoves": [
+        "Elicit with 'What's this?' and pause briefly before answering.",
+        "Present formal word 'bicycle' first, then introduce synonym 'bike' using open-hands 'or' gesture.",
+        "Reinforce both words across multiple visual contexts (studio graphic, riding video, animation, kids' bikes)."
+      ]
+    },
+    {
+      "start": "02:24",
+      "end": "03:23",
+      "name": "New Vocabulary: Boat and Review of Bike/Boat",
+      "purpose": "Introduce 'boat', connect it with previously learned nouns (water, stars, people), and contrast with bicycle/bike.",
+      "language": [
+        "What's this?",
+        "This is a boat.",
+        "boat",
+        "a boat and water",
+        "a boat and water and stars",
+        "Andrew and Naomi and a boat",
+        "bicycle or bike"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is a boat.",
+        "Boat. Boat. Boat.",
+        "Boat. Boat.",
+        "Boat.",
+        "Boat. Boat.",
+        "A boat and water.",
+        "A boat and water and stars.",
+        "Andrew and Naomi and a boat.",
+        "Andrew and Naomi and a boat.",
+        "Bicycle, or bike. Boat."
+      ],
+      "visuals": "Motorboat graphic over Beth's palm; clips of fishing boat, sailboat, rowboat, speedboat wake ('a boat and water'), animated sailboat on starry water ('a boat and water and stars'), Andrew and baby Naomi kayaking; finally studio recap showing bike and boat together.",
+      "teachingMoves": [
+        "Ask 'What's this?' with pause before naming 'boat'.",
+        "Show diverse types of boats (motorboat, sailboat, rowboat, kayak) so learners generalize the concept.",
+        "Combine 'boat' with known words ('water', 'stars', names) before recapping alongside 'bicycle or bike'."
+      ]
+    },
+    {
+      "start": "03:23",
+      "end": "04:23",
+      "name": "New Vocabulary: Glasses (Dual Meaning) and Recap",
+      "purpose": "Introduce plural noun 'glasses' with 'What are these?', distinguish drinking glasses from eyeglasses, and review bike/boat/glasses.",
+      "language": [
+        "What are these?",
+        "These are glasses.",
+        "glasses",
+        "These glasses are for water, and these glasses are for seeing.",
+        "These are glasses for kids.",
+        "bicycle or bike",
+        "boat"
+      ],
+      "exactUtterances": [
+        "What are these?",
+        "These are glasses.",
+        "These are glasses. Glasses.",
+        "These are glasses, and these are also glasses.",
+        "These glasses are for water, and these glasses are for seeing.",
+        "Glasses. Glasses. Glasses. Glasses. Glasses. Glasses.",
+        "These are glasses for kids. These are glasses for kids.",
+        "Bicycle, or bike. Boat. Glasses."
+      ],
+      "visuals": "Black eyeglasses over Beth's palm; comparison of 3 clear drinking glasses (top, red arrow) and black eyeglasses (bottom, red arrow, Beth frames eyes with fingers and blinks); clips of people wearing glasses; Beth holding rainbow kids' sunglasses; studio recap with bike, boat, glasses.",
+      "teachingMoves": [
+        "Use plural question 'What are these?' and answer 'These are glasses.'",
+        "Explicitly disambiguate the homonym 'glasses' (for water vs. for seeing) using red arrows and eye-pointing gestures.",
+        "Recap all three new nouns ('bicycle or bike', 'boat', 'glasses') cumulatively."
+      ]
+    },
+    {
+      "start": "04:23",
+      "end": "05:06",
+      "name": "Counting and Vocabulary Consolidation Clips",
+      "purpose": "Review numbers 1-5 with nouns and playfully recycle 'I'm a...' and 'star'.",
+      "language": [
+        "five kids",
+        "five birds",
+        "four people and four bikes",
+        "three books and money",
+        "two people and one bicycle",
+        "I'm a dog.",
+        "I'm a star."
+      ],
+      "exactUtterances": [
+        "Five kids. One, two, three, four, five. Five kids.",
+        "Five birds.",
+        "Four people and four bikes.",
+        "Three books and money.",
+        "Two people and one bicycle.",
+        "Ruff! I'm a dog.",
+        "I'm a star. I'm a star."
+      ],
+      "visuals": "Five children sitting on wall with numbers 1-5 popping onto each child; five seagulls on beach; four silhouettes with bikes raising arms; stack of 3 books with rolled dollar bills; couple riding tandem bicycle; animated brown dog with speech bubble 'I'm a dog.'; animated celebrity in yellow gown with paparazzi and speech bubble 'I'm a star.'.",
+      "teachingMoves": [
+        "Count backward from 5 down to 1 across real-life clips (5 kids, 5 birds, 4 people/bikes, 3 books, 2 people/1 bicycle).",
+        "Use wordplay on 'star' (celebrity) inside a previously taught 'I'm a...' frame."
+      ]
+    },
+    {
+      "start": "05:06",
+      "end": "05:55",
+      "name": "Compound Nouns: Boathouse vs. Houseboat",
+      "purpose": "Teach how English compound nouns reverse meaning based on word order using 'boat' and 'house'.",
+      "language": [
+        "boat",
+        "house",
+        "boathouse",
+        "a house for boats",
+        "houseboat",
+        "the boat is a house for people",
+        "houseboats",
+        "two boats and a boathouse"
+      ],
+      "exactUtterances": [
+        "This is a boat, and this is a house.",
+        "And this is a boathouse. A house for boats. A boathouse.",
+        "And this is a houseboat. A houseboat. The boat is a house for people. A houseboat.",
+        "Boathouse. This is a boathouse.",
+        "Houseboats. These are houseboats.",
+        "Two boats and a boathouse."
+      ],
+      "visuals": "Photo of rowboat, then white house, then lakeside boathouses with text 'boathouse', then floating houseboats with text 'houseboat'; drone shot with red arrow pointing to boathouse, canal video of houseboats, photo of 2 boats inside a boathouse.",
+      "teachingMoves": [
+        "Present the two base words ('boat' + 'house') individually first.",
+        "Combine them in both orders and define each clearly ('A house for boats' vs. 'The boat is a house for people').",
+        "Verify understanding with real-world aerial and canal footage."
+      ]
+    },
+    {
+      "start": "05:55",
+      "end": "07:29",
+      "name": "Verb 'Have' with First Person 'I'",
+      "purpose": "Introduce the verb 'have' with 'I' through realia, WH-questions, and first-person photo/video speech bubbles.",
+      "language": [
+        "have",
+        "I have two eggs and one star.",
+        "What do I have?",
+        "I have one computer and four rocks.",
+        "I have five books and a glass of water.",
+        "I have a fish!",
+        "I have two dogs",
+        "I have a boat!",
+        "I have a bike!",
+        "I have two girls"
+      ],
+      "exactUtterances": [
+        "Have. Have. Have.",
+        "I have two eggs and one star. I have.",
+        "What do I have? I have two eggs and one star.",
+        "What do I have? I have one computer and four rocks. I have one computer and four rocks.",
+        "What do I have? I have five books and a glass of water. I have five books and a glass of water.",
+        "I have a fish! I have a fish.",
+        "I have two dogs. I have two dogs.",
+        "I have a boat! I have a boat.",
+        "I have a bike! I have a bike.",
+        "I have two girls. I have two girls."
+      ],
+      "visuals": "Hands holding starfruit and strawberries with large text 'have'; Beth holding 2 real eggs and a silver star, then laptop and 4 rocks, then 5 books and a glass of water with purple-highlighted 'have' in on-screen text; 5 clips with speech bubbles (boy with goldfish in bag, woman with 2 dogs, man in speedboat, child on balance bike, mother with 2 daughters).",
+      "teachingMoves": [
+        "Model 'have' first with physical holding gestures ('hand holding fruit').",
+        "Use real props in studio and highlight 'have' in magenta on screen.",
+        "Ask 'What do I have?' and pause before answering to model question-answer flow.",
+        "Reinforce 'I have...' across 5 everyday first-person speech-bubble scenes."
+      ]
+    },
+    {
+      "start": "07:29",
+      "end": "11:27",
+      "name": "Subject-Verb Agreement: 'have' vs. 'has'",
+      "purpose": "Contrast 'I/people have' with third-person singular 'a person/Andrew/Beth has', supported by blackboard charts and extensive examples.",
+      "language": [
+        "I have an egg.",
+        "Andrew has clothes.",
+        "I have clothes.",
+        "Beth has an egg.",
+        "I have",
+        "A person has",
+        "People have",
+        "I have a glass of water.",
+        "Andrew has a rock.",
+        "I have baby food.",
+        "Andrew has a phone.",
+        "I have a ball.",
+        "Andrew has money.",
+        "This woman has a cat.",
+        "This woman has three dogs.",
+        "This man has one dog.",
+        "This girl has glasses and two books.",
+        "Naomi has glasses.",
+        "Naomi has a bird.",
+        "These men have a boat.",
+        "This man has a bicycle.",
+        "These people have one kid.",
+        "These people have two kids.",
+        "These people have three kids.",
+        "These people have four kids.",
+        "And these people have five kids.",
+        "This boy has a ball.",
+        "This girl has a horse.",
+        "This man has a boat.",
+        "This dog has glasses.",
+        "This dog has clothes.",
+        "These people have two kids and a house.",
+        "These people have two dogs and a car.",
+        "This kid has glasses and a phone.",
+        "These four people have bikes.",
+        "This girl has glasses and a dog and a book."
+      ],
+      "exactUtterances": [
+        "Beth: I have an egg. Andrew has clothes.",
+        "Andrew: I have clothes. Beth has an egg.",
+        "I have. A person has.",
+        "Beth: I have a glass of water. Andrew has a rock.",
+        "Andrew: I have a rock. Beth has a glass of water.",
+        "Beth: I have baby food. I have baby food. Andrew has a phone.",
+        "Andrew: I have a phone. Beth has baby food.",
+        "Beth: I have a ball. Andrew has money.",
+        "Andrew: I have money. Beth has a ball.",
+        "This woman has a cat.",
+        "This woman has three dogs.",
+        "This man has one dog.",
+        "This girl has glasses and two books.",
+        "Naomi has glasses. Naomi has glasses.",
+        "Naomi has a bird.",
+        "I have. A person has. People have.",
+        "These men have a boat.",
+        "This man has a bicycle.",
+        "These people have one kid.",
+        "These people have two kids.",
+        "These people have three kids.",
+        "These people have four kids.",
+        "And these people have five kids. Five kids.",
+        "This boy has a ball.",
+        "This girl has a horse.",
+        "This man has a boat.",
+        "This dog has glasses. Glasses for a dog.",
+        "This dog has clothes.",
+        "These people have two kids and a house.",
+        "These people have two dogs and a car.",
+        "This kid has glasses and a phone.",
+        "These four people have bikes.",
+        "This girl has glasses and a dog and a book."
+      ],
+      "visuals": "Andrew and Beth side-by-side holding contrasting props with color-coded text ('have' in pink/magenta, 'has' in blue); chalkboard grammar summary at 07:44 ('I have / A person has' with 's' in orange) and 09:21 (adding 'People have'); 23 video/photo clips illustrating singular ('has') and plural ('have') subjects.",
+      "teachingMoves": [
+        "Pair two speakers so each models 'I have X' and points to the other to say '[Name] has Y'.",
+        "Color-code 'have' (pink) vs 'has' (blue) and highlight the -s ending in orange on the chalkboard.",
+        "Scaffold from 2-line chalkboard rule ('I have / A person has') to 3-line rule (adding 'People have').",
+        "Provide 6 singular 'has' examples before adding 'People have' and mixing singular/plural subjects across 17 more clips."
+      ]
+    },
+    {
+      "start": "11:28",
+      "end": "14:31",
+      "name": "Questions and Negatives with 'Do / Do not / Don't'",
+      "purpose": "Teach how 'do' forms questions ('Do I have...?') and negatives ('I do not have...' -> 'I don't have...'), and contrast 'has' vs 'don't have'.",
+      "language": [
+        "Do I have a bike?",
+        "No, I do not have a bike.",
+        "I have a bike.",
+        "I do have a bike.",
+        "I do not have a bike.",
+        "I don't have a bike.",
+        "Do not -> Don't",
+        "I have books, but I don't have a bike.",
+        "I don't have a dog.",
+        "I don't have a cat.",
+        "I do have a girl!",
+        "I have a ball.",
+        "I don't have a boat.",
+        "Andrew has a photo and I don't have a photo.",
+        "Andrew has food and I don't have food.",
+        "Andrew has food and I don't.",
+        "Andrew has books and I don't have books.",
+        "Andrew has books and I don't.",
+        "Andrew has a computer and I don't have a computer.",
+        "Andrew has a computer and I don't.",
+        "No computer."
+      ],
+      "exactUtterances": [
+        "Do I have a bike? Do I have a bike? No, I do not have a bike. I do not have a bike.",
+        "I have a bike. I do have a bike. do I have a bike? I do have a bike. I do not have a bike.",
+        "Do I have a bike? No, I do not have a bike. I don't have a bike. I don't have a bike.",
+        "Do not. Don't. Don't. I don't have a bike.",
+        "I have books, but I don't have a bike.",
+        "I don't have a dog.",
+        "I don't have a cat.",
+        "I do have a girl! Naomi. I do have a girl.",
+        "I have a ball. I have a ball. I don't have a boat. I don't have a boat.",
+        "Andrew has a photo and I don't have a photo. I don't have a photo.",
+        "Do not. Don't. Don't.",
+        "Andrew has a photo and I don't have a photo.",
+        "Andrew has food and I don't have food. Andrew has food and I don't. Andrew has food and I don't.",
+        "Andrew has books and I don't have books. Andrew has books and I don't.",
+        "Andrew has a computer and I don't have a computer. Andrew has a computer and I don't. Andrew has a computer and I don't. No computer."
+      ],
+      "visuals": "Bike with red X over it; chalkboard animation at 11:45 inserting purple 'do', moving 'do' before 'I' + green '?', and inserting red 'not'; animated contraction 'Do not' -> 'Don't' (o drops to apostrophe); Beth holding books, X over dog/cat, photo of Beth and Naomi; Beth bouncing ball, X over boat; Andrew and Beth skit where Andrew holds baby photo, plate of food, stack of books, and laptop while Beth shows empty hands and text fades 'have food/books/a computer' to show ellipsis.",
+      "teachingMoves": [
+        "Demonstrate auxiliary 'do' on chalkboard: show hidden 'do' in 'I do have a bike', invert word order for question 'do I have a bike?', and insert 'not' for 'I do not have a bike.'.",
+        "Animate contraction 'Do not -> Don't' twice (12:19 and 13:20).",
+        "Contrast emphatic 'I do have a girl!' with negatives 'I don't have a dog/cat.'.",
+        "Gradually introduce natural English ellipsis by graying out and removing the repeated object ('Andrew has food and I don't.')."
+      ]
+    },
+    {
+      "start": "14:31",
+      "end": "17:12",
+      "name": "Third-Person Negative 'Does not / Doesn't' and Pronunciation Drill",
+      "purpose": "Teach 'does / does not / doesn't' for singular subjects, drill vowel sounds of do/does/doesn't/don't, and practice with a prank skit and contrastive clips.",
+      "language": [
+        "I do",
+        "We do",
+        "A person does",
+        "People do",
+        "I have a photo and Beth doesn't have a photo.",
+        "Does not -> Doesn't",
+        "I have a phone and Andrew doesn't have a phone.",
+        "I have a phone and Andrew doesn't.",
+        "do",
+        "does",
+        "doesn't",
+        "don't",
+        "I have a fish, and Andrew doesn't.",
+        "Beth, a bird!",
+        "Where? Where's the bird?",
+        "I have a fish, and Beth doesn't.",
+        "Two people. This one has glasses, and this one doesn't.",
+        "Two men. This one has glasses, and this one doesn't.",
+        "Two people. The boy has a bike, and the man doesn't.",
+        "Two people. This one has a boat, and this one doesn't.",
+        "Two women. This one has a bird, and this one doesn't.",
+        "Two kids. This one has a bike, and this one doesn't."
+      ],
+      "exactUtterances": [
+        "I do. We do. A person does. People do.",
+        "Andrew: I have a photo and Beth doesn't have a photo. I have a photo and Beth doesn't have a photo. Does not. Doesn't.",
+        "Beth: I have a phone and Andrew doesn't have a phone. I have a phone and Andrew doesn't.",
+        "Do. Ooh. Does, doesn't. Uh. Don't. Oh. Do, does, doesn't, don't. Ooh, uh, oh. Do, does, doesn't, don't.",
+        "Beth: I have a fish, and Andrew doesn't. I have a fish, and Andrew doesn't.",
+        "Andrew: Beth, a bird!",
+        "Beth: Where? Where's the bird?",
+        "Andrew: I have a fish, and Beth doesn't! Beth: Hey! Andrew: I have a fish, and Beth doesn't.",
+        "Two people. This one has glasses, and this one doesn't.",
+        "Two men. This one has glasses, and this one doesn't.",
+        "Two people. The boy has a bike, and the man doesn't.",
+        "Two people. This one has a boat, and this one doesn't.",
+        "Two women. This one has a bird, and this one doesn't.",
+        "Two kids. This one has a bike, and this one doesn't."
+      ],
+      "visuals": "Chalkboard chart at 14:31 ('I do / We do / A person does / People do' with orange -es); Andrew holding photo and Beth looking sad; animated 'Does not' -> 'Doesn't'; Beth holding phone; close-up of Beth's mouth with phonetic symbols [u] do, [ʌ] does/doesn't, [o] don't; comedy skit with plush clownfish; 6 split-screen/paired clips with red arrows pointing to each person.",
+      "teachingMoves": [
+        "Present full paradigm on chalkboard ('I/We/People do' vs 'A person does').",
+        "Animate contraction 'Does not -> Doesn't' and fade repeated object for ellipsis ('and Andrew doesn't.').",
+        "Explicitly teach vowel contrast using IPA symbols ([u], [ʌ], [o]) and slowed articulation.",
+        "Embed 'doesn't' ellipsis in a memorable prank skit and 6 visual contrast pairs."
+      ]
+    },
+    {
+      "start": "17:12",
+      "end": "20:56",
+      "name": "Subject Pronoun 'We' (We are / We're and We have / We don't have)",
+      "purpose": "Introduce plural pronoun 'we', teach 'we are / we're / we're not', and practice 'we have / we don't have'.",
+      "language": [
+        "we",
+        "I'm a person",
+        "We are people.",
+        "I",
+        "We are",
+        "We're",
+        "We're people.",
+        "Are we kids? No, we're not kids.",
+        "Are we fish? No, we're not fish. We're people.",
+        "I am / We are / A person is / People are",
+        "We are boys.",
+        "We are dogs.",
+        "We're cats.",
+        "We are birds!",
+        "We're kids!",
+        "I have / We have / A person has / People have",
+        "We have one kid.",
+        "We have one girl, Naomi.",
+        "We don't have a cat.",
+        "We don't have a dog.",
+        "We don't have a zebra.",
+        "We have one car.",
+        "We have two computers.",
+        "We have two phones.",
+        "We don't have a boat.",
+        "We don't have bicycles. No bikes.",
+        "We have a baby!",
+        "We have one girl.",
+        "We have one boy.",
+        "We have two kids.",
+        "We have two kids, one boy, and one girl.",
+        "We have four kids!",
+        "We have five kids!",
+        "We have two dogs and no kids.",
+        "We have a computer!",
+        "We have phones!"
+      ],
+      "exactUtterances": [
+        "We. We.",
+        "Beth: I'm a person. Andrew: And I'm a person. Beth: We are people. We. I. Andrew: I. Beth & Andrew: We.",
+        "We. We are. We're, or were. We're people. We are people. We're people.",
+        "Are we kids? No, we're not kids. Are we fish? No, we're not fish. We're people. We're people.",
+        "I am. We are. A person is. People are.",
+        "We are boys. We are boys.",
+        "We are dogs.",
+        "We're cats.",
+        "We are birds.",
+        "We're kids.",
+        "I have. We have. A person has. People have.",
+        "We have one kid. We have one girl, Naomi. We don't have a cat. We don't have a cat. We don't have a dog. We don't have a zebra. No, no zebra.",
+        "We have one car. We have two computers. We have two phones. We don't have a boat. We don't have bicycles. No bikes.",
+        "We have a baby! We have a baby.",
+        "We have one girl.",
+        "We have one boy.",
+        "We have two kids.",
+        "We have two kids, one boy, and one girl.",
+        "We have four kids!",
+        "We have five kids!",
+        "We have two dogs and no kids.",
+        "We have a computer!",
+        "We have phones!"
+      ],
+      "visuals": "Video of 4 smiling friends ('we'); Beth and Andrew gesturing 'I' vs 'we', animated 'We are' -> 'We're', visual gag superimposing fish heads onto Andrew and Beth; chalkboard charts at 18:13 ('be') and 18:58 ('have'); 5 animated/real clips with speech bubbles for 'We are/We're...'; Beth and Andrew with Naomi in sheep hat popping up, then red-X graphics over cat/dog/zebra/boat/bikes and positive graphics for car/2 computers/2 phones; 9 family/couple clips with 'We have...' speech bubbles.",
+      "teachingMoves": [
+        "Build 'we' conceptually from two individuals ('I'm a person' + 'I'm a person' -> 'We are people').",
+        "Teach both full ('We are') and contracted ('We're') forms and note two pronunciations ('we're' / 'were').",
+        "Practice negative 'we're not' with humorous yes/no questions ('Are we fish?').",
+        "Update both chalkboard verb tables ('be' and 'have') to include 'We'."
+      ]
+    },
+    {
+      "start": "20:56",
+      "end": "24:12",
+      "name": "Quantifiers: 'Don't have any', 'Have no', and 'Have some'",
+      "purpose": "Introduce 'don't have any', 'have no', and 'have some' through polite gift-giving roleplays and relatable real-life scenes.",
+      "language": [
+        "This woman has glasses.",
+        "I don't have glasses.",
+        "Here are some glasses!",
+        "Oh, thank you!",
+        "Now I have glasses!",
+        "Thank you for the glasses!",
+        "I have glasses!",
+        "I don't have any water.",
+        "I have a glass, but no water.",
+        "Here, have some water!",
+        "Oh, thank you, Andrew!",
+        "Now I have some water!",
+        "Thank you for the water!",
+        "I don't have any food.",
+        "No food.",
+        "Here is some food!",
+        "Now I have food.",
+        "Thank you for the food!",
+        "I don't have any money.",
+        "I have no money.",
+        "Here, have some money!",
+        "Now I have money.",
+        "Four dollars. I have four dollars.",
+        "I have some money now.",
+        "Thank you for the money!",
+        "We don't have any food.",
+        "I don't have any clothes!",
+        "Oh, wait, I have one egg."
+      ],
+      "exactUtterances": [
+        "This woman has glasses. I don't have glasses.",
+        "Andrew: Here are some glasses! Beth: Oh, thank you! Now I have glasses! Thank you for the glasses! I have glasses!",
+        "I don't have any water. I don't have any water. I have a glass, but no water. I don't have any water.",
+        "Andrew: Here, have some water! Beth: Oh, thank you, Andrew! Thank you. Now I have some water! Mmm. Thank you for the water!",
+        "I don't have any food. No food. I don't have any food.",
+        "Andrew: Here is some food! Beth: Oh, thank you! Now I have food. Thank you for the food! Mmm.",
+        "I don't have any money. I have no money. I don't have any money.",
+        "Andrew: Here, have some money! Beth: Oh, thank you, thank you, Andrew! Now I have money. One, two, three, four. Four dollars. I have four dollars. I have some money now. Thank you, Andrew! Thank you for the money!",
+        "Ooh, we don't have any food. What? We don't have any food. Ugh.",
+        "I don't have any clothes!",
+        "Oh, I don't have any money. Uh, I don't have any money.",
+        "I don't have any food. Ugh. No food.",
+        "I don't have any clothes.",
+        "Hmm? I don't have any money. Ugh. I don't have any money.",
+        "I don't have any food. Oh, wait, I have one egg."
+      ],
+      "visuals": "Beth pointing to photo of woman with glasses, Andrew handing red glasses to Beth; Beth holding empty glass, Andrew pouring water from pitcher; Beth holding empty blue plate, Andrew handing plate with pomegranate and pastries; Beth opening empty wallet, Andrew handing four $1 bills; 7 short clips of empty fridges, empty closets, empty wallets, leaf-wearing cartoon man, and fisheye fridge shot with red arrow on 1 egg.",
+      "teachingMoves": [
+        "Use a repetitive 4-part roleplay script (Beth lacks item -> Andrew offers with 'some' -> Beth thanks him -> Beth announces 'Now I have [some]...').",
+        "Explicitly pair 'I don't have any [X]' with 'I have no [X]' / 'no [X]' as equivalent negative expressions.",
+        "Recycle counting 1-4 with $1 bills ('Four dollars').",
+        "Reinforce 'don't have any food/clothes/money' across 7 vivid real-life and comedic scenes."
+      ]
+    },
+    {
+      "start": "24:12",
+      "end": "24:35",
+      "name": "Lesson Closing and Outro",
+      "purpose": "Close Lesson 5 and display end-screen navigation.",
+      "language": [
+        "Bye-bye!"
+      ],
+      "exactUtterances": [
+        "Bye-bye!"
+      ],
+      "visuals": "Beth waving on white background, transitioning to ocean sunset with sailboats and text 'Next lesson! Coming soon!', 'Playlist of lessons', 'Subscribe' with arrows.",
+      "teachingMoves": [
+        "Wave goodbye warmly."
+      ]
+    }
+  ],
+  "grammarPoints": [
+    {
+      "point": "Negation and Yes/No Questions with Auxiliary 'do / does' and Contractions 'don't / doesn't' (with 'have')",
+      "emphasis": "central",
+      "approxSecondsSpent": 530,
+      "timestamps": [
+        "11:28-17:12",
+        "19:19-19:54",
+        "21:01-24:12"
+      ],
+      "howTaught": "1. Introduces yes/no question 'Do I have a bike?' and full negative 'No, I do not have a bike.'. 2. Uses animated chalkboard at 11:45 to reveal the hidden auxiliary 'do' ('I have a bike.' -> 'I do have a bike.'), invert 'do' and 'I' for questions ('do I have a bike?'), and add 'not' for negation ('I do not have a bike.'). 3. Animates contraction 'Do not -> Don't' (12:19, 13:20). 4. Contrasts emphatic 'I do have' with 'I don't have', then models ellipsis in 'Andrew has X and I don't have X' -> 'Andrew has X and I don't.'. 5. Presents chalkboard paradigm for 'do/does' at 14:31 ('I do / We do / A person does / People do'). 6. Animates contraction 'Does not -> Doesn't' (14:57) and models ellipsis ('and Andrew doesn't.'). 7. Conducts an explicit IPA vowel pronunciation drill at 15:14 ([u] do, [ʌ] does/doesn't, [o] don't). 8. Practices in a comedy skit and 6 split-screen contrastive photo/video pairs, plus 'We don't have...' and 'I don't have any...'.",
+      "formsContrasted": [
+        "I have a bike. -> I do have a bike.",
+        "I do have a bike. -> do I have a bike?",
+        "I do have a bike. -> I do not have a bike.",
+        "Do not -> Don't",
+        "Andrew has food and I don't have food. -> Andrew has food and I don't.",
+        "I do / We do / People do -> A person does",
+        "Does not -> Doesn't",
+        "I have a phone and Andrew doesn't have a phone. -> I have a phone and Andrew doesn't.",
+        "do [u] vs does / doesn't [ʌ] vs don't [o]"
+      ],
+      "onScreenText": [
+        "Do I have a bike?",
+        "No, I do not have a bike.",
+        "I have a bike. / I do have a bike. / do I have a bike? / I do not have a bike.",
+        "I don't have a bike.",
+        "Do not -> Don't",
+        "I don't have a dog.",
+        "I don't have a cat.",
+        "I do have a girl!",
+        "Andrew has a photo and I don't have a photo.",
+        "Andrew has food and I don't have food. / Andrew has food and I don't.",
+        "Andrew has books and I don't have books. / Andrew has books and I don't.",
+        "Andrew has a computer and I don't have a computer. / Andrew has a computer and I don't.",
+        "I do / We do / A person does / People do",
+        "I have a photo and Beth doesn't have a photo.",
+        "Does not -> Doesn't",
+        "I have a phone and Andrew doesn't have a phone. / I have a phone and Andrew doesn't.",
+        "[u] do / [ʌ] does doesn't / [o] don't"
+      ],
+      "allExamples": [
+        "Do I have a bike?",
+        "No, I do not have a bike.",
+        "I have a bike.",
+        "I do have a bike.",
+        "do I have a bike?",
+        "I do not have a bike.",
+        "I don't have a bike.",
+        "I have books, but I don't have a bike.",
+        "I don't have a dog.",
+        "I don't have a cat.",
+        "I do have a girl!",
+        "I don't have a boat.",
+        "Andrew has a photo and I don't have a photo.",
+        "Andrew has food and I don't have food.",
+        "Andrew has food and I don't.",
+        "Andrew has books and I don't have books.",
+        "Andrew has books and I don't.",
+        "Andrew has a computer and I don't have a computer.",
+        "Andrew has a computer and I don't.",
+        "I do.",
+        "We do.",
+        "A person does.",
+        "People do.",
+        "I have a photo and Beth doesn't have a photo.",
+        "I have a phone and Andrew doesn't have a phone.",
+        "I have a phone and Andrew doesn't.",
+        "I have a fish, and Andrew doesn't.",
+        "I have a fish, and Beth doesn't.",
+        "This one has glasses, and this one doesn't.",
+        "This one has glasses, and this one doesn't.",
+        "The boy has a bike, and the man doesn't.",
+        "This one has a boat, and this one doesn't.",
+        "This one has a bird, and this one doesn't.",
+        "This one has a bike, and this one doesn't.",
+        "We don't have a cat.",
+        "We don't have a dog.",
+        "We don't have a zebra.",
+        "We don't have a boat.",
+        "We don't have bicycles.",
+        "I don't have glasses.",
+        "I don't have any water.",
+        "I don't have any food.",
+        "I don't have any money.",
+        "We don't have any food.",
+        "I don't have any clothes!"
+      ],
+      "exampleCount": 45
+    },
+    {
+      "point": "Affirmative 'have' vs. 'has' (Subject-Verb Agreement)",
+      "emphasis": "central",
+      "approxSecondsSpent": 450,
+      "timestamps": [
+        "05:55-11:27",
+        "18:58-20:56"
+      ],
+      "howTaught": "1. Introduces 'have' visually with hands holding fruit. 2. Models 'I have...' with physical props and asks 'What do I have?' 3 times, then shows 5 first-person speech-bubble clips. 3. Pairs Beth and Andrew holding contrasting props to model 'I have X' vs '[Name] has Y', color-coding 'have' in pink/magenta and 'has' in blue. 4. Displays chalkboard rule at 07:44 ('I have / A person has' with orange -s) and drills 6 singular third-person clips ('This woman/man/girl/Naomi has...'). 5. Expands chalkboard rule at 09:21 to add 'People have', followed by 17 mixed singular/plural clips. 6. Expands chart again at 18:58 to include 'We have' and drills 14 'We have...' studio and family examples.",
+      "formsContrasted": [
+        "I have -> Andrew / Beth / A person has",
+        "A person has -> People have",
+        "I have / We have / People have -> A person has"
+      ],
+      "onScreenText": [
+        "have",
+        "I have two eggs and one star.",
+        "What do I have?",
+        "I have one computer and four rocks.",
+        "I have five books and a glass of water.",
+        "I have a fish! / I have two dogs / I have a boat! / I have a bike! / I have two girls",
+        "I have an egg. / Andrew has clothes.",
+        "I have clothes. / Beth has an egg.",
+        "I have / A person has",
+        "I have a glass of water. / Andrew has a rock.",
+        "I have baby food. / Andrew has a phone.",
+        "I have a ball. / Andrew has money.",
+        "I have / A person has / People have",
+        "I have / We have / A person has / People have",
+        "We have a baby! / We have one girl. / We have one boy. / We have two kids. / We have four kids! / We have five kids! / We have two dogs and no kids. / We have a computer! / We have phones!"
+      ],
+      "allExamples": [
+        "I have two eggs and one star.",
+        "I have one computer and four rocks.",
+        "I have five books and a glass of water.",
+        "I have a fish!",
+        "I have two dogs.",
+        "I have a boat!",
+        "I have a bike!",
+        "I have two girls.",
+        "I have an egg.",
+        "Andrew has clothes.",
+        "I have clothes.",
+        "Beth has an egg.",
+        "I have a glass of water.",
+        "Andrew has a rock.",
+        "I have a rock.",
+        "Beth has a glass of water.",
+        "I have baby food.",
+        "Andrew has a phone.",
+        "I have a phone.",
+        "Beth has baby food.",
+        "I have a ball.",
+        "Andrew has money.",
+        "I have money.",
+        "Beth has a ball.",
+        "This woman has a cat.",
+        "This woman has three dogs.",
+        "This man has one dog.",
+        "This girl has glasses and two books.",
+        "Naomi has glasses.",
+        "You have glasses!",
+        "Naomi has a bird.",
+        "These men have a boat.",
+        "This man has a bicycle.",
+        "These people have one kid.",
+        "These people have two kids.",
+        "These people have three kids.",
+        "These people have four kids.",
+        "And these people have five kids.",
+        "This boy has a ball.",
+        "This girl has a horse.",
+        "This man has a boat.",
+        "This dog has glasses.",
+        "This dog has clothes.",
+        "These people have two kids and a house.",
+        "These people have two dogs and a car.",
+        "This kid has glasses and a phone.",
+        "These four people have bikes.",
+        "This girl has glasses and a dog and a book.",
+        "We have one kid.",
+        "We have one girl, Naomi.",
+        "We have one car.",
+        "We have two computers.",
+        "We have two phones.",
+        "We have a baby!",
+        "We have one girl.",
+        "We have one boy.",
+        "We have two kids.",
+        "We have two kids, one boy, and one girl.",
+        "We have four kids!",
+        "We have five kids!",
+        "We have two dogs and no kids.",
+        "We have a computer!",
+        "We have phones!"
+      ],
+      "exampleCount": 63
+    },
+    {
+      "point": "Subject Pronoun 'we' with 'be' ('we are / we're / we're not') and 'have'",
+      "emphasis": "major",
+      "approxSecondsSpent": 224,
+      "timestamps": [
+        "17:12-20:56"
+      ],
+      "howTaught": "1. Introduces 'we' visually with group photo, then Beth and Andrew contrast 'I'm a person' + 'I'm a person' -> 'We are people.'. 2. Contrasts 'I' vs 'we' with pointing gestures. 3. Animates 'We are -> We're' and mentions pronunciation variation ('we're' or 'were'). 4. Checks understanding with yes/no questions 'Are we kids?' and humorous 'Are we fish?' ('No, we're not...'). 5. Shows full 'be' paradigm on chalkboard ('I am / We are / A person is / People are') and drills 5 speech-bubble clips. 6. Updates 'have' chalkboard chart to include 'We have', then drills 19 positive and negative 'We have / We don't have' examples.",
+      "formsContrasted": [
+        "I -> we",
+        "I'm a person -> We are people",
+        "We are -> We're",
+        "Are we kids? -> No, we're not kids.",
+        "I am / We are / A person is / People are"
+      ],
+      "onScreenText": [
+        "we",
+        "We are",
+        "We're",
+        "We're people.",
+        "We are people.",
+        "I am / We are / A person is / People are",
+        "We are boys.",
+        "We are dogs.",
+        "We're cats.",
+        "We are birds!",
+        "We're kids!",
+        "I have / We have / A person has / People have"
+      ],
+      "allExamples": [
+        "I'm a person, and I'm a person. We are people.",
+        "We're people.",
+        "We are people.",
+        "Are we kids? No, we're not kids.",
+        "Are we fish? No, we're not fish. We're people.",
+        "We are boys.",
+        "We are dogs.",
+        "We're cats.",
+        "We are birds!",
+        "We're kids!",
+        "We have one kid.",
+        "We have one girl, Naomi.",
+        "We don't have a cat.",
+        "We don't have a dog.",
+        "We don't have a zebra.",
+        "We have one car.",
+        "We have two computers.",
+        "We have two phones.",
+        "We don't have a boat.",
+        "We don't have bicycles.",
+        "We have a baby!",
+        "We have one girl.",
+        "We have one boy.",
+        "We have two kids.",
+        "We have two kids, one boy, and one girl.",
+        "We have four kids!",
+        "We have five kids!",
+        "We have two dogs and no kids.",
+        "We have a computer!",
+        "We have phones!"
+      ],
+      "exampleCount": 30
+    },
+    {
+      "point": "Quantifiers for Possession: 'don't have any', 'have no', and 'have some'",
+      "emphasis": "major",
+      "approxSecondsSpent": 192,
+      "timestamps": [
+        "20:41",
+        "21:04-24:12"
+      ],
+      "howTaught": "Taught implicitly through 4 extended studio roleplays (glasses, water, food, money) and 7 real-world/cartoon clips. Beth shows an empty glass, plate, or wallet saying 'I don't have any [X]' paired directly with 'I have no [X]' / 'no [X]'; Andrew enters offering 'Here are/is/have some [X]!' and Beth responds 'Now I have [some] [X]!' and 'Thank you for the [X]!'.",
+      "formsContrasted": [
+        "I don't have any water. <-> I have a glass, but no water.",
+        "I don't have any food. <-> No food.",
+        "I don't have any money. <-> I have no money.",
+        "don't have any [X] -> have some [X]"
+      ],
+      "onScreenText": [
+        "Here are some glasses!",
+        "I don't have any water.",
+        "I have a glass, but no water.",
+        "Here, have some water!",
+        "Now I have some water!",
+        "We have two dogs and no kids."
+      ],
+      "allExamples": [
+        "We have two dogs and no kids.",
+        "Here are some glasses!",
+        "I don't have any water.",
+        "I have a glass, but no water.",
+        "Here, have some water!",
+        "Now I have some water!",
+        "I don't have any food.",
+        "No food.",
+        "Here is some food!",
+        "Now I have food.",
+        "I don't have any money.",
+        "I have no money.",
+        "Here, have some money!",
+        "Now I have money.",
+        "I have some money now.",
+        "We don't have any food.",
+        "I don't have any clothes!",
+        "I don't have any money.",
+        "I don't have any food. No food.",
+        "I don't have any clothes.",
+        "I don't have any money.",
+        "I don't have any food. Oh, wait, I have one egg."
+      ],
+      "exampleCount": 22
+    },
+    {
+      "point": "Singular vs. Plural Nouns (Counting 1-5, Irregular 'person -> people', Plural-only 'glasses')",
+      "emphasis": "major",
+      "approxSecondsSpent": 120,
+      "timestamps": [
+        "00:33-01:26",
+        "02:09-02:24",
+        "03:24-04:49",
+        "09:37-11:19"
+      ],
+      "howTaught": "Taught by counting items 1 to 5 into Beth's palm (regular -s: egg/eggs, rock/rocks, star/stars; irregular: one person -> two/three/four/five people), reinforcing plural -s with kids/bikes/birds/books, and introducing 'glasses' as a plural-only form ('These are glasses.').",
+      "formsContrasted": [
+        "one egg -> two/three/four/five eggs",
+        "one rock -> two/three/four/five rocks",
+        "one person -> two/three/four/five people",
+        "one star -> five stars",
+        "one bicycle / a bike -> four bikes",
+        "These are glasses. (plural-only)"
+      ],
+      "onScreenText": [
+        "one egg / two eggs / three eggs / four eggs / five eggs",
+        "one rock / two rocks / three rocks / four rocks / five rocks",
+        "one person / two people / three people / four people / five people",
+        "five stars",
+        "bikes for kids",
+        "four kids and four bikes",
+        "glasses"
+      ],
+      "allExamples": [
+        "one egg, two eggs, three eggs, four eggs, five eggs",
+        "one rock, two rocks, three rocks, four rocks, five rocks",
+        "one person, two people, three people, four people, five people",
+        "one star, two, three, four, five stars",
+        "bikes for kids",
+        "four kids and four bikes",
+        "These are glasses.",
+        "five kids",
+        "five birds",
+        "four people and four bikes",
+        "three books and money",
+        "two people and one bicycle"
+      ],
+      "exampleCount": 12
+    },
+    {
+      "point": "Compound Noun Word Order ('boathouse' vs. 'houseboat')",
+      "emphasis": "minor",
+      "approxSecondsSpent": 49,
+      "timestamps": [
+        "05:06-05:55"
+      ],
+      "howTaught": "Shows 'boat' and 'house' separately, then reverses the order of the two nouns to demonstrate that the second noun is the main thing ('boathouse' = a house for boats; 'houseboat' = a boat that is a house for people), verified with real-world photos and video clips.",
+      "formsContrasted": [
+        "boat + house -> boathouse (a house for boats)",
+        "house + boat -> houseboat (the boat is a house for people)"
+      ],
+      "onScreenText": [
+        "boat",
+        "house",
+        "boathouse",
+        "houseboat",
+        "houseboats",
+        "two boats and a boathouse"
+      ],
+      "allExamples": [
+        "This is a boat, and this is a house.",
+        "And this is a boathouse. A house for boats.",
+        "And this is a houseboat. The boat is a house for people.",
+        "This is a boathouse.",
+        "These are houseboats.",
+        "Two boats and a boathouse."
+      ],
+      "exampleCount": 6
+    },
+    {
+      "point": "Demonstratives 'this' (singular) vs. 'these' (plural) in Questions and Statements",
+      "emphasis": "incidental",
+      "approxSecondsSpent": 45,
+      "timestamps": [
+        "01:28-01:33",
+        "02:25-02:31",
+        "03:24-03:49",
+        "04:07-04:13",
+        "05:07-05:45",
+        "09:32-11:15"
+      ],
+      "howTaught": "Used naturally as framing sentences to introduce new nouns: 'What's this? This is a...' for singular bicycle/boat/boathouse/houseboat and 'What are these? These are...' for plural glasses and plural subjects ('These men...', 'These people...').",
+      "formsContrasted": [
+        "What's this? This is a... (singular) vs. What are these? These are... (plural)"
+      ],
+      "onScreenText": [
+        "These are glasses for kids."
+      ],
+      "allExamples": [
+        "What's this? This is a bicycle.",
+        "What's this? This is a boat.",
+        "What are these? These are glasses.",
+        "These are glasses, and these are also glasses.",
+        "These glasses are for water, and these glasses are for seeing.",
+        "These are glasses for kids.",
+        "This is a boat, and this is a house.",
+        "This is a boathouse.",
+        "These are houseboats.",
+        "These men have a boat.",
+        "These people have one kid."
+      ],
+      "exampleCount": 11
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "one",
+      "firstAt": "00:07",
+      "howShown": "1 finger held up + text '1 - one' / 'one'",
+      "timesSaid": 18,
+      "newOrReview": "review"
+    },
+    {
+      "word": "two",
+      "firstAt": "00:08",
+      "howShown": "2 fingers held up + text '2 - two' / 'two'",
+      "timesSaid": 23,
+      "newOrReview": "review"
+    },
+    {
+      "word": "three",
+      "firstAt": "00:09",
+      "howShown": "3 fingers held up + text '3 - three' / 'three'",
+      "timesSaid": 9,
+      "newOrReview": "review"
+    },
+    {
+      "word": "four",
+      "firstAt": "00:11",
+      "howShown": "4 fingers held up + text '4 - four' / 'four 4' + counted items",
+      "timesSaid": 23,
+      "newOrReview": "new"
+    },
+    {
+      "word": "five",
+      "firstAt": "00:12",
+      "howShown": "5 fingers held up + text '5 - five' / 'five 5' + counted items",
+      "timesSaid": 22,
+      "newOrReview": "new"
+    },
+    {
+      "word": "egg / eggs",
+      "firstAt": "00:34",
+      "howShown": "Animated brown eggs on palm, real egg held by Beth, egg in fridge",
+      "timesSaid": 9,
+      "newOrReview": "review"
+    },
+    {
+      "word": "rock / rocks",
+      "firstAt": "00:45",
+      "howShown": "Animated gray rocks on palm, real rocks held by Beth and Andrew",
+      "timesSaid": 9,
+      "newOrReview": "review"
+    },
+    {
+      "word": "person / people",
+      "firstAt": "00:56",
+      "howShown": "Illustrated people on palm, real-life videos of groups, chalkboard stick figures",
+      "timesSaid": 30,
+      "newOrReview": "review"
+    },
+    {
+      "word": "star / stars",
+      "firstAt": "01:08",
+      "howShown": "Yellow stars on palm, tapping glowing stars, silver paper star, red-carpet celebrity",
+      "timesSaid": 11,
+      "newOrReview": "review"
+    },
+    {
+      "word": "bicycle / bicycles",
+      "firstAt": "01:31",
+      "howShown": "Blue bike graphic, person pedaling teal bike, red animation, tandem bike, red-X graphic",
+      "timesSaid": 13,
+      "newOrReview": "new"
+    },
+    {
+      "word": "bike / bikes",
+      "firstAt": "01:39",
+      "howShown": "Same bike visuals, kids' bikes, silhouette cyclists, balance bike",
+      "timesSaid": 34,
+      "newOrReview": "new"
+    },
+    {
+      "word": "boat / boats",
+      "firstAt": "02:28",
+      "howShown": "Motorboat graphic, fishing boat, sailboat, rowboat, kayak, red-X boat",
+      "timesSaid": 27,
+      "newOrReview": "new"
+    },
+    {
+      "word": "water",
+      "firstAt": "02:51",
+      "howShown": "Ocean wake, starry sea, glass of water, pitcher of water",
+      "timesSaid": 12,
+      "newOrReview": "review"
+    },
+    {
+      "word": "glasses",
+      "firstAt": "03:27",
+      "howShown": "Black eyeglasses, drinking glasses, kids' sunglasses, people and dog wearing glasses, red reading glasses",
+      "timesSaid": 31,
+      "newOrReview": "new"
+    },
+    {
+      "word": "kid / kids",
+      "firstAt": "02:10",
+      "howShown": "Children on bikes, kids' sunglasses, 5 kids on wall, families with 1-5 kids",
+      "timesSaid": 24,
+      "newOrReview": "review"
+    },
+    {
+      "word": "boathouse",
+      "firstAt": "05:13",
+      "howShown": "Lakeside boat sheds with boats inside/docked, aerial shot with red arrow",
+      "timesSaid": 5,
+      "newOrReview": "new"
+    },
+    {
+      "word": "houseboat / houseboats",
+      "firstAt": "05:24",
+      "howShown": "Floating houseboats on rivers and canals",
+      "timesSaid": 5,
+      "newOrReview": "new"
+    },
+    {
+      "word": "house",
+      "firstAt": "05:10",
+      "howShown": "White house photo, couple standing outside home",
+      "timesSaid": 4,
+      "newOrReview": "review"
+    },
+    {
+      "word": "have / has",
+      "firstAt": "05:56",
+      "howShown": "Hands holding fruit, Beth & Andrew holding props, chalkboard tables, video clips",
+      "timesSaid": 135,
+      "newOrReview": "new"
+    },
+    {
+      "word": "do / does / don't / doesn't",
+      "firstAt": "06:12",
+      "howShown": "Chalkboard transformation, animated contractions, pronunciation IPA chart, skit and clips",
+      "timesSaid": 78,
+      "newOrReview": "new"
+    },
+    {
+      "word": "we / we're",
+      "firstAt": "14:35",
+      "howShown": "Group of 4 friends, Beth & Andrew gesturing together, chalkboard tables, family clips",
+      "timesSaid": 52,
+      "newOrReview": "new"
+    },
+    {
+      "word": "some / any / no",
+      "firstAt": "20:42",
+      "howShown": "Empty vs full props (glasses, water, food, money) and empty fridge/closet/wallet clips",
+      "timesSaid": 27,
+      "newOrReview": "new"
+    },
+    {
+      "word": "money",
+      "firstAt": "04:43",
+      "howShown": "Rolled dollar bills, Andrew fanning cash, empty wallets, $1 bills counted 1-4",
+      "timesSaid": 14,
+      "newOrReview": "review"
+    },
+    {
+      "word": "food",
+      "firstAt": "08:05",
+      "howShown": "Container of baby food, plate with pomegranate/pastries, empty plate, empty fridges",
+      "timesSaid": 18,
+      "newOrReview": "review"
+    },
+    {
+      "word": "clothes",
+      "firstAt": "07:34",
+      "howShown": "Folded pile of shirts held by Andrew, dog in hoodie, empty closet, cartoon man with leaf",
+      "timesSaid": 6,
+      "newOrReview": "review"
+    },
+    {
+      "word": "book / books",
+      "firstAt": "04:42",
+      "howShown": "Stacks of hardcover books held by Beth and Andrew, girl holding books, woman reading",
+      "timesSaid": 11,
+      "newOrReview": "review"
+    },
+    {
+      "word": "computer / computers",
+      "firstAt": "06:25",
+      "howShown": "Asus laptop held by Beth and Andrew, couple pointing to laptop, red graphic of 2 laptops",
+      "timesSaid": 10,
+      "newOrReview": "review"
+    },
+    {
+      "word": "phone / phones",
+      "firstAt": "08:11",
+      "howShown": "Smartphone held by Andrew and Beth, kid texting, couple holding phones, 2-phone graphic",
+      "timesSaid": 9,
+      "newOrReview": "review"
+    },
+    {
+      "word": "fish",
+      "firstAt": "06:56",
+      "howShown": "Boy holding goldfish in bag, plush orange clownfish, fish heads on Beth & Andrew",
+      "timesSaid": 7,
+      "newOrReview": "review"
+    },
+    {
+      "word": "bird / birds",
+      "firstAt": "04:32",
+      "howShown": "5 seagulls on beach, toy parrot, green parrot, cartoon birds",
+      "timesSaid": 7,
+      "newOrReview": "review"
+    },
+    {
+      "word": "dog / dogs",
+      "firstAt": "04:55",
+      "howShown": "Cartoon dog, woman with 2/3 dogs, man with dog, dog in glasses, dog in hoodie, red-X dog",
+      "timesSaid": 15,
+      "newOrReview": "review"
+    },
+    {
+      "word": "cat / cats",
+      "firstAt": "08:36",
+      "howShown": "Woman petting cat, red-X cat, cartoon cats",
+      "timesSaid": 5,
+      "newOrReview": "review"
+    },
+    {
+      "word": "zebra",
+      "firstAt": "19:29",
+      "howShown": "Zebra graphic with red X over it",
+      "timesSaid": 2,
+      "newOrReview": "new"
+    },
+    {
+      "word": "dollars",
+      "firstAt": "22:47",
+      "howShown": "Beth counting four $1 bills",
+      "timesSaid": 2,
+      "newOrReview": "new"
+    }
+  ],
+  "questionAnswerPatterns": [
+    {
+      "question": "What's this?",
+      "answers": [
+        "This is a bicycle.",
+        "This is a boat."
+      ],
+      "timestamps": [
+        "01:28",
+        "02:25"
+      ]
+    },
+    {
+      "question": "What are these?",
+      "answers": [
+        "These are glasses."
+      ],
+      "timestamps": [
+        "03:24"
+      ]
+    },
+    {
+      "question": "What do I have?",
+      "answers": [
+        "I have two eggs and one star.",
+        "I have one computer and four rocks.",
+        "I have five books and a glass of water."
+      ],
+      "timestamps": [
+        "06:12",
+        "06:21",
+        "06:39"
+      ]
+    },
+    {
+      "question": "Do I have a bike?",
+      "answers": [
+        "No, I do not have a bike.",
+        "I don't have a bike."
+      ],
+      "timestamps": [
+        "11:29",
+        "11:34",
+        "11:53",
+        "12:05"
+      ]
+    },
+    {
+      "question": "Are we kids?",
+      "answers": [
+        "No, we're not kids."
+      ],
+      "timestamps": [
+        "17:55"
+      ]
+    },
+    {
+      "question": "Are we fish?",
+      "answers": [
+        "No, we're not fish. We're people."
+      ],
+      "timestamps": [
+        "18:02"
+      ]
+    },
+    {
+      "question": "Where's the bird?",
+      "answers": [
+        "No verbal answer (distraction prank by Andrew to steal the fish)."
+      ],
+      "timestamps": [
+        "15:59"
+      ]
+    }
+  ],
+  "practiceAndChecks": [
+    {
+      "at": "01:28",
+      "prompt": "Beth holds up palm with bicycle graphic and asks: 'What's this?' (pauses ~1.5s)",
+      "expectedAnswer": "This is a bicycle.",
+      "type": "elicitation question with wait time"
+    },
+    {
+      "at": "02:25",
+      "prompt": "Beth holds up palm with boat graphic and asks: 'What's this?' (pauses ~1.5s)",
+      "expectedAnswer": "This is a boat.",
+      "type": "elicitation question with wait time"
+    },
+    {
+      "at": "03:24",
+      "prompt": "Beth points to eyeglasses graphic and asks: 'What are these?' (pauses ~1.5s)",
+      "expectedAnswer": "These are glasses.",
+      "type": "elicitation question with wait time"
+    },
+    {
+      "at": "06:12",
+      "prompt": "Beth holds two eggs and one star and asks: 'What do I have?' (pauses ~1s)",
+      "expectedAnswer": "I have two eggs and one star.",
+      "type": "comprehension check with realia"
+    },
+    {
+      "at": "06:21",
+      "prompt": "Beth holds a laptop and four rocks and asks: 'What do I have?' (pauses ~1.5s)",
+      "expectedAnswer": "I have one computer and four rocks.",
+      "type": "comprehension check with realia"
+    },
+    {
+      "at": "06:39",
+      "prompt": "Beth holds five books and a glass of water and asks: 'What do I have?' (pauses ~1.5s)",
+      "expectedAnswer": "I have five books and a glass of water.",
+      "type": "comprehension check with realia"
+    },
+    {
+      "at": "11:29",
+      "prompt": "Beth shrugs with bike graphic and asks: 'Do I have a bike?' (repeats at 11:34, pauses ~1.5s)",
+      "expectedAnswer": "No, I do not have a bike.",
+      "type": "yes/no comprehension check"
+    },
+    {
+      "at": "12:05",
+      "prompt": "After chalkboard breakdown, Beth asks again: 'Do I have a bike?' (pauses ~1.5s)",
+      "expectedAnswer": "No, I do not have a bike. / I don't have a bike.",
+      "type": "yes/no comprehension check"
+    },
+    {
+      "at": "15:14",
+      "prompt": "Beth isolates and repeats vowel sounds and words slowly: 'do [u], does/doesn't [ʌ], don't [o]'.",
+      "expectedAnswer": "Learners listen and repeat pronunciation contrast.",
+      "type": "pronunciation drill"
+    },
+    {
+      "at": "17:55",
+      "prompt": "Beth gestures to herself and Andrew and asks: 'Are we kids?' (pauses ~1s)",
+      "expectedAnswer": "No, we're not kids.",
+      "type": "yes/no comprehension check"
+    },
+    {
+      "at": "18:02",
+      "prompt": "Beth asks: 'Are we fish?' (with fish head graphic, pauses ~1s)",
+      "expectedAnswer": "No, we're not fish. We're people.",
+      "type": "humorous yes/no comprehension check"
+    }
+  ],
+  "reviewOfEarlierLessons": [
+    "Greeting and introduction: 'Hi, Beth here.' (00:03).",
+    "Numbers 1-3 (00:07-00:20).",
+    "Pronoun 'I' + 'am/I'm' and 'is/are': 'I'm a dog.', 'I'm a star.' (04:55-05:00), 'I'm a person.' (17:19), and chalkboard 'I am / A person is / People are' (18:13).",
+    "Demonstrative question frames: 'What's this? This is a...' and 'What are these? These are...'.",
+    "Previously taught nouns recycled throughout counting, 'have/has', and 'we' segments: egg/eggs, rock/rocks, person/people, star/stars, water, kids, book/books, money, dog/dogs, house, fish, girl/girls, computer, clothes, baby food, phone, ball, cat, woman, man/men, bird/birds, boy, horse, car, photo, food, baby."
+  ],
+  "humorAndStory": [
+    "04:54-05:05: Wordplay joke on 'star'—an animated dog says 'I'm a dog.', followed by a glamorous red-carpet celebrity with paparazzi flashes saying 'I'm a star!'.",
+    "10:38-10:52: Silly pet visuals—a golden retriever wearing reading glasses ('Glasses for a dog.') and a small black dog in a gray hoodie ('This dog has clothes.').",
+    "13:09-14:30: Running show-off skit—Andrew happily shows off a baby photo, a plate of food, books, and a laptop while Beth looks progressively sadder about having none of them; Andrew ends by patting Beth sympathetically on the head ('No computer.').",
+    "15:43-16:13: Toy fish prank—Beth brags 'I have a fish, and Andrew doesn't.'; Andrew points off-screen yelling 'Beth, a bird!', snatches the fish while she looks away, and gloats 'I have a fish, and Beth doesn't!' while Beth shakes her fist.",
+    "18:02-18:06: Visual gag—cartoon fish heads are superimposed over Andrew and Beth's faces with bubble sound effects when Beth asks 'Are we fish?'.",
+    "19:28-19:33: Absurd pet gag—after 'We don't have a cat' and 'a dog', Beth adds 'We don't have a zebra. No, no zebra.' with a crossed-out zebra.",
+    "21:04-23:01: Running rescue storyline—Beth repeatedly laments having no glasses, water, food, or money, and Andrew enters each time to hand them to her ('Here are some glasses!', 'Here, have some water!', 'Here is some food!', 'Here, have some money!'), with Beth shouting 'Thank you!' off-screen after him.",
+    "23:47-23:51: Cartoon man wearing only a leaf covering himself ('I don't have any clothes.').",
+    "24:03-24:12: Fisheye fridge-cam gag—a man stares in shock into an empty refrigerator ('I don't have any food. Oh, wait, I have one egg.')."
+  ],
+  "uncertain": [
+    "Exact boundary between review and new vocabulary for numbers 4-5, 'baby food', 'zebra', and 'dollars': Beth speeds past 1-3 and lingers heavily on 4-5 (suggesting 1-3 are review and 4-5 are new in Lesson 5), and 'zebra'/'dollars' appear briefly without formal 'What's this?' introduction, so whether they appeared in Lessons 1-4 cannot be confirmed from this video alone.",
+    "At 09:08, a voice off-camera says 'You have glasses!' to baby Naomi; it is likely Beth (or another family member) speaking in the home video clip.",
+    "At 17:42, Beth says 'We're, or were' while showing 'We're' on screen to note the two common pronunciations of the contraction 'we're' (/wɪər/ vs /wɜːr/).",
+    "Exact counts for high-frequency function words ('have/has', 'do/does/don't/doesn't', 'we/we're', 'some/any/no') include both studio speech and narrator/speech-bubble voiceovers across all clips and may vary by +/- 2 if counting silent on-screen chalkboard lines vs spoken tokens."
+  ]
+}

@@ -1,0 +1,1748 @@
+{
+  "lessonId": "L04",
+  "youtubeId": "bpfH_z9deO0",
+  "model": "gemini-4-hydrogen",
+  "fps": 1.0,
+  "analyzedAt": "2026-12-07T19:28:06Z",
+  "usage": {
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 6669
+      },
+      {
+        "modality": "video",
+        "tokens": 121598
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 21113
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 128267,
+    "total_output_tokens": 21113,
+    "total_thought_tokens": 8191,
+    "total_tokens": 157571,
+    "total_tool_use_tokens": 0,
+    "initial_input_tokens": 128267
+  },
+  "title": "Easy English with Beth - Lesson 4",
+  "durationSeconds": 1204,
+  "oneParagraphSummary": "In Lesson 4 of Easy English, Beth introduces numbers 1 to 3 and uses them to teach regular, irregular, and zero-plural nouns alongside uncountable mass nouns, while also drilling the voiceless [θ] and voiced [ð] 'th' sounds. She introduces seven core new vocabulary sets (dollar/money, food, clothes, ball, rock, egg, star/starfish) through studio realia, overhead table reviews, and real-world photo and video montages. Grammar instruction centers on singular versus plural demonstratives and be-verb agreement ('What's this? / This is a/an...' vs. 'What are these? / These are...'), negation ('This is not...', 'These are not...', 'That's not...'), yes/no questions ('Is this...?', 'Are these...?', 'Are eggs...?'), conjunction 'and' in multi-item noun phrases, and an extended closing unit on the preposition 'for' and noun-adjunct compounds (e.g., 'food for cats' to 'cat food', 'clothes for babies' to 'baby clothes'), culminating in a live 'Where is/are...?' comprehension check with toddler Naomi.",
+  "segments": [
+    {
+      "start": "00:00",
+      "end": "00:30",
+      "name": "Lesson 4 Greeting, Series Recap, and Counting 1 to 3",
+      "purpose": "Open Lesson 4, link back to Lessons 1-3, and introduce counting 1, 2, 3.",
+      "language": [
+        "Lesson 4",
+        "Hello!",
+        "1 / one",
+        "2 / two",
+        "3 / three"
+      ],
+      "exactUtterances": [
+        "Lesson 4.",
+        "Hello!",
+        "1.",
+        "2.",
+        "3.",
+        "One, two, three.",
+        "One, two, three.",
+        "One, two, three."
+      ],
+      "visuals": "Beth in a white studio holding up 4 fingers with text 'Lesson 4', waving with 'Hello!', quick flashback clips from Lessons 1-3 showing 1, 2, and 3 fingers with text 'Lesson 1', 'Lesson 2', 'Lesson 3', then studio shots showing 1, 2, and 3 fingers paired with 'one 1', 'two 2', 'three 3', and finally stacked text 'one two three'.",
+      "teachingMoves": [
+        "Connects new lesson to previous lessons visually via flashback clips.",
+        "Pairs finger counting with spoken words and simultaneous on-screen numerals and spellings.",
+        "Drills the 1-2-3 sequence three times, increasing speed slightly on the third repetition."
+      ]
+    },
+    {
+      "start": "00:30",
+      "end": "01:05",
+      "name": "Pronunciation Drill: Voiceless [θ] vs. Voiced [ð] 'th'",
+      "purpose": "Show physical tongue placement and contrast the two 'th' phonemes using known words.",
+      "language": [
+        "three",
+        "th [θ]",
+        "th [ð]",
+        "this",
+        "that",
+        "these",
+        "those",
+        "the",
+        "Beth"
+      ],
+      "exactUtterances": [
+        "Three.",
+        "Three.",
+        "[θ]",
+        "[θ]",
+        "[ð]",
+        "[ð]",
+        "This, that, these, those, the.",
+        "Three.",
+        "Beth.",
+        "Beth.",
+        "[θ]",
+        "[ð]"
+      ],
+      "visuals": "Extreme close-up of Beth's mouth and teeth showing tongue tip between upper and lower front teeth. On-screen color-coded IPA symbols and text: purple 'th [θ]' on the left with 'three' and 'Beth'; pink 'th [ð]' on the right with 'this', 'that', 'these', 'those', 'the'.",
+      "teachingMoves": [
+        "Uses close-up articulation modeling so learners see tongue placement.",
+        "Separates voiceless [θ] and voiced [ð] spatially (left vs. right) and by color (purple vs. pink).",
+        "Anchors pronunciation in familiar words ('Beth', 'this/that/these/those/the') plus the new word 'three'."
+      ]
+    },
+    {
+      "start": "01:05",
+      "end": "02:35",
+      "name": "Counting 1 to 3 with Review Nouns (Singular vs. Plural Forms)",
+      "purpose": "Practice counting 1-3 while exposing learners to regular, irregular, and zero-plural noun forms.",
+      "language": [
+        "one man / two men / three men",
+        "one woman / two women / three women",
+        "one boy / two boys / three boys",
+        "one kid / two kids / three kids",
+        "one fish / two fish / three fish",
+        "one book / two books / three books",
+        "one photo / two photos / three photos",
+        "one computer / two computers / three computers",
+        "one zebra / two zebras / three zebras",
+        "one house / two houses / three houses"
+      ],
+      "exactUtterances": [
+        "One man, two men, three men.",
+        "One woman, two women, three women.",
+        "One boy, two boys, three boys.",
+        "One kid, two kids, three kids.",
+        "One fish, two fish, three fish.",
+        "One book, two books, three books.",
+        "One photo, two photos, three photos.",
+        "One computer, two computers, three computers.",
+        "One zebra, two zebras, three zebras.",
+        "One house, two houses, three houses."
+      ],
+      "visuals": "Ten sequential slides on white or textured backgrounds (plus real stacked books at 01:52 and wooden table for photos at 02:00) displaying red numerals 1, 2, 3 above black text ('one man', 'two men', etc.) and matching illustrations or photos with light sound effects (splash for fish, camera click for photos, typing for computers).",
+      "teachingMoves": [
+        "Builds each slide incrementally from 1 to 2 to 3 so learners see the singular form before plural forms.",
+        "Quietly contrasts irregular plurals ('man/men', 'woman/women') and zero plural ('fish/fish') alongside regular '-s'/'-es' plurals without explicit grammatical jargon."
+      ]
+    },
+    {
+      "start": "02:35",
+      "end": "04:03",
+      "name": "Counting and Combining Items with 'and' in Real-World Clips",
+      "purpose": "Move from isolated counting to descriptive phrases combining people, animals, and objects using 'and'.",
+      "language": [
+        "Two boys and one fish.",
+        "Two dogs and one doghouse.",
+        "Three kids and water.",
+        "Naomi and two dogs.",
+        "Naomi and two cats.",
+        "One boy, two girls, and one dog.",
+        "Three kids and one dog.",
+        "Two women and one car.",
+        "A photo of two birds and one birdhouse."
+      ],
+      "exactUtterances": [
+        "Two boys and one fish.",
+        "Two boys and one fish.",
+        "Two dogs and one doghouse.",
+        "Two dogs and one doghouse.",
+        "Three kids and water.",
+        "Three kids and water.",
+        "Naomi and two dogs.",
+        "Naomi and two dogs.",
+        "Naomi and two cats.",
+        "Naomi and two cats.",
+        "One boy, two girls, and one dog.",
+        "Three kids and one dog.",
+        "Three kids and one dog.",
+        "Two women and one car.",
+        "Two women and one car.",
+        "A photo of two birds and one birdhouse.",
+        "A photo of two birds and one birdhouse."
+      ],
+      "visuals": "Full-screen real-life photos and video clips with no on-screen text: two boys holding a fish; two puppies in a red doghouse; three kids swimming underwater; toddler Naomi sitting with two dogs; Naomi petting two orange cats; a boy, two girls, and a yellow dog walking in a sunlit field; two women cheering in a convertible car; a camera icon and photo of two bluebirds at a birdhouse.",
+      "teachingMoves": [
+        "Repeats every descriptive phrase twice in clear, measured speech.",
+        "Recombines known words ('one boy, two girls') into a superordinate category ('three kids').",
+        "Introduces mass noun 'water' without a number ('Three kids and water')."
+      ]
+    },
+    {
+      "start": "04:03",
+      "end": "05:32",
+      "name": "New Vocabulary: 'dollar / dollars' and 'money' (plus 'Who is this?')",
+      "purpose": "Teach countable currency ('one/two/three dollars') versus uncountable 'money', and model 'Who is this?' vs. 'What's this?'.",
+      "language": [
+        "This is one dollar.",
+        "Who is this?",
+        "This is George Washington.",
+        "one dollar / two dollars / three dollars",
+        "three George Washingtons",
+        "What's this?",
+        "This is money.",
+        "money",
+        "dollars"
+      ],
+      "exactUtterances": [
+        "This is one dollar.",
+        "One dollar.",
+        "One dollar.",
+        "Who is this on the dollar?",
+        "Who is this?",
+        "This is George Washington.",
+        "George Washington.",
+        "One dollar, two dollars, three dollars.",
+        "Three dollars.",
+        "Three George Washingtons.",
+        "What's this?",
+        "What's this?",
+        "This is money.",
+        "Money.",
+        "Money.",
+        "This is money.",
+        "Money. Money. Money. Money. Money. Dollars. Dollars. Money. Money."
+      ],
+      "visuals": "Beth holds a $1 bill and points to it with on-screen text 'This is one dollar.', then 'Who is this?' and 'This is George Washington.' She adds two more bills with 'one dollar', 'two dollars', 'three dollars'. Dramatic zoom montage on a $100 bill. Beth holds cash and coins with 'What's this?' and 'This is money.' Followed by stock clips of US cash, gold coins, international currencies (Canadian, Euro, Chinese, Russian), ATM cash ('dollars $'), and stacks of bills and coins ('money').",
+      "teachingMoves": [
+        "Uses real currency prop to ground countable 'dollar(s)' before shifting to uncountable 'money'.",
+        "Adds mild humor ('Three George Washingtons') and dramatic $100 bill montage to maintain engagement.",
+        "Broadens concept of 'money' beyond US dollars using coins and multiple world currencies."
+      ]
+    },
+    {
+      "start": "05:32",
+      "end": "06:19",
+      "name": "New Vocabulary: 'food' and Review of 'water'",
+      "purpose": "Introduce the mass noun 'food', contrast it with 'water', and review 'money' and 'food' together.",
+      "language": [
+        "What is this?",
+        "This is food.",
+        "And this is a glass of water.",
+        "food",
+        "water",
+        "money"
+      ],
+      "exactUtterances": [
+        "What is this?",
+        "This is food.",
+        "Food.",
+        "Food.",
+        "And this is a glass of water.",
+        "Food.",
+        "Water.",
+        "Food. Food. Food. Food. Mmm, food. Food. Food.",
+        "Money, food."
+      ],
+      "visuals": "Beth eats from a bowl of rice and stew, points to it ('What is this? This is food.'), then drinks from a glass of water ('And this is a glass of water.'), holding both up ('food' on right, 'water' on left). Followed by four food collage clips labeled 'food'. Ends with an overhead shot of a blue table where Beth's hand points to cash/coins ('Money') and the food bowl ('Food').",
+      "teachingMoves": [
+        "Models full uncontracted 'What is this?' alongside earlier 'What's this?'.",
+        "Shows diverse meals (salads, bread/fruit/milk, burgers, rice dishes) so 'food' is understood as a general category, not just rice.",
+        "Starts a cumulative tabletop review routine (money, food) that expands after every new noun."
+      ]
+    },
+    {
+      "start": "06:19",
+      "end": "07:16",
+      "name": "New Vocabulary: 'clothes' (Plural-Only Noun & Pronunciation Variants)",
+      "purpose": "Teach the plural-only noun 'clothes' with 'What are these? / These are...' and note acceptable pronunciations.",
+      "language": [
+        "What are these?",
+        "These are clothes.",
+        "clothes"
+      ],
+      "exactUtterances": [
+        "What are these?",
+        "These are clothes.",
+        "Clothes.",
+        "Clothes [ð], or clothes.",
+        "Clothes.",
+        "These are clothes.",
+        "These are clothes.",
+        "Clothes. Clothes. Clothes. Clothes. Clothes. Clothes.",
+        "These are clothes.",
+        "These are clothes.",
+        "Money, food, clothes."
+      ],
+      "visuals": "Beth holds a folded pile of shirts/jeans and a pink blouse on a hanger. Text displays 'What are these?' and 'These are clothes.' Pronunciation graphic shows 'clothes [ð]' and then 'clothes' with a muted speaker icon over 'th'. Followed by clips of outfits, a clothing rack, crowded racks/piles, and Beth sliding open a closet door ('These are clothes.'). Ends with tabletop review pointing to money, food, and clothes.",
+      "teachingMoves": [
+        "Immediately shifts question/answer frame to plural ('What are these? / These are clothes.') because 'clothes' has no singular form.",
+        "Explicitly teaches both voiced-[ð] and elided-'th' pronunciations with visual speaker-mute cue.",
+        "Demonstrates meaning in an everyday context (opening a home closet)."
+      ]
+    },
+    {
+      "start": "07:16",
+      "end": "08:06",
+      "name": "New Vocabulary: 'ball / balls'",
+      "purpose": "Introduce countable noun 'ball', explicitly contrasting singular 'This is a ball' with plural 'These are balls'.",
+      "language": [
+        "What's this?",
+        "This is a ball.",
+        "These are balls.",
+        "ball",
+        "balls"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is a ball.",
+        "This is a ball.",
+        "These are balls.",
+        "These are balls.",
+        "Ball, ball, balls.",
+        "Ball. Ball. Ball. Ball. Ball. Ball. Ball. Ball. Balls. Balls.",
+        "Food, money, clothes, ball."
+      ],
+      "visuals": "Beth holds a yellow smiley ball ('This is a ball.'), then adds a small pink ball in her other hand ('These are balls.'), pointing to each ('ball, ball, balls'). Stock clips show a basketball, baseball, soccer ball, volleyball (each labeled 'ball'), and bouncing colorful balls ('balls'). Ends with tabletop review pointing to food, money, clothes, ball.",
+      "teachingMoves": [
+        "Contrasts singular and plural forms directly using physical props in one vs. two hands.",
+        "Generalizes the word 'ball' across different sports and sizes.",
+        "Reviews cumulative tabletop items in a new order."
+      ]
+    },
+    {
+      "start": "08:06",
+      "end": "09:07",
+      "name": "New Vocabulary: 'rock / rocks'",
+      "purpose": "Introduce countable noun 'rock/rocks' and reinforce plural-to-singular decomposition.",
+      "language": [
+        "What are these?",
+        "These are rocks.",
+        "This is a rock.",
+        "rock",
+        "rocks",
+        "a rock and water",
+        "a bird and a rock",
+        "Naomi and a rock"
+      ],
+      "exactUtterances": [
+        "What are these?",
+        "These are rocks.",
+        "Rocks.",
+        "This is a rock.",
+        "This is a rock.",
+        "These are rocks.",
+        "Rocks.",
+        "Rock, rock.",
+        "A rock and water.",
+        "A rock and water.",
+        "Rocks.",
+        "Rocks.",
+        "A bird and a rock.",
+        "A bird and a rock.",
+        "Naomi and a rock.",
+        "Naomi and a rock.",
+        "Money, food, rock, clothes, ball."
+      ],
+      "visuals": "Beth holds up two rocks ('What are these? These are rocks.'), isolates each rock one at a time ('This is a rock.'), then holds both together again ('These are rocks.'). Clips with captions show 'a rock and water', stacked beach 'rocks', 'a bird and a rock' (puffin), and 'Naomi and a rock' (toddler sitting on a rock). Ends with tabletop review.",
+      "teachingMoves": [
+        "Reverses the presentation order (plural 'What are these? / These are rocks.' first, then singular 'This is a rock.') so learners do not rely on a fixed sequence.",
+        "Pairs captioned nature/real-life clips to combine new word 'rock' with known words ('water', 'bird', 'Naomi')."
+      ]
+    },
+    {
+      "start": "09:07",
+      "end": "09:53",
+      "name": "New Vocabulary: 'egg / eggs' (Introducing Article 'an')",
+      "purpose": "Introduce 'egg/eggs' and implicitly model the indefinite article 'an' before a vowel sound.",
+      "language": [
+        "What's this?",
+        "This is an egg.",
+        "These are eggs.",
+        "egg",
+        "eggs"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is an egg.",
+        "This is an egg.",
+        "These are eggs.",
+        "Eggs.",
+        "These are eggs.",
+        "Egg. Egg. Egg. Egg. Eggs. Eggs.",
+        "Rock, food, egg, money, ball, clothes."
+      ],
+      "visuals": "Beth holds one brown egg ('This is an egg.'), then picks up two white eggs in her other hand ('These are eggs.'). Stock clips show a white egg spinning ('egg'), an egg cracking into a pan ('egg'), and a basket of brown eggs ('eggs'). Ends with tabletop review of all six items.",
+      "teachingMoves": [
+        "Models 'an egg' cleanly without over-explaining grammar rules.",
+        "Uses mixed colors (brown and white) and states (whole and cracked) to broaden word meaning.",
+        "Continues randomized-order tabletop pointing check."
+      ]
+    },
+    {
+      "start": "09:53",
+      "end": "10:39",
+      "name": "New Vocabulary: 'star / stars'",
+      "purpose": "Introduce 'star/stars' across symbolic, decorative, and astronomical contexts.",
+      "language": [
+        "What's this?",
+        "This is a star.",
+        "star",
+        "stars"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is a star.",
+        "Star.",
+        "Star.",
+        "Star.",
+        "Star. Star. Star. Star. Stars. Stars. Stars. Stars.",
+        "Ball, clothes, money, egg, food, star, rock."
+      ],
+      "visuals": "Beth holds a silver paper star cutout ('This is a star.'). Stock clips show an animated blue star, a hanging star light (labeled 'star'), a string of star lights ('stars'), and the night sky full of stars ('stars'). Ends with tabletop review of all seven items.",
+      "teachingMoves": [
+        "Extends meaning of 'star' from a 2D shape to lights and real night-sky stars.",
+        "Completes cumulative tabletop drill covering all 7 new concrete/mass nouns."
+      ]
+    },
+    {
+      "start": "10:39",
+      "end": "11:13",
+      "name": "Counting 1 to 3 with New Nouns",
+      "purpose": "Consolidate counting 1-3 and plural '-s' endings using four newly learned countable nouns.",
+      "language": [
+        "one rock / two rocks / three rocks",
+        "one ball / two balls / three balls",
+        "one star / two stars / three stars",
+        "one egg / two eggs / three eggs"
+      ],
+      "exactUtterances": [
+        "One rock, two rocks, three rocks.",
+        "One ball, two balls, three balls.",
+        "One star, two stars, three stars.",
+        "One egg, two eggs, three eggs."
+      ],
+      "visuals": "Four incremental counting slides matching the 01:05 format with red numerals 1, 2, 3 and matching objects (smooth stones, sports balls, colorful stars, brown/white eggs) accompanied by subtle sound effects (bouncing ball, chime, thud).",
+      "teachingMoves": [
+        "Reuses familiar visual template from 01:05 so cognitive focus stays on the new vocabulary and plural '-s' endings."
+      ]
+    },
+    {
+      "start": "11:13",
+      "end": "12:55",
+      "name": "Negation ('is not / are not / that's not') and Yes/No Questions",
+      "purpose": "Teach negative statements and yes/no question-answer patterns using humorous mismatches.",
+      "language": [
+        "Is this food?",
+        "No, this is not food.",
+        "This is a rock.",
+        "A rock is not food.",
+        "Are these rocks?",
+        "No, these are not rocks.",
+        "What are these?",
+        "These are eggs.",
+        "Are eggs food?",
+        "Yes, eggs are food.",
+        "Who is this?",
+        "This is baby Naomi.",
+        "No, baby, that's not food.",
+        "Here's a man / dog.",
+        "No, no, no, that's not a ball! That's an egg!"
+      ],
+      "exactUtterances": [
+        "Is this food?",
+        "Is this food?",
+        "No, this is not food.",
+        "This is a rock.",
+        "A rock is not food.",
+        "Are these rocks?",
+        "No, these are not rocks.",
+        "These are not rocks.",
+        "What are these?",
+        "These are eggs.",
+        "Eggs.",
+        "Are eggs food?",
+        "Are eggs food?",
+        "Yes, eggs are food.",
+        "Eggs are food.",
+        "Eggs are food. Eggs are food. Eggs are food.",
+        "Who is this?",
+        "This is baby Naomi.",
+        "Baby Naomi.",
+        "No, baby, that's not food.",
+        "Here's a man.",
+        "No, baby, that's not food.",
+        "Here's a dog.",
+        "No, baby, that's not food.",
+        "No, no, no, that's not a ball! That's an egg!",
+        "That's an egg!"
+      ],
+      "visuals": "Beth holds a rock ('Is this food?') with an inset photo of a man trying to bite a rock and a red X stamped over it. Then Beth holds eggs ('Are these rocks? ... Are eggs food?') followed by clips of frying and eating eggs captioned 'Eggs are food.' Next, Baby Naomi sits with an adult, putting a toy fish, toy man, and toy dog into her mouth while the adult gently pulls them away. Finally, someone prepares to hit an egg with a red ping-pong paddle at a table while Beth stops them.",
+      "teachingMoves": [
+        "Inverts 'This is...' to 'Is this...?' and 'These are...' to 'Are these...?' with expressive questioning intonation.",
+        "Pairs every negative answer with a corrective positive statement ('No, this is not food. This is a rock.').",
+        "Transitions from uncontracted 'is not' to natural spoken contraction 'that's not' in authentic/playful contexts."
+      ]
+    },
+    {
+      "start": "12:56",
+      "end": "13:15",
+      "name": "Compound Word Introduction: 'starfish'",
+      "purpose": "Show how two known nouns ('star' + 'fish') combine into a new word ('starfish').",
+      "language": [
+        "This is a star.",
+        "and this is a fish",
+        "and this is a starfish."
+      ],
+      "exactUtterances": [
+        "This is a star, and this is a fish, and this is a starfish.",
+        "Starfish.",
+        "Starfish.",
+        "This is a starfish."
+      ],
+      "visuals": "Beth holds out her palm in studio while graphics pop up above her hand: a gold 'star', then a green 'fish', then a real orange 'starfish'.",
+      "teachingMoves": [
+        "Teaches word formation visually by substituting images over the same palm space: star + fish = starfish."
+      ]
+    },
+    {
+      "start": "13:15",
+      "end": "15:29",
+      "name": "Integrated Scene Practice: Counting, 'and', 'I'm', and 'starfish' Plural",
+      "purpose": "Review all Lesson 4 and earlier vocabulary in richer multi-object video scenes and model zero-plural 'three starfish'.",
+      "language": [
+        "Two girls and one ball.",
+        "Who is this girl? Naomi. This is Naomi.",
+        "Two women and clothes.",
+        "People and food.",
+        "One girl, and two boys, and three balls.",
+        "Three kids and three balls.",
+        "A starfish and a rock and water.",
+        "Naomi and a cat and two rocks.",
+        "A boy and a ball.",
+        "A woman and stars.",
+        "A starfish and rocks.",
+        "Money and a computer.",
+        "One woman and three babies.",
+        "I'm a starfish!",
+        "Three starfish and water."
+      ],
+      "exactUtterances": [
+        "Two girls and one ball.",
+        "Two girls and one ball.",
+        "Who is this girl?",
+        "Naomi.",
+        "This is Naomi.",
+        "Two women and clothes.",
+        "Two women and clothes.",
+        "People and food.",
+        "People and food.",
+        "One girl, and two boys, and three balls.",
+        "Three kids and three balls.",
+        "Three kids and three balls.",
+        "A starfish and a rock and water.",
+        "A starfish and a rock and water.",
+        "Naomi and a cat and two rocks.",
+        "Naomi and a cat and two rocks.",
+        "A boy and a ball.",
+        "A boy and a ball.",
+        "A woman and stars.",
+        "A woman and stars.",
+        "A starfish and rocks.",
+        "A starfish and rocks.",
+        "Money and a computer.",
+        "Money and a computer.",
+        "One woman and three babies.",
+        "One woman and three babies.",
+        "I'm a starfish!",
+        "I'm a starfish!",
+        "Three starfish and water.",
+        "Three starfish and water."
+      ],
+      "visuals": "Thirteen short video/animation scenes without captions except a pink arrow pointing to Naomi at 13:25 and a speech bubble 'I'm a starfish!' on an animated pink starfish at 15:15. Scenes feature children playing soccer, women shopping, a family meal, kids with balloons/balls, a starfish on a rock by the sea, Naomi placing two rocks on a cat, a boy kicking a soccer ball, a woman with star lanterns, a starfish on sand with rocks, hands counting money by a laptop, a mother feeding triplets, and three starfish in shallow water.",
+      "teachingMoves": [
+        "Doubles every narration line for listening reinforcement.",
+        "Inserts a quick comprehension check ('Who is this girl?' with arrow) mid-montage.",
+        "Models irregular plural 'babies' and zero-plural 'three starfish' naturally in context."
+      ]
+    },
+    {
+      "start": "15:29",
+      "end": "19:04",
+      "name": "Preposition 'for' and Compound Noun Modifiers ('food for cats' -> 'cat food')",
+      "purpose": "Teach 'for' to express purpose/intended user ('Who is/are ... for?') and show how 'X for Y' compresses into 'Y X'.",
+      "language": [
+        "Who are these for?",
+        "car for kids",
+        "books for kids",
+        "Who are these clothes for?",
+        "clothes for men / women / kids / girls / boys / babies / dogs / Naomi",
+        "baby clothes",
+        "Are these clothes for me?",
+        "I'm not a baby.",
+        "Who is a baby?",
+        "Naomi is a baby.",
+        "Who is this food for?",
+        "This food is for Zed.",
+        "food for birds / horses / cats / dogs",
+        "cat food",
+        "dog food",
+        "baby food",
+        "people food"
+      ],
+      "exactUtterances": [
+        "Who are these for?",
+        "Who are these for?",
+        "Wow! Naomi is in a car for kids.",
+        "A car for kids.",
+        "A car for kids.",
+        "These are books for kids.",
+        "These are books for kids.",
+        "Books for kids.",
+        "Who are these clothes for?",
+        "For men! These are clothes for men.",
+        "Who are these clothes for?",
+        "For women! These are clothes for women.",
+        "Who are these clothes for?",
+        "For kids! These are clothes for kids.",
+        "Well, clothes for girls.",
+        "These are not clothes for boys.",
+        "These are clothes for boys.",
+        "These are clothes for boys.",
+        "Who are these clothes for?",
+        "For babies! These are clothes for babies.",
+        "These are baby clothes.",
+        "Baby clothes. Baby clothes.",
+        "Baby clothes. Aww, baby clothes.",
+        "These are clothes for dogs.",
+        "What? Clothes for dogs?",
+        "Who are these clothes for?",
+        "Are these clothes for me?",
+        "No, these are baby clothes.",
+        "Baby clothes.",
+        "I'm not a baby.",
+        "Who is a baby?",
+        "Naomi is a baby.",
+        "These are clothes for Naomi.",
+        "These are clothes for Naomi.",
+        "Who is this food for?",
+        "For Zed! This food is for Zed.",
+        "This food is for Zed.",
+        "This is food for birds.",
+        "Food for birds.",
+        "And this is food for horses.",
+        "Food for horses.",
+        "And this is food for cats.",
+        "Or cat food. Cat food.",
+        "A cat and cat food. A cat and cat food.",
+        "This is food for dogs, or dog food. Dog food.",
+        "A dog and dog food.",
+        "This is baby food. Baby food.",
+        "Baby food. Baby food. Baby food.",
+        "People food. Dog food. People food. Dog food."
+      ],
+      "visuals": "Quad photo ('Who are these for?'), toddler Naomi driving a toy Jeep ('Naomi is in a car for kids.' with 'for' in red), Beth by a children's bookshelf ('These are books for kids.' with 'for' in red), flatlays and racks of men's/women's/girls'/boys'/babies' clothes with full captioned Q&A, dogs in hoodies ('clothes for dogs'), Beth in studio holding pink baby outfits, a red arrow pointing to a glass bowl before green parrot Zed eats, birds eating seed, a horse eating hay, canned cat food with a cat head popping up ('food for cats' -> 'cat food'), kibble pouring ('food for dogs' -> 'dog food'), baby food jars and fruit purees ('baby food'), and a split screen contrasting 'dog food' above 'people food'.",
+      "teachingMoves": [
+        "Highlights the new target preposition 'for' in red text on initial slides.",
+        "Uses repetitive Q&A scaffolding ('Who are these clothes for? -> For X! -> These are clothes for X.') across six groups before introducing the shorter noun-adjunct pattern ('clothes for babies' -> 'baby clothes', 'food for cats' -> 'cat food').",
+        "Builds in playful self-correction ('Well, clothes for girls. These are not clothes for boys.') and surprise humor ('Clothes for dogs?').",
+        "Revises earlier negation and identity questions in studio ('Are these clothes for me? ... I'm not a baby. Who is a baby? Naomi is a baby.')."
+      ]
+    },
+    {
+      "start": "19:05",
+      "end": "19:47",
+      "name": "Live Comprehension Check with Naomi ('Where is/are...?')",
+      "purpose": "Assess recognition of Lesson 4 vocabulary in an authentic, unscripted interaction with a toddler.",
+      "language": [
+        "where's",
+        "where are",
+        "food",
+        "clothes",
+        "glass of water",
+        "rock",
+        "eggs",
+        "money",
+        "ball",
+        "star",
+        "baby bird"
+      ],
+      "exactUtterances": [
+        "Naomi, where's the food?",
+        "This one? Right!",
+        "Where are the clothes?",
+        "Yeah!",
+        "Where's the glass of water?",
+        "Right!",
+        "Where's the rock?",
+        "Right!",
+        "Where are the eggs?",
+        "Good!",
+        "Where's the money?",
+        "Right!",
+        "Where's the ball?",
+        "Good!",
+        "Where's the star?",
+        "Right!",
+        "Where's the baby bird?",
+        "Yeah! That's right!"
+      ],
+      "visuals": "Toddler Naomi sits on a sunlit tiled floor with an adult behind her in front of a wooden tray holding a bowl of rice and stew, a glass of water, two coins, a silver star, a yellow toy chick, a small blue ball, three eggs, a rock, a pile of folded baby clothes beside the tray, and a basketball on the left. Naomi points to each item as asked, ending by picking up the yellow toy chick.",
+      "teachingMoves": [
+        "Tests receptive comprehension of all Lesson 4 items (plus 'glass of water' and 'baby bird') simultaneously in a live check.",
+        "Models singular/mass 'Where's the...' vs. plural 'Where are the...' naturally."
+      ]
+    },
+    {
+      "start": "19:48",
+      "end": "20:04",
+      "name": "Outro / End Card",
+      "purpose": "Close the lesson and direct viewers to subscribe and watch the next lesson or playlist.",
+      "language": [
+        "Next lesson!",
+        "Coming soon!",
+        "Subscribe",
+        "Playlist of lessons"
+      ],
+      "exactUtterances": [],
+      "visuals": "Four t-shirts (white, yellow, red, blue) hanging on a clothesline against a blue sky with calm instrumental music and text overlays: 'Next lesson! Coming soon!', 'Subscribe', 'Playlist of lessons' with hand-drawn arrows.",
+      "teachingMoves": [
+        "Provides visual continuity with the 'clothes' theme while closing the lesson."
+      ]
+    }
+  ],
+  "grammarPoints": [
+    {
+      "point": "Singular vs. Plural Nouns (Regular -s/-es, Irregular, Zero-Plural, Plural-Only, and Uncountable Mass Nouns) with Counting 1-3",
+      "emphasis": "central",
+      "approxSecondsSpent": 340,
+      "timestamps": [
+        "00:11-00:30",
+        "01:05-04:03",
+        "04:27-04:44",
+        "04:50-06:58",
+        "07:20-11:13",
+        "15:05-15:29"
+      ],
+      "howTaught": "1) Introduces numbers 1, 2, 3 with fingers and words. 2) Drills 1-2-3 with 10 known nouns on incremental slides (showing irregular man/men, woman/women and zero-plural fish/fish alongside regular -s/-es). 3) Contrasts countable 'one/two/three dollars' with uncountable 'money', 'food', 'water' (never counted directly, e.g., 'a glass of water'). 4) Teaches plural-only 'clothes' (no singular). 5) Contrasts single vs. plural with props ('This is a ball / These are balls', 'These are rocks / This is a rock', 'This is an egg / These are eggs'). 6) Repeats 1-2-3 counting drill with 4 new nouns (rock, ball, star, egg). 7) Models 'three babies' and zero-plural 'three starfish' in closing scenes.",
+      "formsContrasted": [
+        "one man -> two men -> three men",
+        "one woman -> two women -> three women",
+        "one boy -> two boys -> three boys",
+        "one kid -> two kids -> three kids",
+        "one fish -> two fish -> three fish",
+        "one book -> two books -> three books",
+        "one photo -> two photos -> three photos",
+        "one computer -> two computers -> three computers",
+        "one zebra -> two zebras -> three zebras",
+        "one house -> two houses -> three houses",
+        "one dollar -> two dollars -> three dollars vs. money (uncountable)",
+        "ball -> balls",
+        "rock -> rocks",
+        "egg -> eggs",
+        "star -> stars",
+        "a starfish -> three starfish",
+        "a baby -> three babies / clothes for babies",
+        "clothes (plural only)"
+      ],
+      "onScreenText": [
+        "1 one man / 2 two men / 3 three men",
+        "1 one woman / 2 two women / 3 three women",
+        "1 one boy / 2 two boys / 3 three boys",
+        "1 one kid / 2 two kids / 3 three kids",
+        "1 one fish / 2 two fish / 3 three fish",
+        "1 - one book / 2 - two books / 3 - three books",
+        "1 one photo / 2 two photos / 3 three photos",
+        "1 one computer / 2 two computers / 3 three computers",
+        "1 one zebra / 2 two zebras / 3 three zebras",
+        "1 one house / 2 two houses / 3 three houses",
+        "one dollar / two dollars / three dollars",
+        "money / food / clothes",
+        "ball / balls",
+        "rock / rocks",
+        "egg / eggs",
+        "star / stars",
+        "1 one rock / 2 two rocks / 3 three rocks",
+        "1 one ball / 2 two balls / 3 three balls",
+        "1 one star / 2 two stars / 3 three stars",
+        "1 one egg / 2 two eggs / 3 three eggs"
+      ],
+      "allExamples": [
+        "One man, two men, three men.",
+        "One woman, two women, three women.",
+        "One boy, two boys, three boys.",
+        "One kid, two kids, three kids.",
+        "One fish, two fish, three fish.",
+        "One book, two books, three books.",
+        "One photo, two photos, three photos.",
+        "One computer, two computers, three computers.",
+        "One zebra, two zebras, three zebras.",
+        "One house, two houses, three houses.",
+        "One dollar, two dollars, three dollars.",
+        "Three George Washingtons.",
+        "This is money.",
+        "This is food.",
+        "These are clothes.",
+        "This is a ball. These are balls.",
+        "These are rocks. This is a rock.",
+        "This is an egg. These are eggs.",
+        "This is a star. Stars.",
+        "One rock, two rocks, three rocks.",
+        "One ball, two balls, three balls.",
+        "One star, two stars, three stars.",
+        "One egg, two eggs, three eggs.",
+        "One woman and three babies.",
+        "Three starfish and water."
+      ],
+      "exampleCount": 25
+    },
+    {
+      "point": "Demonstrative Pronouns and 'be' Agreement: Singular ('This is...') vs. Plural ('These are...') and Questions ('What's this? / What is this?' vs. 'What are these?')",
+      "emphasis": "central",
+      "approxSecondsSpent": 240,
+      "timestamps": [
+        "04:04-04:26",
+        "04:50-05:08",
+        "05:36-05:59",
+        "06:20-06:41",
+        "07:04-07:36",
+        "08:06-08:23",
+        "09:08-09:27",
+        "09:54-10:06",
+        "11:13-12:05",
+        "12:56-13:14",
+        "15:52-17:42"
+      ],
+      "howTaught": "1) Models singular statement 'This is one dollar.' and question 'What's this?' / 'What is this?' with money and food. 2) Switches to plural question 'What are these?' and statement 'These are clothes.' for plural-only 'clothes'. 3) Directly contrasts singular and plural with physical objects held in left vs. right hands ('This is a ball' -> 'These are balls'; 'These are rocks' -> 'This is a rock'; 'This is an egg' -> 'These are eggs'). 4) Displays every question and answer sentence in large black serif text on white background. 5) Checks comprehension via yes/no inversions ('Is this food?', 'Are these rocks?').",
+      "formsContrasted": [
+        "What's this? vs. What is this?",
+        "What's this? vs. What are these?",
+        "This is a ball. vs. These are balls.",
+        "This is a rock. vs. These are rocks.",
+        "This is an egg. vs. These are eggs.",
+        "This is food / money. vs. These are clothes."
+      ],
+      "onScreenText": [
+        "This is one dollar.",
+        "Who is this? / This is George Washington.",
+        "What's this? / This is money.",
+        "What is this? / This is food.",
+        "And this is a glass of water.",
+        "What are these? / These are clothes.",
+        "What's this? / This is a ball. / These are balls.",
+        "What are these? / These are rocks. / This is a rock.",
+        "What's this? / This is an egg. / These are eggs.",
+        "What's this? / This is a star.",
+        "These are books for kids.",
+        "Who are these clothes for? / These are clothes for men / women / kids / boys / babies."
+      ],
+      "allExamples": [
+        "This is one dollar.",
+        "This is George Washington.",
+        "What's this? This is money.",
+        "What is this? This is food.",
+        "And this is a glass of water.",
+        "What are these? These are clothes.",
+        "These are clothes.",
+        "What's this? This is a ball.",
+        "These are balls.",
+        "What are these? These are rocks.",
+        "This is a rock.",
+        "What's this? This is an egg.",
+        "These are eggs.",
+        "What's this? This is a star.",
+        "This is a star, and this is a fish, and this is a starfish.",
+        "These are books for kids.",
+        "These are clothes for men.",
+        "These are clothes for women.",
+        "These are clothes for kids.",
+        "These are clothes for boys.",
+        "These are clothes for babies.",
+        "These are baby clothes.",
+        "These are clothes for dogs.",
+        "These are clothes for Naomi."
+      ],
+      "exampleCount": 24
+    },
+    {
+      "point": "Preposition 'for' (Intended User / Purpose) and Compound Noun Modifiers ('X for Y' -> 'Y X')",
+      "emphasis": "central",
+      "approxSecondsSpent": 215,
+      "timestamps": [
+        "15:29-19:04"
+      ],
+      "howTaught": "1) Opens with quad-image prompt 'Who are these for?' (white text over photos). 2) Introduces 'for' highlighted in red in 'Naomi is in a car for kids.' and 'These are books for kids.' 3) Drills 'Who are these clothes for?' across men, women, kids, girls, not boys, boys, babies, and dogs using full captioned Q&A slides. 4) Explicitly transforms 'clothes for babies' into 'baby clothes'. 5) Uses studio realia check with baby clothes ('Are these clothes for me? ... These are clothes for Naomi.'). 6) Repeats the same transformation with food: 'Who is this food for? -> This food is for Zed', 'food for birds', 'food for horses', then 'food for cats -> or cat food', 'food for dogs -> or dog food', 'baby food', and contrasts 'people food' vs. 'dog food'.",
+      "formsContrasted": [
+        "These are clothes for babies. -> These are baby clothes.",
+        "food for cats -> cat food",
+        "food for dogs -> dog food",
+        "clothes for girls vs. not clothes for boys",
+        "dog food vs. people food",
+        "Who are these clothes for? vs. Who is this food for?"
+      ],
+      "onScreenText": [
+        "Who are these for?",
+        "Naomi is in a car for kids.",
+        "These are books for kids.",
+        "Who are these clothes for? / for men! / These are clothes for men.",
+        "Who are these clothes for? / for women! / These are clothes for women.",
+        "Who are these clothes for? / for kids! / These are clothes for kids. / clothes for girls / These are not clothes for boys.",
+        "These are clothes for boys.",
+        "Who are these clothes for? / for babies! / These are clothes for babies. / baby clothes",
+        "clothes for dogs",
+        "food for birds",
+        "food for horses",
+        "food for cats / cat food",
+        "food for dogs / dog food",
+        "baby food",
+        "people food / dog food"
+      ],
+      "allExamples": [
+        "Who are these for?",
+        "Naomi is in a car for kids.",
+        "A car for kids.",
+        "These are books for kids.",
+        "Who are these clothes for? For men! These are clothes for men.",
+        "Who are these clothes for? For women! These are clothes for women.",
+        "Who are these clothes for? For kids! These are clothes for kids.",
+        "Well, clothes for girls. These are not clothes for boys.",
+        "These are clothes for boys.",
+        "Who are these clothes for? For babies! These are clothes for babies.",
+        "These are baby clothes.",
+        "These are clothes for dogs.",
+        "Who are these clothes for? Are these clothes for me? No, these are baby clothes.",
+        "These are clothes for Naomi.",
+        "Who is this food for? For Zed! This food is for Zed.",
+        "This is food for birds.",
+        "And this is food for horses.",
+        "And this is food for cats, or cat food.",
+        "A cat and cat food.",
+        "This is food for dogs, or dog food.",
+        "A dog and dog food.",
+        "This is baby food.",
+        "People food. Dog food."
+      ],
+      "exampleCount": 23
+    },
+    {
+      "point": "Negation with 'be' ('is not / are not / that's not / I'm not') and Yes/No Questions ('Is this...?', 'Are these...?', 'Are eggs...?')",
+      "emphasis": "major",
+      "approxSecondsSpent": 140,
+      "timestamps": [
+        "11:13-12:55",
+        "16:32-16:35",
+        "17:19-17:30"
+      ],
+      "howTaught": "1) Beth holds a rock and asks 'Is this food?', then shakes her head: 'No, this is not food. This is a rock. A rock is not food.' (reinforced by a photo of a man trying to bite a rock with a red X). 2) Holds eggs and asks 'Are these rocks?', negating: 'No, these are not rocks.', then asks 'What are these?' -> 'These are eggs.' -> 'Are eggs food?' -> 'Yes, eggs are food.' (followed by cooking/eating egg clips). 3) Baby Naomi puts toys in her mouth and the adult says 'No, baby, that's not food.' three times. 4) Ping-pong skit: Beth interrupts someone about to hit an egg with a paddle: 'No, no, no, that's not a ball! That's an egg!'. 5) Also used later in 'These are not clothes for boys.' and 'Are these clothes for me? ... I'm not a baby.'",
+      "formsContrasted": [
+        "This is food. -> Is this food? -> No, this is not food.",
+        "These are rocks. -> Are these rocks? -> No, these are not rocks.",
+        "Eggs are food. -> Are eggs food? -> Yes, eggs are food.",
+        "That's a ball. -> That's not a ball! That's an egg!",
+        "These are clothes for boys. vs. These are not clothes for boys.",
+        "I am a baby. -> I'm not a baby."
+      ],
+      "onScreenText": [
+        "Eggs are food.",
+        "These are not clothes for boys."
+      ],
+      "allExamples": [
+        "Is this food? No, this is not food.",
+        "A rock is not food.",
+        "Are these rocks? No, these are not rocks.",
+        "Are eggs food? Yes, eggs are food.",
+        "No, baby, that's not food.",
+        "No, no, no, that's not a ball! That's an egg!",
+        "These are not clothes for boys.",
+        "Are these clothes for me? No, these are baby clothes.",
+        "I'm not a baby."
+      ],
+      "exampleCount": 9
+    },
+    {
+      "point": "Conjunction 'and' Linking 2 or 3 Noun Phrases",
+      "emphasis": "major",
+      "approxSecondsSpent": 165,
+      "timestamps": [
+        "02:35-04:03",
+        "08:28-08:57",
+        "13:15-15:29"
+      ],
+      "howTaught": "Taught purely through repeated oral modeling over real-life photo/video scenes (and brief captions in the 'rock' section). Models two-item pairs ('Two boys and one fish') and three-item lists ('One boy, two girls, and one dog', 'Naomi and a cat and two rocks'), repeating every sentence twice.",
+      "formsContrasted": [
+        "A and B (two items) vs. A, B, and C / A and B and C (three items)"
+      ],
+      "onScreenText": [
+        "a rock and water",
+        "a bird and a rock",
+        "Naomi and a rock"
+      ],
+      "allExamples": [
+        "Two boys and one fish.",
+        "Two dogs and one doghouse.",
+        "Three kids and water.",
+        "Naomi and two dogs.",
+        "Naomi and two cats.",
+        "One boy, two girls, and one dog.",
+        "Three kids and one dog.",
+        "Two women and one car.",
+        "A photo of two birds and one birdhouse.",
+        "A rock and water.",
+        "A bird and a rock.",
+        "Naomi and a rock.",
+        "This is a star, and this is a fish, and this is a starfish.",
+        "Two girls and one ball.",
+        "Two women and clothes.",
+        "People and food.",
+        "One girl, and two boys, and three balls.",
+        "Three kids and three balls.",
+        "A starfish and a rock and water.",
+        "Naomi and a cat and two rocks.",
+        "A boy and a ball.",
+        "A woman and stars.",
+        "A starfish and rocks.",
+        "Money and a computer.",
+        "One woman and three babies.",
+        "Three starfish and water."
+      ],
+      "exampleCount": 26
+    },
+    {
+      "point": "Wh-Questions: 'Who is this?', 'Who is/are ... for?', and 'Where's / Where are ...?'",
+      "emphasis": "major",
+      "approxSecondsSpent": 115,
+      "timestamps": [
+        "04:14-04:26",
+        "12:08-12:12",
+        "13:25-13:31",
+        "15:30-17:55",
+        "19:05-19:47"
+      ],
+      "howTaught": "1) Contrasts 'Who is this?' (for people: George Washington, baby Naomi, Naomi) with 'What is this?' (for objects/substances). 2) Drills 'Who are these for?' / 'Who are these clothes for?' / 'Who is this food for?' in the 'for' unit with on-screen text. 3) Models 'Where's the [singular/mass]?' vs. 'Where are the [plural]?' during the live comprehension check with Naomi.",
+      "formsContrasted": [
+        "Who is this? vs. What is this?",
+        "Who is this food for? vs. Who are these clothes for?",
+        "Where's the [singular/mass]? vs. Where are the [plural]?"
+      ],
+      "onScreenText": [
+        "Who is this?",
+        "Who are these for?",
+        "Who are these clothes for?"
+      ],
+      "allExamples": [
+        "Who is this on the dollar? Who is this? This is George Washington.",
+        "Who is this? This is baby Naomi.",
+        "Who is this girl? Naomi. This is Naomi.",
+        "Who are these for?",
+        "Who are these clothes for?",
+        "Who is a baby? Naomi is a baby.",
+        "Who is this food for? For Zed!",
+        "Naomi, where's the food?",
+        "Where are the clothes?",
+        "Where's the glass of water?",
+        "Where's the rock?",
+        "Where are the eggs?",
+        "Where's the money?",
+        "Where's the ball?",
+        "Where's the star?",
+        "Where's the baby bird?"
+      ],
+      "exampleCount": 16
+    },
+    {
+      "point": "Indefinite Articles 'a / an' vs. Zero Article (Mass & Plural Nouns)",
+      "emphasis": "minor",
+      "approxSecondsSpent": 100,
+      "timestamps": [
+        "03:52-04:03",
+        "04:57-06:40",
+        "07:20-10:06",
+        "12:47-13:14"
+      ],
+      "howTaught": "Taught implicitly through consistent spoken and on-screen modeling: 'a' before consonant sounds ('a ball', 'a rock', 'a star', 'a starfish', 'a glass of water'), 'an' before vowel sound ('an egg'), and zero article before plural and mass nouns ('money', 'food', 'clothes', 'eggs').",
+      "formsContrasted": [
+        "a ball / a rock / a star vs. an egg",
+        "a glass of water / a photo of two birds vs. water / money / food / clothes"
+      ],
+      "onScreenText": [
+        "This is money.",
+        "This is food.",
+        "And this is a glass of water.",
+        "These are clothes.",
+        "This is a ball.",
+        "This is a rock.",
+        "This is an egg.",
+        "This is a star.",
+        "a rock and water",
+        "a bird and a rock",
+        "Naomi and a rock"
+      ],
+      "allExamples": [
+        "A photo of two birds and one birdhouse.",
+        "This is money.",
+        "This is food.",
+        "And this is a glass of water.",
+        "These are clothes.",
+        "This is a ball.",
+        "This is a rock.",
+        "This is an egg.",
+        "This is a star.",
+        "That's not a ball! That's an egg!",
+        "This is a star, and this is a fish, and this is a starfish.",
+        "Naomi is in a car for kids."
+      ],
+      "exampleCount": 12
+    },
+    {
+      "point": "Contractions with 'be' ('What's', 'That's', 'Here's', 'I'm', 'Where's')",
+      "emphasis": "incidental",
+      "approxSecondsSpent": 35,
+      "timestamps": [
+        "04:50",
+        "07:17",
+        "09:08",
+        "09:54",
+        "12:20-12:54",
+        "15:15",
+        "17:28",
+        "19:08-19:40"
+      ],
+      "howTaught": "Not explicitly explained or contrasted in a grammar table, though both 'What's this?' and 'What is this?' appear in speech and on-screen text; other contractions ('That's', 'Here's', 'I'm', 'Where's') occur naturally in speech and in one cartoon speech bubble ('I'm a starfish!').",
+      "formsContrasted": [
+        "What's this? vs. What is this?"
+      ],
+      "onScreenText": [
+        "What's this?",
+        "What is this?",
+        "I'm a starfish!"
+      ],
+      "allExamples": [
+        "What's this?",
+        "What is this?",
+        "No, baby, that's not food.",
+        "Here's a man.",
+        "Here's a dog.",
+        "No, no, no, that's not a ball! That's an egg!",
+        "I'm a starfish!",
+        "I'm not a baby.",
+        "Naomi, where's the food?"
+      ],
+      "exampleCount": 9
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "hello",
+      "firstAt": "00:04",
+      "howShown": "Beth waves; text 'Hello!'",
+      "timesSaid": 1,
+      "newOrReview": "review"
+    },
+    {
+      "word": "one (1)",
+      "firstAt": "00:07",
+      "howShown": "Fingers, text 'one 1', counting slides, real objects",
+      "timesSaid": 40,
+      "newOrReview": "new"
+    },
+    {
+      "word": "two (2)",
+      "firstAt": "00:08",
+      "howShown": "Fingers, text 'two 2', counting slides, real objects",
+      "timesSaid": 39,
+      "newOrReview": "new"
+    },
+    {
+      "word": "three (3)",
+      "firstAt": "00:09",
+      "howShown": "Fingers, text 'three 3', mouth close-up, counting slides",
+      "timesSaid": 37,
+      "newOrReview": "new"
+    },
+    {
+      "word": "this / that / these / those / the",
+      "firstAt": "00:46",
+      "howShown": "On-screen pronunciation list under pink 'th [ð]' and in sentence captions",
+      "timesSaid": 1,
+      "newOrReview": "review"
+    },
+    {
+      "word": "Beth",
+      "firstAt": "00:56",
+      "howShown": "On-screen under purple 'th [θ]' during pronunciation drill",
+      "timesSaid": 2,
+      "newOrReview": "review"
+    },
+    {
+      "word": "man / men",
+      "firstAt": "01:07",
+      "howShown": "Counting slide (illustrations + text 'one man / two men / three men') and toy man",
+      "timesSaid": 6,
+      "newOrReview": "review"
+    },
+    {
+      "word": "woman / women",
+      "firstAt": "01:17",
+      "howShown": "Counting slide, video clips, clothes flatlay",
+      "timesSaid": 13,
+      "newOrReview": "review"
+    },
+    {
+      "word": "boy / boys",
+      "firstAt": "01:27",
+      "howShown": "Counting slide, video clips, clothes flatlay",
+      "timesSaid": 13,
+      "newOrReview": "review"
+    },
+    {
+      "word": "kid / kids",
+      "firstAt": "01:36",
+      "howShown": "Counting slide, pool/field/picnic clips, toy car, books, clothes",
+      "timesSaid": 23,
+      "newOrReview": "review"
+    },
+    {
+      "word": "fish",
+      "firstAt": "01:44",
+      "howShown": "Counting slide, boys holding fish, green fish graphic in starfish explanation",
+      "timesSaid": 6,
+      "newOrReview": "review"
+    },
+    {
+      "word": "book / books",
+      "firstAt": "01:52",
+      "howShown": "Real stacked books with text; bookshelf of kids' books",
+      "timesSaid": 6,
+      "newOrReview": "review"
+    },
+    {
+      "word": "photo / photos",
+      "firstAt": "02:01",
+      "howShown": "Polaroid-style photos on wood, camera icon",
+      "timesSaid": 5,
+      "newOrReview": "review"
+    },
+    {
+      "word": "computer / computers",
+      "firstAt": "02:10",
+      "howShown": "Laptop/desktop graphics, laptop next to cash",
+      "timesSaid": 5,
+      "newOrReview": "review"
+    },
+    {
+      "word": "zebra / zebras",
+      "firstAt": "02:19",
+      "howShown": "Counting slide with zebra cutouts",
+      "timesSaid": 3,
+      "newOrReview": "review"
+    },
+    {
+      "word": "house / houses",
+      "firstAt": "02:28",
+      "howShown": "Counting slide with house illustrations",
+      "timesSaid": 3,
+      "newOrReview": "review"
+    },
+    {
+      "word": "dog / dogs",
+      "firstAt": "02:45",
+      "howShown": "Puppies in doghouse, dogs with Naomi, field clip, toy dog, dog hoodies, dog food",
+      "timesSaid": 16,
+      "newOrReview": "review"
+    },
+    {
+      "word": "doghouse",
+      "firstAt": "02:46",
+      "howShown": "Red wooden doghouse in video clip",
+      "timesSaid": 2,
+      "newOrReview": "review"
+    },
+    {
+      "word": "water / glass of water",
+      "firstAt": "02:54",
+      "howShown": "Swimming pool, Beth drinking glass of water, ocean/beach waves, tray check",
+      "timesSaid": 14,
+      "newOrReview": "review"
+    },
+    {
+      "word": "Naomi",
+      "firstAt": "03:02",
+      "howShown": "Video clips of toddler Naomi with dogs, cats, rock, soccer ball, toy car, and live floor check",
+      "timesSaid": 20,
+      "newOrReview": "review"
+    },
+    {
+      "word": "cat / cats",
+      "firstAt": "03:15",
+      "howShown": "Video clips of cats with Naomi, cat graphic, cat eating kibble",
+      "timesSaid": 9,
+      "newOrReview": "review"
+    },
+    {
+      "word": "girl / girls",
+      "firstAt": "03:28",
+      "howShown": "Video clips of girls in field, playing soccer, picnic, girls' clothes",
+      "timesSaid": 6,
+      "newOrReview": "review"
+    },
+    {
+      "word": "car",
+      "firstAt": "03:43",
+      "howShown": "Blue convertible car; Naomi's toy car",
+      "timesSaid": 5,
+      "newOrReview": "review"
+    },
+    {
+      "word": "bird / birds",
+      "firstAt": "03:53",
+      "howShown": "Photo of two bluebirds, puffin on rock, finch eating birdseed",
+      "timesSaid": 6,
+      "newOrReview": "review"
+    },
+    {
+      "word": "birdhouse",
+      "firstAt": "03:55",
+      "howShown": "Wooden birdhouse in photo",
+      "timesSaid": 2,
+      "newOrReview": "review"
+    },
+    {
+      "word": "dollar / dollars",
+      "firstAt": "04:05",
+      "howShown": "Beth holds 1, 2, 3 one-dollar bills; ATM cash with text 'dollars $'",
+      "timesSaid": 11,
+      "newOrReview": "new"
+    },
+    {
+      "word": "George Washington",
+      "firstAt": "04:21",
+      "howShown": "Beth points to portrait on $1 bill; text 'This is George Washington.'",
+      "timesSaid": 3,
+      "newOrReview": "new"
+    },
+    {
+      "word": "money",
+      "firstAt": "04:57",
+      "howShown": "Beth holds bills and coins; stock clips of global cash/coins; tabletop realia; tray",
+      "timesSaid": 20,
+      "newOrReview": "new"
+    },
+    {
+      "word": "food",
+      "firstAt": "05:40",
+      "howShown": "Beth eats from rice/stew bowl; 4 food collages; tabletop realia; eggs/pet/baby/people food; tray",
+      "timesSaid": 47,
+      "newOrReview": "new"
+    },
+    {
+      "word": "clothes",
+      "firstAt": "06:23",
+      "howShown": "Beth holds folded pile and pink blouse; clothing racks; closet; tabletop realia; men/women/kids/babies/dogs clothes; tray",
+      "timesSaid": 41,
+      "newOrReview": "new"
+    },
+    {
+      "word": "ball / balls",
+      "firstAt": "07:20",
+      "howShown": "Beth holds yellow smiley ball and pink ball; sports/bouncing ball clips; tabletop; counting slide; soccer/picnic clips; tray",
+      "timesSaid": 29,
+      "newOrReview": "new"
+    },
+    {
+      "word": "rock / rocks",
+      "firstAt": "08:10",
+      "howShown": "Beth holds two rocks; beach/puffin/Naomi clips; tabletop; counting slide; starfish/cat clips; tray",
+      "timesSaid": 29,
+      "newOrReview": "new"
+    },
+    {
+      "word": "egg / eggs",
+      "firstAt": "09:12",
+      "howShown": "Beth holds 1 brown and 2 white eggs; spinning/cracking/basket clips; tabletop; counting slide; frying eggs; ping-pong joke; tray",
+      "timesSaid": 25,
+      "newOrReview": "new"
+    },
+    {
+      "word": "star / stars",
+      "firstAt": "09:57",
+      "howShown": "Beth holds silver cutout star; star graphic/lights/night sky; tabletop; counting slide; gold star graphic; lanterns; tray",
+      "timesSaid": 21,
+      "newOrReview": "new"
+    },
+    {
+      "word": "starfish",
+      "firstAt": "13:04",
+      "howShown": "Orange starfish graphic above Beth's hand; beach/sand/ocean clips; cartoon starfish",
+      "timesSaid": 14,
+      "newOrReview": "new"
+    },
+    {
+      "word": "people",
+      "firstAt": "13:42",
+      "howShown": "Family eating dinner around a table; plate of chicken/rice ('people food')",
+      "timesSaid": 5,
+      "newOrReview": "review"
+    },
+    {
+      "word": "baby / babies",
+      "firstAt": "15:07",
+      "howShown": "Triplets in highchairs; baby clothes flatlays; baby food; baby Naomi; baby bird",
+      "timesSaid": 23,
+      "newOrReview": "review"
+    },
+    {
+      "word": "for",
+      "firstAt": "15:31",
+      "howShown": "Red highlighted text in captions ('for kids'), Q&A slides for clothes and food",
+      "timesSaid": 29,
+      "newOrReview": "new"
+    },
+    {
+      "word": "Zed",
+      "firstAt": "17:46",
+      "howShown": "Green parrot eating from glass bowl",
+      "timesSaid": 3,
+      "newOrReview": "review"
+    },
+    {
+      "word": "horse / horses",
+      "firstAt": "18:06",
+      "howShown": "White horse eating hay",
+      "timesSaid": 2,
+      "newOrReview": "review"
+    },
+    {
+      "word": "baby clothes",
+      "firstAt": "16:53",
+      "howShown": "Baby clothing flatlay with text 'baby clothes'; Beth holding baby outfits",
+      "timesSaid": 7,
+      "newOrReview": "new"
+    },
+    {
+      "word": "cat food",
+      "firstAt": "18:16",
+      "howShown": "Canned food with cat; tabby cat eating kibble",
+      "timesSaid": 4,
+      "newOrReview": "new"
+    },
+    {
+      "word": "dog food",
+      "firstAt": "18:31",
+      "howShown": "Kibble pouring into bowl; terrier eating from bowl; split screen",
+      "timesSaid": 5,
+      "newOrReview": "new"
+    },
+    {
+      "word": "baby food",
+      "firstAt": "18:41",
+      "howShown": "Jars and bowls of puree with baby; wooden letter blocks 'BABY FOOD'",
+      "timesSaid": 6,
+      "newOrReview": "new"
+    },
+    {
+      "word": "people food",
+      "firstAt": "18:56",
+      "howShown": "Plate of chicken, rice, and cucumber/tomato salad; split screen vs. dog food",
+      "timesSaid": 2,
+      "newOrReview": "new"
+    },
+    {
+      "word": "baby bird",
+      "firstAt": "19:40",
+      "howShown": "Yellow toy chick on wooden tray",
+      "timesSaid": 1,
+      "newOrReview": "review"
+    }
+  ],
+  "questionAnswerPatterns": [
+    {
+      "question": "Who is this (on the dollar / girl)?",
+      "answers": [
+        "This is George Washington.",
+        "This is baby Naomi.",
+        "Naomi. This is Naomi."
+      ],
+      "timestamps": [
+        "04:14-04:26",
+        "12:08-12:12",
+        "13:25-13:31"
+      ]
+    },
+    {
+      "question": "What's this? / What is this?",
+      "answers": [
+        "This is money.",
+        "This is food.",
+        "This is a ball.",
+        "This is an egg.",
+        "This is a star."
+      ],
+      "timestamps": [
+        "04:50-05:08",
+        "05:36-05:45",
+        "07:17-07:23",
+        "09:08-09:16",
+        "09:54-10:05"
+      ]
+    },
+    {
+      "question": "What are these?",
+      "answers": [
+        "These are clothes.",
+        "These are rocks.",
+        "These are eggs."
+      ],
+      "timestamps": [
+        "06:20-06:40",
+        "08:07-08:13",
+        "11:36-11:42"
+      ]
+    },
+    {
+      "question": "Is this food?",
+      "answers": [
+        "No, this is not food. This is a rock. A rock is not food."
+      ],
+      "timestamps": [
+        "11:14-11:27"
+      ]
+    },
+    {
+      "question": "Are these rocks?",
+      "answers": [
+        "No, these are not rocks."
+      ],
+      "timestamps": [
+        "11:28-11:35"
+      ]
+    },
+    {
+      "question": "Are eggs food?",
+      "answers": [
+        "Yes, eggs are food."
+      ],
+      "timestamps": [
+        "11:44-11:55"
+      ]
+    },
+    {
+      "question": "Who are these (clothes) for?",
+      "answers": [
+        "For men! These are clothes for men.",
+        "For women! These are clothes for women.",
+        "For kids! These are clothes for kids.",
+        "For babies! These are clothes for babies.",
+        "No, these are baby clothes. These are clothes for Naomi."
+      ],
+      "timestamps": [
+        "15:30-15:34",
+        "16:03-16:12",
+        "16:13-16:20",
+        "16:21-16:31",
+        "16:43-16:51",
+        "17:15-17:42"
+      ]
+    },
+    {
+      "question": "Are these clothes for me?",
+      "answers": [
+        "No, these are baby clothes."
+      ],
+      "timestamps": [
+        "17:19-17:26"
+      ]
+    },
+    {
+      "question": "Who is a baby?",
+      "answers": [
+        "Naomi is a baby."
+      ],
+      "timestamps": [
+        "17:31-17:35"
+      ]
+    },
+    {
+      "question": "Who is this food for?",
+      "answers": [
+        "For Zed! This food is for Zed."
+      ],
+      "timestamps": [
+        "17:43-17:55"
+      ]
+    },
+    {
+      "question": "Where's the [food / glass of water / rock / money / ball / star / baby bird]? / Where are the [clothes / eggs]?",
+      "answers": [
+        "Non-verbal pointing/picking up by Naomi + adult confirmation ('Right! / Yeah! / Good! / That's right!')."
+      ],
+      "timestamps": [
+        "19:07-19:47"
+      ]
+    }
+  ],
+  "practiceAndChecks": [
+    {
+      "at": "04:14",
+      "prompt": "Beth points to the $1 bill and asks: 'Who is this on the dollar? Who is this?' (brief pause)",
+      "expectedAnswer": "This is George Washington.",
+      "type": "identification question with pause"
+    },
+    {
+      "at": "04:50",
+      "prompt": "Beth fans money and asks: 'What's this? What's this?' (pause)",
+      "expectedAnswer": "This is money.",
+      "type": "identification question with pause"
+    },
+    {
+      "at": "05:36",
+      "prompt": "Beth points to her food bowl: 'What is this?' (pause)",
+      "expectedAnswer": "This is food.",
+      "type": "identification question with pause"
+    },
+    {
+      "at": "06:16",
+      "prompt": "Tabletop pointing check: points to cash/coins, then bowl.",
+      "expectedAnswer": "Money, food.",
+      "type": "cumulative visual recall"
+    },
+    {
+      "at": "06:20",
+      "prompt": "Beth holds clothes and asks: 'What are these?' (pause)",
+      "expectedAnswer": "These are clothes.",
+      "type": "identification question with pause"
+    },
+    {
+      "at": "07:12",
+      "prompt": "Tabletop pointing check across 3 items.",
+      "expectedAnswer": "Money, food, clothes.",
+      "type": "cumulative visual recall"
+    },
+    {
+      "at": "07:17",
+      "prompt": "Beth holds yellow ball and asks: 'What's this?' (pause)",
+      "expectedAnswer": "This is a ball.",
+      "type": "identification question with pause"
+    },
+    {
+      "at": "07:59",
+      "prompt": "Tabletop pointing check across 4 items.",
+      "expectedAnswer": "Food, money, clothes, ball.",
+      "type": "cumulative visual recall"
+    },
+    {
+      "at": "08:07",
+      "prompt": "Beth holds two rocks and asks: 'What are these?' (pause)",
+      "expectedAnswer": "These are rocks.",
+      "type": "identification question with pause"
+    },
+    {
+      "at": "08:58",
+      "prompt": "Tabletop pointing check across 5 items.",
+      "expectedAnswer": "Money, food, rock, clothes, ball.",
+      "type": "cumulative visual recall"
+    },
+    {
+      "at": "09:08",
+      "prompt": "Beth holds brown egg and asks: 'What's this?' (pause)",
+      "expectedAnswer": "This is an egg.",
+      "type": "identification question with pause"
+    },
+    {
+      "at": "09:42",
+      "prompt": "Tabletop pointing check across 6 items.",
+      "expectedAnswer": "Rock, food, egg, money, ball, clothes.",
+      "type": "cumulative visual recall"
+    },
+    {
+      "at": "09:54",
+      "prompt": "Beth holds silver star and asks: 'What's this?' (pause)",
+      "expectedAnswer": "This is a star.",
+      "type": "identification question with pause"
+    },
+    {
+      "at": "10:27",
+      "prompt": "Tabletop pointing check across all 7 items.",
+      "expectedAnswer": "Ball, clothes, money, egg, food, star, rock.",
+      "type": "cumulative visual recall"
+    },
+    {
+      "at": "11:14",
+      "prompt": "Beth holds rock and asks: 'Is this food? Is this food?' (pause)",
+      "expectedAnswer": "No, this is not food. This is a rock.",
+      "type": "yes/no negation check"
+    },
+    {
+      "at": "11:28",
+      "prompt": "Beth holds eggs and asks: 'Are these rocks?' (pause) -> 'What are these?' -> 'Are eggs food?'",
+      "expectedAnswer": "No, these are not rocks. / These are eggs. / Yes, eggs are food.",
+      "type": "yes/no and wh- question check"
+    },
+    {
+      "at": "12:08",
+      "prompt": "Adult with baby holding fish: 'Who is this?'",
+      "expectedAnswer": "This is baby Naomi.",
+      "type": "identification question"
+    },
+    {
+      "at": "13:25",
+      "prompt": "Pink arrow points to toddler with ball: 'Who is this girl?'",
+      "expectedAnswer": "Naomi. This is Naomi.",
+      "type": "identification check"
+    },
+    {
+      "at": "15:30",
+      "prompt": "Quad image of baby/pet food and kids/adult clothes: 'Who are these for?'",
+      "expectedAnswer": "Open prompt leading into 'for' examples.",
+      "type": "prediction / lead-in question"
+    },
+    {
+      "at": "16:03",
+      "prompt": "Flatlays/racks of clothing: 'Who are these clothes for?' (repeated at 16:03, 16:13, 16:21, 16:43 with pauses)",
+      "expectedAnswer": "For men! / For women! / For kids! / For babies!",
+      "type": "picture-based classification check"
+    },
+    {
+      "at": "17:15",
+      "prompt": "Beth holds baby clothes: 'Who are these clothes for? Are these clothes for me?' -> 'Who is a baby?'",
+      "expectedAnswer": "No, these are baby clothes. / Naomi is a baby. These are clothes for Naomi.",
+      "type": "critical thinking / negation check"
+    },
+    {
+      "at": "17:43",
+      "prompt": "Red arrow points to glass food bowl: 'Who is this food for?'",
+      "expectedAnswer": "For Zed! This food is for Zed.",
+      "type": "prediction / reveal check"
+    },
+    {
+      "at": "19:07",
+      "prompt": "Live floor check with Naomi: 'Naomi, where's the food? / Where are the clothes? / Where's the glass of water? / Where's the rock? / Where are the eggs? / Where's the money? / Where's the ball? / Where's the star? / Where's the baby bird?'",
+      "expectedAnswer": "Pointing to / selecting the correct object out of 9 items on/near the tray.",
+      "type": "live receptive comprehension check"
+    }
+  ],
+  "reviewOfEarlierLessons": [
+    "00:04-00:10: Explicit greeting 'Hello!' and flashback clips labeled 'Lesson 1', 'Lesson 2', 'Lesson 3' showing Beth holding 1, 2, and 3 fingers.",
+    "00:46-00:57: Pronunciation review of 'this, that, these, those, the' and Beth's own name.",
+    "01:05-02:35: Counting 1-3 review of 10 previously taught nouns (man, woman, boy, kid, fish, book, photo, computer, zebra, house).",
+    "02:35-04:03: Scene descriptions recycling earlier vocabulary: dog, doghouse, water, Naomi, cat, girl, car, bird, birdhouse.",
+    "04:14-04:26, 12:08, 13:25: Recycling 'Who is this?' and 'This is [name]'.",
+    "13:15-15:29: Mixed review scenes bringing back 'people', 'babies', 'computer', 'water', 'cat', 'Naomi'.",
+    "17:43-18:10: Recycling pet parrot 'Zed', 'birds', and 'horses'."
+  ],
+  "humorAndStory": [
+    "04:41-04:49: Beth jokes 'Three George Washingtons' about three $1 bills, followed by a sudden dramatic zoom and orchestral music montage on a $100 bill (Benjamin Franklin).",
+    "06:09: Playful 'Mmm, food.' voiceover over burger photos.",
+    "11:22-11:27: Inset comic photo of a man opening his mouth wide to bite a giant rock, stamped with a red X ('A rock is not food.').",
+    "12:06-12:45: Mini-story / recurring gag with Baby Naomi trying to eat a toy fish, toy man, and toy dog while the adult gently pulls each away saying 'No, baby, that's not food.'",
+    "12:46-12:55: Ping-pong skit where a player holds an egg instead of a ping-pong ball over a paddle while Beth cries 'No, no, no, that's not a ball! That's an egg!'",
+    "15:13-15:20: Cute smiling pink cartoon starfish exclaiming 'I'm a starfish!'",
+    "17:02: Warm reaction 'Baby clothes. Aww, baby clothes.'",
+    "17:06-17:14: Surprising/funny montage of dogs in hoodies ('These are clothes for dogs. What? Clothes for dogs?').",
+    "17:20-17:35: Beth playfully holding tiny pink baby clothes up to herself ('Are these clothes for me? ... I'm not a baby.').",
+    "19:05-19:47: Real-life closing story/check with toddler Naomi identifying items on a tray and hugging the yellow toy chick at the end."
+  ],
+  "uncertain": [
+    "Exact spoken repetition counts (timesSaid) for high-frequency words like 'one', 'two', 'three', 'food', 'clothes', 'baby/babies', and 'for' include rapid montage voiceovers and may vary by 1-2 occurrences.",
+    "The narrator voiceover in the stock photo/video montage segments (e.g., 01:07-04:03, 05:09-05:32, 06:00-06:15, etc.) sounds like Beth on a different microphone setup, though it is not on-camera so the speaker identity is not 100% visually verified.",
+    "In the two live segments with Baby Naomi (12:06-12:45 and 19:05-19:47), the adult holding/prompting Naomi is off-face; the voice and brown ring at 12:06 closely match Beth, but this cannot be confirmed from face alone.",
+    "Which specific words were introduced in Lesson 1 vs. Lesson 2 vs. Lesson 3 cannot be verified solely from this video beyond their use here as unmarked review vocabulary and the brief 'Lesson 1/2/3' title flashcards at 00:07-00:10."
+  ]
+}

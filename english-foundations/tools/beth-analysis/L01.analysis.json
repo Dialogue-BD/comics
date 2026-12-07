@@ -1,0 +1,1303 @@
+{
+  "lessonId": "L01",
+  "youtubeId": "IwM7h9QFvas",
+  "model": "gemini-4-hydrogen",
+  "fps": 1.0,
+  "analyzedAt": "2026-12-07T19:24:15Z",
+  "usage": {
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 5239
+      },
+      {
+        "modality": "video",
+        "tokens": 85459
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 14475
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 90698,
+    "total_output_tokens": 14475,
+    "total_thought_tokens": 8593,
+    "total_tokens": 113766,
+    "total_tool_use_tokens": 0,
+    "initial_input_tokens": 90698
+  },
+  "title": "Lesson 1 (Easy English by English with Beth)",
+  "durationSeconds": 846,
+  "oneParagraphSummary": "In Lesson 1 of Easy English, Beth introduces basic greetings and self-introductions ('Hi, I'm Beth', 'This is Andrew/Naomi'), explicitly teaches contractions ('I am → I'm', 'What is → What's', 'Where is → Where's') with animated text, models the voiced 'th' [ð] sound for 'this', and introduces eight core nouns ('man', 'woman', 'dog', 'cat', 'car', 'house', 'phone/telephone', 'computer') plus the compound noun 'doghouse' through real objects, figurines, multiple diverse photos/video clips, and cumulative pointing reviews. She checks comprehension of 'Where's the...?' and 'here' with both adult co-host Andrew and toddler Naomi, then teaches the conjunction 'and' first with table props and then across extensive real-world family and stock video clips before closing with a playful 'Where's Naomi?' game and goodbye.",
+  "segments": [
+    {
+      "start": "00:00",
+      "end": "00:50",
+      "name": "Opening, Greetings & Self/Other Introductions",
+      "purpose": "Open Lesson 1, introduce greetings ('Hi', 'Hello'), model 'I am / I'm' with animated contraction, and introduce introducing others with 'This is [Name]'.",
+      "language": [
+        "Lesson one",
+        "Hi",
+        "I'm Beth",
+        "I am",
+        "I'm",
+        "Hi, I'm Beth",
+        "Hello, I'm Andrew",
+        "I'm Beth, and this is Andrew",
+        "I'm Beth, and this is Naomi",
+        "This is Naomi"
+      ],
+      "exactUtterances": [
+        "Lesson one.",
+        "Hi. I'm Beth.",
+        "I'm Beth.",
+        "I'm Beth.",
+        "I am. I'm.",
+        "Hi, I'm Beth.",
+        "Hi, I'm Beth.",
+        "Hello, I'm Andrew.",
+        "I'm Beth, and this is Andrew.",
+        "I'm Beth, and this is Naomi.",
+        "This is Naomi."
+      ],
+      "visuals": "White background; on-screen text 'Lesson 1'; Beth wearing 'Beth' nametag; animated text 'I am' morphing into 'I'm'; on-screen text 'Hi, I'm Beth.'; Andrew wearing 'Andrew' nametag shaking hands with Beth; black background clip of Beth holding toddler Naomi with on-screen text 'I'm Beth, and this is Naomi.'",
+      "teachingMoves": [
+        "Hold up 1 finger for 'Lesson 1' and wave for 'Hi'.",
+        "Point to self and nametag repeatedly for 'I'm Beth'.",
+        "Show animated full-to-contracted form 'I am → I'm' on screen while speaking slowly.",
+        "Role-play greeting and handshake with Andrew.",
+        "Model third-person introduction gesture (open palm toward Andrew, pointing toward Naomi)."
+      ]
+    },
+    {
+      "start": "00:50",
+      "end": "01:17",
+      "name": "Demonstrative 'this' & Voiced 'th' [ð] Pronunciation",
+      "purpose": "Isolate the demonstrative word 'this' with physical pointing and explicitly teach the voiced interdental fricative [ð] mouth position.",
+      "language": [
+        "this",
+        "th [ð]"
+      ],
+      "exactUtterances": [
+        "this, this, this, this, this, this, this",
+        "[ð], [ð], [ð], this, this, [ð]"
+      ],
+      "visuals": "Overhead shot of blue table with laptop, toy dog, tripod, toy house, toy car, phone, and toy cat; picture-in-picture box of Beth pointing downward; large centered text 'this'; extreme close-up of Beth's mouth and eyes with on-screen text 'th [ð]' showing tongue between teeth.",
+      "teachingMoves": [
+        "Point to seven different objects on the table while repeating 'this' seven times.",
+        "Zoom in on mouth to visually demonstrate tongue placement between teeth and voicing for [ð]."
+      ]
+    },
+    {
+      "start": "01:17",
+      "end": "01:50",
+      "name": "Question Word 'What' & Contraction 'What is / What's'",
+      "purpose": "Introduce asking 'What is this?' / 'What's this?' using an unfamiliar prop and explicitly contrast full vs. contracted forms.",
+      "language": [
+        "What is this?",
+        "What is",
+        "What's",
+        "I am",
+        "I'm",
+        "What's this?"
+      ],
+      "exactUtterances": [
+        "What is this?",
+        "What is this?",
+        "What is. What's.",
+        "I am. I'm.",
+        "What is. What's.",
+        "What's this?",
+        "What is this?",
+        "What's this?",
+        "What's this?"
+      ],
+      "visuals": "Beth holding a small black flexible tripod, pointing and shrugging with puzzled expressions; on-screen text 'What is this?', animated 'What is → What's', review animation 'I am → I'm', repeat 'What is → What's', and 'What's this?'",
+      "teachingMoves": [
+        "Use a confusing/unidentifiable prop (mini-tripod) and exaggerated puzzled facial expressions to convey the meaning of 'What'.",
+        "Animate 'What is → What's' and immediately compare it with previously learned 'I am → I'm'.",
+        "Alternate 'What's this?' and 'What is this?' to reinforce equivalence."
+      ]
+    },
+    {
+      "start": "01:50",
+      "end": "02:29",
+      "name": "Target Noun 1: 'man'",
+      "purpose": "Teach the noun 'man' using 'This is a man.', diverse human photos, and Andrew's self-identification 'I'm a man.'",
+      "language": [
+        "What's this?",
+        "This is a man.",
+        "man",
+        "I'm a man."
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is a man.",
+        "This is a man.",
+        "man, man.",
+        "This is a man.",
+        "man, man.",
+        "man, man.",
+        "man, man.",
+        "I'm a man.",
+        "I'm a man."
+      ],
+      "visuals": "Beth holding toy man figurine with text 'What's this?' then 'This is a man.'; 3 real photos of diverse adult men (older bearded man, young Black man, middle-aged smiling man) each labeled 'man'; Andrew pointing to himself with both hands saying 'I'm a man.'",
+      "teachingMoves": [
+        "Ask 'What's this?' with a brief pause before answering 'This is a man.'",
+        "Isolate the noun 'man' twice, then repeat the full sentence.",
+        "Show 3 diverse real-world photos, repeating the word twice per photo.",
+        "Have Andrew apply the noun to himself ('I'm a man.')."
+      ]
+    },
+    {
+      "start": "02:29",
+      "end": "03:33",
+      "name": "Target Noun 2: 'woman' & Person Identity Practice",
+      "purpose": "Teach 'woman', apply it to Beth, contrast 'man' and 'woman' on the table, and practice 1st- and 3rd-person identification with Andrew.",
+      "language": [
+        "What's this?",
+        "This is a woman.",
+        "woman",
+        "I'm a woman.",
+        "man",
+        "This is Andrew.",
+        "Andrew is a man.",
+        "This is Beth.",
+        "Beth is a woman.",
+        "I'm a man."
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is a woman.",
+        "This is a woman.",
+        "woman, woman.",
+        "This is a woman.",
+        "woman, woman.",
+        "woman, woman.",
+        "woman, woman.",
+        "I'm a woman.",
+        "I'm a woman.",
+        "I'm a woman.",
+        "man, woman.",
+        "This is Andrew. Andrew is a man.",
+        "This is Beth. Beth is a woman.",
+        "I'm a man.",
+        "I'm a woman."
+      ],
+      "visuals": "Beth holding toy woman figurine with text 'What's this?' and 'This is a woman.'; 3 photos of diverse adult women (young Black woman in yellow polka-dot top, young brunette in pink shirt, older woman outdoors) labeled 'woman'; Beth pointing to herself; overhead table view pointing to figurines; two-shot of Andrew and Beth.",
+      "teachingMoves": [
+        "Follow exact intro cycle: 'What's this?' -> 'This is a woman.' (x2) -> 'woman' (x2) -> 'This is a woman.' -> 3 photos (x2 each) -> 'I'm a woman.' (x3).",
+        "Do first cumulative table review pointing at 'man' and 'woman'.",
+        "Model third-person statements ('This is Andrew. Andrew is a man.', 'This is Beth. Beth is a woman.') paired with first-person statements."
+      ]
+    },
+    {
+      "start": "03:34",
+      "end": "04:08",
+      "name": "Target Noun 3: 'dog' & Cumulative Review",
+      "purpose": "Teach the noun 'dog' and review 'woman, man, dog'.",
+      "language": [
+        "What's this?",
+        "This is a dog.",
+        "dog",
+        "woman",
+        "man"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is a dog.",
+        "dog, dog.",
+        "This is a dog.",
+        "dog.",
+        "dog, dog.",
+        "dog, dog.",
+        "dog, dog.",
+        "woman, man, dog."
+      ],
+      "visuals": "Beth holding toy dog figurine with text 'What's this?' and 'This is a dog.'; 3 video clips of real dogs (golden retriever on chair, puppy running on grass barking, brown/black shepherd barking) labeled 'dog'; overhead table view with 3 figurines.",
+      "teachingMoves": [
+        "Introduce toy dog with 'What's this?' -> 'This is a dog.'",
+        "Reinforce with 3 real video clips including natural barking audio.",
+        "Review all 3 items on table in varied order ('woman, man, dog')."
+      ]
+    },
+    {
+      "start": "04:08",
+      "end": "04:45",
+      "name": "Target Noun 4: 'cat' & Cumulative Review",
+      "purpose": "Teach the noun 'cat' and review 'dog, man, woman, cat'.",
+      "language": [
+        "What's this?",
+        "This is a cat.",
+        "cat",
+        "dog",
+        "man",
+        "woman"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is a cat.",
+        "This is a cat.",
+        "cat, cat.",
+        "This is a cat.",
+        "cat, cat.",
+        "cat, cat.",
+        "cat, cat.",
+        "dog, man, woman, cat."
+      ],
+      "visuals": "Beth holding fluffy white plush cat with text 'What's this?' and 'This is a cat.'; 3 video clips of real cats (tabby lying down, orange-and-white cat in grass, gray cat lying on floor) with meowing audio, labeled 'cat'; overhead table view with 4 items.",
+      "teachingMoves": [
+        "Follow presentation cycle with plush prop and 3 real cat clips with audio.",
+        "Review all 4 items on table ('dog, man, woman, cat')."
+      ]
+    },
+    {
+      "start": "04:45",
+      "end": "05:26",
+      "name": "Target Noun 5: 'car' & Cumulative Review",
+      "purpose": "Teach the noun 'car' and review 'cat, woman, man, dog, car'.",
+      "language": [
+        "What's this?",
+        "This is a car.",
+        "car",
+        "cat",
+        "woman",
+        "man",
+        "dog"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "What's this?",
+        "This is a car.",
+        "car, car.",
+        "This is a car.",
+        "car, car.",
+        "car, car.",
+        "car, car.",
+        "cat, woman, man, dog, car."
+      ],
+      "visuals": "Beth holding silver toy car with text 'What's this?' and 'This is a car.'; 1 animated cartoon of a woman driving a red car in a desert plus 2 real video clips (blue vintage Volvo driving, white sports car turning and honking), labeled 'car'; overhead table view with 5 items.",
+      "teachingMoves": [
+        "Ask 'What's this?' twice before revealing 'This is a car.'",
+        "Show cartoon and real video clips with engine/horn sounds.",
+        "Review all 5 items on table."
+      ]
+    },
+    {
+      "start": "05:26",
+      "end": "06:07",
+      "name": "Target Noun 6: 'house' & Cumulative Review",
+      "purpose": "Teach the noun 'house' and review 'dog, man, woman, car, house, cat'.",
+      "language": [
+        "What's this?",
+        "This is a house.",
+        "house",
+        "dog",
+        "man",
+        "woman",
+        "car",
+        "cat"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is a house.",
+        "house, house.",
+        "This is a house.",
+        "house, house.",
+        "house, house.",
+        "house, house.",
+        "dog, man, woman, car, house, cat."
+      ],
+      "visuals": "Beth holding miniature house model with text 'What's this?' and 'This is a house.'; 3 photos of diverse houses (modern white house in meadow, red cabin in snow, two-story suburban house) labeled 'house'; overhead table view with 6 items.",
+      "teachingMoves": [
+        "Present miniature house prop and 3 real-world architectural styles.",
+        "Review all 6 items on table."
+      ]
+    },
+    {
+      "start": "06:07",
+      "end": "06:54",
+      "name": "Target Noun 7: 'phone' / 'telephone' & Cumulative Review",
+      "purpose": "Teach 'phone' (also briefly showing 'telephone' as the full form) and review 'cat, house, car, woman, man, dog, phone'.",
+      "language": [
+        "What's this?",
+        "This is a phone.",
+        "phone",
+        "telephone",
+        "telephone or phone",
+        "cat",
+        "house",
+        "car",
+        "woman",
+        "man",
+        "dog"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "What's this?",
+        "This is a phone.",
+        "This is a phone.",
+        "phone, phone.",
+        "telephone or phone.",
+        "phone, phone.",
+        "phone, phone.",
+        "phone, phone.",
+        "cat, house, car, woman, man, dog, phone."
+      ],
+      "visuals": "Beth holding smartphone and putting it to her ear with text 'What's this?' and 'This is a phone.'; video clip of ringing landline desk phone labeled 'telephone' changing to 'phone'; 3 clips/photos of smartphones labeled 'phone'; overhead table view with 7 items.",
+      "teachingMoves": [
+        "Mime answering a call to clarify meaning.",
+        "Contrast 'telephone' (landline clip) with 'phone' ('telephone or phone').",
+        "Review all 7 items on table."
+      ]
+    },
+    {
+      "start": "06:54",
+      "end": "07:49",
+      "name": "Target Noun 8: 'computer' & Full 8-Item Review",
+      "purpose": "Teach 'computer', reinforce 'I am a computer' humorously, and review all 8 core nouns.",
+      "language": [
+        "What's this?",
+        "This is a computer.",
+        "computer",
+        "I am a computer.",
+        "dog",
+        "phone",
+        "man",
+        "car",
+        "woman",
+        "house",
+        "cat"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "What's this?",
+        "This is a computer.",
+        "computer, computer.",
+        "This is a computer.",
+        "computer, computer.",
+        "computer, computer.",
+        "computer, computer.",
+        "I am a computer.",
+        "I am a computer.",
+        "dog, phone, man, car, woman, house, cat, computer."
+      ],
+      "visuals": "Beth holding and opening a laptop with text 'What's this?' and 'This is a computer.'; 3 clips of people typing/working on laptops and desktop monitor labeled 'computer'; image of retro desktop computer with speech bubble 'I am a computer.'; overhead table view with all 8 items.",
+      "teachingMoves": [
+        "Open and turn laptop to show keyboard and screen.",
+        "Show both laptop and desktop computers in real clips.",
+        "Add humorous talking retro computer practicing 'I am a...'.",
+        "Review all 8 items on table."
+      ]
+    },
+    {
+      "start": "07:49",
+      "end": "08:26",
+      "name": "Question Word 'Where' & Contraction 'Where is / Where's'",
+      "purpose": "Introduce asking about location with 'Where is the...?' / 'Where's the...?' and explicitly review all three contractions taught so far.",
+      "language": [
+        "Andrew, where is the dog?",
+        "where",
+        "Where's the dog?",
+        "Where is",
+        "Where's",
+        "I am",
+        "I'm",
+        "What is",
+        "What's"
+      ],
+      "exactUtterances": [
+        "Andrew, where is the dog?",
+        "Where? Where? Where's the dog? Where?",
+        "Where is. Where's.",
+        "I am. I'm.",
+        "What is. What's.",
+        "Where is. Where's.",
+        "Where's the dog?",
+        "Where's the dog?"
+      ],
+      "visuals": "Beth asking Andrew and looking around exaggeratedly with palms up; cartoon dog graphic with text 'where?'; animated text 'Where is → Where's', review 'I am → I'm', 'What is → What's', repeat 'Where is → Where's'; Beth looking around under frame with text 'Where's the dog?'.",
+      "teachingMoves": [
+        "Act out searching around the room with palms up and furrowed brow to convey 'where'.",
+        "Present animated contraction 'Where is → Where's' and cycle through all three contractions ('I'm', 'What's', 'Where's') for consolidation."
+      ]
+    },
+    {
+      "start": "08:26",
+      "end": "09:24",
+      "name": "Comprehension Check with Andrew ('Where's the...?' / 'here')",
+      "purpose": "Check recognition of all 8 nouns using 'Where's the [noun]?' and model the response 'here'.",
+      "language": [
+        "Andrew, where's the dog?",
+        "here",
+        "Good.",
+        "Where's the house?",
+        "Right.",
+        "Where's the cat?",
+        "Where's the car?",
+        "Where's the computer?",
+        "Where's the woman?",
+        "Where's the phone?",
+        "Where's the man?",
+        "I'm the man.",
+        "Andrew is a man."
+      ],
+      "exactUtterances": [
+        "Andrew, where's the dog?",
+        "Here.",
+        "Good.",
+        "Where's the house?",
+        "Here.",
+        "Right.",
+        "Where's the cat?",
+        "Here.",
+        "Good.",
+        "Where's the car?",
+        "Here.",
+        "Right.",
+        "Where's the computer?",
+        "Here.",
+        "Good.",
+        "Where's the woman?",
+        "Here.",
+        "Right.",
+        "Where's the phone?",
+        "Here.",
+        "Good.",
+        "Where's the man?",
+        "I'm the man.",
+        "Right. Andrew is a man."
+      ],
+      "visuals": "Two-shot of Andrew and Beth alternating with overhead shot of the 8 objects on the table; each time Andrew points and says 'here', on-screen text 'here' and a green checkmark appear with a chime sound; final shot shows Andrew pointing to himself with both thumbs.",
+      "teachingMoves": [
+        "Drill all 8 items in Q&A format with wait time ('hmm') so learners can also identify the item before Andrew points.",
+        "Give positive feedback ('Good.', 'Right.') plus green checkmark + chime.",
+        "Include a playful twist on 'Where's the man?' -> 'I'm the man.' to distinguish 'the man' in context and reinforce 'Andrew is a man.'"
+      ]
+    },
+    {
+      "start": "09:24",
+      "end": "10:21",
+      "name": "Comprehension Check with Toddler Naomi",
+      "purpose": "Provide a second, authentic comprehension check demonstrating that even a toddler can identify all 8 vocabulary items.",
+      "language": [
+        "Naomi, where's the dog?",
+        "Where's the cat?",
+        "Where's the man?",
+        "Where's the computer?",
+        "Where's the house?",
+        "Where's the car?",
+        "Where's the phone?",
+        "Where's the woman?",
+        "kitty",
+        "dog"
+      ],
+      "exactUtterances": [
+        "Naomi, where's the dog?",
+        "Yeah, good.",
+        "Where's the cat?",
+        "Right, good.",
+        "Where's the man?",
+        "Yeah.",
+        "Where's the computer?",
+        "Good job.",
+        "Where's the house?",
+        "Right.",
+        "Where's the car?",
+        "Where's the car?",
+        "Good.",
+        "Where's the phone?",
+        "Yeah, good.",
+        "Where's the woman?",
+        "Oh, you love the kitty.",
+        "Where's the woman?",
+        "Good, that's right. Good job.",
+        "Dog."
+      ],
+      "visuals": "Black background; Beth sitting behind blue table holding toddler Naomi, with all 8 objects lined up across the table; Naomi reaches out and touches each item as Beth asks.",
+      "teachingMoves": [
+        "Ask 'Where's the [item]?' calmly and patiently, repeating gently when Naomi hesitates or gets distracted by the plush cat.",
+        "Celebrate every correct point with enthusiastic praise."
+      ]
+    },
+    {
+      "start": "10:21",
+      "end": "10:41",
+      "name": "Compound Noun: 'doghouse'",
+      "purpose": "Show how two known words ('dog' + 'house') combine into a new compound noun ('doghouse').",
+      "language": [
+        "This is a dog.",
+        "And this is a house.",
+        "And this is a doghouse.",
+        "doghouse",
+        "This is a doghouse."
+      ],
+      "exactUtterances": [
+        "This is a dog.",
+        "And this is a house.",
+        "And this is a doghouse.",
+        "doghouse.",
+        "This is a doghouse."
+      ],
+      "visuals": "Beth gesturing with open palm toward clipart graphics on left of screen: cartoon dog ('dog'), cartoon house ('house'), and cartoon dog inside a doghouse ('doghouse').",
+      "teachingMoves": [
+        "Present known components sequentially ('dog', 'house') before combining them visually and verbally into 'doghouse'."
+      ]
+    },
+    {
+      "start": "10:41",
+      "end": "11:31",
+      "name": "Conjunction 'and' with Table Props",
+      "purpose": "Explicitly introduce the conjunction 'and' joining two clauses and two noun phrases.",
+      "language": [
+        "This is a dog and this is a cat.",
+        "a dog and a cat",
+        "a house and a car",
+        "a phone and a computer",
+        "a man and a woman"
+      ],
+      "exactUtterances": [
+        "This is a dog and this is a cat.",
+        "a dog and a cat.",
+        "a dog and a cat.",
+        "This is a dog and this is a cat.",
+        "a house and a car.",
+        "a house and a car.",
+        "a phone and a computer.",
+        "a phone and a computer.",
+        "a man and a woman.",
+        "a man and a woman."
+      ],
+      "visuals": "Beth holding pairs of props in left and right hands with on-screen text where 'and' is highlighted in magenta/purple: 'This is a dog and this is a cat.', 'a dog and a cat', 'a house and a car', 'a phone and a computer', 'a man and a woman'.",
+      "teachingMoves": [
+        "Highlight 'and' in purple on screen and hold up one object in each hand while speaking.",
+        "Bridge from full joined clauses ('This is a dog and this is a cat.') to shorter noun phrases ('a dog and a cat'), then drill 3 more pairs twice each."
+      ]
+    },
+    {
+      "start": "11:31",
+      "end": "13:27",
+      "name": "Real-World Consolidation of 'and' (2- and 3/4-Item Phrases)",
+      "purpose": "Reinforce all Lesson 1 nouns, names, and 'and' (including 3- and 4-item lists) across rich real-life family and stock video clips.",
+      "language": [
+        "Naomi and a cat",
+        "Naomi and a cat and a car",
+        "Andrew and Naomi",
+        "Beth and Naomi",
+        "Andrew and Beth and Naomi",
+        "a dog and a computer",
+        "a man and a dog",
+        "a woman and a dog",
+        "a dog and a cat",
+        "a man and a phone",
+        "a cat and a computer",
+        "a woman and a phone",
+        "a man and a woman and a dog and a car",
+        "a woman and a cat",
+        "a man and a house",
+        "a dog and a doghouse",
+        "a man and a woman and a dog",
+        "Andrew and Naomi and a dog",
+        "a man and a computer",
+        "a woman and a cat and a computer"
+      ],
+      "exactUtterances": [
+        "Naomi and a cat.",
+        "Naomi and a cat and a car.",
+        "Andrew and Naomi.",
+        "Beth and Naomi.",
+        "Andrew and Beth and Naomi.",
+        "a dog and a computer.",
+        "a man and a dog.",
+        "a woman and a dog.",
+        "a dog and a cat.",
+        "a man and a phone.",
+        "a cat and a computer.",
+        "a woman and a phone.",
+        "a man and a woman and a dog and a car.",
+        "a woman and a cat.",
+        "a man and a house.",
+        "a dog and a doghouse.",
+        "a dog and a doghouse.",
+        "a man and a woman and a dog.",
+        "Andrew and Naomi and a dog.",
+        "a man and a computer.",
+        "a woman and a cat and a computer."
+      ],
+      "visuals": "19 short video/photo clips (no on-screen text): Naomi petting orange cats near a car; Andrew blowing bubbles with Naomi; Beth with Naomi; family selfie of Andrew, Beth, and Naomi; chihuahua typing on laptop; man hugging dog on beach; woman kissing golden retriever; cat and chihuahua on sofa; man smiling at smartphone; cat on laptop; woman on phone; couple with pug inside car; woman holding fluffy cat; construction worker looking at house; beagle in wooden doghouse; couple with Pomeranian playing video games; Andrew and Naomi petting white dog; man fixing PC tower; woman at desk with kitten on keyboard.",
+      "teachingMoves": [
+        "Combine familiar family members ('Naomi', 'Andrew', 'Beth') with newly learned nouns in natural contexts.",
+        "Gradually expand from 2-item combinations ('X and Y') to 3- and 4-item combinations ('X and Y and Z and W')."
+      ]
+    },
+    {
+      "start": "13:27",
+      "end": "14:06",
+      "name": "Playful 'Where's Naomi?' Game, Sign-Off & Outro",
+      "purpose": "End on a warm, memorable review of 'Where's [Name]?' and teach 'Bye!' / 'Bye-bye!'.",
+      "language": [
+        "Where's Naomi?",
+        "Bye!",
+        "Bye-bye!"
+      ],
+      "exactUtterances": [
+        "Hey! Where's Naomi?",
+        "Hey! Where's Naomi?",
+        "Bye!",
+        "Bye-bye!"
+      ],
+      "visuals": "POV video of stroller walk with toddler Naomi walking beside stroller, looking up and laughing when Beth/camera asks 'Where's Naomi?' (text 'Where's Naomi?' appears twice); white-background shot of Andrew and Beth waving with text 'Bye!'; closing music over border collie clip with handwritten arrows/text 'Next lesson! Coming soon', 'Subscribe', 'Playlist of lessons'.",
+      "teachingMoves": [
+        "Reuse the lesson's question pattern in a playful real-life peekaboo/walk game.",
+        "Wave and model 'Bye!' / 'Bye-bye!' to close the lesson."
+      ]
+    }
+  ],
+  "grammarPoints": [
+    {
+      "point": "Verb 'to be' (am / is) and Contractions ('I am → I'm', 'What is → What's', 'Where is → Where's')",
+      "emphasis": "central",
+      "approxSecondsSpent": 120,
+      "timestamps": [
+        "00:06",
+        "00:15",
+        "01:25",
+        "01:30",
+        "01:35",
+        "08:03",
+        "08:08",
+        "08:12",
+        "08:16"
+      ],
+      "howTaught": "Introduced immediately at 00:06 ('I'm Beth'), then explicitly displayed with animated text sliding/morphing 'I am' into 'I'm' (00:15-00:20). Reinforced at 01:25-01:38 when introducing 'What is → What's', explicitly reviewing 'I am → I'm' right next to it. Reviewed a third time at 08:03-08:19 when introducing 'Where is → Where's', cycling through all three ('I am → I'm', 'What is → What's', 'Where is → Where's'). Also used in statements ('Andrew is a man', 'Beth is a woman', 'I am a computer').",
+      "formsContrasted": [
+        "I am → I'm",
+        "What is → What's",
+        "Where is → Where's"
+      ],
+      "onScreenText": [
+        "I am",
+        "I'm",
+        "Hi, I'm Beth.",
+        "I'm Beth, and this is Naomi.",
+        "What is",
+        "What's",
+        "What is this?",
+        "What's this?",
+        "Where is",
+        "Where's",
+        "Where's the dog?",
+        "I am a computer."
+      ],
+      "allExamples": [
+        "Hi. I'm Beth.",
+        "I am. I'm.",
+        "Hello, I'm Andrew.",
+        "I'm Beth, and this is Andrew.",
+        "I'm Beth, and this is Naomi.",
+        "What is this?",
+        "What is. What's.",
+        "What's this?",
+        "I'm a man.",
+        "I'm a woman.",
+        "Andrew is a man.",
+        "Beth is a woman.",
+        "I am a computer.",
+        "Andrew, where is the dog?",
+        "Where's the dog?",
+        "Where is. Where's.",
+        "I'm the man.",
+        "Where's Naomi?"
+      ],
+      "exampleCount": 18
+    },
+    {
+      "point": "Demonstrative 'this' + 'is' for Identifying People and Objects ('This is [Name]', 'This is a [noun]')",
+      "emphasis": "central",
+      "approxSecondsSpent": 240,
+      "timestamps": [
+        "00:37",
+        "00:42",
+        "00:51",
+        "01:04",
+        "01:54",
+        "02:33",
+        "03:17",
+        "03:23",
+        "03:38",
+        "04:13",
+        "04:52",
+        "05:31",
+        "06:14",
+        "07:02",
+        "10:23",
+        "10:43"
+      ],
+      "howTaught": "Modeled first with people ('and this is Andrew', 'and this is Naomi'), then isolated at 00:51-01:17 by pointing at 7 objects saying 'this' repeatedly with on-screen text 'this', followed by a close-up mouth articulation drill on 'th [ð]'. Then drilled 3 times per noun across all 8 vocabulary items + 'doghouse' using 'This is a [noun].' paired with on-screen text and physical pointing.",
+      "formsContrasted": [
+        "This is [Proper Name] (zero article) vs. This is a [singular noun]"
+      ],
+      "onScreenText": [
+        "I'm Beth, and this is Naomi.",
+        "this",
+        "th [ð]",
+        "This is a man.",
+        "This is a woman.",
+        "This is a dog.",
+        "This is a cat.",
+        "This is a car.",
+        "This is a house.",
+        "This is a phone.",
+        "This is a computer.",
+        "This is a dog and this is a cat."
+      ],
+      "allExamples": [
+        "I'm Beth, and this is Andrew.",
+        "I'm Beth, and this is Naomi.",
+        "This is Naomi.",
+        "this, this, this, this, this, this, this",
+        "This is a man.",
+        "This is a woman.",
+        "This is Andrew.",
+        "This is Beth.",
+        "This is a dog.",
+        "This is a cat.",
+        "This is a car.",
+        "This is a house.",
+        "This is a phone.",
+        "This is a computer.",
+        "This is a dog.",
+        "And this is a house.",
+        "And this is a doghouse.",
+        "This is a doghouse.",
+        "This is a dog and this is a cat."
+      ],
+      "exampleCount": 19
+    },
+    {
+      "point": "Wh-Questions with 'What' and 'Where' ('What is this? / What's this?', 'Where is the...? / Where's the...?')",
+      "emphasis": "central",
+      "approxSecondsSpent": 190,
+      "timestamps": [
+        "01:18",
+        "01:39",
+        "01:51",
+        "02:30",
+        "03:35",
+        "04:10",
+        "04:46",
+        "05:27",
+        "06:09",
+        "06:55",
+        "07:52",
+        "08:20",
+        "08:28",
+        "09:28",
+        "13:37"
+      ],
+      "howTaught": "'What is this? / What's this?' is introduced with an unidentifiable tripod prop and exaggerated puzzled expressions, then asked 1-2 times before introducing each of the 8 nouns. 'Where is the...? / Where's the...?' is introduced at 07:52 with Beth searching around the frame and asking Andrew, then systematically checked across all 8 nouns with Andrew (08:28-09:16), all 8 nouns with Naomi (09:28-10:12), and playfully with 'Where's Naomi?' (13:37-13:48).",
+      "formsContrasted": [
+        "What is this? ↔ What's this?",
+        "Where is the dog? ↔ Where's the dog?",
+        "Question ('What's this?' / 'Where's the...?') ↔ Answer ('This is a...' / 'Here.')"
+      ],
+      "onScreenText": [
+        "What is this?",
+        "What's this?",
+        "where?",
+        "Where's the dog?",
+        "here",
+        "Where's Naomi?"
+      ],
+      "allExamples": [
+        "What is this?",
+        "What's this?",
+        "Andrew, where is the dog?",
+        "Where?",
+        "Where's the dog?",
+        "Where's the house?",
+        "Where's the cat?",
+        "Where's the car?",
+        "Where's the computer?",
+        "Where's the woman?",
+        "Where's the phone?",
+        "Where's the man?",
+        "Where's Naomi?"
+      ],
+      "exampleCount": 13
+    },
+    {
+      "point": "Conjunction 'and' (Joining Clauses and 2-to-4-Item Noun Phrases)",
+      "emphasis": "major",
+      "approxSecondsSpent": 165,
+      "timestamps": [
+        "00:36",
+        "00:42",
+        "10:27",
+        "10:31",
+        "10:45",
+        "11:06",
+        "11:15",
+        "11:23",
+        "11:36"
+      ],
+      "howTaught": "Appears incidentally earlier in 'I'm Beth, and this is Andrew/Naomi' and 'And this is a house/doghouse'. Explicitly taught at 10:41-11:31 with 'and' highlighted in purple on screen: first joining two full clauses ('This is a dog and this is a cat.'), then reduced to paired noun phrases ('a dog and a cat', 'a house and a car', 'a phone and a computer', 'a man and a woman'), holding one prop in each hand. Then reinforced via 19 real-world video/photo clips (11:32-13:27), scaling up to 3- and 4-item lists.",
+      "formsContrasted": [
+        "This is a dog and this is a cat. → a dog and a cat",
+        "2-item phrases (a X and a Y) → 3- and 4-item phrases (X and Y and Z [and W])"
+      ],
+      "onScreenText": [
+        "I'm Beth, and this is Naomi.",
+        "This is a dog and this is a cat.",
+        "a dog and a cat",
+        "a house and a car",
+        "a phone and a computer",
+        "a man and a woman"
+      ],
+      "allExamples": [
+        "I'm Beth, and this is Andrew.",
+        "I'm Beth, and this is Naomi.",
+        "And this is a house.",
+        "And this is a doghouse.",
+        "This is a dog and this is a cat.",
+        "a dog and a cat",
+        "a house and a car",
+        "a phone and a computer",
+        "a man and a woman",
+        "Naomi and a cat",
+        "Naomi and a cat and a car",
+        "Andrew and Naomi",
+        "Beth and Naomi",
+        "Andrew and Beth and Naomi",
+        "a dog and a computer",
+        "a man and a dog",
+        "a woman and a dog",
+        "a man and a phone",
+        "a cat and a computer",
+        "a woman and a phone",
+        "a man and a woman and a dog and a car",
+        "a woman and a cat",
+        "a man and a house",
+        "a dog and a doghouse",
+        "a man and a woman and a dog",
+        "Andrew and Naomi and a dog",
+        "a man and a computer",
+        "a woman and a cat and a computer"
+      ],
+      "exampleCount": 28
+    },
+    {
+      "point": "Articles: Indefinite 'a' vs. Definite 'the' vs. Zero Article with Proper Names",
+      "emphasis": "major",
+      "approxSecondsSpent": 90,
+      "timestamps": [
+        "00:37",
+        "01:54",
+        "02:23",
+        "03:17",
+        "07:52",
+        "08:28",
+        "09:15",
+        "13:37"
+      ],
+      "howTaught": "Not explained with grammar labels, but modeled consistently and contrastively throughout: indefinite 'a' is always used when introducing or classifying a singular noun ('This is a man', 'I'm a woman', 'Andrew is a man', 'a dog and a cat'); definite 'the' is always used when asking for a specific known object on the table ('Where's the dog?', 'I'm the man'); zero article is used with proper names ('This is Andrew', 'Where's Naomi?').",
+      "formsContrasted": [
+        "This is a man. / Andrew is a man. (classification) ↔ Where's the man? / I'm the man. (specific referent)",
+        "This is Andrew. (name, no article) ↔ This is a man. (common noun, 'a')"
+      ],
+      "onScreenText": [
+        "This is a man.",
+        "This is a woman.",
+        "This is a dog.",
+        "This is a cat.",
+        "This is a car.",
+        "This is a house.",
+        "This is a phone.",
+        "This is a computer.",
+        "I am a computer.",
+        "Where's the dog?",
+        "Where's Naomi?"
+      ],
+      "allExamples": [
+        "This is Andrew.",
+        "This is Naomi.",
+        "This is a man.",
+        "I'm a man.",
+        "This is a woman.",
+        "I'm a woman.",
+        "Andrew is a man.",
+        "Beth is a woman.",
+        "Where's the dog?",
+        "Where's the house?",
+        "Where's the man?",
+        "I'm the man.",
+        "Where's Naomi?"
+      ],
+      "exampleCount": 13
+    },
+    {
+      "point": "Compound Noun Formation ('dog + house → doghouse')",
+      "emphasis": "minor",
+      "approxSecondsSpent": 20,
+      "timestamps": [
+        "10:21",
+        "12:58"
+      ],
+      "howTaught": "Beth displays clipart of a 'dog', then a 'house', then combines them into a 'doghouse' clipart while saying 'This is a dog. And this is a house. And this is a doghouse.' Reinforced at 12:58 with a photo of a beagle inside a wooden doghouse ('a dog and a doghouse').",
+      "formsContrasted": [
+        "dog + house → doghouse"
+      ],
+      "onScreenText": [
+        "dog",
+        "house",
+        "doghouse"
+      ],
+      "allExamples": [
+        "This is a dog.",
+        "And this is a house.",
+        "And this is a doghouse.",
+        "doghouse.",
+        "This is a doghouse.",
+        "a dog and a doghouse."
+      ],
+      "exampleCount": 6
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "hi",
+      "firstAt": "00:04",
+      "howShown": "Beth waving at camera and greeting Andrew",
+      "timesSaid": 3,
+      "newOrReview": "new"
+    },
+    {
+      "word": "hello",
+      "firstAt": "00:29",
+      "howShown": "Andrew waving back at Beth",
+      "timesSaid": 1,
+      "newOrReview": "new"
+    },
+    {
+      "word": "this",
+      "firstAt": "00:37",
+      "howShown": "Gesturing toward people, pointing at 7 objects on table with text 'this', and close-up mouth drill 'th [ð]'",
+      "timesSaid": 58,
+      "newOrReview": "new"
+    },
+    {
+      "word": "what / what's",
+      "firstAt": "01:18",
+      "howShown": "Holding confusing mini-tripod prop, shrugging, animated text 'What is → What's'",
+      "timesSaid": 23,
+      "newOrReview": "new"
+    },
+    {
+      "word": "man",
+      "firstAt": "01:54",
+      "howShown": "Toy figurine, 3 diverse photos of men, Andrew pointing to himself, table reviews, real-world clips",
+      "timesSaid": 34,
+      "newOrReview": "new"
+    },
+    {
+      "word": "woman",
+      "firstAt": "02:34",
+      "howShown": "Toy figurine, 3 diverse photos of women, Beth pointing to herself, table reviews, real-world clips",
+      "timesSaid": 34,
+      "newOrReview": "new"
+    },
+    {
+      "word": "dog",
+      "firstAt": "03:39",
+      "howShown": "Toy figurine, 3 video clips of dogs (with barking), table reviews, clipart, real-world clips",
+      "timesSaid": 38,
+      "newOrReview": "new"
+    },
+    {
+      "word": "cat",
+      "firstAt": "04:14",
+      "howShown": "Fluffy plush cat, 3 video clips of cats (with meowing), table reviews, real-world clips",
+      "timesSaid": 28,
+      "newOrReview": "new"
+    },
+    {
+      "word": "car",
+      "firstAt": "04:52",
+      "howShown": "Silver toy car, 1 cartoon + 2 video clips of cars (with horn), table reviews, real-world clips",
+      "timesSaid": 21,
+      "newOrReview": "new"
+    },
+    {
+      "word": "house",
+      "firstAt": "05:31",
+      "howShown": "Miniature house model, 3 photos of houses, table reviews, clipart, real-world clip",
+      "timesSaid": 19,
+      "newOrReview": "new"
+    },
+    {
+      "word": "phone",
+      "firstAt": "06:14",
+      "howShown": "Real smartphone held to ear, landline clip changing 'telephone' to 'phone', 3 smartphone clips, table reviews, real-world clips",
+      "timesSaid": 19,
+      "newOrReview": "new"
+    },
+    {
+      "word": "telephone",
+      "firstAt": "06:26",
+      "howShown": "Ringing desk landline phone clip with text 'telephone'",
+      "timesSaid": 1,
+      "newOrReview": "new"
+    },
+    {
+      "word": "computer",
+      "firstAt": "07:03",
+      "howShown": "Laptop opened and turned, 3 clips of laptop/desktop use, talking retro desktop, table reviews, real-world clips",
+      "timesSaid": 21,
+      "newOrReview": "new"
+    },
+    {
+      "word": "where / where's",
+      "firstAt": "07:52",
+      "howShown": "Beth looking around with palms up, cartoon dog with 'where?', animated 'Where is → Where's'",
+      "timesSaid": 31,
+      "newOrReview": "new"
+    },
+    {
+      "word": "here",
+      "firstAt": "08:31",
+      "howShown": "Andrew pointing directly at each object on the table with text 'here' and green checkmark",
+      "timesSaid": 7,
+      "newOrReview": "new"
+    },
+    {
+      "word": "doghouse",
+      "firstAt": "10:33",
+      "howShown": "Clipart graphic following 'dog' and 'house', plus photo of beagle in wooden doghouse",
+      "timesSaid": 5,
+      "newOrReview": "new"
+    },
+    {
+      "word": "and",
+      "firstAt": "00:37",
+      "howShown": "Highlighted in magenta/purple in text between paired props, then used across 19 real-world clips",
+      "timesSaid": 43,
+      "newOrReview": "new"
+    },
+    {
+      "word": "bye / bye-bye",
+      "firstAt": "13:51",
+      "howShown": "Andrew and Beth waving at the camera with text 'Bye!'",
+      "timesSaid": 2,
+      "newOrReview": "new"
+    }
+  ],
+  "questionAnswerPatterns": [
+    {
+      "question": "Hi, I'm Beth. (Greeting)",
+      "answers": [
+        "Hello, I'm Andrew."
+      ],
+      "timestamps": [
+        "00:26"
+      ]
+    },
+    {
+      "question": "What is this? / What's this?",
+      "answers": [
+        "This is a man.",
+        "This is a woman.",
+        "This is a dog.",
+        "This is a cat.",
+        "This is a car.",
+        "This is a house.",
+        "This is a phone.",
+        "This is a computer."
+      ],
+      "timestamps": [
+        "01:18",
+        "01:51",
+        "02:30",
+        "03:35",
+        "04:10",
+        "04:46",
+        "05:27",
+        "06:09",
+        "06:55"
+      ]
+    },
+    {
+      "question": "Where is the [noun]? / Where's the [noun]?",
+      "answers": [
+        "Here. (pointing to object)",
+        "I'm the man. (Andrew pointing to himself)"
+      ],
+      "timestamps": [
+        "07:52",
+        "08:28",
+        "08:35",
+        "08:41",
+        "08:47",
+        "08:54",
+        "09:00",
+        "09:08",
+        "09:15",
+        "09:28",
+        "09:34",
+        "09:39",
+        "09:43",
+        "09:48",
+        "09:53",
+        "10:00",
+        "10:05"
+      ]
+    },
+    {
+      "question": "Where's Naomi?",
+      "answers": [
+        "(Naomi looks back and laughs in peekaboo game)"
+      ],
+      "timestamps": [
+        "13:37",
+        "13:46"
+      ]
+    }
+  ],
+  "practiceAndChecks": [
+    {
+      "at": "01:17",
+      "prompt": "Beth holds up a small black tripod and asks 'What is this?' / 'What's this?' with pauses.",
+      "expectedAnswer": "(Open curiosity prompt; models question form before answering with known objects)",
+      "type": "comprehension modeling / open guess"
+    },
+    {
+      "at": "01:51",
+      "prompt": "Beth holds up toy man figurine and asks 'What's this?'",
+      "expectedAnswer": "This is a man.",
+      "type": "elicited identification"
+    },
+    {
+      "at": "02:29",
+      "prompt": "Beth holds up toy woman figurine and asks 'What's this?'",
+      "expectedAnswer": "This is a woman.",
+      "type": "elicited identification"
+    },
+    {
+      "at": "03:12",
+      "prompt": "Beth points to man and woman figurines on the table.",
+      "expectedAnswer": "man, woman",
+      "type": "cumulative naming review"
+    },
+    {
+      "at": "03:34",
+      "prompt": "Beth holds up toy dog and asks 'What's this?'",
+      "expectedAnswer": "This is a dog.",
+      "type": "elicited identification"
+    },
+    {
+      "at": "04:04",
+      "prompt": "Beth points to figurines on table.",
+      "expectedAnswer": "woman, man, dog",
+      "type": "cumulative naming review"
+    },
+    {
+      "at": "04:09",
+      "prompt": "Beth holds up plush cat and asks 'What's this?'",
+      "expectedAnswer": "This is a cat.",
+      "type": "elicited identification"
+    },
+    {
+      "at": "04:39",
+      "prompt": "Beth points to objects on table.",
+      "expectedAnswer": "dog, man, woman, cat",
+      "type": "cumulative naming review"
+    },
+    {
+      "at": "04:45",
+      "prompt": "Beth holds up toy car and asks 'What's this?' twice.",
+      "expectedAnswer": "This is a car.",
+      "type": "elicited identification"
+    },
+    {
+      "at": "05:18",
+      "prompt": "Beth points to objects on table.",
+      "expectedAnswer": "cat, woman, man, dog, car",
+      "type": "cumulative naming review"
+    },
+    {
+      "at": "05:27",
+      "prompt": "Beth holds up toy house and asks 'What's this?'",
+      "expectedAnswer": "This is a house.",
+      "type": "elicited identification"
+    },
+    {
+      "at": "05:57",
+      "prompt": "Beth points to objects on table.",
+      "expectedAnswer": "dog, man, woman, car, house, cat",
+      "type": "cumulative naming review"
+    },
+    {
+      "at": "06:09",
+      "prompt": "Beth holds up smartphone and asks 'What's this?' twice.",
+      "expectedAnswer": "This is a phone.",
+      "type": "elicited identification"
+    },
+    {
+      "at": "06:41",
+      "prompt": "Beth points to objects on table.",
+      "expectedAnswer": "cat, house, car, woman, man, dog, phone",
+      "type": "cumulative naming review"
+    },
+    {
+      "at": "06:55",
+      "prompt": "Beth holds up laptop and asks 'What's this?' twice.",
+      "expectedAnswer": "This is a computer.",
+      "type": "elicited identification"
+    },
+    {
+      "at": "07:36",
+      "prompt": "Beth points to all 8 objects on table.",
+      "expectedAnswer": "dog, phone, man, car, woman, house, cat, computer",
+      "type": "cumulative naming review"
+    },
+    {
+      "at": "08:27",
+      "prompt": "Beth quizzes Andrew: 'Where's the dog / house / cat / car / computer / woman / phone?' with thinking pauses.",
+      "expectedAnswer": "Here. (pointing to each correct item on the table)",
+      "type": "comprehension check (listen and point)"
+    },
+    {
+      "at": "09:15",
+      "prompt": "Beth asks Andrew: 'Where's the man?'",
+      "expectedAnswer": "I'm the man. (or pointing to toy man)",
+      "type": "comprehension check with humorous twist"
+    },
+    {
+      "at": "09:25",
+      "prompt": "Beth quizzes toddler Naomi: 'Where's the dog / cat / man / computer / house / car / phone / woman?'",
+      "expectedAnswer": "(Naomi points to/touches each requested item on the table)",
+      "type": "comprehension check (listen and point)"
+    },
+    {
+      "at": "13:37",
+      "prompt": "Walking behind stroller, Beth asks twice: 'Hey! Where's Naomi?'",
+      "expectedAnswer": "(Naomi turns and laughs)",
+      "type": "playful comprehension game"
+    }
+  ],
+  "reviewOfEarlierLessons": [],
+  "humorAndStory": [
+    "01:17-01:50: Beth holds up a weird flexible black mini-tripod, bending its legs and shrugging in confusion while asking 'What's this?' to illustrate asking about an unknown object.",
+    "07:31-07:35: A retro 1980s desktop computer displaying 'GAME OVER' speaks in a robotic voice with a cartoon speech bubble: 'I am a computer.'",
+    "09:15-09:23: During the table quiz, Beth asks Andrew 'Where's the man?' expecting him to point to the toy figurine, and Andrew playfully points to himself with both thumbs and declares 'I'm the man.' Beth laughs and says 'Right. Andrew is a man.'",
+    "10:05-10:15: When asked 'Where's the woman?', toddler Naomi gets distracted hugging and kissing the fluffy white plush cat ('Oh, you love the kitty!') before finally pointing to the woman figurine.",
+    "13:28-13:50: Mini-story on a walk: Beth hums while pushing an empty stroller, then playfully calls out 'Hey! Where's Naomi?' twice as toddler Naomi walks beside/behind and bursts into giggles."
+  ],
+  "uncertain": [
+    "Whether the off-screen female voice during the photo/video clips is Beth or another speaker (it sounds like Beth, while the 07:32 retro computer uses a synthesized male voice).",
+    "Exact repeat-after-me expectations: Beth leaves natural 1-2 second pauses after target words and questions, and shows a mouth close-up for [ð], though she never explicitly says 'Repeat after me'."
+  ]
+}
