@@ -287,6 +287,8 @@ function defaultStyleForRole(role, slideType, beat) {
   }
 }
 
+const SAM_DEFAULT_STYLE = 'Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.';
+
 const clips = [];
 
 function pushCommon(id, spoken, displayText, style, notes) {
@@ -366,7 +368,8 @@ for (const L of EFZ.LESSONS) {
     const script = interp(slide.script || '');
     const tpr = interp(slide.tpr || '');
 
-    const addClip = (suffix, role, defaultText, displayText) => {
+    // speaker: undefined = Coach Maya; 'sam' = Sam's own designed voice (tools/sam_voice.json).
+    const addClip = (suffix, role, defaultText, displayText, speaker) => {
       const cleanDefault = String(defaultText || '').replace(/\s+/g, ' ').trim();
       if (!cleanDefault) return;
       clips.push({
@@ -382,7 +385,8 @@ for (const L of EFZ.LESSONS) {
         displayText: (displayText || cleanDefault).replace(/\s+/g, ' ').trim(),
         teacherScript: script,
         tprNote: tpr,
-        defaultStyle: defaultStyleForRole(role, type, beat)
+        defaultStyle: speaker === 'sam' ? SAM_DEFAULT_STYLE : defaultStyleForRole(role, type, beat),
+        ...(speaker ? { speaker } : {})
       });
     };
 
@@ -408,7 +412,7 @@ for (const L of EFZ.LESSONS) {
           }
         }
         if (!spoken) spoken = `Example ${i + 1}.`;
-        addClip(`i${i}`, `${type}_item`, spoken, spoken);
+        addClip(`i${i}`, `${type}_item`, spoken, spoken, entry.voice);
       });
       return;
     }
@@ -487,7 +491,12 @@ for (const L of EFZ.LESSONS) {
     if (type === 'storybook') {
       (slide.lines || []).forEach((ln, i) => {
         const line = sanitizeSpeechSymbols(expandSlashes(interp(ln)));
-        if (line) addClip(`ln${i}`, 'story_line', line, line);
+        if (!line) return;
+        // "Sam: …" lines are spoken by Sam in his own voice; "Maya: …" lines by Coach Maya.
+        // The name label stays on screen but is not read aloud.
+        const m = line.match(/^(Sam|Maya):\s*(.+)$/);
+        if (m) addClip(`ln${i}`, 'story_line', m[2], line, m[1] === 'Sam' ? 'sam' : undefined);
+        else addClip(`ln${i}`, 'story_line', line, line);
       });
       return;
     }

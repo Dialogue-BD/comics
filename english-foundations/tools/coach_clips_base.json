@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T19:46:19.691Z",
+  "generatedAt": "2026-12-07T20:27:25.937Z",
   "lessonCount": 43,
   "clipCount": 3606,
-  "totalWords": 14573,
-  "totalChars": 79865,
+  "totalWords": 14532,
+  "totalChars": 79639,
   "byLesson": {
     "common": 7,
     "L01": 170,
@@ -229,7 +229,8 @@
       "displayText": "Hello! Hello. I'm Sam.",
       "teacherScript": "Point to Maya and wave: \"Hi, I'm Maya.\" Point to Sam and wave: \"Hello. I'm Sam.\" Shake hands with the air.",
       "tprNote": "Wave for \"Hi\" and \"Hello\"; thumb to chest for \"I’m\".",
-      "defaultStyle": "Expressive TPR teacher voice: curious rising inflection on questions or clear firm contrast on key differences, beginner-friendly pace."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L01_s3_i0",
@@ -6765,7 +6766,7 @@
       "slideType": "storybook",
       "beat": "What are these? (Maya asks)",
       "role": "story_line",
-      "defaultText": "Maya: Sam, what are these?",
+      "defaultText": "Sam, what are these?",
       "displayText": "Maya: Sam, what are these?",
       "teacherScript": "Read both parts, or invite a student to be Sam. Put things near you and near the student, then ask across the desk: \"Sam, what are these?\" \"Those are people.\" The person far away says \"those\"; the person near says \"these\".",
       "tprNote": "The asker points to things near themselves; the answerer points across.",
@@ -6780,11 +6781,12 @@
       "slideType": "storybook",
       "beat": "What are these? (Maya asks)",
       "role": "story_line",
-      "defaultText": "Sam: Those are people.",
+      "defaultText": "Those are people.",
       "displayText": "Sam: Those are people.",
       "teacherScript": "Read both parts, or invite a student to be Sam. Put things near you and near the student, then ask across the desk: \"Sam, what are these?\" \"Those are people.\" The person far away says \"those\"; the person near says \"these\".",
       "tprNote": "The asker points to things near themselves; the answerer points across.",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L03_s30_ln2",
@@ -6795,7 +6797,7 @@
       "slideType": "storybook",
       "beat": "What are these? (Maya asks)",
       "role": "story_line",
-      "defaultText": "Maya: What are those?",
+      "defaultText": "What are those?",
       "displayText": "Maya: What are those?",
       "teacherScript": "Read both parts, or invite a student to be Sam. Put things near you and near the student, then ask across the desk: \"Sam, what are these?\" \"Those are people.\" The person far away says \"those\"; the person near says \"these\".",
       "tprNote": "The asker points to things near themselves; the answerer points across.",
@@ -6810,11 +6812,12 @@
       "slideType": "storybook",
       "beat": "What are these? (Maya asks)",
       "role": "story_line",
-      "defaultText": "Sam: These are houses.",
+      "defaultText": "These are houses.",
       "displayText": "Sam: These are houses.",
       "teacherScript": "Read both parts, or invite a student to be Sam. Put things near you and near the student, then ask across the desk: \"Sam, what are these?\" \"Those are people.\" The person far away says \"those\"; the person near says \"these\".",
       "tprNote": "The asker points to things near themselves; the answerer points across.",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L03_s30_ln4",
@@ -6825,7 +6828,7 @@
       "slideType": "storybook",
       "beat": "What are these? (Maya asks)",
       "role": "story_line",
-      "defaultText": "Maya: What's this?",
+      "defaultText": "What's this?",
       "displayText": "Maya: What's this?",
       "teacherScript": "Read both parts, or invite a student to be Sam. Put things near you and near the student, then ask across the desk: \"Sam, what are these?\" \"Those are people.\" The person far away says \"those\"; the person near says \"these\".",
       "tprNote": "The asker points to things near themselves; the answerer points across.",
@@ -6840,11 +6843,12 @@
       "slideType": "storybook",
       "beat": "What are these? (Maya asks)",
       "role": "story_line",
-      "defaultText": "Sam: That's a baby.",
+      "defaultText": "That's a baby.",
       "displayText": "Sam: That's a baby.",
       "teacherScript": "Read both parts, or invite a student to be Sam. Put things near you and near the student, then ask across the desk: \"Sam, what are these?\" \"Those are people.\" The person far away says \"those\"; the person near says \"these\".",
       "tprNote": "The asker points to things near themselves; the answerer points across.",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L03_s30_ln6",
@@ -6855,7 +6859,7 @@
       "slideType": "storybook",
       "beat": "What are these? (Maya asks)",
       "role": "story_line",
-      "defaultText": "Maya: And what's that?",
+      "defaultText": "And what's that?",
       "displayText": "Maya: And what's that?",
       "teacherScript": "Read both parts, or invite a student to be Sam. Put things near you and near the student, then ask across the desk: \"Sam, what are these?\" \"Those are people.\" The person far away says \"those\"; the person near says \"these\".",
       "tprNote": "The asker points to things near themselves; the answerer points across.",
@@ -6870,11 +6874,12 @@
       "slideType": "storybook",
       "beat": "What are these? (Maya asks)",
       "role": "story_line",
-      "defaultText": "Sam: This is a glass.",
+      "defaultText": "This is a glass.",
       "displayText": "Sam: This is a glass.",
       "teacherScript": "Read both parts, or invite a student to be Sam. Put things near you and near the student, then ask across the desk: \"Sam, what are these?\" \"Those are people.\" The person far away says \"those\"; the person near says \"these\".",
       "tprNote": "The asker points to things near themselves; the answerer points across.",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L03_s30_ln8",
@@ -6885,7 +6890,7 @@
       "slideType": "storybook",
       "beat": "What are these? (Maya asks)",
       "role": "story_line",
-      "defaultText": "Maya: What are these?",
+      "defaultText": "What are these?",
       "displayText": "Maya: What are these?",
       "teacherScript": "Read both parts, or invite a student to be Sam. Put things near you and near the student, then ask across the desk: \"Sam, what are these?\" \"Those are people.\" The person far away says \"those\"; the person near says \"these\".",
       "tprNote": "The asker points to things near themselves; the answerer points across.",
@@ -6900,11 +6905,12 @@
       "slideType": "storybook",
       "beat": "What are these? (Maya asks)",
       "role": "story_line",
-      "defaultText": "Sam: Those are men.",
+      "defaultText": "Those are men.",
       "displayText": "Sam: Those are men.",
       "teacherScript": "Read both parts, or invite a student to be Sam. Put things near you and near the student, then ask across the desk: \"Sam, what are these?\" \"Those are people.\" The person far away says \"those\"; the person near says \"these\".",
       "tprNote": "The asker points to things near themselves; the answerer points across.",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L03_s30_ln10",
@@ -6915,7 +6921,7 @@
       "slideType": "storybook",
       "beat": "What are these? (Maya asks)",
       "role": "story_line",
-      "defaultText": "Maya: What are those?",
+      "defaultText": "What are those?",
       "displayText": "Maya: What are those?",
       "teacherScript": "Read both parts, or invite a student to be Sam. Put things near you and near the student, then ask across the desk: \"Sam, what are these?\" \"Those are people.\" The person far away says \"those\"; the person near says \"these\".",
       "tprNote": "The asker points to things near themselves; the answerer points across.",
@@ -6930,11 +6936,12 @@
       "slideType": "storybook",
       "beat": "What are these? (Maya asks)",
       "role": "story_line",
-      "defaultText": "Sam: These are women.",
+      "defaultText": "These are women.",
       "displayText": "Sam: These are women.",
       "teacherScript": "Read both parts, or invite a student to be Sam. Put things near you and near the student, then ask across the desk: \"Sam, what are these?\" \"Those are people.\" The person far away says \"those\"; the person near says \"these\".",
       "tprNote": "The asker points to things near themselves; the answerer points across.",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L03_s31_ln0",
@@ -6945,11 +6952,12 @@
       "slideType": "storybook",
       "beat": "What are these? (Sam asks)",
       "role": "story_line",
-      "defaultText": "Sam: Maya, what are these?",
+      "defaultText": "Maya, what are these?",
       "displayText": "Sam: Maya, what are these?",
       "teacherScript": "Swap roles. Now Sam asks. Put real classroom things near you and near a student, and do it for real across a desk.",
       "tprNote": "Point near and across.",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L03_s31_ln1",
@@ -6960,7 +6968,7 @@
       "slideType": "storybook",
       "beat": "What are these? (Sam asks)",
       "role": "story_line",
-      "defaultText": "Maya: Those are kids.",
+      "defaultText": "Those are kids.",
       "displayText": "Maya: Those are kids.",
       "teacherScript": "Swap roles. Now Sam asks. Put real classroom things near you and near a student, and do it for real across a desk.",
       "tprNote": "Point near and across.",
@@ -6975,11 +6983,12 @@
       "slideType": "storybook",
       "beat": "What are these? (Sam asks)",
       "role": "story_line",
-      "defaultText": "Sam: What are those?",
+      "defaultText": "What are those?",
       "displayText": "Sam: What are those?",
       "teacherScript": "Swap roles. Now Sam asks. Put real classroom things near you and near a student, and do it for real across a desk.",
       "tprNote": "Point near and across.",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L03_s31_ln3",
@@ -6990,7 +6999,7 @@
       "slideType": "storybook",
       "beat": "What are these? (Sam asks)",
       "role": "story_line",
-      "defaultText": "Maya: These are fish.",
+      "defaultText": "These are fish.",
       "displayText": "Maya: These are fish.",
       "teacherScript": "Swap roles. Now Sam asks. Put real classroom things near you and near a student, and do it for real across a desk.",
       "tprNote": "Point near and across.",
@@ -7005,11 +7014,12 @@
       "slideType": "storybook",
       "beat": "What are these? (Sam asks)",
       "role": "story_line",
-      "defaultText": "Sam: What are these?",
+      "defaultText": "What are these?",
       "displayText": "Sam: What are these?",
       "teacherScript": "Swap roles. Now Sam asks. Put real classroom things near you and near a student, and do it for real across a desk.",
       "tprNote": "Point near and across.",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L03_s31_ln5",
@@ -7020,7 +7030,7 @@
       "slideType": "storybook",
       "beat": "What are these? (Sam asks)",
       "role": "story_line",
-      "defaultText": "Maya: Those are books.",
+      "defaultText": "Those are books.",
       "displayText": "Maya: Those are books.",
       "teacherScript": "Swap roles. Now Sam asks. Put real classroom things near you and near a student, and do it for real across a desk.",
       "tprNote": "Point near and across.",
@@ -7035,11 +7045,12 @@
       "slideType": "storybook",
       "beat": "What are these? (Sam asks)",
       "role": "story_line",
-      "defaultText": "Sam: What's that?",
+      "defaultText": "What's that?",
       "displayText": "Sam: What's that?",
       "teacherScript": "Swap roles. Now Sam asks. Put real classroom things near you and near a student, and do it for real across a desk.",
       "tprNote": "Point near and across.",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L03_s31_ln7",
@@ -7050,7 +7061,7 @@
       "slideType": "storybook",
       "beat": "What are these? (Sam asks)",
       "role": "story_line",
-      "defaultText": "Maya: This is a glass of water.",
+      "defaultText": "This is a glass of water.",
       "displayText": "Maya: This is a glass of water.",
       "teacherScript": "Swap roles. Now Sam asks. Put real classroom things near you and near a student, and do it for real across a desk.",
       "tprNote": "Point near and across.",
@@ -7065,11 +7076,12 @@
       "slideType": "storybook",
       "beat": "What are these? (Sam asks)",
       "role": "story_line",
-      "defaultText": "Sam: Maya, what are these?",
+      "defaultText": "Maya, what are these?",
       "displayText": "Sam: Maya, what are these?",
       "teacherScript": "Swap roles. Now Sam asks. Put real classroom things near you and near a student, and do it for real across a desk.",
       "tprNote": "Point near and across.",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L03_s31_ln9",
@@ -7080,7 +7092,7 @@
       "slideType": "storybook",
       "beat": "What are these? (Sam asks)",
       "role": "story_line",
-      "defaultText": "Maya: Those are horses.",
+      "defaultText": "Those are horses.",
       "displayText": "Maya: Those are horses.",
       "teacherScript": "Swap roles. Now Sam asks. Put real classroom things near you and near a student, and do it for real across a desk.",
       "tprNote": "Point near and across.",
@@ -7095,11 +7107,12 @@
       "slideType": "storybook",
       "beat": "What are these? (Sam asks)",
       "role": "story_line",
-      "defaultText": "Sam: What are those?",
+      "defaultText": "What are those?",
       "displayText": "Sam: What are those?",
       "teacherScript": "Swap roles. Now Sam asks. Put real classroom things near you and near a student, and do it for real across a desk.",
       "tprNote": "Point near and across.",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L03_s31_ln11",
@@ -7110,7 +7123,7 @@
       "slideType": "storybook",
       "beat": "What are these? (Sam asks)",
       "role": "story_line",
-      "defaultText": "Maya: These are glasses of water.",
+      "defaultText": "These are glasses of water.",
       "displayText": "Maya: These are glasses of water.",
       "teacherScript": "Swap roles. Now Sam asks. Put real classroom things near you and near a student, and do it for real across a desk.",
       "tprNote": "Point near and across.",
@@ -7125,11 +7138,12 @@
       "slideType": "storybook",
       "beat": "What are these? (Sam asks)",
       "role": "story_line",
-      "defaultText": "Sam: And those?",
+      "defaultText": "And those?",
       "displayText": "Sam: And those?",
       "teacherScript": "Swap roles. Now Sam asks. Put real classroom things near you and near a student, and do it for real across a desk.",
       "tprNote": "Point near and across.",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L03_s31_ln13",
@@ -7140,7 +7154,7 @@
       "slideType": "storybook",
       "beat": "What are these? (Sam asks)",
       "role": "story_line",
-      "defaultText": "Maya: These are birds.",
+      "defaultText": "These are birds.",
       "displayText": "Maya: These are birds.",
       "teacherScript": "Swap roles. Now Sam asks. Put real classroom things near you and near a student, and do it for real across a desk.",
       "tprNote": "Point near and across.",
@@ -12660,7 +12674,7 @@
       "slideType": "storybook",
       "beat": "I have · Sam has",
       "role": "story_line",
-      "defaultText": "Maya: I have an egg. Sam has clothes.",
+      "defaultText": "I have an egg. Sam has clothes.",
       "displayText": "Maya: I have an egg. Sam has clothes.",
       "teacherScript": "Do it with a student and real things. You hold one thing, the student holds another: \"I have an egg. Sam has clothes.\" The student: \"I have clothes. Maya has an egg.\"",
       "tprNote": "Hold up your thing for \"I have\"; point to your partner for \"has\".",
@@ -12675,11 +12689,12 @@
       "slideType": "storybook",
       "beat": "I have · Sam has",
       "role": "story_line",
-      "defaultText": "Sam: I have clothes. Maya has an egg.",
+      "defaultText": "I have clothes. Maya has an egg.",
       "displayText": "Sam: I have clothes. Maya has an egg.",
       "teacherScript": "Do it with a student and real things. You hold one thing, the student holds another: \"I have an egg. Sam has clothes.\" The student: \"I have clothes. Maya has an egg.\"",
       "tprNote": "Hold up your thing for \"I have\"; point to your partner for \"has\".",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L05_s15_ln2",
@@ -12690,7 +12705,7 @@
       "slideType": "storybook",
       "beat": "I have · Sam has",
       "role": "story_line",
-      "defaultText": "Maya: I have a glass of water. Sam has a rock.",
+      "defaultText": "I have a glass of water. Sam has a rock.",
       "displayText": "Maya: I have a glass of water. Sam has a rock.",
       "teacherScript": "Do it with a student and real things. You hold one thing, the student holds another: \"I have an egg. Sam has clothes.\" The student: \"I have clothes. Maya has an egg.\"",
       "tprNote": "Hold up your thing for \"I have\"; point to your partner for \"has\".",
@@ -12705,11 +12720,12 @@
       "slideType": "storybook",
       "beat": "I have · Sam has",
       "role": "story_line",
-      "defaultText": "Sam: I have a rock. Maya has a glass of water.",
+      "defaultText": "I have a rock. Maya has a glass of water.",
       "displayText": "Sam: I have a rock. Maya has a glass of water.",
       "teacherScript": "Do it with a student and real things. You hold one thing, the student holds another: \"I have an egg. Sam has clothes.\" The student: \"I have clothes. Maya has an egg.\"",
       "tprNote": "Hold up your thing for \"I have\"; point to your partner for \"has\".",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L05_s15_ln4",
@@ -12720,7 +12736,7 @@
       "slideType": "storybook",
       "beat": "I have · Sam has",
       "role": "story_line",
-      "defaultText": "Maya: I have baby food. Sam has a phone.",
+      "defaultText": "I have baby food. Sam has a phone.",
       "displayText": "Maya: I have baby food. Sam has a phone.",
       "teacherScript": "Do it with a student and real things. You hold one thing, the student holds another: \"I have an egg. Sam has clothes.\" The student: \"I have clothes. Maya has an egg.\"",
       "tprNote": "Hold up your thing for \"I have\"; point to your partner for \"has\".",
@@ -12735,11 +12751,12 @@
       "slideType": "storybook",
       "beat": "I have · Sam has",
       "role": "story_line",
-      "defaultText": "Sam: I have a phone. Maya has baby food.",
+      "defaultText": "I have a phone. Maya has baby food.",
       "displayText": "Sam: I have a phone. Maya has baby food.",
       "teacherScript": "Do it with a student and real things. You hold one thing, the student holds another: \"I have an egg. Sam has clothes.\" The student: \"I have clothes. Maya has an egg.\"",
       "tprNote": "Hold up your thing for \"I have\"; point to your partner for \"has\".",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L05_s15_ln6",
@@ -12750,7 +12767,7 @@
       "slideType": "storybook",
       "beat": "I have · Sam has",
       "role": "story_line",
-      "defaultText": "Maya: I have a ball. Sam has money.",
+      "defaultText": "I have a ball. Sam has money.",
       "displayText": "Maya: I have a ball. Sam has money.",
       "teacherScript": "Do it with a student and real things. You hold one thing, the student holds another: \"I have an egg. Sam has clothes.\" The student: \"I have clothes. Maya has an egg.\"",
       "tprNote": "Hold up your thing for \"I have\"; point to your partner for \"has\".",
@@ -12765,11 +12782,12 @@
       "slideType": "storybook",
       "beat": "I have · Sam has",
       "role": "story_line",
-      "defaultText": "Sam: I have money. Maya has a ball.",
+      "defaultText": "I have money. Maya has a ball.",
       "displayText": "Sam: I have money. Maya has a ball.",
       "teacherScript": "Do it with a student and real things. You hold one thing, the student holds another: \"I have an egg. Sam has clothes.\" The student: \"I have clothes. Maya has an egg.\"",
       "tprNote": "Hold up your thing for \"I have\"; point to your partner for \"has\".",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L05_s16_f0",
@@ -13470,7 +13488,7 @@
       "slideType": "storybook",
       "beat": "I have a fish, and Maya doesn’t!",
       "role": "story_line",
-      "defaultText": "Maya: I have a fish, and Sam doesn't.",
+      "defaultText": "I have a fish, and Sam doesn't.",
       "displayText": "Maya: I have a fish, and Sam doesn't.",
       "teacherScript": "Act it out with a student and a toy (or a paper) fish. Show off the fish. The student points away: \"Maya, a bird!\" You look away; the student grabs the fish: \"I have a fish, and Maya doesn't!\" \"Hey!\"",
       "tprNote": "Point away for \"a bird!\"; grab the fish.",
@@ -13485,7 +13503,7 @@
       "slideType": "storybook",
       "beat": "I have a fish, and Maya doesn’t!",
       "role": "story_line",
-      "defaultText": "Maya: I have a fish, and Sam doesn't.",
+      "defaultText": "I have a fish, and Sam doesn't.",
       "displayText": "Maya: I have a fish, and Sam doesn't.",
       "teacherScript": "Act it out with a student and a toy (or a paper) fish. Show off the fish. The student points away: \"Maya, a bird!\" You look away; the student grabs the fish: \"I have a fish, and Maya doesn't!\" \"Hey!\"",
       "tprNote": "Point away for \"a bird!\"; grab the fish.",
@@ -13500,11 +13518,12 @@
       "slideType": "storybook",
       "beat": "I have a fish, and Maya doesn’t!",
       "role": "story_line",
-      "defaultText": "Sam: Maya, a bird!",
+      "defaultText": "Maya, a bird!",
       "displayText": "Sam: Maya, a bird!",
       "teacherScript": "Act it out with a student and a toy (or a paper) fish. Show off the fish. The student points away: \"Maya, a bird!\" You look away; the student grabs the fish: \"I have a fish, and Maya doesn't!\" \"Hey!\"",
       "tprNote": "Point away for \"a bird!\"; grab the fish.",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L05_s27_ln3",
@@ -13515,7 +13534,7 @@
       "slideType": "storybook",
       "beat": "I have a fish, and Maya doesn’t!",
       "role": "story_line",
-      "defaultText": "Maya: Where? Where's the bird?",
+      "defaultText": "Where? Where's the bird?",
       "displayText": "Maya: Where? Where's the bird?",
       "teacherScript": "Act it out with a student and a toy (or a paper) fish. Show off the fish. The student points away: \"Maya, a bird!\" You look away; the student grabs the fish: \"I have a fish, and Maya doesn't!\" \"Hey!\"",
       "tprNote": "Point away for \"a bird!\"; grab the fish.",
@@ -13530,11 +13549,12 @@
       "slideType": "storybook",
       "beat": "I have a fish, and Maya doesn’t!",
       "role": "story_line",
-      "defaultText": "Sam: I have a fish, and Maya doesn't!",
+      "defaultText": "I have a fish, and Maya doesn't!",
       "displayText": "Sam: I have a fish, and Maya doesn't!",
       "teacherScript": "Act it out with a student and a toy (or a paper) fish. Show off the fish. The student points away: \"Maya, a bird!\" You look away; the student grabs the fish: \"I have a fish, and Maya doesn't!\" \"Hey!\"",
       "tprNote": "Point away for \"a bird!\"; grab the fish.",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L05_s27_ln5",
@@ -13545,7 +13565,7 @@
       "slideType": "storybook",
       "beat": "I have a fish, and Maya doesn’t!",
       "role": "story_line",
-      "defaultText": "Maya: Hey!",
+      "defaultText": "Hey!",
       "displayText": "Maya: Hey!",
       "teacherScript": "Act it out with a student and a toy (or a paper) fish. Show off the fish. The student points away: \"Maya, a bird!\" You look away; the student grabs the fish: \"I have a fish, and Maya doesn't!\" \"Hey!\"",
       "tprNote": "Point away for \"a bird!\"; grab the fish.",
@@ -13560,11 +13580,12 @@
       "slideType": "storybook",
       "beat": "I have a fish, and Maya doesn’t!",
       "role": "story_line",
-      "defaultText": "Sam: I have a fish, and Maya doesn't.",
+      "defaultText": "I have a fish, and Maya doesn't.",
       "displayText": "Sam: I have a fish, and Maya doesn't.",
       "teacherScript": "Act it out with a student and a toy (or a paper) fish. Show off the fish. The student points away: \"Maya, a bird!\" You look away; the student grabs the fish: \"I have a fish, and Maya doesn't!\" \"Hey!\"",
       "tprNote": "Point away for \"a bird!\"; grab the fish.",
-      "defaultStyle": "Warm storybook narrator telling an engaging picture story at an unhurried beginner pace, with lively character feeling."
+      "defaultStyle": "Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.",
+      "speaker": "sam"
     },
     {
       "id": "L05_s28_i0",

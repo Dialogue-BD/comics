@@ -37,7 +37,7 @@
       beat: 'Hi! Hello!',
       panels: [
         { art: 'maya', cue: 'Hi!', label: "Hi, I'm Maya." },
-        { art: 'sam', cue: 'Hello!', label: "Hello. I'm Sam." }
+        { art: 'sam', cue: 'Hello!', label: "Hello. I'm Sam.", voice: 'sam' }
       ],
       script: 'Point to Maya and wave: "Hi, I\'m Maya." Point to Sam and wave: "Hello. I\'m Sam." Shake hands with the air.',
       tpr: 'Wave for "Hi" and "Hello"; thumb to chest for "I’m".',

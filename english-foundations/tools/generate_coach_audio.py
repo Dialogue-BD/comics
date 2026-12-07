@@ -33,6 +33,7 @@ APP_ROOT = TOOLS_DIR.parent
 BASE_CLIPS_PATH = TOOLS_DIR / "coach_clips_base.json"
 DIRECTIONS_DIR = TOOLS_DIR / "directions"
 VOICE_CONFIG_PATH = TOOLS_DIR / "coach_voice.json"
+SAM_VOICE_CONFIG_PATH = TOOLS_DIR / "sam_voice.json"
 MEDIA_COACH_DIR = APP_ROOT / "media" / "coach"
 MANIFEST_PATH = MEDIA_COACH_DIR / "manifest.json"
 DEFAULT_AUDITION_DIR = Path(
@@ -45,6 +46,26 @@ DEFAULT_VOICE_DESIGN_PROMPT = (
     "encouraging, and patient — crisp consonants, inviting smiles in her tone, "
     "zero robotic cadence, built for teaching absolute beginners through visual TPR stories."
 )
+
+DEFAULT_SAM_VOICE_PROMPT = (
+    "A friendly, relaxed man in his early 30s with a natural, clear North American English voice "
+    "in a warm low-mid pitch range. Easygoing, kind and a little playful, like a good-natured husband "
+    "and dad chatting with his wife. Clear consonants and an unhurried pace for absolute beginners, "
+    "zero robotic cadence. Clearly different from a female teacher's voice."
+)
+
+# Characters with their own designed voice. Clips tagged speaker=<name> in coach_clips_base.json use it.
+SPEAKERS = {
+    "sam": {
+        "config": SAM_VOICE_CONFIG_PATH,
+        "displayName": "Sam (Dialogue English Foundations)",
+        "gender": "male",
+        "prompt": DEFAULT_SAM_VOICE_PROMPT,
+        "fallback": "Charon",
+    },
+}
+
+SPEAKER_PREFIX_RE = re.compile(r"^\s*(Sam|Maya)\s*:\s*")
 
 COST_PER_1M_AUDIO_TOKENS = {
     "gemini-3.8-flash-tts": 9.0,       # through Dec 31, 2026 (25 tokens/sec)
@@ -196,6 +217,64 @@ def synth_clip(api_key: str, model: str, voice: str, spoken: str, style: str) ->
     raise RuntimeError(f"No output_audio returned by interactions.create for text={spoken[:40]!r}")
 
 
+def design_speaker_voice(api_key: str, speaker: str, voice_prompt: str | None = None) -> str:
+    """Create a persistent Voice Design voice for a character (e.g. Sam) and save it to its config."""
+    sp = SPEAKERS[speaker]
+    prompt = voice_prompt or sp["prompt"]
+    client = get_client(api_key)
+    try:
+        created = client.voices.create(
+            store=True,
+            voice={
+                "model": "gemini-3.8-flash-tts",
+                "type": "prompted",
+                "display_name": sp["displayName"],
+                "gender": sp["gender"],
+                "language_code": "en-US",
+                "prompted": {"input": prompt},
+            },
+        )
+        voice_id = getattr(created, "id", None) or (created.get("id") if isinstance(created, dict) else "")
+        if not voice_id:
+            raise RuntimeError(f"No id in Voice Design response: {created}")
+        fallback = False
+        reason = ""
+    except Exception as exc:
+        voice_id, fallback, reason = sp["fallback"], True, str(exc)[:240]
+        print(f"Voice Design unavailable for {speaker} ({reason[:180]}). Using prebuilt voice '{voice_id}'.")
+    sp["config"].write_text(
+        json.dumps(
+            {
+                "id": voice_id,
+                "displayName": sp["displayName"] if not fallback else f"{voice_id} (prebuilt fallback for {speaker})",
+                "prompt": prompt,
+                "fallback": fallback,
+                **({"fallbackReason": reason} if fallback else {}),
+                "createdAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+            },
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    print(f"{speaker} voice -> {voice_id} ({sp['config'].name})")
+    return voice_id
+
+
+def resolve_speaker_voice(speaker: str, api_key: str, dry_run: bool) -> str:
+    sp = SPEAKERS[speaker]
+    if sp["config"].exists():
+        try:
+            data = json.loads(sp["config"].read_text(encoding="utf-8"))
+            if data.get("id"):
+                return str(data["id"])
+        except Exception:
+            pass
+    if dry_run:
+        return f"<{speaker}-voice-to-design>"
+    return design_speaker_voice(api_key, speaker)
+
+
 def design_coach_voice(api_key: str, voice_prompt: str, base_voice: str | None) -> str:
     client = get_client(api_key)
     prompted = {"input": voice_prompt}
@@ -297,6 +376,9 @@ def load_directed_clips(base_clips: list[dict]) -> list[dict]:
                 directions_cache[lid] = {}
         d = directions_cache[lid].get(base["id"], {})
         spoken = (d.get("spoken") or base["defaultText"]).strip()
+        if base["role"] == "story_line":
+            # Name labels ("Sam:", "Maya:") stay on screen but are not read aloud.
+            spoken = SPEAKER_PREFIX_RE.sub("", spoken)
         display_text = (d.get("displayText") or base["displayText"]).strip()
         style = (d.get("style") or base["defaultStyle"]).strip()
         out.append(
@@ -354,6 +436,7 @@ def main() -> None:
     ap.add_argument("--design-voice", action="store_true", help="Create persistent Coach Maya persona via Voice Design API and save to tools/coach_voice.json")
     ap.add_argument("--voice-prompt", default=DEFAULT_VOICE_DESIGN_PROMPT, help="Custom prompt for --design-voice")
     ap.add_argument("--base-voice", help="Optional base voice name/id for Voice Remixing")
+    ap.add_argument("--speaker", choices=sorted(SPEAKERS), help="With --design-voice: design this character's voice instead of Coach Maya's")
     ap.add_argument("--voice", help="Voice name or voice_... ID (default: tools/coach_voice.json or 'Sulafat')")
     ap.add_argument("--model", default="gemini-3.8-flash-tts", help="gemini-3.8-flash-tts (default) or gemini-3.8-flash-lite-tts")
     ap.add_argument("--audition", action="store_true", help="Record 5 L01 showcase clips into scratch/coach_audition/")
@@ -381,6 +464,8 @@ def main() -> None:
     if args.design_voice:
         if args.dry_run:
             print("Dry run: would design persistent Coach Maya voice with prompt:", args.voice_prompt)
+        elif args.speaker:
+            design_speaker_voice(api_key, args.speaker, None if args.voice_prompt == DEFAULT_VOICE_DESIGN_PROMPT else args.voice_prompt)
         else:
             design_coach_voice(api_key, args.voice_prompt, args.base_voice)
         if not any([args.audition, args.lesson, args.unit, args.common, args.all, args.only]):
@@ -393,6 +478,13 @@ def main() -> None:
     merged = load_directed_clips(base_data["clips"])
     voice = resolve_voice(args.voice)
     selected = filter_clips(merged, args)
+    speaker_voices = {}
+    for c in selected:
+        spk = c.get("speaker")
+        if spk in SPEAKERS and spk not in speaker_voices:
+            speaker_voices[spk] = resolve_speaker_voice(spk, api_key, args.dry_run)
+    for c in selected:
+        c["voice"] = speaker_voices.get(c.get("speaker"), voice)
 
     if args.audition:
         DEFAULT_AUDITION_DIR.mkdir(parents=True, exist_ok=True)
@@ -401,7 +493,7 @@ def main() -> None:
             return
         tmp_wav = DEFAULT_AUDITION_DIR / "_tmp.wav"
         for i, c in enumerate(selected, 1):
-            wav_bytes = synth_clip(api_key, args.model, voice, c["spoken"], c["style"])
+            wav_bytes = synth_clip(api_key, args.model, c["voice"], c["spoken"], c["style"])
             write_wav_bytes(wav_bytes, tmp_wav)
             out_mp3 = DEFAULT_AUDITION_DIR / f"{c['id']}.mp3"
             dur = encode_mp3(tmp_wav, out_mp3)
@@ -423,7 +515,7 @@ def main() -> None:
     reused_existing = 0
     for c in selected:
         cid = c["id"]
-        h = clip_hash(voice, args.model, c["spoken"], c["style"])
+        h = clip_hash(c["voice"], args.model, c["spoken"], c["style"])
         rel_path = f"media/coach/{c['lessonId'].replace('.', '_')}/{cid}.mp3"
         abs_path = APP_ROOT / rel_path
         existing = manifest_clips.get(cid)
@@ -517,7 +609,7 @@ def main() -> None:
                 if _stop_flag.is_set():
                     return None
                 try:
-                    wav_bytes = synth_clip(api_key, args.model, voice, c["spoken"], c["style"])
+                    wav_bytes = synth_clip(api_key, args.model, c["voice"], c["spoken"], c["style"])
                     write_wav_bytes(wav_bytes, tmp_wav)
                     dur = encode_mp3(tmp_wav, abs_path)
                     return job, dur
