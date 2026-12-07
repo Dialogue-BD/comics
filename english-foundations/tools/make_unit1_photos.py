@@ -29,7 +29,7 @@ STYLE = ("Photorealistic, bright, simple classroom flashcard photo. One clear su
          "recognise at a glance, plain uncluttered background, soft natural light. Friendly and wholesome. "
          "No text, no letters, no logos, no watermark, no brand names. ")
 SPECS = {
-  'dollar_1': ('A US one-dollar bill with George Washington', 'commons', 'United States one dollar bill obverse', '50% 50%'),
+  'dollar_1': ('A US one-dollar bill with George Washington', 'commons', 'File:United States one dollar bill, obverse.jpg', '50% 50%'),
   'dollar_5': ('A US five-dollar bill with Abraham Lincoln', 'commons', 'US five dollar bill obverse Lincoln', '50% 50%'),
   'washington_statue': ('Statue of George Washington', 'commons', 'George Washington statue Federal Hall', '50% 30%'),
   'lincoln_memorial': ('The Abraham Lincoln statue at the Lincoln Memorial', 'commons', 'Lincoln Memorial statue Abraham Lincoln seated', '50% 35%'),
@@ -91,11 +91,14 @@ def http_json(url):
 
 
 def commons(key, query):
-    q = urllib.parse.urlencode({
-        "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
-        "gsrsearch": f"{query} filetype:bitmap", "gsrlimit": 8,
-        "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1280,
-    })
+    params = {"action": "query", "format": "json",
+              "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1280}
+    if query.startswith("File:"):  # an exact Commons file
+        params["titles"] = query
+    else:
+        params.update({"generator": "search", "gsrnamespace": 6,
+                       "gsrsearch": f"{query} filetype:bitmap", "gsrlimit": 8})
+    q = urllib.parse.urlencode(params)
     data = http_json("https://commons.wikimedia.org/w/api.php?" + q)
     pages = sorted((data.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     for p in pages:
