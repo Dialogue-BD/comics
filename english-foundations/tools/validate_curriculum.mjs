@@ -1,9 +1,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 
-const BASE = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const BASE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 // Minimal DOM mock sufficient to run SVG & slide rendering in Node
 function makeMockElement(tag, ns) {

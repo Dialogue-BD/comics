@@ -1,9 +1,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 
-const BASE = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const BASE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const REPO_ROOT = path.resolve(BASE, '..');
 const BRAND_SOURCE = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'brand', 'source.json'), 'utf8'));
 const SHORT_COMMIT = String(BRAND_SOURCE.bundledCommit || 'a53d061').slice(0, 7);

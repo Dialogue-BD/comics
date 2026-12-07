@@ -28,5 +28,5 @@ echo "── 3/4 Coach Maya audio"
 "$VENV/bin/python" tools/generate_coach_audio.py --unit 1
 
 echo "── 4/4 Rebuild"
-if command -v node >/dev/null; then node tools/build_standalone.mjs; else echo "   node not found: skipped rebuilding index.html"; fi
+if command -v node >/dev/null; then node tools/build_standalone.mjs || echo "   rebuild failed: the preview still works, index.html is just older"; else echo "   node not found: skipped rebuilding index.html"; fi
 echo "Done."
