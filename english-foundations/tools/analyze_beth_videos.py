@@ -80,6 +80,10 @@ Rules:
 - End with a line "TOTAL DURATION: mm:ss".
 """
 
+RECITATION_GUARD = """
+
+RECITATION GUARD: the complete verbatim transcript is already saved separately, so do not reproduce long passages. In every array of utterances or examples, give each distinct sentence ONCE, prefixed with its first timestamp and followed by a repetition count, e.g. "[03:12] I'm Beth. (x3)". Keep each quote to one short sentence; describe longer stretches in your own words."""
+
 ANALYSIS_PROMPT = """You are a senior ESL curriculum designer. Watch this entire beginner English lesson video ("Easy English" by English with Beth) carefully: audio, every frame, all on-screen text.
 
 We are rebuilding this lesson for teachers in Bangladesh who will teach it live with slides (no video). Our current version was too short, dropped many examples, and under-taught the grammar points Beth emphasizes. Give us everything needed for full parity.
@@ -292,7 +296,16 @@ def run_lesson(client, lid: str, model: str, fps: float, force: bool) -> str:
         )
 
     if force or not a_path.exists():
-        it = call(client, model, yt, fps, ANALYSIS_PROMPT, ANALYSIS_SCHEMA)
+        try:
+            it = call(client, model, yt, fps, ANALYSIS_PROMPT, ANALYSIS_SCHEMA)
+        except Exception as exc:
+            # Google's recitation filter blocks replies that copy long stretches of the
+            # video's speech word for word. The verbatim transcript is already saved, so
+            # retry once asking for short, de-duplicated quotes instead.
+            if "recitation" not in str(exc).lower():
+                raise
+            log(f"  {lid}: recitation block, retrying with short quotes")
+            it = call(client, model, yt, fps, ANALYSIS_PROMPT + RECITATION_GUARD, ANALYSIS_SCHEMA)
         data = json.loads((it.output_text or "").strip())
         u = usage_of(it)
         spent += cost_of(model, u)
