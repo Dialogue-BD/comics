@@ -530,7 +530,7 @@
       if (slide.bookTitle) {
         textCol.appendChild(h('div', 'storybook-title', interp(slide.bookTitle, profile)));
       }
-      const linesWrap = h('div', 'storybook-lines');
+      const linesWrap = h('div', 'storybook-lines' + ((slide.lines || []).length > 6 ? ' is-long' : ''));
       (slide.lines || []).forEach((line, idx) => {
         const btn = h('button', 'story-line-btn' + (activeLine === idx ? ' is-active' : ''));
         btn.type = 'button';
@@ -699,6 +699,7 @@
       btns.forEach((btn, idx) => {
         btn.classList.toggle('is-active', activeLine === idx);
       });
+      keepActiveLineVisible(root);
       return true;
     }
 
@@ -707,6 +708,15 @@
     }
 
     return false;
+  }
+
+  // Scroll only the dialogue list (never the page) so the spoken line stays in view.
+  function keepActiveLineVisible(root) {
+    const list = root.querySelector('.storybook-lines');
+    const btn = list && list.querySelector('.story-line-btn.is-active');
+    if (!list || !btn || list.scrollHeight <= list.clientHeight + 2) return;
+    const target = btn.offsetTop - (list.clientHeight - btn.offsetHeight) / 2;
+    list.scrollTop = Math.max(0, Math.min(target, list.scrollHeight - list.clientHeight));
   }
 
   function storyArtIndex(slide, activeLine) {

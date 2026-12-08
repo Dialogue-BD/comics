@@ -3972,6 +3972,30 @@ body.mode-student .lesson-meta-mini { white-space: nowrap; margin-left: auto; fo
 @keyframes storyArtIn { from { opacity: 0; transform: scale(.98); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .story-art-swap { animation: none; } }
 
+/* Dialogue (storybook) slides always fit the screen: the picture scales to the space,
+   and a long dialogue scrolls inside its own list, following the line being spoken. */
+.storybook-stage { align-items: stretch; grid-template-rows: minmax(0, 1fr); min-height: 0; }
+.storybook-art { height: 100%; min-height: 0; overflow: hidden; container-type: size; }
+.storybook-art > * { width: min(100%, calc(100cqh * 4 / 3)); max-width: 100%; height: auto; max-height: 100%; aspect-ratio: 4 / 3; }
+.storybook-text { min-height: 0; max-height: 100%; overflow: hidden; justify-content: center; }
+.storybook-lines { position: relative; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 2px 4px 2px 0; scroll-behavior: smooth; }
+.storybook-lines.is-long { gap: 6px; }
+.storybook-lines.is-long .story-line-btn { padding: 7px 12px; font-size: clamp(0.92rem, 1.15vw, 1.12rem); }
+@media (max-width: 1020px), (max-height: 499px) {
+  .storybook-stage { grid-template-rows: auto auto; height: auto; }
+  .storybook-art { container-type: normal; height: auto; }
+  .storybook-art > * { width: 100%; max-height: 38vh; }
+  .storybook-text { max-height: none; }
+  .storybook-lines { max-height: 42vh; }
+  .storybook-lines.is-long .story-line-btn { padding: 6px 10px; font-size: 0.95rem; }
+}
+.storybook-lines.is-long { padding-bottom: 22px; -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 26px), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 26px), transparent); }
+@media (max-width: 1020px), (max-height: 499px) {
+  .storybook-art > * { max-height: 30vh; }
+  .storybook-lines { max-height: 34vh; }
+  .storybook-text { gap: 8px; }
+}
+
   </style>
 </head>
 <body>
@@ -9985,7 +10009,7 @@ window.EFZ.COACH_MANIFEST = {"v":"1796704113","voice":"voice_5g1u7g744vkm","mode
       if (slide.bookTitle) {
         textCol.appendChild(h('div', 'storybook-title', interp(slide.bookTitle, profile)));
       }
-      const linesWrap = h('div', 'storybook-lines');
+      const linesWrap = h('div', 'storybook-lines' + ((slide.lines || []).length > 6 ? ' is-long' : ''));
       (slide.lines || []).forEach((line, idx) => {
         const btn = h('button', 'story-line-btn' + (activeLine === idx ? ' is-active' : ''));
         btn.type = 'button';
@@ -10154,6 +10178,7 @@ window.EFZ.COACH_MANIFEST = {"v":"1796704113","voice":"voice_5g1u7g744vkm","mode
       btns.forEach((btn, idx) => {
         btn.classList.toggle('is-active', activeLine === idx);
       });
+      keepActiveLineVisible(root);
       return true;
     }
 
@@ -10162,6 +10187,15 @@ window.EFZ.COACH_MANIFEST = {"v":"1796704113","voice":"voice_5g1u7g744vkm","mode
     }
 
     return false;
+  }
+
+  // Scroll only the dialogue list (never the page) so the spoken line stays in view.
+  function keepActiveLineVisible(root) {
+    const list = root.querySelector('.storybook-lines');
+    const btn = list && list.querySelector('.story-line-btn.is-active');
+    if (!list || !btn || list.scrollHeight <= list.clientHeight + 2) return;
+    const target = btn.offsetTop - (list.clientHeight - btn.offsetHeight) / 2;
+    list.scrollTop = Math.max(0, Math.min(target, list.scrollHeight - list.clientHeight));
   }
 
   function storyArtIndex(slide, activeLine) {
