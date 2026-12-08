@@ -95,6 +95,30 @@ def log(model: str, tool: str, resp=None, usage: dict | None = None, note: str =
     return usd
 
 
+class BudgetExceeded(RuntimeError):
+    pass
+
+
+class Budget:
+    """Hard spending cap for one script run. Each call reserves its estimated cost first; a call that
+    would push spent + reserved past the cap is refused, so a run can never go far over budget."""
+
+    def __init__(self, cap_usd: float):
+        self.cap = float(cap_usd)
+        self.reserved = 0.0
+        self.lock = threading.Lock()
+
+    def reserve(self, est_usd: float):
+        with self.lock:
+            if _run["usd"] + self.reserved + est_usd > self.cap + 1e-9:
+                raise BudgetExceeded(f"budget stop: ${_run['usd']:.2f} spent, cap ${self.cap:.2f}")
+            self.reserved += est_usd
+
+    def release(self, est_usd: float):
+        with self.lock:
+            self.reserved = max(0.0, self.reserved - est_usd)
+
+
 def _print_run_total():
     if _run["calls"]:
         print(f"Gemini spend for this step: ${_run['usd']:.4f} over {_run['calls']} calls (logged in tools/{LOG.name})")

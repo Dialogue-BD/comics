@@ -23,6 +23,8 @@ PHOTOS = ROOT / "media" / "photos"
 CREDITS = ROOT / "media" / "CREDITS.json"
 UA = "DialogueCurriculumPhotos/1.0 (educational, non-commercial)"
 IMAGE_MODEL = "gemini-nano-banana-2.1"
+EST_USD_PER_IMAGE = 0.14  # measured Dec 8, 2026 from logged tokens ($0.11-0.15 per image)
+BUDGET = None  # set in main(): hard stop for the run (gemini_usage.Budget)
 
 # key: (alt, source, query_or_prompt, pos)
 STYLE = ("Photorealistic, bright, simple classroom flashcard photo. One clear subject, centred, easy to "
@@ -130,6 +132,7 @@ def gemini(key, prompt, client):
     full = STYLE + "Subject: " + prompt + "."
     last = None
     for attempt in range(3):
+        BUDGET.reserve(EST_USD_PER_IMAGE)  # raises BudgetExceeded instead of overspending
         try:
             it = client.interactions.create(
                 model=IMAGE_MODEL, input=full,
@@ -143,6 +146,8 @@ def gemini(key, prompt, client):
         except Exception as e:  # retry transient errors
             last = e
             time.sleep(4 * (attempt + 1))
+        finally:
+            BUDGET.release(EST_USD_PER_IMAGE)
     raise RuntimeError(f"Gemini image failed for {key}: {last}")
 
 
@@ -151,12 +156,23 @@ def main():
     ap.add_argument("--only", help="comma-separated keys")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--estimate", action="store_true", help="print the cost of the missing photos and stop")
+    ap.add_argument("--max-usd", type=float, help="hard stop; default is the estimate plus 25%%")
     args = ap.parse_args()
     keys = [k for k in (args.only.split(",") if args.only else SPECS)]
     todo = [k for k in keys if args.force or not (PHOTOS / f"{k}.webp").exists()
             or (PHOTOS / f"{k}.webp").stat().st_size < 2048]
+    n_gen = sum(1 for k in todo if SPECS[k][1] == "gemini")
+    est = n_gen * EST_USD_PER_IMAGE
+    if args.estimate:
+        print(json.dumps({"imagesToMake": n_gen, "estUsd": round(est, 2)})); return
     if not todo:
         print("All Unit 1 photos already exist."); return
+    global BUDGET
+    import gemini_usage
+    BUDGET = gemini_usage.Budget(args.max_usd if args.max_usd is not None else est * 1.25)
+    if n_gen:
+        print(f"Gemini images: {n_gen}, estimate ~${est:.2f}, hard stop at ${BUDGET.cap:.2f}")
     client = None
     if any(SPECS[k][1] == "gemini" for k in todo):
         api_key = load_key()

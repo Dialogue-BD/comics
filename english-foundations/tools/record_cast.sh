@@ -39,7 +39,7 @@ AUDIT_USD=$("$V/bin/python" tools/audit_audio.py --unit 1 --estimate | "$V/bin/p
 "$V/bin/python" - "$NEW_PHOTOS" "$TTS_USD" "$AUDIT_USD" <<'PY'
 import sys
 photos, tts, audit = int(sys.argv[1]), float(sys.argv[2]), float(sys.argv[3])
-p = photos * 0.08
+p = photos * 0.14
 rerec = tts * 0.2 + 0.05   # lines the audio check sends back, plus their second check
 total = p + tts + audit + rerec
 print(f"   photos: {photos} new  ~${p:.2f}")

@@ -60,7 +60,7 @@ SPECS = {
         "playful, annoyed face"),
 }
 
-EST_USD_PER_IMAGE = 0.08  # output image plus two reference photos in; checked against the logged real cost
+EST_USD_PER_IMAGE = 0.14  # measured Dec 8: $0.11-0.15 per image with two reference photos (2,100-2,500 output tokens)
 
 
 def prompt_for(cast, scene):
@@ -69,7 +69,7 @@ def prompt_for(cast, scene):
             "Scene: " + scene + ".")
 
 
-def make(client, key):
+def make(client, key, budget):
     import gemini_usage
     _alt, cast, scene = SPECS[key]
     text = prompt_for(cast, scene)
@@ -81,6 +81,7 @@ def make(client, key):
     for attempt in range(3):
         # With reference photos first; if the API won't take them, fall back to the text description only.
         payload = refs + [{"type": "text", "text": text}] if attempt < 2 else text
+        budget.reserve(EST_USD_PER_IMAGE)  # raises BudgetExceeded: the run stops instead of overspending
         try:
             it = client.interactions.create(
                 model=IMAGE_MODEL, input=payload,
@@ -93,6 +94,8 @@ def make(client, key):
         except Exception as e:
             last = e
             time.sleep(3 * (attempt + 1))
+        finally:
+            budget.release(EST_USD_PER_IMAGE)
     raise RuntimeError(f"{key}: {last}")
 
 
@@ -101,6 +104,7 @@ def main():
     ap.add_argument("--only")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--estimate", action="store_true")
+    ap.add_argument("--max-usd", type=float, help="hard stop; default is the estimate plus 25%%")
     args = ap.parse_args()
     keys = args.only.split(",") if args.only else list(SPECS)
     todo = [k for k in keys if args.force or not (PHOTOS / f"{k}.webp").exists()]
@@ -117,10 +121,13 @@ def main():
     client = genai.Client(api_key=key)
     credits = json.loads(CREDITS.read_text()) if CREDITS.exists() else {}
     credits.setdefault("photos", {})
-    print(f"Making {len(todo)} dialogue pictures (estimate ~${len(todo) * EST_USD_PER_IMAGE:.2f})")
+    import gemini_usage
+    est = len(todo) * EST_USD_PER_IMAGE
+    budget = gemini_usage.Budget(args.max_usd if args.max_usd is not None else est * 1.25)
+    print(f"Making {len(todo)} dialogue pictures (estimate ~${est:.2f}, hard stop at ${budget.cap:.2f})")
     failed = []
     with ThreadPoolExecutor(max_workers=4) as ex:
-        futs = {ex.submit(make, client, k): k for k in todo}
+        futs = {ex.submit(make, client, k, budget): k for k in todo}
         for f, k in futs.items():
             try:
                 credits["photos"][k] = f.result()
