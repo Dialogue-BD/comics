@@ -503,8 +503,10 @@
       if (els.studentProgressFill && els.studentProgressText) {
         els.studentProgressFill.style.width = `${pct}%`;
         els.studentProgressText.textContent = doneCount === 0
-          ? `0 of ${EFZ.LESSONS.length} lessons complete · Start Lesson 1 with Coach Maya`
-          : `${doneCount} of ${EFZ.LESSONS.length} lessons complete (${pct}%) · ${learned.size} words understood`;
+          ? 'Start with Lesson 1. It takes about 15 minutes.'
+          : `${pct}% of the course done. Keep going!`;
+        const ring = document.getElementById('student-progress-ring');
+        if (ring) ring.style.setProperty('--p', String(pct));
       }
       if (els.inputStudentName && els.inputStudentName.value !== (state.student.name || '')) {
         els.inputStudentName.value = state.student.name || '';
@@ -592,6 +594,14 @@
         <h2 class="unit-title">${unit.title}</h2>
         <p class="unit-sub">${unit.subtitle}</p>
       `;
+      if (isStudent) {
+        const total = unit.lessonIds.length;
+        const doneHere = unit.lessonIds.filter(id => doneSet.has(id)).length;
+        const up = document.createElement('div');
+        up.className = 'sl-unit-progress';
+        up.innerHTML = `<span>${doneHere} / ${total} lessons</span><div class="sl-unit-bar"><i style="width:${Math.round(doneHere / total * 100)}%"></i></div>`;
+        headLeft.appendChild(up);
+      }
       head.appendChild(headLeft);
       if (!isStudent) {
         const printUnitBtn = document.createElement('button');
@@ -1521,7 +1531,7 @@
 
     els.headerTitle.textContent = `${lesson.id.replace('.', '·')}: ${interp(lesson.title)}`;
     els.headerSub.textContent = isStudent
-      ? `English Foundations · Step ${Math.min(state.slideIdx + 1, slides.length)} of ${slides.length}`
+      ? `Easy English: Foundations · Step ${Math.min(state.slideIdx + 1, slides.length)} of ${slides.length}`
       : `Unit ${lesson.unit} · Playlist #${lesson.playlistIndex} of 43 · ${lesson.duration}`;
 
     renderStageOnly();
@@ -1712,7 +1722,7 @@
     if (isHub) {
       renderedStageKey = '';
       if (EFZ.COACH) EFZ.COACH.stop();
-      els.headerTitle.textContent = 'English Foundations';
+      els.headerTitle.textContent = 'Easy English: Foundations';
       els.headerSub.textContent = isStudent
         ? 'Self-Paced Comprehension Led English · Coach Maya'
         : 'Dialogue English & Skills Center · A Comprehension Led English Course';

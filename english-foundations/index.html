@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dialogue &mdash; English Foundations &middot; A Comprehension Led English Course</title>
-  <meta name="description" content="Official Dialogue English Foundations — a Comprehension Led English course: 43 cumulative real-world video and photography slideshows, loose spoken scripts, TPR gestures, pocket-only props, and Dual-Screen Presenter Mode.">
+  <title>Easy English: Foundations &middot; Dialogue</title>
+  <meta name="description" content="Dialogue&rsquo;s Easy English: Foundations — a Comprehension Led English course: 43 cumulative real-world video and photography slideshows, loose spoken scripts, TPR gestures, pocket-only props, and Dual-Screen Presenter Mode.">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg?v=a53d061">
   <link rel="icon" type="image/png" href="../favicon.png?v=a53d061">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=a53d061">
@@ -3776,6 +3776,199 @@ button.form-row:hover { border-color: rgba(240, 230, 205, 0.55); }
 .tpr-beat-how { z-index: 2; }
 .tpr-beat-cue { font-size: 34px; letter-spacing: 2px; }
 
+/* ==========================================================================
+   Student landing — Easy English: Foundations
+   ========================================================================== */
+body.mode-teacher .student-only { display: none !important; }
+.sl-hero {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  grid-template-areas: "copy visual" "progress progress";
+  gap: clamp(20px, 3vw, 40px) clamp(24px, 4vw, 56px);
+  padding: clamp(26px, 4.5vw, 64px) clamp(22px, 4.5vw, 64px) clamp(22px, 3vw, 36px);
+  border-radius: 28px;
+  color: #FFFDF7;
+  background:
+    radial-gradient(900px 480px at 88% 8%, rgba(210, 185, 120, 0.22), transparent 60%),
+    radial-gradient(700px 520px at -10% 110%, rgba(111, 143, 98, 0.35), transparent 60%),
+    linear-gradient(150deg, #1B5232 0%, var(--forest) 52%, var(--forest-deep) 100%);
+  box-shadow: 0 30px 70px -30px rgba(12, 51, 25, 0.55);
+  isolation: isolate;
+}
+.sl-hero[hidden] { display: none; }
+.sl-hero::after {
+  content: "";
+  position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: 0.08;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.sl-hero-copy { grid-area: copy; align-self: center; min-width: 0; }
+.sl-brand-row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: clamp(18px, 3vw, 30px); }
+.sl-brand-row .hub-hero-brand-card { padding: 7px 12px; border-radius: 12px; }
+.sl-brand-row .hub-hero-brand-card img { width: 124px; }
+.sl-brand-kicker { font-size: .74rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-2); }
+.sl-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.6rem, 6.4vw, 5.1rem);
+  line-height: .98;
+  letter-spacing: -0.02em;
+  margin: 0 0 18px;
+  color: #FFFDF7;
+}
+.sl-title em { display: block; font-style: italic; font-weight: 600; color: var(--gold-2); }
+.sl-title-colon { color: var(--gold-2); }
+.sl-lede { font-size: clamp(1.02rem, 1.5vw, 1.2rem); line-height: 1.55; color: rgba(255, 253, 247, .9); max-width: 34em; margin: 0 0 26px; }
+.sl-cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-bottom: 30px; }
+.sl-cta {
+  font: 700 1.08rem/1 var(--font-ui);
+  color: var(--forest-deep);
+  background: linear-gradient(180deg, #E4CD8F, var(--gold));
+  border: 0; border-radius: 999px;
+  padding: 18px 30px;
+  cursor: pointer;
+  box-shadow: 0 12px 30px -10px rgba(210, 185, 120, .8), inset 0 1px 0 rgba(255,255,255,.5);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.sl-cta:hover { transform: translateY(-2px); box-shadow: 0 18px 36px -12px rgba(210, 185, 120, .9), inset 0 1px 0 rgba(255,255,255,.5); }
+.sl-cta:focus-visible, .sl-cta-ghost:focus-visible { outline: 3px solid #FFFDF7; outline-offset: 3px; }
+.sl-cta-ghost {
+  font: 600 1rem/1.2 var(--font-ui); color: #FFFDF7; cursor: pointer;
+  background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.28); border-radius: 999px;
+  padding: 15px 22px; backdrop-filter: blur(6px);
+}
+.sl-cta-ghost:hover { background: rgba(255,255,255,.16); }
+.sl-cta-ghost[hidden] { display: none; }
+.sl-link { color: var(--gold-soft); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(240,230,205,.4); padding-bottom: 2px; }
+.sl-link:hover { color: #fff; border-color: #fff; }
+.sl-facts { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 28px; }
+.sl-facts li { display: flex; flex-direction: column; }
+.sl-facts strong { font-family: var(--font-display); font-size: 1.7rem; line-height: 1; color: #FFFDF7; }
+.sl-facts span { font-size: .8rem; color: rgba(255,253,247,.7); margin-top: 4px; }
+
+.sl-hero-visual { grid-area: visual; position: relative; min-height: 440px; }
+.sl-photo { position: absolute; margin: 0; border-radius: 22px; overflow: hidden; background: #234; box-shadow: 0 24px 50px -18px rgba(0,0,0,.55); border: 4px solid #FFFDF7; }
+.sl-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sl-photo figcaption {
+  position: absolute; left: 10px; bottom: 10px;
+  font: 700 .82rem/1 var(--font-ui); color: var(--forest-deep);
+  background: #FFFDF7; padding: 6px 10px; border-radius: 999px;
+}
+.sl-photo-main { width: 62%; aspect-ratio: 4 / 5; right: 12%; top: 0; transform: rotate(2.5deg); z-index: 2; }
+.sl-photo-main img { object-position: 50% 22%; }
+.sl-photo-a { width: 34%; aspect-ratio: 1; left: 0; top: 12%; transform: rotate(-6deg); z-index: 3; animation: slFloat 7s ease-in-out infinite; }
+.sl-photo-b { width: 32%; aspect-ratio: 1; right: 0; bottom: 2%; transform: rotate(5deg); z-index: 3; animation: slFloat 8s ease-in-out -2s infinite; }
+.sl-photo-c { width: 38%; aspect-ratio: 4 / 3; left: 4%; bottom: 0; transform: rotate(-3deg); z-index: 1; animation: slFloat 9s ease-in-out -4s infinite; }
+.sl-bubble {
+  position: absolute; z-index: 4; right: 2%; top: 6%;
+  background: #FFFDF7; color: var(--ink);
+  font: 600 1.05rem/1.25 var(--font-display);
+  padding: 12px 16px 13px; border-radius: 18px 18px 18px 4px;
+  box-shadow: 0 16px 34px -14px rgba(0,0,0,.5);
+  animation: slPop .6s cubic-bezier(.2,1.4,.4,1) .3s both;
+}
+.sl-bubble-name { display: block; font: 700 .66rem/1 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--gold-ink); margin-bottom: 5px; }
+.sl-wave { position: absolute; z-index: 4; left: 40%; bottom: 30%; display: flex; gap: 4px; align-items: center; height: 34px; padding: 8px 12px; background: rgba(12,51,25,.75); border-radius: 999px; backdrop-filter: blur(6px); }
+.sl-wave i { width: 4px; border-radius: 4px; background: var(--gold-2); height: 30%; animation: slWave 1.1s ease-in-out infinite; }
+.sl-wave i:nth-child(2) { animation-delay: -.2s } .sl-wave i:nth-child(3) { animation-delay: -.5s }
+.sl-wave i:nth-child(4) { animation-delay: -.1s } .sl-wave i:nth-child(5) { animation-delay: -.7s }
+.sl-wave i:nth-child(6) { animation-delay: -.35s } .sl-wave i:nth-child(7) { animation-delay: -.6s }
+@keyframes slWave { 0%, 100% { height: 25%; } 50% { height: 100%; } }
+@keyframes slFloat { 0%, 100% { translate: 0 0; } 50% { translate: 0 -8px; } }
+@keyframes slPop { from { opacity: 0; transform: scale(.7) translateY(10px); } to { opacity: 1; transform: none; } }
+
+.sl-progress-card {
+  grid-area: progress;
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 18px 24px;
+  background: rgba(255, 253, 247, .97); color: var(--ink);
+  border-radius: 20px; padding: 16px 22px;
+  box-shadow: 0 20px 40px -24px rgba(0,0,0,.5);
+}
+.sl-ring { --p: 0; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center;
+  background: conic-gradient(var(--gold) calc(var(--p) * 1%), var(--paper-2) 0); }
+.sl-ring-inner { width: 60px; height: 60px; border-radius: 50%; background: var(--card); display: grid; place-content: center; text-align: center; }
+.sl-ring-inner strong { font: 700 1.35rem/1 var(--font-display); color: var(--forest); }
+.sl-ring-inner span { font-size: .66rem; color: var(--muted); }
+.sl-progress-title { font: 700 .72rem/1 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--gold-ink); margin-bottom: 6px; }
+.sl-progress-stats { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: .92rem; color: var(--muted); margin-bottom: 8px; }
+.sl-progress-stats strong { color: var(--forest); }
+.sl-track { height: 8px; margin: 0 0 6px; }
+.sl-progress-note { font-size: .84rem; color: var(--muted); }
+.sl-settings { align-self: start; font-size: .88rem; }
+.sl-settings summary { cursor: pointer; font-weight: 700; color: var(--forest); list-style: none; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--well); }
+.sl-settings summary::-webkit-details-marker { display: none; }
+.sl-settings summary::before { content: "⚙ "; }
+.sl-settings[open] { grid-column: 1 / -1; }
+.sl-settings[open] summary { display: inline-block; margin-bottom: 10px; }
+.sl-settings-note { margin: 8px 0 0; font-size: .78rem; color: var(--muted); }
+
+.sl-section-kicker { font: 700 .74rem/1 var(--font-ui); letter-spacing: .14em; text-transform: uppercase; color: var(--gold-ink); margin-bottom: 10px; }
+.sl-section-title { font-family: var(--font-display); font-size: clamp(1.6rem, 3.2vw, 2.4rem); line-height: 1.1; color: var(--forest); margin: 0 0 24px; max-width: 24em; }
+.sl-how { padding: clamp(36px, 6vw, 72px) 4px clamp(8px, 2vw, 20px); }
+.sl-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 24px); }
+.sl-step { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 12px 12px 20px; box-shadow: var(--sh-sm); transition: transform .2s ease, box-shadow .2s ease; }
+.sl-step:hover { transform: translateY(-3px); box-shadow: var(--sh-md); }
+.sl-step img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 14px; display: block; margin-bottom: 14px; }
+.sl-step-num { position: absolute; top: 22px; left: 22px; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--forest); color: var(--gold-2); font: 700 1rem/1 var(--font-display); box-shadow: 0 6px 14px -6px rgba(0,0,0,.5); }
+.sl-step h3 { font-family: var(--font-display); font-size: 1.45rem; color: var(--forest); margin: 0 8px 6px; }
+.sl-step p { margin: 0 8px; color: var(--muted); line-height: 1.5; }
+.sl-path-head { padding: clamp(28px, 5vw, 56px) 4px 0; }
+.sl-path-head .sl-section-title { margin-bottom: 8px; }
+
+/* Course path in student mode: cleaner unit headers and photo-led lesson cards */
+body.mode-student .unit-media-badge { display: none; }
+body.mode-student .unit-section { border-radius: 24px; padding: clamp(18px, 2.6vw, 30px); }
+body.mode-student .unit-kicker { font-size: .74rem; letter-spacing: .14em; }
+body.mode-student .unit-title { font-size: clamp(1.4rem, 2.4vw, 1.8rem); }
+.sl-unit-progress { display: flex; align-items: center; gap: 12px; margin-top: 10px; font-size: .82rem; font-weight: 600; color: var(--muted); }
+.sl-unit-bar { width: 140px; height: 6px; border-radius: 6px; background: var(--paper-2); overflow: hidden; }
+.sl-unit-bar i { display: block; height: 100%; background: var(--gold); border-radius: 6px; }
+body.mode-student .lesson-card { border-radius: 20px; padding: 10px 10px 14px; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+body.mode-student .lesson-card:hover { transform: translateY(-4px); box-shadow: var(--sh-md); border-color: var(--gold); }
+body.mode-student .lesson-card-thumbs { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; gap: 4px; height: 150px; margin: 0 0 12px; border-radius: 14px; overflow: hidden; order: -1; }
+body.mode-student .lesson-card-thumb { height: auto; border-radius: 0; border: 0; }
+body.mode-student .lesson-card-thumb:first-child { grid-row: 1 / span 2; }
+body.mode-student .lesson-card-thumb img { width: 100%; height: 100%; object-fit: cover; }
+body.mode-student .lesson-card-top { padding: 0 6px; }
+body.mode-student .lesson-card-title { font-size: 1.22rem; padding: 0 6px; }
+body.mode-student .lesson-card-focus { padding: 0 6px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+body.mode-student .lesson-card-foot { padding: 10px 6px 0; }
+body.mode-student .lesson-card.is-next-up { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(185,146,79,.25), var(--sh-md); }
+
+@media (max-width: 900px) {
+  .sl-hero { grid-template-columns: 1fr; grid-template-areas: "copy" "visual" "progress"; }
+  .sl-hero-visual { min-height: 0; height: min(92vw, 420px); }
+  .sl-steps { grid-template-columns: 1fr; }
+  .sl-step { display: grid; grid-template-columns: 112px 1fr; align-items: center; gap: 0 14px; padding: 10px; }
+  .sl-step img { grid-row: 1 / span 2; aspect-ratio: 1; margin: 0; }
+  .sl-step h3 { margin: 0 0 2px; font-size: 1.2rem; } .sl-step p { margin: 0; font-size: .9rem; }
+  .sl-step-num { top: 16px; left: 16px; width: 28px; height: 28px; font-size: .85rem; }
+}
+@media (max-width: 560px) {
+  .sl-hero { border-radius: 0 0 26px 26px; margin: -12px -12px 0; }
+  .sl-cta { width: 100%; }
+  .sl-progress-card { grid-template-columns: auto 1fr; padding: 14px; }
+  .sl-settings { grid-column: 1 / -1; }
+  .sl-facts { gap: 10px 22px; }
+  .sl-facts strong { font-size: 1.4rem; }
+  .sl-bubble { font-size: .92rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sl-photo, .sl-bubble, .sl-wave i { animation: none !important; }
+}
+body.mode-student .lesson-card-top { flex-wrap: nowrap; gap: 6px; }
+body.mode-student .lesson-card-top .lesson-num-badge, body.mode-student .lesson-next-tag { white-space: nowrap; }
+body.mode-student .lesson-meta-mini { white-space: nowrap; margin-left: auto; font-size: .72rem; }
+@media (max-width: 560px) {
+  .sl-facts { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 8px; }
+  .sl-facts strong { font-size: 1.25rem; }
+  .sl-facts span { font-size: .7rem; }
+  body.mode-student .cast-strip, body.mode-student .unit-filter-bar { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: -12px; padding-right: 12px; }
+  body.mode-student .cast-strip::-webkit-scrollbar, body.mode-student .unit-filter-bar::-webkit-scrollbar { display: none; }
+  body.mode-student .cast-pill, body.mode-student .unit-filter-bar > * { flex-shrink: 0; }
+}
+
   </style>
 </head>
 <body>
@@ -3788,7 +3981,7 @@ button.form-row:hover { border-color: rgba(240, 230, 205, 0.55); }
         </a>
         <button type="button" class="btn" id="btn-hub-home" hidden>← Lessons</button>
         <div class="efz-title-stack">
-          <div class="efz-app-title" id="header-title">English Foundations</div>
+          <div class="efz-app-title" id="header-title">Easy English: Foundations</div>
           <div class="efz-app-sub" id="header-sub">Dialogue English &amp; Skills Center &middot; A Comprehension Led English Course</div>
         </div>
       </div>
@@ -3820,62 +4013,102 @@ button.form-row:hover { border-color: rgba(240, 230, 205, 0.55); }
 
   <!-- ── CURRICULUM HUB VIEW ────────────────────────────────────────────── -->
   <main class="hub-wrap" id="hub-view">
-    <section class="hub-hero student-hero" id="student-hero" aria-labelledby="student-hub-h1">
-      <div>
-        <div class="hub-hero-brand-row">
+    <section class="sl-hero student-hero" id="student-hero" aria-labelledby="student-hub-h1">
+      <div class="sl-hero-glow" aria-hidden="true"></div>
+      <div class="sl-hero-copy">
+        <div class="sl-brand-row">
           <div class="hub-hero-brand-card">
             <img src="../brand/dialogue-logo.png?v=a53d061" alt="Dialogue — English &amp; Skills Center" decoding="async">
           </div>
-          <div>
-            <div class="hub-eyebrow">Dialogue &mdash; English Foundations</div>
-            <p class="hub-brand-tagline">A Comprehension Led English Course &middot; Understand first, speak naturally</p>
-          </div>
+          <span class="sl-brand-kicker">Dialogue &middot; English &amp; Skills Center</span>
         </div>
-        <h1 id="student-hub-h1">Learn Real English &mdash; Just Watch, Listen &amp; Understand</h1>
-        <p class="hub-hero-copy">
-          Coach Maya guides you step by step through 43 self-paced visual lessons with real-world video clips, multiple visual examples, photographs, and everyday sounds.
-          No grammar textbooks, no memorization, and no pressure to speak before you are ready.
-        </p>
-        <div class="hub-stats-row">
-          <div class="hub-stat-chip"><strong id="student-stat-words">0</strong> / 566 Words Understood</div>
-          <div class="hub-stat-chip"><strong id="student-stat-done">0</strong> / 43 Lessons</div>
-          <div class="hub-stat-chip"><strong id="student-stat-streak">Day 1</strong> Learning Streak</div>
+        <h1 id="student-hub-h1" class="sl-title">Easy English<span class="sl-title-colon">:</span> <em>Foundations</em></h1>
+        <p class="sl-lede">Understand English the natural way. Watch real pictures, listen to Coach Maya, and tap what you hear. Short, friendly lessons that start from your very first word.</p>
+        <div class="sl-cta-row">
+          <button type="button" class="sl-cta" id="btn-student-start">Start Lesson 1 →</button>
+          <button type="button" class="sl-cta-ghost" id="btn-student-resume" hidden>Continue <span id="student-resume-label"></span></button>
+          <a class="sl-link" href="#sl-how">How it works ↓</a>
         </div>
-        <div class="hub-progress-wrap" id="student-progress-bar">
-          <div class="hub-progress-meta">
-            <span id="student-progress-text">0 of 43 lessons complete &middot; Start Lesson 1 with Coach Maya</span>
-          </div>
-          <div class="hub-progress-track">
-            <div class="hub-progress-fill" id="student-progress-fill" style="width: 0%;"></div>
-          </div>
-        </div>
+        <ul class="sl-facts" aria-label="Course at a glance">
+          <li><strong>43</strong><span>short lessons</span></li>
+          <li><strong>566</strong><span>everyday words</span></li>
+          <li><strong>8</strong><span>units</span></li>
+          <li><strong>Free</strong><span>on any phone</span></li>
+        </ul>
       </div>
 
-      <div class="hub-setup-card student-start-card" aria-label="Your self-paced learning path">
-        <h2>Your Self-Paced Path</h2>
-        <p class="hub-setup-note">
-          Coach Maya speaks slowly and checks your ear with fun tap-what-you-hear challenges. Saved automatically on this device.
-        </p>
-        <div class="setup-grid">
-          <div>
-            <label class="field-label" for="input-student-name">Your Name (optional)</label>
-            <input id="input-student-name" class="text-input" type="text" placeholder="e.g., Rafi or Nadia" maxlength="32">
-          </div>
-          <div>
-            <label class="field-label" for="select-student-speed">Coach Speed</label>
-            <select id="select-student-speed" class="select-input">
-              <option value="0.75">Slow &amp; Clear (0.75×)</option>
-              <option value="0.88" selected>Natural Coach (0.88×)</option>
-              <option value="1">Normal Pace (1.0×)</option>
-            </select>
-          </div>
+      <div class="sl-hero-visual" aria-hidden="true">
+        <figure class="sl-photo sl-photo-main"><img src="media/photos/maya.webp" alt="" decoding="async"></figure>
+        <figure class="sl-photo sl-photo-a"><img src="media/photos/dog.webp" alt="" decoding="async"><figcaption>dog</figcaption></figure>
+        <figure class="sl-photo sl-photo-b"><img src="media/photos/house.webp" alt="" decoding="async"><figcaption>house</figcaption></figure>
+        <figure class="sl-photo sl-photo-c"><img src="media/photos/family.webp" alt="" decoding="async"><figcaption>family</figcaption></figure>
+        <div class="sl-bubble"><span class="sl-bubble-name">Coach Maya</span>Hi, I&rsquo;m Maya! 👋</div>
+        <div class="sl-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+
+      <div class="sl-progress-card" aria-label="Your progress">
+        <div class="sl-ring" id="student-progress-ring" style="--p: 0">
+          <div class="sl-ring-inner"><strong id="student-stat-done">0</strong><span>of 43</span></div>
         </div>
-        <div style="margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap;">
-          <button type="button" class="btn btn-forest" id="btn-student-start">Start Lesson 1 →</button>
-          <button type="button" class="btn btn-light" id="btn-student-resume" hidden>Continue <span id="student-resume-label"></span></button>
+        <div class="sl-progress-body">
+          <div class="sl-progress-title">Your progress</div>
+          <div class="sl-progress-stats">
+            <span><strong id="student-stat-words">0</strong> words understood</span>
+            <span><strong id="student-stat-streak">Day 1</strong> streak</span>
+          </div>
+          <div class="hub-progress-track sl-track"><div class="hub-progress-fill" id="student-progress-fill" style="width: 0%;"></div></div>
+          <div class="sl-progress-note" id="student-progress-text">Start Lesson 1 with Coach Maya</div>
         </div>
+        <details class="sl-settings">
+          <summary>Settings</summary>
+          <div class="setup-grid">
+            <div>
+              <label class="field-label" for="input-student-name">Your name (optional)</label>
+              <input id="input-student-name" class="text-input" type="text" placeholder="e.g., Rafi or Nadia" maxlength="32">
+            </div>
+            <div>
+              <label class="field-label" for="select-student-speed">Coach speed</label>
+              <select id="select-student-speed" class="select-input">
+                <option value="0.75">Slow &amp; clear (0.75×)</option>
+                <option value="0.88" selected>Natural (0.88×)</option>
+                <option value="1">Normal (1.0×)</option>
+              </select>
+            </div>
+          </div>
+          <p class="sl-settings-note">Saved on this device only.</p>
+        </details>
       </div>
     </section>
+
+    <section class="sl-how student-only" id="sl-how" aria-labelledby="sl-how-h2">
+      <div class="sl-section-kicker">How it works</div>
+      <h2 id="sl-how-h2" class="sl-section-title">Learn English the way children do: by understanding first</h2>
+      <div class="sl-steps">
+        <article class="sl-step">
+          <div class="sl-step-num">1</div>
+          <img src="media/photos/zebra.webp" alt="" decoding="async">
+          <h3>Watch</h3>
+          <p>Every new word comes with real photos and short videos, so you see what it means. No translation needed.</p>
+        </article>
+        <article class="sl-step">
+          <div class="sl-step-num">2</div>
+          <img src="media/photos/lily.webp" alt="" decoding="async">
+          <h3>Listen</h3>
+          <p>Coach Maya, Sam and Lily speak slowly and clearly. Hear each word many times in simple sentences.</p>
+        </article>
+        <article class="sl-step">
+          <div class="sl-step-num">3</div>
+          <img src="media/photos/starfish.webp" alt="" decoding="async">
+          <h3>Tap</h3>
+          <p>Quick listening games check that you understood. Speak when you&rsquo;re ready. There&rsquo;s no pressure.</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="sl-path-head student-only">
+      <div class="sl-section-kicker">Your learning path</div>
+      <h2 class="sl-section-title">8 units, one small step at a time</h2>
+    </div>
 
     <section class="hub-hero" id="teacher-hero" aria-labelledby="hub-h1" hidden>
       <div>
@@ -3888,7 +4121,7 @@ button.form-row:hover { border-color: rgba(240, 230, 205, 0.55); }
             <p class="hub-brand-tagline">A Comprehension Led English Course &middot; Understand first, speak naturally</p>
           </div>
         </div>
-        <h1 id="hub-h1">Teach English Foundations with Nothing but Your Laptop</h1>
+        <h1 id="hub-h1">Teach Easy English: Foundations with Nothing but Your Laptop</h1>
         <p class="hub-hero-copy">
           Official Dialogue Comprehension Led English course spanning 43 cumulative visual lessons &mdash; built with real-world stock video clips, multi-example visual disambiguation reels, 385 photographs, and authentic classroom sounds.
           Everyday family scenes come alive through our recurring cast (Maya, Sam, Lily, baby Leo, Grandma Rosa &amp; Grandpa Tom) alongside simple objects in your pocket.
@@ -3964,9 +4197,9 @@ button.form-row:hover { border-color: rgba(240, 230, 205, 0.55); }
         </div>
         <div class="dialogue-footer-col">
           <h3>Curriculum Edition</h3>
-          <p>English Foundations &middot; 43 Lessons &middot; 8 Units &middot; 566 Words</p>
+          <p>Easy English: Foundations &middot; 43 Lessons &middot; 8 Units &middot; 566 Words</p>
           <p>Comprehension Led English &middot; Stock video clips, disambiguation reels &amp; 385 real-world photos</p>
-          <p>Adapted from SIL&rsquo;s English with Beth (<a href="https://www.youtube.com/@AmericanEnglishwithBeth" target="_blank" rel="noopener">YouTube Channel</a>)</p>
+          <p>Adapted from the English with Beth <a href="https://www.youtube.com/@AmericanEnglishwithBeth" target="_blank" rel="noopener">YouTube channel</a></p>
         </div>
         <div class="dialogue-footer-col">
           <h3>Contact</h3>
@@ -3999,7 +4232,7 @@ button.form-row:hover { border-color: rgba(240, 230, 205, 0.55); }
             <div class="blackout-emblem" aria-hidden="true">
               <img src="../brand/dialogue-logo.png?v=a53d061" alt="Dialogue" decoding="async">
             </div>
-            <div class="blackout-brand-line">English Foundations &middot; Comprehension Led English Course</div>
+            <div class="blackout-brand-line">Easy English: Foundations &middot; Comprehension Led English Course</div>
             <div class="blackout-teacher-note">
               <strong>Eyes on Teacher</strong>
               <span>Screen paused on student display · Press <kbd>B</kbd> or click anywhere to resume</span>
@@ -4011,7 +4244,7 @@ button.form-row:hover { border-color: rgba(240, 230, 205, 0.55); }
         <div class="stage-bezel-mark">
           <img src="../brand/dialogue-logomark-d.svg?v=a53d061" alt="Dialogue" decoding="async">
         </div>
-        <span class="stage-bezel-label">English Foundations &middot; Comprehension Led English Course</span>
+        <span class="stage-bezel-label">Easy English: Foundations &middot; Comprehension Led English Course</span>
       </div>
 
       <div class="stage-controls">
@@ -4138,7 +4371,7 @@ button.form-row:hover { border-color: rgba(240, 230, 205, 0.55); }
         <button type="button" class="btn btn-light" id="btn-close-guide">Close ✕</button>
       </div>
       <p style="margin:0; color:var(--muted);">
-        Anyone can teach English Foundations with zero translation. Just point, act, pause, and enjoy the class!
+        Anyone can teach Easy English: Foundations with zero translation. Just point, act, pause, and enjoy the class!
       </p>
       <div class="guide-rules">
         <div class="guide-rule-box">
@@ -4182,7 +4415,7 @@ button.form-row:hover { border-color: rgba(240, 230, 205, 0.55); }
         <div class="modal-head-brand">
           <div class="guide-brand-chip" id="student-guide-brand"></div>
           <div>
-            <div class="guide-kicker">English Foundations &middot; Self-Paced Guide</div>
+            <div class="guide-kicker">Easy English: Foundations &middot; Self-Paced Guide</div>
             <h2 id="student-guide-title">How Self-Paced English Learning Works</h2>
           </div>
         </div>
@@ -9936,7 +10169,7 @@ window.EFZ.COACH_MANIFEST = {"v":"1796704113","voice":"voice_5g1u7g744vkm","mode
     });
     card.appendChild(avatars);
 
-    card.appendChild(h('div', 'completion-kicker', isStudent ? 'English Foundations · Lesson Mastered!' : 'Dialogue · Great Class Today!'));
+    card.appendChild(h('div', 'completion-kicker', isStudent ? 'Easy English: Foundations · Lesson Mastered!' : 'Dialogue · Great Class Today!'));
     card.appendChild(h('h2', 'completion-title', `${lesson.id.replace('.', '·')}: ${interp(lesson.title, p)} Complete`));
 
     const totalKnown = EFZ.getKnownWordsIncluding ? EFZ.getKnownWordsIncluding(lesson.id).length : 0;
@@ -17191,7 +17424,7 @@ window.EFZ.COACH_MANIFEST = {"v":"1796704113","voice":"voice_5g1u7g744vkm","mode
 
   function drawRunningAndFooter(page, meta, pageIdx, totalPages) {
     const rTop = 18;
-    const hdrL = `${meta.fullName || 'Dialogue - English & Skills Center'}  ·  English Foundations`;
+    const hdrL = `${meta.fullName || 'Dialogue - English & Skills Center'}  ·  Easy English: Foundations`;
     const hdrR = `${meta.runningRight}  ·  Page ${pageIdx + 1} of ${totalPages}`;
     drawText(page, '/F2', 6.6, C.muted, MARGIN_L, rTop, hdrL);
     const rw = measureText(hdrR, 6.6, true);
@@ -17201,7 +17434,7 @@ window.EFZ.COACH_MANIFEST = {"v":"1796704113","voice":"voice_5g1u7g744vkm","mode
     const fy = PAGE_H - 36;
     drawLine(page, MARGIN_L, fy, PAGE_W - MARGIN_R, fy, C.forest, 0.9);
     const f1 = `${meta.program}  ·  ${meta.address}`;
-    const f2 = `${meta.email}  ·  ${meta.web}  ·  Adapted from SIL's English with Beth (youtube.com/@AmericanEnglishwithBeth)`;
+    const f2 = `${meta.email}  ·  ${meta.web}  ·  Adapted from the English with Beth YouTube channel (youtube.com/@AmericanEnglishwithBeth)`;
     drawText(page, '/F2', 6.7, C.forest, MARGIN_L, fy + 10, f1);
     drawText(page, '/F1', 6.1, C.muted, MARGIN_L, fy + 19, f2);
     const pStr = `Page ${pageIdx + 1} / ${totalPages}`;
@@ -17831,7 +18064,7 @@ window.EFZ.COACH_MANIFEST = {"v":"1796704113","voice":"voice_5g1u7g744vkm","mode
 
     let html = `<article class="print-lesson" data-lesson-id="${esc(plan.lessonId)}">`;
     html += `<div class="print-running-header">
-      <span>${esc(brand.fullName || 'Dialogue — English & Skills Center')} &middot; English Foundations</span>
+      <span>${esc(brand.fullName || 'Dialogue — English & Skills Center')} &middot; Easy English: Foundations</span>
       <span>Lesson ${plan.playlistIndex} of 43 &middot; Simultaneous Teaching Script</span>
     </div>`;
 
@@ -17839,7 +18072,7 @@ window.EFZ.COACH_MANIFEST = {"v":"1796704113","voice":"voice_5g1u7g744vkm","mode
       <div class="print-masthead-left">
         <div class="print-logo-box"><img class="print-logo" src="${esc(logoSrc)}" alt="Dialogue — English &amp; Skills Center"></div>
         <div>
-          <div class="print-kicker">Dialogue &middot; English Foundations &middot; Comprehension Led Visual Script</div>
+          <div class="print-kicker">Dialogue &middot; Easy English: Foundations &middot; Comprehension Led Visual Script</div>
           <h1>${esc(plan.lessonId.replace('.', '·'))}: ${esc(plan.title)}</h1>
           <div class="print-subline">Unit ${plan.unit} &middot; Playlist #${plan.playlistIndex} (${esc(plan.duration)}) &middot; Zero-Bag Classroom Plan</div>
         </div>
@@ -17880,7 +18113,7 @@ window.EFZ.COACH_MANIFEST = {"v":"1796704113","voice":"voice_5g1u7g744vkm","mode
 
     html += `<footer class="print-footer">
       <div><strong>${esc(program)}</strong> &middot; ${esc(address)}</div>
-      <div>${esc(email)} &middot; ${esc(web)} &middot; Adapted from SIL&rsquo;s English with Beth (<a href="https://www.youtube.com/@AmericanEnglishwithBeth" target="_blank" rel="noopener">YouTube Channel</a>)</div>
+      <div>${esc(email)} &middot; ${esc(web)} &middot; Adapted from the English with Beth <a href="https://www.youtube.com/@AmericanEnglishwithBeth" target="_blank" rel="noopener">YouTube channel</a></div>
     </footer>`;
 
     html += `</article>`;
@@ -20246,8 +20479,10 @@ window.EFZ.COACH_MANIFEST = {"v":"1796704113","voice":"voice_5g1u7g744vkm","mode
       if (els.studentProgressFill && els.studentProgressText) {
         els.studentProgressFill.style.width = `${pct}%`;
         els.studentProgressText.textContent = doneCount === 0
-          ? `0 of ${EFZ.LESSONS.length} lessons complete · Start Lesson 1 with Coach Maya`
-          : `${doneCount} of ${EFZ.LESSONS.length} lessons complete (${pct}%) · ${learned.size} words understood`;
+          ? 'Start with Lesson 1. It takes about 15 minutes.'
+          : `${pct}% of the course done. Keep going!`;
+        const ring = document.getElementById('student-progress-ring');
+        if (ring) ring.style.setProperty('--p', String(pct));
       }
       if (els.inputStudentName && els.inputStudentName.value !== (state.student.name || '')) {
         els.inputStudentName.value = state.student.name || '';
@@ -20335,6 +20570,14 @@ window.EFZ.COACH_MANIFEST = {"v":"1796704113","voice":"voice_5g1u7g744vkm","mode
         <h2 class="unit-title">${unit.title}</h2>
         <p class="unit-sub">${unit.subtitle}</p>
       `;
+      if (isStudent) {
+        const total = unit.lessonIds.length;
+        const doneHere = unit.lessonIds.filter(id => doneSet.has(id)).length;
+        const up = document.createElement('div');
+        up.className = 'sl-unit-progress';
+        up.innerHTML = `<span>${doneHere} / ${total} lessons</span><div class="sl-unit-bar"><i style="width:${Math.round(doneHere / total * 100)}%"></i></div>`;
+        headLeft.appendChild(up);
+      }
       head.appendChild(headLeft);
       if (!isStudent) {
         const printUnitBtn = document.createElement('button');
@@ -21264,7 +21507,7 @@ window.EFZ.COACH_MANIFEST = {"v":"1796704113","voice":"voice_5g1u7g744vkm","mode
 
     els.headerTitle.textContent = `${lesson.id.replace('.', '·')}: ${interp(lesson.title)}`;
     els.headerSub.textContent = isStudent
-      ? `English Foundations · Step ${Math.min(state.slideIdx + 1, slides.length)} of ${slides.length}`
+      ? `Easy English: Foundations · Step ${Math.min(state.slideIdx + 1, slides.length)} of ${slides.length}`
       : `Unit ${lesson.unit} · Playlist #${lesson.playlistIndex} of 43 · ${lesson.duration}`;
 
     renderStageOnly();
@@ -21455,7 +21698,7 @@ window.EFZ.COACH_MANIFEST = {"v":"1796704113","voice":"voice_5g1u7g744vkm","mode
     if (isHub) {
       renderedStageKey = '';
       if (EFZ.COACH) EFZ.COACH.stop();
-      els.headerTitle.textContent = 'English Foundations';
+      els.headerTitle.textContent = 'Easy English: Foundations';
       els.headerSub.textContent = isStudent
         ? 'Self-Paced Comprehension Led English · Coach Maya'
         : 'Dialogue English & Skills Center · A Comprehension Led English Course';

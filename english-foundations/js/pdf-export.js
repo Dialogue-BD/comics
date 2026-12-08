@@ -803,7 +803,7 @@
 
   function drawRunningAndFooter(page, meta, pageIdx, totalPages) {
     const rTop = 18;
-    const hdrL = `${meta.fullName || 'Dialogue - English & Skills Center'}  ·  English Foundations`;
+    const hdrL = `${meta.fullName || 'Dialogue - English & Skills Center'}  ·  Easy English: Foundations`;
     const hdrR = `${meta.runningRight}  ·  Page ${pageIdx + 1} of ${totalPages}`;
     drawText(page, '/F2', 6.6, C.muted, MARGIN_L, rTop, hdrL);
     const rw = measureText(hdrR, 6.6, true);
@@ -813,7 +813,7 @@
     const fy = PAGE_H - 36;
     drawLine(page, MARGIN_L, fy, PAGE_W - MARGIN_R, fy, C.forest, 0.9);
     const f1 = `${meta.program}  ·  ${meta.address}`;
-    const f2 = `${meta.email}  ·  ${meta.web}  ·  Adapted from SIL's English with Beth (youtube.com/@AmericanEnglishwithBeth)`;
+    const f2 = `${meta.email}  ·  ${meta.web}  ·  Adapted from the English with Beth YouTube channel (youtube.com/@AmericanEnglishwithBeth)`;
     drawText(page, '/F2', 6.7, C.forest, MARGIN_L, fy + 10, f1);
     drawText(page, '/F1', 6.1, C.muted, MARGIN_L, fy + 19, f2);
     const pStr = `Page ${pageIdx + 1} / ${totalPages}`;

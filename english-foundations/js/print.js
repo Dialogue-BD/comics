@@ -282,7 +282,7 @@
 
     let html = `<article class="print-lesson" data-lesson-id="${esc(plan.lessonId)}">`;
     html += `<div class="print-running-header">
-      <span>${esc(brand.fullName || 'Dialogue — English & Skills Center')} &middot; English Foundations</span>
+      <span>${esc(brand.fullName || 'Dialogue — English & Skills Center')} &middot; Easy English: Foundations</span>
       <span>Lesson ${plan.playlistIndex} of 43 &middot; Simultaneous Teaching Script</span>
     </div>`;
 
@@ -290,7 +290,7 @@
       <div class="print-masthead-left">
         <div class="print-logo-box"><img class="print-logo" src="${esc(logoSrc)}" alt="Dialogue — English &amp; Skills Center"></div>
         <div>
-          <div class="print-kicker">Dialogue &middot; English Foundations &middot; Comprehension Led Visual Script</div>
+          <div class="print-kicker">Dialogue &middot; Easy English: Foundations &middot; Comprehension Led Visual Script</div>
           <h1>${esc(plan.lessonId.replace('.', '·'))}: ${esc(plan.title)}</h1>
           <div class="print-subline">Unit ${plan.unit} &middot; Playlist #${plan.playlistIndex} (${esc(plan.duration)}) &middot; Zero-Bag Classroom Plan</div>
         </div>
@@ -331,7 +331,7 @@
 
     html += `<footer class="print-footer">
       <div><strong>${esc(program)}</strong> &middot; ${esc(address)}</div>
-      <div>${esc(email)} &middot; ${esc(web)} &middot; Adapted from SIL&rsquo;s English with Beth (<a href="https://www.youtube.com/@AmericanEnglishwithBeth" target="_blank" rel="noopener">YouTube Channel</a>)</div>
+      <div>${esc(email)} &middot; ${esc(web)} &middot; Adapted from the English with Beth <a href="https://www.youtube.com/@AmericanEnglishwithBeth" target="_blank" rel="noopener">YouTube channel</a></div>
     </footer>`;
 
     html += `</article>`;

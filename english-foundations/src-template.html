@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dialogue &mdash; English Foundations &middot; A Comprehension Led English Course</title>
-  <meta name="description" content="Official Dialogue English Foundations — a Comprehension Led English course: 43 cumulative real-world video and photography slideshows, loose spoken scripts, TPR gestures, pocket-only props, and Dual-Screen Presenter Mode.">
+  <title>Easy English: Foundations &middot; Dialogue</title>
+  <meta name="description" content="Dialogue&rsquo;s Easy English: Foundations — a Comprehension Led English course: 43 cumulative real-world video and photography slideshows, loose spoken scripts, TPR gestures, pocket-only props, and Dual-Screen Presenter Mode.">
   <!-- EFZ_FAVICON_LINKS -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +18,7 @@
         <!-- EFZ_LOGO_CHIP -->
         <button type="button" class="btn" id="btn-hub-home" hidden>← Lessons</button>
         <div class="efz-title-stack">
-          <div class="efz-app-title" id="header-title">English Foundations</div>
+          <div class="efz-app-title" id="header-title">Easy English: Foundations</div>
           <div class="efz-app-sub" id="header-sub">Dialogue English &amp; Skills Center &middot; A Comprehension Led English Course</div>
         </div>
       </div>
@@ -50,60 +50,100 @@
 
   <!-- ── CURRICULUM HUB VIEW ────────────────────────────────────────────── -->
   <main class="hub-wrap" id="hub-view">
-    <section class="hub-hero student-hero" id="student-hero" aria-labelledby="student-hub-h1">
-      <div>
-        <div class="hub-hero-brand-row">
+    <section class="sl-hero student-hero" id="student-hero" aria-labelledby="student-hub-h1">
+      <div class="sl-hero-glow" aria-hidden="true"></div>
+      <div class="sl-hero-copy">
+        <div class="sl-brand-row">
           <!-- EFZ_STUDENT_HERO_LOGO -->
-          <div>
-            <div class="hub-eyebrow">Dialogue &mdash; English Foundations</div>
-            <p class="hub-brand-tagline">A Comprehension Led English Course &middot; Understand first, speak naturally</p>
-          </div>
+          <span class="sl-brand-kicker">Dialogue &middot; English &amp; Skills Center</span>
         </div>
-        <h1 id="student-hub-h1">Learn Real English &mdash; Just Watch, Listen &amp; Understand</h1>
-        <p class="hub-hero-copy">
-          Coach Maya guides you step by step through 43 self-paced visual lessons with real-world video clips, multiple visual examples, photographs, and everyday sounds.
-          No grammar textbooks, no memorization, and no pressure to speak before you are ready.
-        </p>
-        <div class="hub-stats-row">
-          <div class="hub-stat-chip"><strong id="student-stat-words">0</strong> / 566 Words Understood</div>
-          <div class="hub-stat-chip"><strong id="student-stat-done">0</strong> / 43 Lessons</div>
-          <div class="hub-stat-chip"><strong id="student-stat-streak">Day 1</strong> Learning Streak</div>
+        <h1 id="student-hub-h1" class="sl-title">Easy English<span class="sl-title-colon">:</span> <em>Foundations</em></h1>
+        <p class="sl-lede">Understand English the natural way. Watch real pictures, listen to Coach Maya, and tap what you hear. Short, friendly lessons that start from your very first word.</p>
+        <div class="sl-cta-row">
+          <button type="button" class="sl-cta" id="btn-student-start">Start Lesson 1 →</button>
+          <button type="button" class="sl-cta-ghost" id="btn-student-resume" hidden>Continue <span id="student-resume-label"></span></button>
+          <a class="sl-link" href="#sl-how">How it works ↓</a>
         </div>
-        <div class="hub-progress-wrap" id="student-progress-bar">
-          <div class="hub-progress-meta">
-            <span id="student-progress-text">0 of 43 lessons complete &middot; Start Lesson 1 with Coach Maya</span>
-          </div>
-          <div class="hub-progress-track">
-            <div class="hub-progress-fill" id="student-progress-fill" style="width: 0%;"></div>
-          </div>
-        </div>
+        <ul class="sl-facts" aria-label="Course at a glance">
+          <li><strong>43</strong><span>short lessons</span></li>
+          <li><strong>566</strong><span>everyday words</span></li>
+          <li><strong>8</strong><span>units</span></li>
+          <li><strong>Free</strong><span>on any phone</span></li>
+        </ul>
       </div>
 
-      <div class="hub-setup-card student-start-card" aria-label="Your self-paced learning path">
-        <h2>Your Self-Paced Path</h2>
-        <p class="hub-setup-note">
-          Coach Maya speaks slowly and checks your ear with fun tap-what-you-hear challenges. Saved automatically on this device.
-        </p>
-        <div class="setup-grid">
-          <div>
-            <label class="field-label" for="input-student-name">Your Name (optional)</label>
-            <input id="input-student-name" class="text-input" type="text" placeholder="e.g., Rafi or Nadia" maxlength="32">
-          </div>
-          <div>
-            <label class="field-label" for="select-student-speed">Coach Speed</label>
-            <select id="select-student-speed" class="select-input">
-              <option value="0.75">Slow &amp; Clear (0.75×)</option>
-              <option value="0.88" selected>Natural Coach (0.88×)</option>
-              <option value="1">Normal Pace (1.0×)</option>
-            </select>
-          </div>
+      <div class="sl-hero-visual" aria-hidden="true">
+        <figure class="sl-photo sl-photo-main"><img src="media/photos/maya.webp" alt="" decoding="async"></figure>
+        <figure class="sl-photo sl-photo-a"><img src="media/photos/dog.webp" alt="" decoding="async"><figcaption>dog</figcaption></figure>
+        <figure class="sl-photo sl-photo-b"><img src="media/photos/house.webp" alt="" decoding="async"><figcaption>house</figcaption></figure>
+        <figure class="sl-photo sl-photo-c"><img src="media/photos/family.webp" alt="" decoding="async"><figcaption>family</figcaption></figure>
+        <div class="sl-bubble"><span class="sl-bubble-name">Coach Maya</span>Hi, I&rsquo;m Maya! 👋</div>
+        <div class="sl-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+
+      <div class="sl-progress-card" aria-label="Your progress">
+        <div class="sl-ring" id="student-progress-ring" style="--p: 0">
+          <div class="sl-ring-inner"><strong id="student-stat-done">0</strong><span>of 43</span></div>
         </div>
-        <div style="margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap;">
-          <button type="button" class="btn btn-forest" id="btn-student-start">Start Lesson 1 →</button>
-          <button type="button" class="btn btn-light" id="btn-student-resume" hidden>Continue <span id="student-resume-label"></span></button>
+        <div class="sl-progress-body">
+          <div class="sl-progress-title">Your progress</div>
+          <div class="sl-progress-stats">
+            <span><strong id="student-stat-words">0</strong> words understood</span>
+            <span><strong id="student-stat-streak">Day 1</strong> streak</span>
+          </div>
+          <div class="hub-progress-track sl-track"><div class="hub-progress-fill" id="student-progress-fill" style="width: 0%;"></div></div>
+          <div class="sl-progress-note" id="student-progress-text">Start Lesson 1 with Coach Maya</div>
         </div>
+        <details class="sl-settings">
+          <summary>Settings</summary>
+          <div class="setup-grid">
+            <div>
+              <label class="field-label" for="input-student-name">Your name (optional)</label>
+              <input id="input-student-name" class="text-input" type="text" placeholder="e.g., Rafi or Nadia" maxlength="32">
+            </div>
+            <div>
+              <label class="field-label" for="select-student-speed">Coach speed</label>
+              <select id="select-student-speed" class="select-input">
+                <option value="0.75">Slow &amp; clear (0.75×)</option>
+                <option value="0.88" selected>Natural (0.88×)</option>
+                <option value="1">Normal (1.0×)</option>
+              </select>
+            </div>
+          </div>
+          <p class="sl-settings-note">Saved on this device only.</p>
+        </details>
       </div>
     </section>
+
+    <section class="sl-how student-only" id="sl-how" aria-labelledby="sl-how-h2">
+      <div class="sl-section-kicker">How it works</div>
+      <h2 id="sl-how-h2" class="sl-section-title">Learn English the way children do: by understanding first</h2>
+      <div class="sl-steps">
+        <article class="sl-step">
+          <div class="sl-step-num">1</div>
+          <img src="media/photos/zebra.webp" alt="" decoding="async">
+          <h3>Watch</h3>
+          <p>Every new word comes with real photos and short videos, so you see what it means. No translation needed.</p>
+        </article>
+        <article class="sl-step">
+          <div class="sl-step-num">2</div>
+          <img src="media/photos/lily.webp" alt="" decoding="async">
+          <h3>Listen</h3>
+          <p>Coach Maya, Sam and Lily speak slowly and clearly. Hear each word many times in simple sentences.</p>
+        </article>
+        <article class="sl-step">
+          <div class="sl-step-num">3</div>
+          <img src="media/photos/starfish.webp" alt="" decoding="async">
+          <h3>Tap</h3>
+          <p>Quick listening games check that you understood. Speak when you&rsquo;re ready. There&rsquo;s no pressure.</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="sl-path-head student-only">
+      <div class="sl-section-kicker">Your learning path</div>
+      <h2 class="sl-section-title">8 units, one small step at a time</h2>
+    </div>
 
     <section class="hub-hero" id="teacher-hero" aria-labelledby="hub-h1" hidden>
       <div>
@@ -114,7 +154,7 @@
             <p class="hub-brand-tagline">A Comprehension Led English Course &middot; Understand first, speak naturally</p>
           </div>
         </div>
-        <h1 id="hub-h1">Teach English Foundations with Nothing but Your Laptop</h1>
+        <h1 id="hub-h1">Teach Easy English: Foundations with Nothing but Your Laptop</h1>
         <p class="hub-hero-copy">
           Official Dialogue Comprehension Led English course spanning 43 cumulative visual lessons &mdash; built with real-world stock video clips, multi-example visual disambiguation reels, 385 photographs, and authentic classroom sounds.
           Everyday family scenes come alive through our recurring cast (Maya, Sam, Lily, baby Leo, Grandma Rosa &amp; Grandpa Tom) alongside simple objects in your pocket.
@@ -188,9 +228,9 @@
         </div>
         <div class="dialogue-footer-col">
           <h3>Curriculum Edition</h3>
-          <p>English Foundations &middot; 43 Lessons &middot; 8 Units &middot; 566 Words</p>
+          <p>Easy English: Foundations &middot; 43 Lessons &middot; 8 Units &middot; 566 Words</p>
           <p>Comprehension Led English &middot; Stock video clips, disambiguation reels &amp; 385 real-world photos</p>
-          <p>Adapted from SIL&rsquo;s English with Beth (<a href="https://www.youtube.com/@AmericanEnglishwithBeth" target="_blank" rel="noopener">YouTube Channel</a>)</p>
+          <p>Adapted from the English with Beth <a href="https://www.youtube.com/@AmericanEnglishwithBeth" target="_blank" rel="noopener">YouTube channel</a></p>
         </div>
         <div class="dialogue-footer-col">
           <h3>Contact</h3>
@@ -221,7 +261,7 @@
         <div class="stage-blackout-overlay" id="stage-blackout-overlay" hidden role="dialog" aria-label="Screen paused — eyes on teacher">
           <div class="blackout-inner">
             <!-- EFZ_BLACKOUT_EMBLEM -->
-            <div class="blackout-brand-line">English Foundations &middot; Comprehension Led English Course</div>
+            <div class="blackout-brand-line">Easy English: Foundations &middot; Comprehension Led English Course</div>
             <div class="blackout-teacher-note">
               <strong>Eyes on Teacher</strong>
               <span>Screen paused on student display · Press <kbd>B</kbd> or click anywhere to resume</span>
@@ -231,7 +271,7 @@
       </div>
       <div class="stage-brand-bezel" aria-hidden="true">
         <!-- EFZ_STAGE_BEZEL_MARK -->
-        <span class="stage-bezel-label">English Foundations &middot; Comprehension Led English Course</span>
+        <span class="stage-bezel-label">Easy English: Foundations &middot; Comprehension Led English Course</span>
       </div>
 
       <div class="stage-controls">
@@ -356,7 +396,7 @@
         <button type="button" class="btn btn-light" id="btn-close-guide">Close ✕</button>
       </div>
       <p style="margin:0; color:var(--muted);">
-        Anyone can teach English Foundations with zero translation. Just point, act, pause, and enjoy the class!
+        Anyone can teach Easy English: Foundations with zero translation. Just point, act, pause, and enjoy the class!
       </p>
       <div class="guide-rules">
         <div class="guide-rule-box">
@@ -400,7 +440,7 @@
         <div class="modal-head-brand">
           <div class="guide-brand-chip" id="student-guide-brand"></div>
           <div>
-            <div class="guide-kicker">English Foundations &middot; Self-Paced Guide</div>
+            <div class="guide-kicker">Easy English: Foundations &middot; Self-Paced Guide</div>
             <h2 id="student-guide-title">How Self-Paced English Learning Works</h2>
           </div>
         </div>

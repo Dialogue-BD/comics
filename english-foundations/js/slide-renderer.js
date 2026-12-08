@@ -727,7 +727,7 @@
     });
     card.appendChild(avatars);
 
-    card.appendChild(h('div', 'completion-kicker', isStudent ? 'English Foundations · Lesson Mastered!' : 'Dialogue · Great Class Today!'));
+    card.appendChild(h('div', 'completion-kicker', isStudent ? 'Easy English: Foundations · Lesson Mastered!' : 'Dialogue · Great Class Today!'));
     card.appendChild(h('h2', 'completion-title', `${lesson.id.replace('.', '·')}: ${interp(lesson.title, p)} Complete`));
 
     const totalKnown = EFZ.getKnownWordsIncluding ? EFZ.getKnownWordsIncluding(lesson.id).length : 0;
