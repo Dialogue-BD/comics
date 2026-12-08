@@ -3,9 +3,11 @@
 
 Two kinds:
   plain   flashcard photos (a lot of rocks, a red dress, a small plane...), made the same way as
-          tools/make_unit1_photos.py (Gemini Nano Banana; the White House comes from Wikimedia Commons)
+          tools/make_unit1_photos.py, but on the cheaper Nano Banana 2 Lite model (Tim chose this
+          on Dec 8 to cut cost; the White House comes from Wikimedia Commons)
   cast    pictures of Maya, Sam and Lily doing what a dialogue line says, made the same way as
-          tools/make_dialogue_photos.py (their portrait photos go in as reference images)
+          tools/make_dialogue_photos.py on the full model (their portraits go in as references,
+          so faces stay the same)
 
 Most Unit 2 slides reuse existing photos (see tools/unit2/remap.py); only what nothing else can
 show is made here. Skips pictures that already exist.
@@ -13,6 +15,7 @@ show is made here. Skips pictures that already exist.
   python3 tools/make_unit2_photos.py --estimate     # cost before spending anything
   python3 tools/make_unit2_photos.py                # make the missing pictures (hard stop: estimate + 25%)
   python3 tools/make_unit2_photos.py --max-usd 20   # or set the hard stop yourself
+  python3 tools/make_unit2_photos.py --test-lite    # make one plain photo and print its real cost
 
 Every call is logged with its real token counts in tools/gemini_usage.jsonl.
 """
@@ -185,33 +188,66 @@ CAST = {
 }
 
 
+LITE_EST_USD = 0.04  # Google lists Nano Banana 2 Lite at about $0.034 per 1K image; --test-lite measures it
+
+
+def find_lite_model():
+    """The Lite image model's API name (Google's own pages spell it two ways), found by listing models."""
+    import os
+    if os.environ.get("LITE_IMAGE_MODEL"):
+        return os.environ["LITE_IMAGE_MODEL"]
+    from google import genai
+    names = [m.name.split("/")[-1] for m in genai.Client().models.list()]
+    hits = sorted(n for n in names if "image" in n and "lite" in n)
+    if not hits:
+        sys.exit("No Lite image model on this key. Image models: " + ", ".join(n for n in names if "image" in n))
+    stable = [n for n in hits if "preview" not in n]
+    return (stable or hits)[-1]
+
+
+def use_lite():
+    import gemini_usage
+    plain_mod.IMAGE_MODEL = find_lite_model()
+    plain_mod.EST_USD_PER_IMAGE = LITE_EST_USD
+    # Not verified against a Google price table yet; 1K image ~1,120 tokens at $30/M = $0.034.
+    gemini_usage.PRICES.setdefault(plain_mod.IMAGE_MODEL, {"in": 0.25, "in_audio": 0.25, "out": 30.00})
+    print("   Plain photos use", plain_mod.IMAGE_MODEL)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", help="comma-separated keys")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--estimate", action="store_true")
     ap.add_argument("--max-usd", type=float, help="hard stop for the whole run; default is the estimate plus 25%%")
+    ap.add_argument("--test-lite", action="store_true", help="make hand_7 on the Lite model and stop")
     a = ap.parse_args()
+    if a.test_lite:
+        a.only, a.force = "hand_7", True
     only = set(a.only.split(",")) if a.only else None
     exists = lambda k: (plain_mod.PHOTOS / f"{k}.webp").exists() and (plain_mod.PHOTOS / f"{k}.webp").stat().st_size > 2048
     plain = [k for k in PLAIN if (not only or k in only) and (a.force or not exists(k))]
     cast = [k for k in CAST if (not only or k in only) and (a.force or not exists(k))]
-    n_gen = sum(1 for k in plain if PLAIN[k][1] == G) + len(cast)
-    est = n_gen * plain_mod.EST_USD_PER_IMAGE
+    n_plain = sum(1 for k in plain if PLAIN[k][1] == G)
+    n_gen = n_plain + len(cast)
+    plain_cost = n_plain * LITE_EST_USD
+    est = plain_cost + len(cast) * plain_mod.EST_USD_PER_IMAGE
     cap = a.max_usd if a.max_usd is not None else round(est * 1.25, 2)
     print(json.dumps({"plain": len(plain), "cast": len(cast), "geminiImages": n_gen, "estUsd": round(est, 2), "hardStopUsd": cap}))
     if a.estimate or not (plain or cast):
         return
-    plain_cost = sum(1 for k in plain if PLAIN[k][1] == G) * plain_mod.EST_USD_PER_IMAGE
     plain_cap = round(cap * (plain_cost / est), 2) if est else 0
     if plain:
         plain_mod.SPECS = PLAIN
+        full_model, full_est = plain_mod.IMAGE_MODEL, plain_mod.EST_USD_PER_IMAGE
+        use_lite()
         sys.argv = [sys.argv[0], "--only", ",".join(plain), "--max-usd", str(plain_cap)] + (["--force"] if a.force else [])
         try:
             plain_mod.main()
         except SystemExit as e:
             if e.code not in (0, None):
                 print("Some plain photos failed; carrying on with the cast pictures.")
+        plain_mod.IMAGE_MODEL, plain_mod.EST_USD_PER_IMAGE = full_model, full_est
     if cast:
         # gemini_usage.Budget counts everything spent in this process, so the cast run gets the whole cap.
         cast_mod.CAST["lily"] = LILY

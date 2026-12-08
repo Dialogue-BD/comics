@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # Unit 2 (L06-L10): make the new pictures, direct and record every line, check every line
 # against its text (re-recording any that don't match), rebuild, commit, push, open a preview.
-# The whole run stops once this run's Gemini spend reaches MAX_USD (default $25.75, the approved cap).
+# The whole run stops once this run's Gemini spend reaches MAX_USD (default $14.50, the cap Tim approved on Dec 8).
 #   bash english-foundations/tools/upgrade_unit2.sh            # or: MAX_USD=20 bash …
 set -uo pipefail
 cd "$(dirname "$0")/.."
 ROOT="$(cd .. && pwd)"
-MAX_USD="${MAX_USD:-25.75}"
+MAX_USD="${MAX_USD:-14.50}"
 
 V=/tmp/efz-venv
 echo "── Setting up Python"
@@ -40,7 +40,13 @@ check_cap() {
 echo "── Estimate (hard stop for the whole run: \$$MAX_USD)"
 "$V/bin/python" tools/make_unit2_photos.py --estimate
 
-echo "── 1/6 Pictures (only missing ones are made)"
+echo "── 1/6 Pictures: one test photo on the cheaper Lite model first"
+"$V/bin/python" tools/make_unit2_photos.py --test-lite --max-usd 0.20 || { echo "   The Lite test failed. Stopping before any other spend."; finish; exit 1; }
+if ! "$V/bin/python" -c "import sys; sys.exit(0 if $(spent) <= 0.08 else 1)"; then
+  echo "   The Lite test photo cost \$$(spent), more than expected. Stopping before any other spend."
+  finish; exit 1
+fi
+echo "   Test photo cost \$$(spent). Making the rest (only missing ones are made)."
 "$V/bin/python" tools/make_unit2_photos.py --max-usd "$(left)" || echo "   (some pictures failed; run this script again to retry them)"
 check_cap
 
