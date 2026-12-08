@@ -11,10 +11,12 @@ echo "── Setting up Python"
 [ -x "$V/bin/python" ] || python3 -m venv "$V" || exit 1
 "$V/bin/pip" install -q -U google-genai pillow || exit 1
 
-if [ -z "${GEMINI_API_KEY:-}" ]; then
-  read -rsp "Gemini API key: " GEMINI_API_KEY; echo
-fi
-export GEMINI_API_KEY
+KEY="${GEMINI_API_KEY:-${GOOGLE_API_KEY:-}}"
+while [ -z "$KEY" ]; do
+  read -rsp "Paste your Gemini API key and press Enter: " KEY < /dev/tty; echo
+done
+export GEMINI_API_KEY="$KEY" GOOGLE_API_KEY="$KEY"
+echo "   key loaded"
 
 echo "── 1/4 Gesture photos"
 "$V/bin/python" tools/make_unit1_photos.py --only gesture_no_headshake,gesture_no_finger,gesture_no_crossed_arms,gesture_no_thumbs_down,gesture_yes_nod,gesture_yes_thumbs_up,gesture_yes_ok,gesture_yes_fist \
