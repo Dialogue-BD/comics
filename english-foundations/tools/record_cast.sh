@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+# Records the Unit 1 cast pieces: the 8 Yes/No gesture photos, Lily's voice
+# and any unrecorded lines, then rebuilds, commits, pushes and opens a preview.
+# Run with bash from anywhere:  bash english-foundations/tools/record_cast.sh
+set -uo pipefail
+cd "$(dirname "$0")/.."
+ROOT="$(cd .. && pwd)"
+
+V=/tmp/efz-venv
+echo "── Setting up Python"
+[ -x "$V/bin/python" ] || python3 -m venv "$V" || exit 1
+"$V/bin/pip" install -q -U google-genai pillow || exit 1
+
+if [ -z "${GEMINI_API_KEY:-}" ]; then
+  read -rsp "Gemini API key: " GEMINI_API_KEY; echo
+fi
+export GEMINI_API_KEY
+
+echo "── 1/4 Gesture photos"
+"$V/bin/python" tools/make_unit1_photos.py --only gesture_no_headshake,gesture_no_finger,gesture_no_crossed_arms,gesture_no_thumbs_down,gesture_yes_nod,gesture_yes_thumbs_up,gesture_yes_ok,gesture_yes_fist \
+  || echo "   (some photos failed; run this script again to retry them)"
+
+echo "── 2/4 Voices (Lily's voice is designed on the first run)"
+"$V/bin/python" tools/generate_coach_audio.py --unit 1 || echo "   (some clips failed; run this script again to retry them)"
+
+echo "── 3/4 Rebuild"
+node tools/build_standalone.mjs || echo "   rebuild failed: the preview still works"
+
+echo "── 4/4 Commit and push"
+git add media/photos media/coach media/CREDITS.json index.html js/media-manifest.js
+[ -f tools/lily_voice.json ] && git add tools/lily_voice.json
+git commit -qm "Add gesture photos and Lily's voice" || echo "   nothing new to commit"
+git push org easy-english-unit1 || echo "   push failed; your commit is saved locally"
+
+echo "── Opening the preview"
+kill $(lsof -ti tcp:8931,8765,8940 -sTCP:LISTEN) 2>/dev/null
+(sleep 1; open "http://localhost:8940/english-foundations/index.html?lesson=L02&slide=7") &
+python3 -m http.server 8940 --directory "$ROOT"
