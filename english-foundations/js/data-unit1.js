@@ -1244,10 +1244,10 @@
       items: [
         { art: { key: 'house', count: 2 }, label: 'Houses. Houses.' },
         { art: { key: 'car', count: 3 }, label: 'Cars. Cars.' },
-        { art: { key: 'phone', count: 3 }, label: 'Phones. Phones.' },
+        { art: 'phones_group', label: 'Phones. Phones.' },
         { art: { key: 'book', count: 6 }, label: 'Books. Books.' },
         { art: { key: 'fish', count: 5 }, label: 'Fish. Fish.' },
-        { art: { key: 'photo', count: 3 }, label: 'Photos. Photos.' }
+        { art: 'photos_group', label: 'Photos. Photos.' }
       ],
       script: 'Point to each: "Houses. Houses. Houses. Cars. Cars. Phones. Phones. Books. Books. Fish. Fish. Photos. Photos."',
       tpr: 'Sweep your hand over many things.',
@@ -2076,7 +2076,7 @@
         { art: { key: 'mashup', items: ['woman', { key: 'star', count: 4 }] }, label: 'A woman and stars. A woman and stars.' },
         { art: { key: 'mashup', items: ['starfish', 'rock'] }, label: 'A starfish and rocks. A starfish and rocks.' },
         { art: { key: 'mashup', items: ['money', 'computer'] }, label: 'Money and a computer. Money and a computer.' },
-        { art: { key: 'mashup', items: ['maya', 'leo', 'leo', 'leo'] }, label: 'One woman and three babies. One woman and three babies.' }
+        { art: { key: 'mashup', items: ['maya', { key: 'baby', count: 3 }] }, label: 'One woman and three babies. One woman and three babies.' }
       ],
       script: 'Point, twice each: "A woman and stars. A starfish and rocks. Money and a computer. One woman and three babies!"',
       tpr: 'Touch each thing on "and".',
@@ -2311,8 +2311,8 @@
       items: [
         { art: 'bike', label: "What's this? This is a bicycle. Bicycle. Bicycle, or bike. Bike." },
         { art: 'biker', label: 'Bicycle. Bicycle. Bike. Bike.' },
-        { art: { key: 'bike', count: 3 }, label: 'Bikes for kids. Bikes for kids.' },
-        { art: { key: 'mashup', items: ['kids', { key: 'bike', count: 4 }] }, label: 'Four kids and four bikes. Four kids and four bikes.' }
+        { art: 'kids_bikes', label: 'Bikes for kids. Bikes for kids.' },
+        { art: 'four_kids_bikes', label: 'Four kids and four bikes. Four kids and four bikes.' }
       ],
       script: 'Hold up the picture: "What\'s this? This is a bicycle. Bicycle. Bicycle, or bike. Bike." Pedal with your hands: "Bicycle, or bike." Then: "Bikes for kids. Four kids and four bikes."',
       tpr: 'Pedal with your hands; ring a bell.',
@@ -2856,7 +2856,7 @@
         { art: 'glasses', label: 'glasses' },
         { art: 'boathouse', label: 'boathouse' },
         { art: 'houseboat', label: 'houseboat' },
-        { art: { key: 'egg', count: 5 }, label: 'eggs' },
+        { art: 'lots_eggs', label: 'eggs' },
         { art: 'family', label: 'people' },
         { art: 'starfish', label: 'starfish' }
       ],

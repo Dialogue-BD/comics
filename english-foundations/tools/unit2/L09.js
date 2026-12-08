@@ -158,9 +158,9 @@
         { art: 'sneakers', label: 'Shoes. Shoes.' },
         { art: 'shoe', label: 'Shoes.' },
         { art: 'lots_shoes', label: 'Lots of new shoes. Lots of new shoes.' },
-        { art: 'shoe_2', label: 'These are red shoes. Red shoes.' },
-        { art: 'sneakers', label: 'New black shoes. New black shoes.' },
-        { art: 'shoe', label: 'Blue shoes. Blue shoes.' }
+        { art: 'red_shoes', label: 'These are red shoes. Red shoes.' },
+        { art: 'new_black_shoes', label: 'New black shoes. New black shoes.' },
+        { art: 'blue_shoes', label: 'Blue shoes. Blue shoes.' }
       ],
       script: '"Shoes. Shoes. Lots of new shoes. These are red shoes. New black shoes. Blue shoes."',
       tpr: 'Point to your own shoes.',
@@ -198,7 +198,7 @@
       items: [
         { art: 'lots_socks', label: 'Lots of socks.' },
         { art: 'lots_socks', label: 'Lots of new socks.' },
-        { art: { key: 'mashup', items: ['sock', 'baby_socks'] }, label: 'This is a big black sock, and this is a small blue sock. A big black sock and a small blue sock.' },
+        { art: { key: 'mashup', items: ['black_sock', 'baby_socks'] }, label: 'This is a big black sock, and this is a small blue sock. A big black sock and a small blue sock.' },
         { art: { key: 'mashup', items: ['shoe_2', 'sock_2'] }, label: 'Shoes and socks.' }
       ],
       script: '"Lots of socks. Lots of new socks." Hold up two socks: "This is a big black sock, and this is a small blue sock." Then: "Shoes and socks."',
@@ -211,7 +211,7 @@
       panels: [
         { art: 'old_shoes', cue: 'old', label: 'Old shoes,' },
         { art: 'sneakers', cue: 'new', label: 'new shoes.' },
-        { art: 'old_shoes', cue: 'old', label: 'Old socks,' },
+        { art: 'old_socks', cue: 'old', label: 'Old socks,' },
         { art: 'sock_2', cue: 'new', label: 'new socks.' }
       ],
       script: '"Old shoes, new shoes. Old socks, new socks." Then: "Red socks, blue socks, black socks."',
@@ -222,8 +222,8 @@
       type: 'intro',
       beat: 'This dog has socks',
       items: [
-        { art: { key: 'mashup', items: ['sock', 'sock_2', 'sock'] }, label: 'Red socks, blue socks, black socks.' },
-        { art: 'shoe_2', label: 'This person has black shoes and no socks.' },
+        { art: 'red_blue_black_socks', label: 'Red socks, blue socks, black socks.' },
+        { art: 'new_black_shoes', label: 'This person has black shoes and no socks.' },
         { art: 'dog_clothes', label: 'This dog has socks. This dog has socks.' },
         { art: { key: 'mashup', items: ['girl', 'sock'] }, label: 'This little girl has little socks.' },
         { art: 'lots_socks', label: 'We have socks!' }
@@ -263,9 +263,9 @@
       items: [
         { art: { key: 'mashup', items: ['girl', { key: 'egg', count: 3 }] }, label: 'I have eggs!', as: 'a happy little girl' },
         { art: { key: 'mashup', items: ['grandparents', 'girl', { key: 'egg', count: 3 }] }, label: 'We have eggs too!', as: 'a cheerful grandmother' },
-        { art: { key: 'mashup', items: ['mother', 'baby', 'woman', 'baby_girl'] }, label: 'I have one little kid. I have one little kid too.', as: 'a young mother' },
-        { art: { key: 'mashup', items: ['boy', 'airplane'] }, label: 'I have a little red plane!', as: 'a happy little child' },
-        { art: { key: 'mashup', items: ['boy_alt1', 'airplane'] }, label: 'Me too!', voice: 'sam' }
+        { art: { key: 'mashup', items: ['mother', 'baby', 'lady', 'baby_girl'] }, label: 'I have one little kid. I have one little kid too.', as: 'a young mother' },
+        { art: { key: 'mashup', items: ['boy', 'red_toy_plane'] }, label: 'I have a little red plane!', as: 'a happy little child' },
+        { art: { key: 'mashup', items: ['boy_alt1', 'red_toy_plane'] }, label: 'Me too!', voice: 'sam' }
       ],
       script: 'Speak for each picture: "I have eggs! We have eggs too! I have one little kid. I have one little kid too. I have a little red plane! Me too!"',
       tpr: 'Point to your partner for "too".',
@@ -275,12 +275,12 @@
       type: 'intro',
       beat: 'I drink coffee too',
       items: [
-        { art: { key: 'mashup', items: ['women', { key: 'cup_of_coffee', count: 2 }] }, label: 'I drink coffee. Me too. I drink coffee too.' },
-        { art: { key: 'black_coffee', count: 2 }, label: 'I have a cup of black coffee. Me too!' },
+        { art: { key: 'mashup', items: ['women', 'two_coffees'] }, label: 'I drink coffee. Me too. I drink coffee too.' },
+        { art: 'two_black_coffees', label: 'I have a cup of black coffee. Me too!' },
         { art: { key: 'mashup', items: ['girl', 'boy', 'shoe_2'] }, label: 'I have socks and shoes.', as: 'a confident girl' },
         { art: { key: 'mashup', items: ['girl', 'boy', 'shoe_2'] }, label: 'Me too! I have socks and shoes too!', voice: 'sam' },
-        { art: { key: 'mashup', items: [{ key: 'girl', count: 2 }, 'milk'] }, label: 'I drink milk. I drink milk too!' },
-        { art: { key: 'mashup', items: ['men', { key: 'dog_small', count: 2 }] }, label: 'I have a small dog. Me too, I have a small dog too.', voice: 'sam' }
+        { art: { key: 'mashup', items: ['girl', 'lily', 'milk'] }, label: 'I drink milk. I drink milk too!' },
+        { art: { key: 'mashup', items: ['men', 'two_small_dogs'] }, label: 'I have a small dog. Me too, I have a small dog too.', voice: 'sam' }
       ],
       script: 'Speak for each pair: "I drink coffee. Me too. I drink coffee too. I have a cup of black coffee. Me too! I have socks and shoes. Me too! I drink milk. I drink milk too! I have a small dog. Me too."',
       tpr: 'Point to your partner for "too".',
@@ -358,7 +358,7 @@
       type: 'intro',
       beat: 'What do you have?',
       items: [
-        { art: { key: 'mashup', items: ['boy', 'sock'] }, label: 'You have red socks!', as: 'a smiling grandmother' },
+        { art: { key: 'mashup', items: ['boy', 'red_socks'] }, label: 'You have red socks!', as: 'a smiling grandmother' },
         { art: { key: 'mashup', items: ['lily', 'sunglasses'] }, label: 'Lily, what do you have? What do you have? Glasses? Lily, what do you have? You have glasses!' }
       ],
       script: 'Point at a student\'s socks: "You have red socks!" Then to a child in sunglasses: "Lily, what do you have? What do you have? Glasses? You have glasses!"',
@@ -571,7 +571,7 @@
       items: [
         { art: 'old_shoes', label: 'I need new socks.', voice: 'sam' },
         { art: 'old_shoes', label: 'I need new shoes.', voice: 'sam' },
-        { art: { key: 'mashup', items: ['girl', 'mother', 'shoe_2'] }, label: "I need those shoes! No, baby, you have lots of shoes! You don't need new shoes now. I don't have red shoes! Those shoes are red! You don't need red shoes." }
+        { art: { key: 'mashup', items: ['girl', 'mother', 'red_shoes'] }, label: "I need those shoes! No, baby, you have lots of shoes! You don't need new shoes now. I don't have red shoes! Those shoes are red! You don't need red shoes." }
       ],
       script: 'Wiggle your toes through a hole: "I need new socks. I need new shoes." Then act out the shop window: "I need those shoes!" "No, baby, you have lots of shoes! You don\'t need new shoes now."',
       tpr: 'Wiggle your toes.',
@@ -617,7 +617,7 @@
         { art: 'shoe_2', label: 'shoes' },
         { art: 'sock_2', label: 'socks' },
         { art: 'baby_shoes', label: 'baby shoes' },
-        { art: 'shoe_2', label: 'red shoes' },
+        { art: 'red_shoes', label: 'red shoes' },
         { art: 'dog_clothes', label: 'dog with socks' },
         { art: 'tom', label: 'old man' },
         { art: 'rosa', label: 'old woman' }

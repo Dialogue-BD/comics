@@ -122,9 +122,9 @@
       items: [
         { art: { key: 'mashup', items: ['color_black', 'color_blue', 'color_red', 'color_white'] }, label: 'Black, blue, red, white. White.' },
         { art: 'color_white', label: 'White.' },
-        { art: { key: 'mashup', items: ['sheep', 'chicken', 'duck'] }, label: 'White animals. White animals.' },
-        { art: { key: 'mashup', items: ['milk', 'rice', 'egg'] }, label: 'White food. White food.' },
-        { art: { key: 'mashup', items: ['dress_white', 'sneakers', 'teacup'] }, label: 'White things. White things.' }
+        { art: { key: 'mashup', items: ['sheep', 'white_hen', 'white_duck'] }, label: 'White animals. White animals.' },
+        { art: { key: 'mashup', items: ['milk', 'rice', 'white_egg'] }, label: 'White food. White food.' },
+        { art: { key: 'mashup', items: ['dress_white', 'white_shoes', 'teacup'] }, label: 'White things. White things.' }
       ],
       script: 'Point to the colors: "Black, blue, red, white. White." Then: "White animals. White food. White things."',
       tpr: 'Point to something white.',
@@ -135,7 +135,7 @@
       beat: 'White shoes · white dresses',
       items: [
         { art: 'white_bird', label: 'A large white bird.' },
-        { art: { key: 'mashup', items: ['couple', 'sneakers', 'dress_white'] }, label: 'This guy and this lady have white shoes, and the lady has a white dress.' },
+        { art: { key: 'mashup', items: ['couple', 'white_shoes', 'dress_white'] }, label: 'This guy and this lady have white shoes, and the lady has a white dress.' },
         { art: { key: 'dress_white', count: 3 }, label: 'These are white dresses. White dresses.' }
       ],
       script: '"A large white bird. This guy and this lady have white shoes, and the lady has a white dress. These are white dresses."',
@@ -162,7 +162,7 @@
       type: 'contrast',
       beat: 'a white house · the White House',
       panels: [
-        { art: 'house', cue: 'a white house', label: 'A white house. A white house.' },
+        { art: 'white_house_plain', cue: 'a white house', label: 'A white house. A white house.' },
         { art: 'the_white_house', cue: 'the White House', label: 'This is the White House. The White House.' }
       ],
       script: '"A white house. A white house." Then: "This is the White House. The White House." Point back and forth: "A white house, and the White House."',
@@ -212,7 +212,7 @@
       beat: 'An old black-and-white photograph',
       items: [
         { art: 'old_photo', label: 'This is an old black-and-white photograph. An old black-and-white photograph.' },
-        { art: 'old_photo', label: 'And this is an old black-and-white movie. An old black-and-white movie.' }
+        { art: 'old_bw_movie', label: 'And this is an old black-and-white movie. An old black-and-white movie.' }
       ],
       script: '"This is an old black-and-white photograph. And this is an old black-and-white movie." Then: "Black people, white people: all people!"',
       tpr: 'Hold up an old photo.',
@@ -222,9 +222,9 @@
       type: 'intro',
       beat: 'Maya and a black horse',
       items: [
-        { art: { key: 'mashup', items: ['maya', 'horse'] }, label: 'Me and a black horse. Me and a big old black horse.' },
+        { art: { key: 'mashup', items: ['maya', 'black_horse'] }, label: 'Me and a black horse. Me and a big old black horse.' },
         { art: { key: 'mashup', items: ['maya', 'pinto_horse'] }, label: 'Me and a black-and-white horse. Me and a black-and-white horse.' },
-        { art: { key: 'mashup', items: ['maya', 'lily', 'horse'] }, label: 'Lily, this is a horse. This is a horse. This horse is black. This horse is black.' },
+        { art: { key: 'mashup', items: ['maya', 'lily', 'black_horse'] }, label: 'Lily, this is a horse. This is a horse. This horse is black. This horse is black.' },
         { art: { key: 'mashup', items: ['maya', 'lily', 'pinto_horse'] }, label: 'Hi, horse! This horse is white and black. White and black. Black and white.' }
       ],
       script: 'Point to each photo: "Me and a black horse. Me and a big old black horse. Me and a black-and-white horse." Then, to a child: "Lily, this is a horse. This horse is black. Hi, horse! This horse is white and black."',
@@ -253,7 +253,7 @@
         { art: 'color_yellow', label: 'White, yellow. Yellow. Yellow.' },
         { art: 'color_yellow', label: 'Yellow. Yellow.' },
         { art: { key: 'mashup', items: ['duckling', 'chick', 'butterfly'] }, label: 'Yellow animals.' },
-        { art: { key: 'mashup', items: ['cheese', 'fruit'] }, label: 'Yellow food.' },
+        { art: { key: 'mashup', items: ['cheese', 'color_yellow', 'yellow_bananas'] }, label: 'Yellow food.' },
         { art: { key: 'mashup', items: ['raincoat', 'flower_yellow', 'sunflower'] }, label: 'Yellow things.' }
       ],
       script: '"White, yellow. Yellow. Yellow. Yellow animals. Yellow food. Yellow things."',
@@ -278,7 +278,7 @@
       type: 'intro',
       beat: 'A yellow ball',
       items: [
-        { art: { key: 'mashup', items: ['lady', 'sneakers'] }, label: 'This lady has black-and-white shoes and yellow socks.' },
+        { art: { key: 'mashup', items: ['lady', 'bw_shoes'] }, label: 'This lady has black-and-white shoes and yellow socks.' },
         { art: { key: 'mashup', items: ['lily', 'yellow_ball'] }, label: 'Lily and a yellow ball. Lily and a yellow ball.' }
       ],
       script: '"This lady has black-and-white shoes and yellow socks. Lily and a yellow ball."',
@@ -306,8 +306,8 @@
         { art: 'red_flower', label: 'A red flower,' },
         { art: 'white_flower', label: 'a white flower,' },
         { art: 'flower_yellow', label: 'a yellow flower.' },
-        { art: { key: 'red_flower', count: 3 }, label: 'Red flowers,' },
-        { art: { key: 'white_flower', count: 3 }, label: 'white flowers,' },
+        { art: 'red_flowers', label: 'Red flowers,' },
+        { art: 'white_flowers', label: 'white flowers,' },
         { art: 'sunflower', label: 'lots and lots of yellow flowers.' }
       ],
       script: '"A red flower, a white flower, a yellow flower. Red flowers, white flowers, lots and lots of yellow flowers."',
@@ -394,7 +394,7 @@
       type: 'intro',
       beat: 'This is a treehouse',
       items: [
-        { art: { key: 'mashup', items: ['house_small', 'tree'] }, label: 'A little red house and yellow trees. A little red house and yellow trees.' },
+        { art: 'red_house_yellow_trees', label: 'A little red house and yellow trees. A little red house and yellow trees.' },
         { art: 'treehouse', label: 'This is a treehouse. A treehouse. Treehouse. Treehouse.' },
         { art: { key: 'mashup', items: ['dress', 'flower', 'tree', 'treehouse'] }, label: 'Dress, flower, tree, treehouse.' }
       ],
@@ -432,9 +432,9 @@
       beat: 'One white chair',
       items: [
         { art: 'white_chair', label: 'One white chair. One white chair.' },
-        { art: 'yellow_chair', label: 'Lots of yellow chairs.' },
-        { art: { key: 'white_chair', count: 3 }, label: 'Lots of white chairs.' },
-        { art: { key: 'mashup', items: ['yellow_chair', 'yellow_chair'] }, label: 'An old yellow chair and a new yellow chair.' },
+        { art: 'lots_yellow_chairs', label: 'Lots of yellow chairs.' },
+        { art: 'lots_white_chairs', label: 'Lots of white chairs.' },
+        { art: { key: 'mashup', items: ['old_yellow_chair', 'yellow_chair'] }, label: 'An old yellow chair and a new yellow chair.' },
         { art: 'blue_chairs', label: 'One yellow chair and… how many blue chairs? One, two, three, four, five, six. Six blue chairs.' }
       ],
       script: '"One white chair. Lots of yellow chairs. Lots of white chairs. An old yellow chair and a new yellow chair." Then: "One yellow chair and… how many blue chairs?" Count: "Six blue chairs."',
@@ -475,9 +475,9 @@
       items: [
         { art: 'table', label: "What's this? This is a table. Table. Table." },
         { art: { key: 'mashup', items: ['table', 'chair'] }, label: 'A table and a chair. A table and a chair.' },
-        { art: { key: 'mashup', items: ['table', { key: 'chair', count: 3 }] }, label: 'Tables and chairs. Tables and chairs.' },
-        { art: { key: 'mashup', items: ['table', { key: 'white_chair', count: 6 }] }, label: 'A table and seven white chairs.' },
-        { art: { key: 'mashup', items: ['table', { key: 'yellow_chair', count: 2 }] }, label: 'A table and two yellow chairs.' }
+        { art: 'tables_chairs', label: 'Tables and chairs. Tables and chairs.' },
+        { art: 'table_white_chairs', label: 'A table and seven white chairs.' },
+        { art: 'table_yellow_chairs', label: 'A table and two yellow chairs.' }
       ],
       script: 'Tap a table: "What\'s this?" Wait. "This is a table. A table and a chair. Tables and chairs. A table and seven white chairs. A table and two yellow chairs."',
       tpr: 'Tap the table; sit on the chair.',
@@ -488,7 +488,7 @@
       beat: 'This is a coffee table',
       items: [
         { art: 'coffee_table', label: 'This is a coffee table. Coffee table.' },
-        { art: 'coffee_table', label: 'This is a coffee table, a white coffee table.' },
+        { art: 'white_coffee_table', label: 'This is a coffee table, a white coffee table.' },
         { art: 'coffee_table', label: 'Coffee table.' },
         { art: { key: 'mashup', items: ['dress', 'flower', 'tree', 'treehouse', 'chair', 'table', 'coffee_table', 'seat', 'car_seat'] }, label: 'Dress, flower, tree, treehouse, chair, table, coffee table, seat, car seat.' }
       ],
@@ -565,7 +565,7 @@
       beat: 'Kids in a treehouse',
       items: [
         { art: { key: 'mashup', items: ['kids', 'treehouse'] }, label: 'Kids in a treehouse.' },
-        { art: { key: 'mashup', items: ['puppy', 'chair'] }, label: 'A little dog on a red chair.' },
+        { art: { key: 'mashup', items: ['puppy', 'red_chair'] }, label: 'A little dog on a red chair.' },
         { art: { key: 'mashup', items: ['boy', 'car_seat'] }, label: 'A little boy in a car seat.' },
         { art: { key: 'mashup', items: ['girl', 'bike'] }, label: 'A girl on a bike.' },
         { art: { key: 'mashup', items: ['kids', 'tree'] }, label: 'Kids in a tree.' },
@@ -645,9 +645,9 @@
       type: 'intro',
       beat: "What's on the coffee table?",
       items: [
-        { art: { key: 'mashup', items: ['coffee_table', { key: 'cup', count: 2 }, 'flower_yellow'] }, label: "What's on the coffee table? Two white cups and yellow flowers. Two white cups and yellow flowers are on the table." },
+        { art: { key: 'mashup', items: ['coffee_table', { key: 'white_cup', count: 2 }, 'flower_yellow'] }, label: "What's on the coffee table? Two white cups and yellow flowers. Two white cups and yellow flowers are on the table." },
         { art: { key: 'mashup', items: ['coffee_table', { key: 'cup_of_coffee', count: 2 }, 'food', { key: 'flower', count: 4 }] }, label: 'What are on these coffee tables? Two cups of coffee, and food, and flowers.' },
-        { art: { key: 'mashup', items: ['guy', 'boat'] }, label: 'This guy is in a small red boat on the water. This guy is in a small red boat on the water.' },
+        { art: { key: 'mashup', items: ['guy', 'red_boat'] }, label: 'This guy is in a small red boat on the water. This guy is in a small red boat on the water.' },
         { art: { key: 'mashup', items: ['girl', 'phone', 'yellow_chair'] }, label: 'This girl is on the phone, in a yellow chair.' }
       ],
       script: 'Ask: "What\'s on the coffee table?" Wait. "Two white cups and yellow flowers." Then: "This guy is in a small red boat on the water. This girl is on the phone, in a yellow chair."',
