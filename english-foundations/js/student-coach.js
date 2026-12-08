@@ -386,6 +386,22 @@
     'bus', 'grass', 'dress', 'glass', 'class', 'yes', 'this', 'tennis', 'texas', 'princess', 'waitress', 'chess'
   ]);
 
+  function quizHitLine(prompt, target) {
+    let m;
+    if ((m = /^Where's the (.+)\?$/.exec(prompt))) return `Here's the ${m[1]}! Good job!`;
+    if ((m = /^Where are the (.+)\?$/.exec(prompt))) return `Here are the ${m[1]}! Good job!`;
+    if ((m = /^Where is (.+)\?$/.exec(prompt))) return `Here's ${m[1]}! Good job!`;
+    return `Yes! ${target}! Good job!`;
+  }
+  function quizTapLine(tappedPrompt, tapped) {
+    let m;
+    if (!tapped) return 'Good try.';
+    if ((m = /^Where's the (.+)\?$/.exec(tappedPrompt))) return `That's the ${m[1]}.`;
+    if ((m = /^Where are the (.+)\?$/.exec(tappedPrompt))) return `Those are the ${m[1]}.`;
+    if ((m = /^Where is (.+)\?$/.exec(tappedPrompt))) return `That's ${m[1]}.`;
+    return 'Not that one.';
+  }
+
   function buildWherePrompt(label, profile) {
     const word = extractPrimaryWord(label, profile).replace(/[.!?]+$/, '').trim();
     if (!word) return 'Tap this picture.';
@@ -1060,6 +1076,7 @@
       const cleanTarget = extractPrimaryWord(targetItem.label, STUDENT_PROFILE);
       const nextRound = quiz.round + 1;
       const okClip = slideClipId(currentLesson, currentSlideIdx, `ok${idx}`);
+      const hitLine = quizHitLine(buildWherePrompt(targetItem.label, STUDENT_PROFILE), cleanTarget);
 
       if (nextRound >= quiz.total) {
         quiz.done = true;
@@ -1071,10 +1088,10 @@
         }
         if (currentHooks.onQuizChange) currentHooks.onQuizChange({ ...quiz });
         emitState();
-        const doneCaption = `Here! ${cleanTarget}! Awesome listening — you found all ${quiz.total} pictures!`;
+        const doneCaption = `${hitLine.replace(/ Good job!$/, '')} Awesome listening — you found all ${quiz.total} pictures!`;
         await speakClipChain(
           [
-            { clipId: okClip, text: `Here! ${cleanTarget}! Good job!` },
+            { clipId: okClip, text: hitLine },
             { clipId: 'common_quiz_complete', text: `Awesome listening — you found all ${quiz.total} pictures!` }
           ],
           doneCaption,
@@ -1093,7 +1110,7 @@
       if (currentHooks.onQuizChange) currentHooks.onQuizChange({ ...quiz });
       emitState();
 
-      await speakClip(okClip, `Here! ${cleanTarget}! Good job!`, myRunId);
+      await speakClip(okClip, hitLine, myRunId);
       if (myRunId !== runCounter || quiz.done) return;
 
       coachState.statusTag = `Listening Check (${nextRound + 1} of ${quiz.total})`;
@@ -1126,10 +1143,11 @@
       const cleanTapped = cleanLabelForSpeech(tapped.label, STUDENT_PROFILE).replace(/[.!?]+$/, '').trim();
       coachState.statusTag = 'Listen Again';
       emitState();
-      const nudgeCaption = `That's ${cleanTapped}. Listen again — ${quiz.promptText}`;
+      const tapLine = quizTapLine(buildWherePrompt(tapped.label, STUDENT_PROFILE), cleanTapped);
+      const nudgeCaption = `${tapLine} Listen again — ${quiz.promptText}`;
       await speakClipChain(
         [
-          { clipId: slideClipId(currentLesson, currentSlideIdx, `tap${idx}`), text: `That's ${cleanTapped}.` },
+          { clipId: slideClipId(currentLesson, currentSlideIdx, `tap${idx}`), text: tapLine },
           { clipId: 'common_listen_again', text: 'Listen again.' },
           { clipId: slideClipId(currentLesson, currentSlideIdx, `q${quiz.targetIdx}`), text: quiz.promptText }
         ],

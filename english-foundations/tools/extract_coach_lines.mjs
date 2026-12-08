@@ -221,6 +221,23 @@ const SINGULAR_S = new Set([
   'bus', 'grass', 'dress', 'glass', 'class', 'yes', 'this', 'tennis', 'texas', 'princess', 'waitress', 'chess'
 ]);
 
+// Quiz replies that are real English: "Here's the dog!" / "That's the dog." (not "Here! dog!").
+function quizHitLine(prompt, target) {
+  let m;
+  if ((m = /^Where's the (.+)\?$/.exec(prompt))) return `Here's the ${m[1]}! Good job!`;
+  if ((m = /^Where are the (.+)\?$/.exec(prompt))) return `Here are the ${m[1]}! Good job!`;
+  if ((m = /^Where is (.+)\?$/.exec(prompt))) return `Here's ${m[1]}! Good job!`;
+  return `Yes! ${target}! Good job!`;
+}
+function quizTapLine(tappedPrompt, tapped) {
+  let m;
+  if (!tapped) return 'Good try.';
+  if ((m = /^Where's the (.+)\?$/.exec(tappedPrompt))) return `That's the ${m[1]}.`;
+  if ((m = /^Where are the (.+)\?$/.exec(tappedPrompt))) return `Those are the ${m[1]}.`;
+  if ((m = /^Where is (.+)\?$/.exec(tappedPrompt))) return `That's ${m[1]}.`;
+  return 'Not that one.';
+}
+
 function buildWherePrompt(label) {
   const word = extractPrimaryWord(label).replace(/[.!?]+$/, '').trim();
   if (!word) return 'Tap this picture.';
@@ -434,7 +451,7 @@ for (const L of EFZ.LESSONS) {
         const art = /^(a|an|the)\b/i.test(w)
           ? ''
           : (/^[aeiou]/i.test(w) && !/^(uni|use|one|euro)/i.test(w) ? 'an ' : 'a ');
-        return `${prefix} This is ${art}${w}.`;
+        return `${prefix} ${/[.!?]$/.test(prefix) ? 'This' : 'this'} is ${art}${w}.`;
       };
       addClip('left', 'compound_left', fmtCompound(lw, 'Look at the first picture.', 'Look!'));
       addClip('right', 'compound_right', fmtCompound(rw, 'And the second picture.', 'And'));
@@ -450,8 +467,8 @@ for (const L of EFZ.LESSONS) {
         const tappedSource = rawLabel.includes('/') ? target : cleanLabelForSpeech(item.label);
         const tapped = tappedSource.replace(/[.!?]+$/, '').trim();
         addClip(`q${i}`, 'quiz_prompt', promptText, promptText);
-        addClip(`ok${i}`, 'quiz_hit', `Here! ${target}! Good job!`, `Here! ${target}! Good job!`);
-        addClip(`tap${i}`, 'quiz_tap', tapped ? `That's ${tapped}.` : 'Good try.', tapped ? `That's ${tapped}.` : 'Good try.');
+        addClip(`ok${i}`, 'quiz_hit', quizHitLine(promptText, target), quizHitLine(promptText, target));
+        addClip(`tap${i}`, 'quiz_tap', quizTapLine(promptText, tapped), quizTapLine(promptText, tapped));
         addClip(`i${i}`, 'intro_item', cleanLabelForSpeech(item.label), cleanLabelForSpeech(item.label));
       });
       return;
@@ -469,8 +486,8 @@ for (const L of EFZ.LESSONS) {
         const tapped = tappedSource.replace(/[.!?]+$/, '').trim();
         addClip(`i${i}`, 'review_item', cleanItem, cleanItem);
         addClip(`q${i}`, 'review_quiz_prompt', promptText, promptText);
-        addClip(`ok${i}`, 'review_quiz_hit', `Here! ${target}! Good job!`, `Here! ${target}! Good job!`);
-        addClip(`tap${i}`, 'review_quiz_tap', tapped ? `That's ${tapped}.` : 'Good try.', tapped ? `That's ${tapped}.` : 'Good try.');
+        addClip(`ok${i}`, 'review_quiz_hit', quizHitLine(promptText, target), quizHitLine(promptText, target));
+        addClip(`tap${i}`, 'review_quiz_tap', quizTapLine(promptText, tapped), quizTapLine(promptText, tapped));
       });
       return;
     }

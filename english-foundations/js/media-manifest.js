@@ -4,6 +4,7 @@
 
   const PHOTOS = {
     maya: { src: 'media/photos/maya.webp', alt: 'Maya smiling warmly at home', pos: '50% 20%', reel: 'woman' },
+    woman_glasses: { src: 'media/photos/woman_glasses.webp', alt: 'A woman wearing glasses', pos: '50% 30%' },
     maya_glasses: { src: 'media/photos/maya_glasses.webp', alt: 'Maya wearing glasses and smiling', pos: '50% 20%', reel: 'woman' },
     sam: { src: 'media/photos/sam.webp', alt: 'Sam smiling in a casual blue shirt', pos: '50% 20%', reel: 'man' },
     lily: { src: 'media/photos/lily.webp', alt: 'Lily smiling outdoors with yellow ribbons', pos: '50% 20%', reel: 'girl' },

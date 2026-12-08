@@ -68,9 +68,9 @@ SPEAKERS = {
         "displayName": "Lily (Dialogue English Foundations)",
         "gender": "female",
         "prompt": (
-            "A cheerful, confident eight-year-old girl with a natural North American English voice: "
-            "bright, high and clear, proud and playful, speaking slowly and clearly for absolute beginners. "
-            "A real child's voice, not an adult imitating one."
+            "A bright, high, light and youthful female voice with a sweet, playful tone and a natural "
+            "North American accent: cheerful, proud and confident, speaking slowly and clearly for "
+            "absolute beginners."
         ),
         "fallback": "Leda",
     },

@@ -76,6 +76,7 @@ SPECS.update({
   'gesture_yes_nod': ('A woman nodding yes', 'gemini', 'a smiling woman nodding her head yes, chin moving down, slight motion blur, plain light background, head and shoulders', '50% 30%'),
   'gesture_yes_thumbs_up': ('A thumbs up for yes', 'gemini', 'a happy young man giving a big thumbs up toward the camera, plain light background, waist-up', '50% 35%'),
   'gesture_yes_ok': ('An OK hand sign for yes', 'gemini', 'a smiling woman making an OK hand sign (thumb and index finger in a circle) toward the camera, plain light background, waist-up', '50% 35%'),
+  'woman_glasses': ('A woman wearing glasses', 'gemini', 'a friendly woman in her thirties wearing black-framed eyeglasses, smiling, in a bright living room, head-and-shoulders portrait, looking at the camera', '50% 30%'),
   'gesture_yes_fist': ('A happy fist pump for yes', 'gemini', 'an excited teenage girl doing a happy fist pump to say yes, big smile, plain light background, waist-up', '50% 35%'),
 })
 

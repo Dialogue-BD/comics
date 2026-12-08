@@ -616,7 +616,7 @@
       beat: 'What’s this? A boy',
       items: [
         { art: 'boy', label: "What is this? This is a boy. Boy. Boy." },
-        { art: 'grandson', label: "I'm a boy! I'm a boy!", as: 'a proud little boy' }
+        { art: 'boy_alt1', label: "I'm a boy! I'm a boy!", as: 'a proud little boy' }
       ],
       script: 'Shrug: "What is this?" Pause. "This is a boy. This is a boy. Boy. Boy. Boy." Then a child\'s voice: "I\'m a boy! I\'m a boy!"',
       tpr: 'Hand at child height for boy.',
@@ -821,8 +821,8 @@
       type: 'contrast',
       beat: 'This · That',
       panels: [
-        { art: { key: 'phone', pointer: 'this' }, cue: 'this', label: 'This photo. This horse. This man.' },
-        { art: { key: 'computer', pointer: 'that' }, cue: 'that', label: 'That photo. That horse. That man.' }
+        { art: { key: 'phone', pointer: 'this' }, cue: 'this', label: 'This phone. This is a phone.' },
+        { art: { key: 'computer', pointer: 'that' }, cue: 'that', label: 'That computer. That is a computer.' }
       ],
       script: 'Touch things near you: "This, this, this, this, this." Point far away: "That, that, that, that, that." Then pairs: "This photo, that photo. This horse, that horse. This man, that man. This girl, that girl. This fish, that fish."',
       tpr: 'Touch your desk for "this"; reach your arm far for "that".',
@@ -1294,7 +1294,7 @@
       type: 'contrast',
       beat: 'kid → kids',
       panels: [
-        { art: 'lily', cue: 'kid', label: 'Boy, girl, boy, girl. Kid, kid, kid, kid.' },
+        { art: { key: 'mashup', items: ['boy', 'lily', 'boy_alt1', 'girl'] }, cue: 'kid', label: 'Boy, girl, boy, girl. Kid, kid, kid, kid.' },
         { art: 'kids', cue: 'kids', label: 'Kids. Kids. Kids.' }
       ],
       script: 'Point to four children: "Boy, girl, boy, girl." Then one by one: "Kid, kid, kid, kid." Circle: "Kids. Kids. Kids. Girls and boys, or kids."',
@@ -2055,7 +2055,7 @@
       type: 'intro',
       beat: 'Who are these for?',
       items: [
-        { art: 'toy', label: 'Who are these for? Lily is in a car for kids. A car for kids.' },
+        { art: 'toy', label: 'Who is this car for? For kids! This is a car for kids.' },
         { art: { key: 'mashup', items: ['kids', 'book'] }, label: 'These are books for kids. Books for kids.' }
       ],
       script: 'Point to the little car: "Wow! Lily is in a car for kids. A car for kids." Point to the kids’ books: "These are books for kids. Books for kids."',
@@ -2270,7 +2270,7 @@
         { art: 'bike', label: "What's this? This is a bicycle. Bicycle. Bicycle, or bike. Bike." },
         { art: 'biker', label: 'Bicycle. Bicycle. Bike. Bike.' },
         { art: { key: 'bike', count: 3 }, label: 'Bikes for kids. Bikes for kids.' },
-        { art: { key: 'mashup', items: ['kids', { key: 'bike', count: 2 }] }, label: 'Four kids and four bikes. Four kids and four bikes.' }
+        { art: { key: 'mashup', items: ['kids', { key: 'bike', count: 4 }] }, label: 'Four kids and four bikes. Four kids and four bikes.' }
       ],
       script: 'Hold up the picture: "What\'s this? This is a bicycle. Bicycle. Bicycle, or bike. Bike." Pedal with your hands: "Bicycle, or bike." Then: "Bikes for kids. Four kids and four bikes."',
       tpr: 'Pedal with your hands; ring a bell.',
@@ -2318,7 +2318,7 @@
       items: [
         { art: 'kids', label: 'Five kids. One, two, three, four, five. Five kids.' },
         { art: { key: 'bird', count: 5 }, label: 'Five birds. Five birds.' },
-        { art: { key: 'mashup', items: ['people', { key: 'bike', count: 2 }] }, label: 'Four people and four bikes.' },
+        { art: { key: 'mashup', items: ['people', { key: 'bike', count: 4 }] }, label: 'Four people and four bikes.' },
         { art: { key: 'mashup', items: [{ key: 'book', count: 3 }, 'money'] }, label: 'Three books and money.' }
       ],
       script: 'Point and count: "Five kids. One, two, three, four, five. Five kids. Five birds. Four people and four bikes. Three books and money."',
@@ -2714,7 +2714,7 @@
       type: 'intro',
       beat: 'Now I have glasses!',
       items: [
-        { art: 'maya', label: "This woman has glasses. I don't have glasses." },
+        { art: { key: 'mashup', items: ['woman_glasses', 'maya'] }, label: "This woman has glasses. I don't have glasses." },
         { art: { key: 'mashup', items: ['sam', 'glasses'] }, label: 'Here are some glasses!', voice: 'sam' },
         { art: 'maya_glasses', label: 'Oh, thank you! Now I have glasses! Thank you for the glasses!' }
       ],
