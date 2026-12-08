@@ -68,7 +68,7 @@
       type: 'intro',
       beat: 'This is milk',
       items: [
-        { art: 'cow_milk', label: "What's this? This is milk. Milk. Milk." },
+        { art: 'milk', label: "What's this? This is milk. Milk. Milk." },
         { art: { key: 'mashup', items: ['maya', 'milk'] }, label: 'This is milk. Milk. I have a glass of milk. I drink milk.' },
         { art: 'milk', label: 'Milk. Milk.' }
       ],

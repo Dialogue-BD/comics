@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
-# Remake 14 plain photos (hand_8 showed seven fingers; 13 came out as a framed card on a backdrop), then
+# Remake 14 plain photos (hand_8 showed seven fingers; 13 came out as a framed card on a backdrop), make
+# the last 3 drawings into photos (drink, dress, old_dress: free Wikimedia photo first), then
 # re-record the quiz replies whose English was fixed ("Here's the a few people!" -> "Yes! That's a few
 # people!") in Unit 2 and L34, plus the 4 Unit 2 lines the audit heard wrong, then check Unit 2 again.
-# Estimate about $0.75 (14 photos at about $0.05, about 50 short takes, the audio check); hard stop MAX_USD (default $1.00).
+# Estimate about $0.80-0.90 (up to 17 photos at about $0.05, about 50 short takes, the audio check); hard stop MAX_USD (default $1.15).
 #   bash english-foundations/tools/unit2/fix_quiz_audio.sh
 set -uo pipefail
 cd "$(dirname "$0")/../.."
-MAX_USD="${MAX_USD:-1.00}"
+MAX_USD="${MAX_USD:-1.15}"
 V=/tmp/efz-venv
 [ -x "$V/bin/python" ] || { python3 -m venv "$V" && "$V/bin/pip" install -q -U google-genai pillow; } || exit 1
 
@@ -21,9 +22,9 @@ check_cap() {
   echo "Budget reached: \$$(spent) of \$$MAX_USD. Stopping."; "$V/bin/python" tools/gemini_usage.py --since "$GEMINI_RUN_ID"; exit 0
 }
 
-echo "── 14 photos again"
-"$V/bin/python" tools/make_unit2_photos.py --force --max-usd 0.85 \
-  --only hand_8,lots_zebras,lots_stars,lots_books,lots_birds,baby_mermaid,short_glass,old_bike,blue_bird,yellow_dress,kilt_warrior,blue_flowers,red_flower,white_flower || true
+echo "── 14 photos again, plus 3 new ones (free stock first)"
+"$V/bin/python" tools/make_unit2_photos.py --force --max-usd 1.00 \
+  --only hand_8,lots_zebras,lots_stars,lots_books,lots_birds,baby_mermaid,short_glass,old_bike,blue_bird,yellow_dress,kilt_warrior,blue_flowers,red_flower,white_flower,drink,dress,old_dress || true
 check_cap
 
 node tools/extract_coach_lines.mjs >/dev/null

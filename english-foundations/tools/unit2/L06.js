@@ -31,7 +31,7 @@
       items: [
         { art: 'airplane', label: "What's this? This is an airplane. Airplane, or plane. Airplane, or plane. This is a plane." },
         { art: 'small_plane', label: 'Plane. Plane.' },
-        { art: 'plane', label: 'Airplane, or plane.' }
+        { art: 'airplane', label: 'Airplane, or plane.' }
       ],
       script: 'Fly your hand through the air: "What\'s this?" Wait. "This is an airplane. Airplane, or plane. Airplane, or plane. This is a plane." Point to each: "Plane. Plane. Airplane, or plane."',
       tpr: 'Arms out like wings.',

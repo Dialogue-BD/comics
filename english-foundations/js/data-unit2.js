@@ -35,7 +35,7 @@
       items: [
         { art: 'airplane', label: "What's this? This is an airplane. Airplane, or plane. Airplane, or plane. This is a plane." },
         { art: 'small_plane', label: 'Plane. Plane.' },
-        { art: 'plane', label: 'Airplane, or plane.' }
+        { art: 'airplane', label: 'Airplane, or plane.' }
       ],
       script: 'Fly your hand through the air: "What\'s this?" Wait. "This is an airplane. Airplane, or plane. Airplane, or plane. This is a plane." Point to each: "Plane. Plane. Airplane, or plane."',
       tpr: 'Arms out like wings.',
@@ -1935,7 +1935,7 @@
       type: 'intro',
       beat: 'This is milk',
       items: [
-        { art: 'cow_milk', label: "What's this? This is milk. Milk. Milk." },
+        { art: 'milk', label: "What's this? This is milk. Milk. Milk." },
         { art: { key: 'mashup', items: ['maya', 'milk'] }, label: 'This is milk. Milk. I have a glass of milk. I drink milk.' },
         { art: 'milk', label: 'Milk. Milk.' }
       ],
@@ -2596,7 +2596,7 @@
       beat: 'This is a dress',
       items: [
         { art: 'dress', label: "What's this? This is a dress. Dress. Dress. Dress." },
-        { art: { key: 'dress', count: 3 }, label: 'Dresses.' },
+        { art: { key: 'mashup', items: ['dress', 'dress_white', 'black_dress'] }, label: 'Dresses.' },
         { art: 'clothes_women', label: 'Dresses. Dresses are for girls and women.' }
       ],
       script: 'Hold up a dress or a picture: "What\'s this?" Wait. "This is a dress. Dress. Dress." Then: "Dresses. Dresses are for girls and women."',
@@ -2607,7 +2607,7 @@
       type: 'intro',
       beat: 'An old dress · a red dress',
       items: [
-        { art: 'dress', label: 'An old dress. An old dress.' },
+        { art: 'old_dress', label: 'An old dress. An old dress.' },
         { art: 'red_dress', label: 'This lady has a red dress.' },
         { art: { key: 'mashup', items: [{ key: 'girl', count: 2 }, 'dress', 'shoe_2'] }, label: 'These two girls have socks and shoes and dresses.' },
         { art: { key: 'mashup', items: ['woman', 'black_dress'] }, label: 'Hmmm, I need a little black dress.', as: 'a thoughtful young woman' }
@@ -2702,7 +2702,7 @@
         { art: { key: 'mashup', items: ['women', 'dress_white'] }, label: 'This girl has a white dress. This girl does, too.' },
         { art: { key: 'mashup', items: ['women', 'dress_white'] }, label: 'I have a white dress.', as: 'a happy young woman' },
         { art: { key: 'mashup', items: ['women', 'dress_white'] }, label: 'Me too!', as: 'another happy young woman' },
-        { art: { key: 'mashup', items: ['maya', 'dress_white', 'black_dress', 'dress'] }, label: 'I have a white dress, and a black dress, and two blue dresses.' }
+        { art: { key: 'mashup', items: ['maya', 'dress_white', 'black_dress', { key: 'dress', count: 2 }] }, label: 'I have a white dress, and a black dress, and two blue dresses.' }
       ],
       script: '"This girl has a white dress. This girl does, too." Speak for them: "I have a white dress." "Me too!" Then: "I have a white dress, and a black dress, and two blue dresses."',
       tpr: 'Hold up a dress on a hanger.',

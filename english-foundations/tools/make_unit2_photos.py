@@ -130,6 +130,10 @@ PLAIN = {
   'friends_on_car': ('People on a car', G, 'a group of smiling friends sitting on the roof of an SUV parked outdoors', '50% 45%'),
   'people_on_roof': ('People on the house', G, 'two people standing on the snowy roof of a red house, shovelling snow', '50% 45%'),
   'monkey': ('A monkey', G, 'a small monkey sitting on a tree branch', '50% 50%'),
+  # Dec 8 follow-up: the last Unit 2 drawings, free stock photo first (5th item = Commons search)
+  'drink': ('A girl drinking a glass of water', 'stock', 'a girl drinking a glass of water, tilting the glass to her lips, plain light background', '50% 40%', 'girl drinking glass of water'),
+  'dress': ('A blue dress', 'stock', 'a simple blue summer dress on a wooden hanger against a plain light wall', '50% 50%', 'blue dress on hanger'),
+  'old_dress': ('An old dress', 'stock', 'an old faded vintage cotton dress with a worn hem on a hanger against an old wooden wall', '50% 50%', 'vintage dress 1950s museum'),
 }
 
 LILY = ("lily.webp", "Lily: Maya and Sam's little daughter, a small girl with dark hair, wearing a yellow top")
@@ -233,7 +237,7 @@ def main():
     exists = lambda k: (plain_mod.PHOTOS / f"{k}.webp").exists() and (plain_mod.PHOTOS / f"{k}.webp").stat().st_size > 2048
     plain = [k for k in PLAIN if (not only or k in only) and (a.force or not exists(k))]
     cast = [k for k in CAST if (not only or k in only) and (a.force or not exists(k))]
-    n_plain = sum(1 for k in plain if PLAIN[k][1] == G)
+    n_plain = sum(1 for k in plain if PLAIN[k][1] in (G, 'stock'))  # stock may fall back to Gemini
     n_gen = n_plain + len(cast)
     plain_cost = n_plain * LITE_EST_USD
     est = plain_cost + len(cast) * plain_mod.EST_USD_PER_IMAGE

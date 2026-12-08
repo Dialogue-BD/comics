@@ -184,7 +184,13 @@ def main():
     credits.setdefault("photos", {})
 
     def one(k):
-        alt, src, q, _pos = SPECS[k]
+        alt, src, q, _pos, *rest = SPECS[k]
+        if src == "stock":  # free photo from Wikimedia Commons first; Gemini only if none fits
+            try:
+                return k, commons(k, rest[0] if rest else alt)
+            except Exception as e:
+                print(f"  · {k}: no free photo ({e}); generating it")
+                return k, gemini(k, q, client)
         info = commons(k, q) if src == "commons" else gemini(k, q, client)
         return k, info
 
