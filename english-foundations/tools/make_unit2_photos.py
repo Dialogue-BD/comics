@@ -197,7 +197,9 @@ def find_lite_model():
     if os.environ.get("LITE_IMAGE_MODEL"):
         return os.environ["LITE_IMAGE_MODEL"]
     from google import genai
-    names = [m.name.split("/")[-1] for m in genai.Client().models.list()]
+    from gemini_key import load_key
+    client = genai.Client(api_key=load_key())  # keep a reference: a temporary client is closed before the pager runs
+    names = [m.name.split("/")[-1] for m in client.models.list()]
     hits = sorted(n for n in names if "image" in n and "lite" in n)
     if not hits:
         sys.exit("No Lite image model on this key. Image models: " + ", ".join(n for n in names if "image" in n))
