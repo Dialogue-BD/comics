@@ -119,7 +119,8 @@
       beat: 'A black cup · black coffee',
       panels: [
         { art: 'black_coffee', cue: 'black cup', label: 'This is a black cup of coffee.' },
-        { art: 'black_coffee', cue: 'black coffee', label: 'And this is a cup of black coffee.' }
+        { art: 'black_coffee', cue: 'black coffee', label: 'And this is a cup of black coffee.' },
+        { art: { key: 'mashup', items: ['maya', 'coffee_hot', 'milk'] }, cue: 'with milk', label: "I drink coffee, but I don't drink black coffee. I drink coffee with milk, not black coffee." }
       ],
       script: 'Hold up a black mug: "This is a black cup of coffee." Then a white mug of black coffee: "And this is a cup of black coffee." Then: "I drink coffee, but I don\'t drink black coffee. I drink coffee with milk, not black coffee."',
       tpr: 'Tap the cup; tap the coffee.',
@@ -541,7 +542,7 @@
       art: 'people',
       steps: [
         { text: 'What do people need?', emph: ['What', 'need'] },
-        { text: 'People need food, and water, and clothes, and money, and people!', emph: ['food', 'water', 'clothes', 'money', 'people'] },
+        { text: 'People need food, and water, and clothes, and money, and people! (And houses!)', emph: ['food', 'water', 'clothes', 'money', 'people', 'houses'] },
         { text: 'What do animals need? Animals need food and water.', emph: ['food', 'water'] },
         { text: "Do animals need clothes? No, animals don't need clothes.", emph: ["don't"] },
         { text: "Do animals need money? No, animals don't need money.", emph: ["don't"] }

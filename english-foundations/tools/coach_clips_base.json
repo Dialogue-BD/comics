@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T08:05:36.358Z",
+  "generatedAt": "2026-12-08T08:16:46.101Z",
   "lessonCount": 43,
-  "clipCount": 4490,
-  "totalWords": 21772,
-  "totalChars": 113424,
+  "clipCount": 4491,
+  "totalWords": 21791,
+  "totalChars": 113530,
   "byLesson": {
     "common": 7,
     "L01": 172,
@@ -14,7 +14,7 @@
     "L06": 216,
     "L07": 217,
     "L08": 269,
-    "L09": 246,
+    "L09": 247,
     "L10": 281,
     "L11": 65,
     "L12": 71,
@@ -26689,6 +26689,21 @@
       "defaultStyle": "Expressive TPR teacher voice: curious rising inflection on questions or clear firm contrast on key differences, beginner-friendly pace."
     },
     {
+      "id": "L09_s9_i2",
+      "lessonId": "L09",
+      "unit": 2,
+      "youtubeId": "QjB-2MyWMmA",
+      "slideIdx": 9,
+      "slideType": "contrast",
+      "beat": "A black cup · black coffee",
+      "role": "contrast_item",
+      "defaultText": "I drink coffee, but I don't drink black coffee. I drink coffee with milk, not black coffee.",
+      "displayText": "I drink coffee, but I don't drink black coffee. I drink coffee with milk, not black coffee.",
+      "teacherScript": "Hold up a black mug: \"This is a black cup of coffee.\" Then a white mug of black coffee: \"And this is a cup of black coffee.\" Then: \"I drink coffee, but I don't drink black coffee. I drink coffee with milk, not black coffee.\"",
+      "tprNote": "Tap the cup; tap the coffee.",
+      "defaultStyle": "Expressive TPR teacher voice: curious rising inflection on questions or clear firm contrast on key differences, beginner-friendly pace."
+    },
+    {
       "id": "L09_s10_i0",
       "lessonId": "L09",
       "unit": 2,
@@ -28681,8 +28696,8 @@
       "slideType": "form",
       "beat": "What do people need?",
       "role": "form_step",
-      "defaultText": "People need food, and water, and clothes, and money, and people!",
-      "displayText": "People need food, and water, and clothes, and money, and people!",
+      "defaultText": "People need food, and water, and clothes, and money, and people! (And houses!).",
+      "displayText": "People need food, and water, and clothes, and money, and people! (And houses!).",
       "teacherScript": "Ask: \"What do people need?\" Wait, then list: \"People need food, and water, and clothes, and money, and people!\" Then: \"What do animals need? Food and water. Do animals need clothes?\" Wait. \"No, animals don't need clothes. Do animals need money? No!\"",
       "tprNote": "Count on your fingers.",
       "defaultStyle": "Clear, deliberate grammar-board teacher voice: say the first form, a short pause, then the changed form with gentle stress on the word that moved, dropped letters, or the new word; questions rise naturally."
