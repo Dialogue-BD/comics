@@ -32,6 +32,14 @@ from pathlib import Path
 
 from google import genai
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import gemini_usage  # real-token cost log + hard budget stop
+
+# Estimate per call, from Unit 1 real usage (~130k input tokens for a 20 min video at 1 fps,
+# ~30k output+thinking tokens): about $0.42. Reserved before each call so the cap holds.
+EST_PER_CALL = 0.50
+BUDGET = None
+
 TOOLS_DIR = Path(__file__).resolve().parent
 OUT_DIR = TOOLS_DIR / "beth-analysis"
 BASE_CLIPS_PATH = TOOLS_DIR / "coach_clips_base.json"
@@ -229,6 +237,18 @@ def call(client, model: str, yt: str, fps: float, prompt: str, schema: dict | No
     kwargs = {}
     if schema:
         kwargs["response_format"] = {"type": "text", "mime_type": "application/json", "schema": schema}
+    if BUDGET:
+        BUDGET.reserve(EST_PER_CALL)
+    try:
+        it = _call(client, model, video, prompt, kwargs)
+        gemini_usage.log(model, "analyze_beth_videos", usage=usage_of(it), note=yt)
+        return it
+    finally:
+        if BUDGET:
+            BUDGET.release(EST_PER_CALL)
+
+
+def _call(client, model, video, prompt, kwargs):
     last = None
     for attempt in range(6):
         try:
@@ -249,7 +269,7 @@ def call(client, model: str, yt: str, fps: float, prompt: str, schema: dict | No
                 time.sleep(15 * (attempt + 1))
                 continue
             raise
-    raise RuntimeError(f"{yt}: {last}")
+    raise RuntimeError(f"{video['uri']}: {last}")
 
 
 def run_lesson(client, lid: str, model: str, fps: float, force: bool) -> str:
@@ -310,7 +330,20 @@ def main() -> None:
     ap.add_argument("--fps", type=float, default=1.0)
     ap.add_argument("--force", action="store_true", help="Redo lessons that already have output")
     ap.add_argument("--workers", type=int, default=3)
+    ap.add_argument("--estimate", action="store_true", help="Print the cost estimate and exit (no API calls)")
+    ap.add_argument("--max-usd", type=float, help="Hard spending cap (default: estimate + 25%%)")
     args = ap.parse_args()
+
+    ids = lesson_ids(args.lessons)
+    todo = sum((args.force or not (OUT_DIR / f"{l}.transcript.md").exists())
+               + (args.force or not (OUT_DIR / f"{l}.analysis.json").exists()) for l in ids)
+    est = todo * EST_PER_CALL * 0.85
+    cap = args.max_usd if args.max_usd else round(est * 1.25 + 0.01, 2)
+    print(f"Estimate: {todo} calls ≈ ${est:.2f} (hard stop at ${cap:.2f})")
+    if args.estimate or not todo:
+        return
+    global BUDGET
+    BUDGET = gemini_usage.Budget(cap)
 
     key = load_api_key()
     if not key:
@@ -318,7 +351,6 @@ def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     client = genai.Client(api_key=key)
 
-    ids = lesson_ids(args.lessons)
     log(f"Analyzing {', '.join(ids)} with {args.model} at {args.fps} fps → {OUT_DIR}")
     failed = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
