@@ -1,0 +1,635 @@
+{
+ "checked": 1034,
+ "mismatched": [
+  {
+   "id": "L01_s1_f0",
+   "ratio": 0.4,
+   "shown": "I am. I'm.",
+   "heard": "I'm I'm",
+   "path": "media/coach/L01/L01_s1_f0.mp3"
+  },
+  {
+   "id": "L01_s22_f0",
+   "ratio": 0.67,
+   "shown": "Where is. Where's.",
+   "heard": "Where is wears?",
+   "path": "media/coach/L01/L01_s22_f0.mp3"
+  },
+  {
+   "id": "L01_s23_ok2",
+   "ratio": 0.8,
+   "shown": "Here's the cat! Good job!",
+   "heard": "There's the cat. Good job.",
+   "path": "media/coach/L01/L01_s23_ok2.mp3"
+  },
+  {
+   "id": "L01_s23_ok7",
+   "ratio": 0.8,
+   "shown": "Here's the man! Good job!",
+   "heard": "He's the man. Good job.",
+   "path": "media/coach/L01/L01_s23_ok7.mp3"
+  },
+  {
+   "id": "L01_s25_res",
+   "ratio": 0.73,
+   "shown": "Yes! Put them together, doghouse!",
+   "heard": "Yes, put them together, dog house.",
+   "path": "media/coach/L01/L01_s25_res.mp3"
+  },
+  {
+   "id": "L01_s29_i3",
+   "ratio": 0.0,
+   "shown": "A man and a phone.",
+   "heard": "Amandaedaphone",
+   "path": "media/coach/L01/L01_s29_i3.mp3"
+  },
+  {
+   "id": "L01_s30_i3",
+   "ratio": 0.73,
+   "shown": "A dog and a doghouse.",
+   "heard": "a dog and a dog house",
+   "path": "media/coach/L01/L01_s30_i3.mp3"
+  },
+  {
+   "id": "L01_s34_i8",
+   "ratio": 0.0,
+   "shown": "Doghouse.",
+   "heard": "dog house",
+   "path": "media/coach/L01/L01_s34_i8.mp3"
+  },
+  {
+   "id": "L01_s34_ok0",
+   "ratio": 0.8,
+   "shown": "Here's the man! Good job!",
+   "heard": "He's the man. Good job.",
+   "path": "media/coach/L01/L01_s23_ok7.mp3"
+  },
+  {
+   "id": "L01_s34_ok3",
+   "ratio": 0.8,
+   "shown": "Here's the cat! Good job!",
+   "heard": "There's the cat. Good job.",
+   "path": "media/coach/L01/L01_s23_ok2.mp3"
+  },
+  {
+   "id": "L01_s34_ok8",
+   "ratio": 0.8,
+   "shown": "Here's the doghouse! Good job!",
+   "heard": "There's the doghouse. Good job.",
+   "path": "media/coach/L01/L01_s34_ok8.mp3"
+  },
+  {
+   "id": "L01_s34_q5",
+   "ratio": 0.57,
+   "shown": "Where's the house?",
+   "heard": "Where is the house?",
+   "path": "media/coach/L01/L01_s34_q5.mp3"
+  },
+  {
+   "id": "L01_s34_tap8",
+   "ratio": 0.57,
+   "shown": "That's the doghouse.",
+   "heard": "That's the dog house.",
+   "path": "media/coach/L01/L01_s34_tap8.mp3"
+  },
+  {
+   "id": "L01_s4_f1",
+   "ratio": 0.5,
+   "shown": "Th, th, this. This.",
+   "heard": "the the this this",
+   "path": "media/coach/L01/L01_s4_f1.mp3"
+  },
+  {
+   "id": "L02_s18_i2",
+   "ratio": 0.8,
+   "shown": "Aww, a baby bird! A baby bird.",
+   "heard": "A ho A baby bird. A baby bird.",
+   "path": "media/coach/L02/L02_s18_i2.mp3"
+  },
+  {
+   "id": "L02_s24_i0",
+   "ratio": 0.0,
+   "shown": "horse",
+   "heard": "course",
+   "path": "media/coach/L02/L02_s24_i0.mp3"
+  },
+  {
+   "id": "L02_s26_f1",
+   "ratio": 0.0,
+   "shown": "Fff. Fff. Photo.",
+   "heard": "Fauto.",
+   "path": "media/coach/L02/L02_s26_f1.mp3"
+  },
+  {
+   "id": "L02_s37_i1",
+   "ratio": 0.73,
+   "shown": "And this is a doghouse.",
+   "heard": "And this is a dog house.",
+   "path": "media/coach/L02/L02_s37_i1.mp3"
+  },
+  {
+   "id": "L02_s37_i2",
+   "ratio": 0.47,
+   "shown": "And this is a birdhouse. Birdhouse. Birdhouse.",
+   "heard": "And this is a bird house. bird house bird house",
+   "path": "media/coach/L02/L02_s37_i2.mp3"
+  },
+  {
+   "id": "L02_s43_ok0",
+   "ratio": 0.83,
+   "shown": "Here's the baby! Good job!",
+   "heard": "00:00\nHere's the baby. Good job.",
+   "path": "media/coach/L02/L02_s43_ok0.mp3"
+  },
+  {
+   "id": "L02_s43_ok1",
+   "ratio": 0.8,
+   "shown": "Here's the girl! Good job!",
+   "heard": "There's the girl. Good job.",
+   "path": "media/coach/L02/L02_s43_ok1.mp3"
+  },
+  {
+   "id": "L02_s43_ok3",
+   "ratio": 0.8,
+   "shown": "Here's the fish! Good job!",
+   "heard": "There's the fish. Good job.",
+   "path": "media/coach/L02/L02_s43_ok3.mp3"
+  },
+  {
+   "id": "L02_s43_ok4",
+   "ratio": 0.8,
+   "shown": "Here's the boy! Good job!",
+   "heard": "There's the boy. Good job.",
+   "path": "media/coach/L02/L02_s43_ok4.mp3"
+  },
+  {
+   "id": "L02_s43_ok6",
+   "ratio": 0.8,
+   "shown": "Here's the bird! Good job!",
+   "heard": "Here's the word. Good job.",
+   "path": "media/coach/L02/L02_s43_ok6.mp3"
+  },
+  {
+   "id": "L02_s44_i8",
+   "ratio": 0.0,
+   "shown": "not",
+   "heard": "nut",
+   "path": "media/coach/L02/L02_s44_i8.mp3"
+  },
+  {
+   "id": "L02_s44_ok0",
+   "ratio": 0.8,
+   "shown": "Here's the girl! Good job!",
+   "heard": "There's the girl. Good job.",
+   "path": "media/coach/L02/L02_s43_ok1.mp3"
+  },
+  {
+   "id": "L02_s44_ok1",
+   "ratio": 0.8,
+   "shown": "Here's the boy! Good job!",
+   "heard": "There's the boy. Good job.",
+   "path": "media/coach/L02/L02_s43_ok4.mp3"
+  },
+  {
+   "id": "L02_s44_ok2",
+   "ratio": 0.83,
+   "shown": "Here's the baby! Good job!",
+   "heard": "00:00\nHere's the baby. Good job.",
+   "path": "media/coach/L02/L02_s43_ok0.mp3"
+  },
+  {
+   "id": "L02_s44_ok3",
+   "ratio": 0.8,
+   "shown": "Here's the bird! Good job!",
+   "heard": "Here's the word. Good job.",
+   "path": "media/coach/L02/L02_s43_ok6.mp3"
+  },
+  {
+   "id": "L02_s44_ok5",
+   "ratio": 0.8,
+   "shown": "Here's the fish! Good job!",
+   "heard": "There's the fish. Good job.",
+   "path": "media/coach/L02/L02_s43_ok3.mp3"
+  },
+  {
+   "id": "L02_s44_q8",
+   "ratio": 0.5,
+   "shown": "Tap, not!",
+   "heard": "tap nut",
+   "path": "media/coach/L02/L02_s44_q8.mp3"
+  },
+  {
+   "id": "L03_s10_f2",
+   "ratio": 0.5,
+   "shown": "Car. Cars. Car. Cars.",
+   "heard": "car car car car",
+   "path": "media/coach/L03/L03_s10_f2.mp3"
+  },
+  {
+   "id": "L03_s12_f3",
+   "ratio": 0.33,
+   "shown": "Bird. Birds. Birds.",
+   "heard": "bird bird bird",
+   "path": "media/coach/L03/L03_s12_f3.mp3"
+  },
+  {
+   "id": "L03_s2_i2",
+   "ratio": 0.75,
+   "shown": "Aw, a baby zebra. It's a baby zebra.",
+   "heard": "Oh, Oh, baby zebra. It's a baby zebra.",
+   "path": "media/coach/L03/L03_s2_i2.mp3"
+  },
+  {
+   "id": "L03_s30_ln8",
+   "ratio": 0.67,
+   "shown": "Maya: What are these?",
+   "heard": "When are these?",
+   "path": "media/coach/L03/L03_s30_ln8.mp3"
+  },
+  {
+   "id": "L03_s31_ln12",
+   "ratio": 0.0,
+   "shown": "Sam: And those?",
+   "heard": "00:00",
+   "path": "media/coach/L03/L03_s31_ln12.mp3"
+  },
+  {
+   "id": "L03_s34_i2",
+   "ratio": 0.67,
+   "shown": "People and cars. People and cars.",
+   "heard": "people in cars people in cars",
+   "path": "media/coach/L03/L03_s34_i2.mp3"
+  },
+  {
+   "id": "L03_s36_ok6",
+   "ratio": 0.8,
+   "shown": "Here's the zebra! Good job!",
+   "heard": "There's the zebra. Good job.",
+   "path": "media/coach/L03/L03_s36_ok6.mp3"
+  },
+  {
+   "id": "L03_s37_ok8",
+   "ratio": 0.8,
+   "shown": "Here's the glass! Good job!",
+   "heard": "Here's the class. Good job.",
+   "path": "media/coach/L03/L03_s37_ok8.mp3"
+  },
+  {
+   "id": "L03_s37_ok9",
+   "ratio": 0.8,
+   "shown": "Here's the zebra! Good job!",
+   "heard": "There's the zebra. Good job.",
+   "path": "media/coach/L03/L03_s36_ok6.mp3"
+  },
+  {
+   "id": "L03_s37_tap10",
+   "ratio": 0.75,
+   "shown": "Those are the dogs.",
+   "heard": "Those are the docks.",
+   "path": "media/coach/L03/L03_s37_tap10.mp3"
+  },
+  {
+   "id": "L03_s3_i1",
+   "ratio": 0.0,
+   "shown": "Book. Book.",
+   "heard": "bock bock",
+   "path": "media/coach/L03/L03_s3_i1.mp3"
+  },
+  {
+   "id": "L03_s7_i2",
+   "ratio": 0.78,
+   "shown": "This is water. Oh, the water is cold! Ooh!",
+   "heard": "This is water. Oh, the water is cool. Oh!",
+   "path": "media/coach/L03/L03_s7_i2.mp3"
+  },
+  {
+   "id": "L03_s8_f0",
+   "ratio": 0.5,
+   "shown": "Man. Men. Man, men. Man, men.",
+   "heard": "man man man man man man",
+   "path": "media/coach/L03/L03_s8_f0.mp3"
+  },
+  {
+   "id": "L04_s13_i1",
+   "ratio": 0.73,
+   "shown": "Two dogs and one doghouse. Two dogs and one doghouse.",
+   "heard": "two dogs and one dog house. two dogs and one dog house.",
+   "path": "media/coach/L04/L04_s13_i1.mp3"
+  },
+  {
+   "id": "L04_s15_i0",
+   "ratio": 0.77,
+   "shown": "This is one dollar. One dollar. One dollar.",
+   "heard": "This is $1. $1 $1.",
+   "path": "media/coach/L04/L04_s15_i0.mp3"
+  },
+  {
+   "id": "L04_s15_i2",
+   "ratio": 0.8,
+   "shown": "One dollar, two dollars, three dollars. Three George Washingtons!",
+   "heard": "$1 $2 $3 three George Washingtons",
+   "path": "media/coach/L04/L04_s15_i2.mp3"
+  },
+  {
+   "id": "L04_s18_i3",
+   "ratio": 0.4,
+   "shown": "Clothes. Clothes. Money, food, clothes.",
+   "heard": "close close money food close",
+   "path": "media/coach/L04/L04_s18_i3.mp3"
+  },
+  {
+   "id": "L04_s19_f2",
+   "ratio": 0.83,
+   "shown": "These are clothes. Clothes, or clothes.",
+   "heard": "These are clothes. clothes are clothes.",
+   "path": "media/coach/L04/L04_s19_f2.mp3"
+  },
+  {
+   "id": "L04_s2_f0",
+   "ratio": 0.6,
+   "shown": "Three. Three. Th, th. Three.",
+   "heard": "three three three three three",
+   "path": "media/coach/L04/L04_s2_f0.mp3"
+  },
+  {
+   "id": "L04_s2_f1",
+   "ratio": 0.71,
+   "shown": "This, that, these, those, the. Th, th.",
+   "heard": "this that these those the f f",
+   "path": "media/coach/L04/L04_s2_f1.mp3"
+  },
+  {
+   "id": "L04_s2_f2",
+   "ratio": 0.8,
+   "shown": "Three. This. Th, th. Three, this.",
+   "heard": "three this three this",
+   "path": "media/coach/L04/L04_s2_f2.mp3"
+  },
+  {
+   "id": "L04_s33_i1",
+   "ratio": 0.8,
+   "shown": "No, baby, that's not food!",
+   "heard": "Oh baby, that's not food.",
+   "path": "media/coach/L04/L04_s33_i1.mp3"
+  },
+  {
+   "id": "L04_s36_i2",
+   "ratio": 0.75,
+   "shown": "Two women and clothes. Two women and clothes.",
+   "heard": "two women in clothes two women in clothes",
+   "path": "media/coach/L04/L04_s36_i2.mp3"
+  },
+  {
+   "id": "L04_s38_i2",
+   "ratio": 0.75,
+   "shown": "Money and a computer. Money and a computer.",
+   "heard": "money in a computer money in a computer",
+   "path": "media/coach/L04/L04_s38_i2.mp3"
+  },
+  {
+   "id": "L04_s39_i1",
+   "ratio": 0.75,
+   "shown": "Three starfish and water. Three starfish and water.",
+   "heard": "Three starfish in water. Three starfish in water.",
+   "path": "media/coach/L04/L04_s39_i1.mp3"
+  },
+  {
+   "id": "L04_s46_i0",
+   "ratio": 0.83,
+   "shown": "Who is this food for? For Kiwi! This food is for Kiwi.",
+   "heard": "Who is this food for? For kiwis. This food is for kiwis.",
+   "path": "media/coach/L04/L04_s46_i0.mp3"
+  },
+  {
+   "id": "L04_s49_ok4",
+   "ratio": 0.73,
+   "shown": "Here are the eggs! Good job!",
+   "heard": "Here they are. Good job.",
+   "path": "media/coach/L04/L04_s49_ok4.mp3"
+  },
+  {
+   "id": "L04_s49_ok7",
+   "ratio": 0.8,
+   "shown": "Here's the star! Good job!",
+   "heard": "There's the star. Good job.",
+   "path": "media/coach/L04/L04_s49_ok7.mp3"
+  },
+  {
+   "id": "L04_s49_ok8",
+   "ratio": 0.83,
+   "shown": "Here's the baby bird! Good job!",
+   "heard": "There's the baby bird. Good job.",
+   "path": "media/coach/L04/L04_s49_ok8.mp3"
+  },
+  {
+   "id": "L04_s49_q0",
+   "ratio": 0.67,
+   "shown": "Where's the food?",
+   "heard": "Where's the food?",
+   "path": "media/coach/L04/L04_s49_q0.mp3"
+  },
+  {
+   "id": "L04_s49_q1",
+   "ratio": 0.75,
+   "shown": "Where are the clothes?",
+   "heard": "where are the clothes?",
+   "path": "media/coach/L04/L04_s49_q1.mp3"
+  },
+  {
+   "id": "L04_s49_q3",
+   "ratio": 0.67,
+   "shown": "Where's the rock?",
+   "heard": "Where's the rock?",
+   "path": "media/coach/L04/L04_s49_q3.mp3"
+  },
+  {
+   "id": "L04_s49_q4",
+   "ratio": 0.75,
+   "shown": "Where are the eggs?",
+   "heard": "Where are the eggs?",
+   "path": "media/coach/L04/L04_s49_q4.mp3"
+  },
+  {
+   "id": "L04_s49_q5",
+   "ratio": 0.67,
+   "shown": "Where's the money?",
+   "heard": "Where's the money?",
+   "path": "media/coach/L04/L04_s49_q5.mp3"
+  },
+  {
+   "id": "L04_s49_q6",
+   "ratio": 0.67,
+   "shown": "Where's the ball?",
+   "heard": "Where's the ball?",
+   "path": "media/coach/L04/L04_s49_q6.mp3"
+  },
+  {
+   "id": "L04_s49_q7",
+   "ratio": 0.67,
+   "shown": "Where's the star?",
+   "heard": "Where's the star?",
+   "path": "media/coach/L04/L04_s49_q7.mp3"
+  },
+  {
+   "id": "L04_s49_q8",
+   "ratio": 0.75,
+   "shown": "Where's the baby bird?",
+   "heard": "Where's the baby bird?",
+   "path": "media/coach/L04/L04_s49_q8.mp3"
+  },
+  {
+   "id": "L04_s50_i10",
+   "ratio": 0.0,
+   "shown": "Baby clothes.",
+   "heard": "pay be close",
+   "path": "media/coach/L04/L04_s50_i10.mp3"
+  },
+  {
+   "id": "L04_s50_ok7",
+   "ratio": 0.8,
+   "shown": "Here's the egg! Good job!",
+   "heard": "There's the egg. Good job.",
+   "path": "media/coach/L04/L04_s50_ok7.mp3"
+  },
+  {
+   "id": "L04_s50_ok8",
+   "ratio": 0.8,
+   "shown": "Here's the star! Good job!",
+   "heard": "There's the star. Good job.",
+   "path": "media/coach/L04/L04_s49_ok7.mp3"
+  },
+  {
+   "id": "L04_s50_ok9",
+   "ratio": 0.8,
+   "shown": "Here's the starfish! Good job!",
+   "heard": "There's the starfish. Good job.",
+   "path": "media/coach/L04/L04_s50_ok9.mp3"
+  },
+  {
+   "id": "L05_s10_i1",
+   "ratio": 0.75,
+   "shown": "Ruff! I'm a dog.",
+   "heard": "Roof! I'm a dog.",
+   "path": "media/coach/L05/L05_s10_i1.mp3"
+  },
+  {
+   "id": "L05_s26_f0",
+   "ratio": 0.0,
+   "shown": "Do. Ooh.",
+   "heard": "dú ú",
+   "path": "media/coach/L05/L05_s26_f0.mp3"
+  },
+  {
+   "id": "L05_s34_i0",
+   "ratio": 0.4,
+   "shown": "We are boys. We are boys.",
+   "heard": "We're boys. We're boys.",
+   "path": "media/coach/L05/L05_s34_i0.mp3"
+  },
+  {
+   "id": "L05_s34_i2",
+   "ratio": 0.5,
+   "shown": "We're cats.",
+   "heard": "weird cats",
+   "path": "media/coach/L05/L05_s34_i2.mp3"
+  },
+  {
+   "id": "L05_s43_i0",
+   "ratio": 0.85,
+   "shown": "Ooh, we don't have any food. What? We don't have any food. Ugh.",
+   "heard": "Oh we don't have any food. What? We don't have any food. Uh.",
+   "path": "media/coach/L05/L05_s43_i0.mp3"
+  },
+  {
+   "id": "L05_s44_i4",
+   "ratio": 0.0,
+   "shown": "houseboat",
+   "heard": "house boat",
+   "path": "media/coach/L05/L05_s44_i4.mp3"
+  },
+  {
+   "id": "L05_s44_ok0",
+   "ratio": 0.8,
+   "shown": "Here's the bike! Good job!",
+   "heard": "There's the bike. Good job.",
+   "path": "media/coach/L05/L05_s44_ok0.mp3"
+  },
+  {
+   "id": "L05_s44_ok2",
+   "ratio": 0.83,
+   "shown": "Here are the glasses! Good job!",
+   "heard": "There are the glasses? Good job.",
+   "path": "media/coach/L05/L05_s44_ok2.mp3"
+  },
+  {
+   "id": "L05_s44_ok5",
+   "ratio": 0.73,
+   "shown": "Here are the eggs! Good job!",
+   "heard": "Here they are. Good job.",
+   "path": "media/coach/L04/L04_s49_ok4.mp3"
+  },
+  {
+   "id": "L05_s44_ok7",
+   "ratio": 0.8,
+   "shown": "Here's the starfish! Good job!",
+   "heard": "There's the starfish. Good job.",
+   "path": "media/coach/L04/L04_s50_ok9.mp3"
+  },
+  {
+   "id": "L05_s44_q4",
+   "ratio": 0.67,
+   "shown": "Where's the houseboat?",
+   "heard": "Where's that houseboat?",
+   "path": "media/coach/L05/L05_s44_q4.mp3"
+  },
+  {
+   "id": "L05_s44_tap3",
+   "ratio": 0.57,
+   "shown": "That's the boathouse.",
+   "heard": "That's the boat house.",
+   "path": "media/coach/L05/L05_s44_tap3.mp3"
+  },
+  {
+   "id": "L05_s45_ok1",
+   "ratio": 0.8,
+   "shown": "Here's the bike! Good job!",
+   "heard": "There's the bike. Good job.",
+   "path": "media/coach/L05/L05_s44_ok0.mp3"
+  },
+  {
+   "id": "L05_s45_ok3",
+   "ratio": 0.83,
+   "shown": "Here are the glasses! Good job!",
+   "heard": "There are the glasses? Good job.",
+   "path": "media/coach/L05/L05_s44_ok2.mp3"
+  },
+  {
+   "id": "L05_s45_ok8",
+   "ratio": 0.73,
+   "shown": "Here's the wallet! Good job!",
+   "heard": "There is the wallet. Good job.",
+   "path": "media/coach/L05/L05_s45_ok8.mp3"
+  },
+  {
+   "id": "L05_s45_ok9",
+   "ratio": 0.8,
+   "shown": "Here's the fridge! Good job!",
+   "heard": "There's the fridge. Good job.",
+   "path": "media/coach/L05/L05_s45_ok9.mp3"
+  },
+  {
+   "id": "L05_s45_tap4",
+   "ratio": 0.57,
+   "shown": "That's the boathouse.",
+   "heard": "That's the boat house.",
+   "path": "media/coach/L05/L05_s44_tap3.mp3"
+  },
+  {
+   "id": "L05_s8_i1",
+   "ratio": 0.0,
+   "shown": "Glasses. Glasses.",
+   "heard": "classes classes",
+   "path": "media/coach/L05/L05_s8_i1.mp3"
+  }
+ ]
+}
