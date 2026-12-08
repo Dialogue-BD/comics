@@ -1,5 +1,5 @@
 {
-  "v": "1796698991",
+  "v": "1796700238",
   "voice": "voice_5g1u7g744vkm",
   "model": "gemini-3.8-flash-tts",
   "clips": {
@@ -270,8 +270,8 @@
     "L01_s7_main": {
       "path": "media/coach/L01/L01_s7_main.mp3",
       "text": "I'm a man. I'm a man.",
-      "dur": 2.49,
-      "hash": "ed595fd8945d6276"
+      "dur": 2.78,
+      "hash": "3cee87a0ade3d175"
     },
     "L01_s9_i0": {
       "path": "media/coach/L01/L01_s9_i0.mp3",
@@ -552,14 +552,14 @@
     "L02_s5_i1": {
       "path": "media/coach/L02/L02_s5_i1.mp3",
       "text": "I'm not a cat.",
-      "dur": 2.19,
-      "hash": "4f3e9954e303a8c6"
+      "dur": 1.91,
+      "hash": "3b7f418d8612ff9a"
     },
     "L02_s5_i0": {
       "path": "media/coach/L02/L02_s5_i0.mp3",
       "text": "I'm a man.",
-      "dur": 1.19,
-      "hash": "aefe9962520ece32"
+      "dur": 0.88,
+      "hash": "70d7f3aed20e81fb"
     },
     "L02_s6_i1": {
       "path": "media/coach/L02/L02_s6_i1.mp3",
@@ -18918,14 +18918,14 @@
     "L02_s5_i2": {
       "path": "media/coach/L02/L02_s5_i2.mp3",
       "text": "I'm not a dog.",
-      "dur": 1.65,
-      "hash": "9c0cc8e6c2d5f663"
+      "dur": 1.46,
+      "hash": "fcca9646ba7817b0"
     },
     "L02_s5_i3": {
       "path": "media/coach/L02/L02_s5_i3.mp3",
       "text": "I'm not a computer. I'm a man.",
-      "dur": 3.48,
-      "hash": "4e14fe6aa820a67e"
+      "dur": 3.24,
+      "hash": "b2327cfc899e96b2"
     },
     "L02_s8_f1": {
       "path": "media/coach/L02/L02_s8_f1.mp3",
@@ -21005,9 +21005,9 @@
     },
     "L03_s37_i10": {
       "path": "media/coach/L03/L03_s37_i10.mp3",
-      "text": "these",
-      "dur": 0.93,
-      "hash": "46cac0ee2244f6d7"
+      "text": "dogs",
+      "dur": 1.3,
+      "hash": "51908d8c4bbe9478"
     },
     "L03_s37_ok9": {
       "path": "media/coach/L03/L03_s37_ok9.mp3",
@@ -21017,45 +21017,45 @@
     },
     "L03_s37_q10": {
       "path": "media/coach/L03/L03_s37_q10.mp3",
-      "text": "Tap, these!",
-      "dur": 1.65,
-      "hash": "d3eee7902aa7a001"
+      "text": "Where are the dogs?",
+      "dur": 2.52,
+      "hash": "2a3faad5c0a9696d"
     },
     "L03_s37_ok10": {
       "path": "media/coach/L03/L03_s37_ok10.mp3",
-      "text": "Here! These! Good job!",
-      "dur": 4.39,
-      "hash": "3574ba18e078c674"
+      "text": "Here! dogs! Good job!",
+      "dur": 2.55,
+      "hash": "c1c183b04f162218"
     },
     "L03_s37_tap10": {
       "path": "media/coach/L03/L03_s37_tap10.mp3",
-      "text": "That's these.",
-      "dur": 0.8,
-      "hash": "3f625a27108a99c9"
+      "text": "That's dogs.",
+      "dur": 1.09,
+      "hash": "6f18c365b0013b65"
     },
     "L03_s37_i11": {
       "path": "media/coach/L03/L03_s37_i11.mp3",
-      "text": "those",
-      "dur": 0.91,
-      "hash": "ac8d9b6dbabf795b"
+      "text": "houses",
+      "dur": 1.01,
+      "hash": "4421542d6c47580c"
     },
     "L03_s37_q11": {
       "path": "media/coach/L03/L03_s37_q11.mp3",
-      "text": "Tap, those!",
-      "dur": 1.52,
-      "hash": "eaab10ead12f9b95"
+      "text": "Where are the houses?",
+      "dur": 2.38,
+      "hash": "b1b00e96edd25755"
     },
     "L03_s37_ok11": {
       "path": "media/coach/L03/L03_s37_ok11.mp3",
-      "text": "Here! Those! Good job!",
-      "dur": 3.12,
-      "hash": "88af854f3bd10164"
+      "text": "Here! houses! Good job!",
+      "dur": 3.15,
+      "hash": "9fd3aebc6aea7d7f"
     },
     "L03_s37_tap11": {
       "path": "media/coach/L03/L03_s37_tap11.mp3",
-      "text": "That's those.",
-      "dur": 0.72,
-      "hash": "317b4e119fb1ea59"
+      "text": "That's houses.",
+      "dur": 1.14,
+      "hash": "9c19640c9c0a5c20"
     },
     "L04_s2_f0": {
       "path": "media/coach/L04/L04_s2_f0.mp3",
@@ -22037,15 +22037,15 @@
     },
     "L04_s50_i0": {
       "path": "media/coach/L04/L04_s50_i0.mp3",
-      "text": "One, two, three.",
-      "dur": 2.46,
-      "hash": "77e9a185c559d690"
+      "text": "three balls",
+      "dur": 2.02,
+      "hash": "584108fbcd9a8666"
     },
     "L04_s50_q0": {
       "path": "media/coach/L04/L04_s50_q0.mp3",
-      "text": "Where's the one, two, three?",
-      "dur": 2.08,
-      "hash": "11905a0fcdea8a98"
+      "text": "Where are the three balls?",
+      "dur": 2.51,
+      "hash": "266b3af7150daf4f"
     },
     "L04_s50_i1": {
       "path": "media/coach/L04/L04_s50_i1.mp3",
@@ -22061,15 +22061,15 @@
     },
     "L04_s50_ok0": {
       "path": "media/coach/L04/L04_s50_ok0.mp3",
-      "text": "Here! One, two, three! Good job!",
-      "dur": 6.51,
-      "hash": "5b2bc85a12b8bf6a"
+      "text": "Here! three balls! Good job!",
+      "dur": 3.25,
+      "hash": "33bf244373c139ea"
     },
     "L04_s50_tap0": {
       "path": "media/coach/L04/L04_s50_tap0.mp3",
-      "text": "That's one, two, three.",
-      "dur": 4.57,
-      "hash": "3dceee2a52ce928c"
+      "text": "That's three balls.",
+      "dur": 1.55,
+      "hash": "0f5b71417faf4556"
     },
     "L04_s50_intro": {
       "path": "media/coach/L04/L04_s50_intro.mp3",
@@ -22494,8 +22494,8 @@
     "L05_s14_i2": {
       "path": "media/coach/L05/L05_s14_i2.mp3",
       "text": "I have a boat! I have a boat.",
-      "dur": 4.23,
-      "hash": "a8f7a60203db1537"
+      "dur": 4.11,
+      "hash": "11267cde1c641a3a"
     },
     "L05_s14_i3": {
       "path": "media/coach/L05/L05_s14_i3.mp3",
@@ -22925,9 +22925,9 @@
     },
     "L05_s31_i1": {
       "path": "media/coach/L05/L05_s31_i1.mp3",
-      "text": "I'm a person. And I'm a person. We are people. We.",
-      "dur": 7.41,
-      "hash": "fdab64d69214b322"
+      "text": "I'm a person.",
+      "dur": 1.74,
+      "hash": "30541fba92592615"
     },
     "L05_s32_f0": {
       "path": "media/coach/L05/L05_s32_f0.mp3",
@@ -23093,9 +23093,9 @@
     },
     "L05_s38_i1": {
       "path": "media/coach/L05/L05_s38_i1.mp3",
-      "text": "Here are some glasses! Oh, thank you! Now I have glasses! Thank you for the glasses!",
-      "dur": 7.52,
-      "hash": "fed4c4c7f2fddf87"
+      "text": "Here are some glasses!",
+      "dur": 1.66,
+      "hash": "5d4c3083f46f8625"
     },
     "L05_s39_i0": {
       "path": "media/coach/L05/L05_s39_i0.mp3",
@@ -23105,9 +23105,9 @@
     },
     "L05_s39_i1": {
       "path": "media/coach/L05/L05_s39_i1.mp3",
-      "text": "Here, have some water! Oh, thank you! Now I have some water! Thank you for the water!",
-      "dur": 8.88,
-      "hash": "da1f35b0549a3b99"
+      "text": "Here, have some water!",
+      "dur": 1.48,
+      "hash": "803d9ccac31c8e89"
     },
     "L05_s40_i0": {
       "path": "media/coach/L05/L05_s40_i0.mp3",
@@ -23117,9 +23117,9 @@
     },
     "L05_s40_i1": {
       "path": "media/coach/L05/L05_s40_i1.mp3",
-      "text": "Here is some food! Oh, thank you! Now I have food. Thank you for the food! Mmm.",
-      "dur": 9.65,
-      "hash": "0a2afa0a7479b9d2"
+      "text": "Here is some food!",
+      "dur": 1.88,
+      "hash": "372e6002298ee4ca"
     },
     "L05_s41_i0": {
       "path": "media/coach/L05/L05_s41_i0.mp3",
@@ -23147,9 +23147,9 @@
     },
     "L05_s41_i1": {
       "path": "media/coach/L05/L05_s41_i1.mp3",
-      "text": "Here, have some money! Oh, thank you! Now I have money. One, two, three, four. Four dollars. Thank you for the money!",
-      "dur": 14.5,
-      "hash": "eab6128a9f9f79bb"
+      "text": "Here, have some money!",
+      "dur": 1.47,
+      "hash": "df1d1cf2092a66b8"
     },
     "L05_s43_i1": {
       "path": "media/coach/L05/L05_s43_i1.mp3",
@@ -23159,9 +23159,9 @@
     },
     "L05_s43_i0": {
       "path": "media/coach/L05/L05_s43_i0.mp3",
-      "text": "Ooh, we don't have any food. What? We don't have any food.",
-      "dur": 7.56,
-      "hash": "b4517c0269ff9d36"
+      "text": "Ooh, we don't have any food. What? We don't have any food. Ugh.",
+      "dur": 7.18,
+      "hash": "e501aa6ed77826fa"
     },
     "L05_s43_i2": {
       "path": "media/coach/L05/L05_s43_i2.mp3",
@@ -23171,9 +23171,9 @@
     },
     "L05_s43_i3": {
       "path": "media/coach/L05/L05_s43_i3.mp3",
-      "text": "I don't have any food. No food.",
-      "dur": 5.26,
-      "hash": "fe7f284ce606670d"
+      "text": "I don't have any food. Ugh. No food.",
+      "dur": 4.05,
+      "hash": "c00656f680a944b8"
     },
     "L05_s44_q0": {
       "path": "media/coach/L05/L05_s44_q0.mp3",
@@ -23375,21 +23375,21 @@
     },
     "L05_s45_q0": {
       "path": "media/coach/L05/L05_s45_q0.mp3",
-      "text": "Where's the four, five?",
-      "dur": 1.65,
-      "hash": "d51bab51331173d1"
+      "text": "Where are the five eggs?",
+      "dur": 3.74,
+      "hash": "c400ca006bca8b26"
     },
     "L05_s45_i0": {
       "path": "media/coach/L05/L05_s45_i0.mp3",
-      "text": "four, five",
-      "dur": 1.68,
-      "hash": "c7d6adc2dc8f411b"
+      "text": "five eggs",
+      "dur": 1.39,
+      "hash": "8ad213bba93ba7f1"
     },
     "L05_s45_tap0": {
       "path": "media/coach/L05/L05_s45_tap0.mp3",
-      "text": "That's four, five.",
-      "dur": 2.52,
-      "hash": "ded6b0745b3650f0"
+      "text": "That's five eggs.",
+      "dur": 1.39,
+      "hash": "2c6d3c6be9630907"
     },
     "L05_s45_i1": {
       "path": "media/coach/L05/L05_s45_i1.mp3",
@@ -23399,15 +23399,15 @@
     },
     "L05_s45_intro": {
       "path": "media/coach/L05/L05_s45_intro.mp3",
-      "text": "Four, five. Bike, boat, glasses, boathouse, houseboat. I have. Sam has. We. I don't have a bike. I don't have any money. Thank you! Bye-bye!",
-      "dur": 14.47,
-      "hash": "c199345ba0af6188"
+      "text": "Five eggs. Bike, boat, glasses, boathouse, houseboat. People, kids, wallet, fridge, water, food. Do I have a bike? No, I don't have a bike. Does Sam have a boat? No, he doesn't. We have two kids. Bye-bye!",
+      "dur": 24.97,
+      "hash": "f49b3e7aa6da97c9"
     },
     "L05_s45_ok0": {
       "path": "media/coach/L05/L05_s45_ok0.mp3",
-      "text": "Here! Four, five! Good job!",
-      "dur": 5.01,
-      "hash": "0661fcef9fa03871"
+      "text": "Here! five eggs! Good job!",
+      "dur": 3.16,
+      "hash": "1b1a5bbaa9fbb32d"
     },
     "L05_s45_q1": {
       "path": "media/coach/L05/L05_s45_q1.mp3",
@@ -23525,147 +23525,201 @@
     },
     "L05_s45_i6": {
       "path": "media/coach/L05/L05_s45_i6.mp3",
-      "text": "I have",
-      "dur": 0.7,
-      "hash": "c0bb178d2b8a6772"
+      "text": "people",
+      "dur": 0.69,
+      "hash": "cf65deaef7607bad"
     },
     "L05_s45_q6": {
       "path": "media/coach/L05/L05_s45_q6.mp3",
-      "text": "Where's the I have?",
-      "dur": 2.36,
-      "hash": "3edd470be9aa8316"
+      "text": "Where are the people?",
+      "dur": 2.32,
+      "hash": "110a5c76e167287b"
     },
     "L05_s45_tap6": {
       "path": "media/coach/L05/L05_s45_tap6.mp3",
-      "text": "That's I have.",
-      "dur": 1.1,
-      "hash": "6d86a7a2e4c2b124"
+      "text": "That's people.",
+      "dur": 1.06,
+      "hash": "fc893efa0132ceaf"
     },
     "L05_s45_i7": {
       "path": "media/coach/L05/L05_s45_i7.mp3",
-      "text": "Sam has",
-      "dur": 1.56,
-      "hash": "9c18ee7ebd85a76d"
+      "text": "kids",
+      "dur": 1.04,
+      "hash": "6cfea3ad06f1cf29"
     },
     "L05_s45_ok6": {
       "path": "media/coach/L05/L05_s45_ok6.mp3",
-      "text": "Here! I have! Good job!",
-      "dur": 5.84,
-      "hash": "dc8545332fcc6cfc"
+      "text": "Here! people! Good job!",
+      "dur": 1.94,
+      "hash": "f2c0a557402043be"
     },
     "L05_s45_q7": {
       "path": "media/coach/L05/L05_s45_q7.mp3",
-      "text": "Where's Sam has?",
-      "dur": 1.28,
-      "hash": "c07d71bc780a0e30"
+      "text": "Where are the kids?",
+      "dur": 2.14,
+      "hash": "d5137dc4b8454c58"
     },
     "L05_s45_ok7": {
       "path": "media/coach/L05/L05_s45_ok7.mp3",
-      "text": "Here! Sam has! Good job!",
-      "dur": 3.41,
-      "hash": "c8f1de6dfcc1c7c4"
+      "text": "Here! kids! Good job!",
+      "dur": 2.02,
+      "hash": "6be148a249eee8d4"
     },
     "L05_s45_tap7": {
       "path": "media/coach/L05/L05_s45_tap7.mp3",
-      "text": "That's Sam has.",
-      "dur": 1.15,
-      "hash": "28649f485873a4b4"
+      "text": "That's kids.",
+      "dur": 1.04,
+      "hash": "36939f919386efce"
     },
     "L05_s45_i8": {
       "path": "media/coach/L05/L05_s45_i8.mp3",
-      "text": "we",
-      "dur": 0.63,
-      "hash": "9c34e74cf0d21e96"
+      "text": "wallet",
+      "dur": 0.96,
+      "hash": "e444e75262769fba"
     },
     "L05_s45_q8": {
       "path": "media/coach/L05/L05_s45_q8.mp3",
-      "text": "Tap, we!",
-      "dur": 1.57,
-      "hash": "272b661235565bcd"
+      "text": "Where's the wallet?",
+      "dur": 2.28,
+      "hash": "02c8ba889c8afd97"
     },
     "L05_s45_i9": {
       "path": "media/coach/L05/L05_s45_i9.mp3",
-      "text": "don't have",
-      "dur": 0.8,
-      "hash": "4d67e2f10de2bee5"
+      "text": "fridge",
+      "dur": 1.05,
+      "hash": "00a949b8c93721ea"
     },
     "L05_s45_tap8": {
       "path": "media/coach/L05/L05_s45_tap8.mp3",
-      "text": "That's we.",
-      "dur": 0.6,
-      "hash": "b68f35537318b88d"
+      "text": "That's wallet.",
+      "dur": 1.05,
+      "hash": "803a39c7b8eeb512"
     },
     "L05_s45_ok8": {
       "path": "media/coach/L05/L05_s45_ok8.mp3",
-      "text": "Here! We! Good job!",
-      "dur": 3.56,
-      "hash": "d8e2ab6257719d17"
+      "text": "Here! wallet! Good job!",
+      "dur": 3.19,
+      "hash": "48280209a799ade4"
     },
     "L05_s45_q9": {
       "path": "media/coach/L05/L05_s45_q9.mp3",
-      "text": "Where's the don't have?",
-      "dur": 2.13,
-      "hash": "ca3550d594437de6"
+      "text": "Where's the fridge?",
+      "dur": 2.23,
+      "hash": "d11e338b6b116e22"
     },
     "L05_s45_tap9": {
       "path": "media/coach/L05/L05_s45_tap9.mp3",
-      "text": "That's don't have.",
-      "dur": 0.97,
-      "hash": "c5c69b9d792fa032"
+      "text": "That's fridge.",
+      "dur": 0.9,
+      "hash": "b3ac70752255e9e4"
     },
     "L05_s45_ok9": {
       "path": "media/coach/L05/L05_s45_ok9.mp3",
-      "text": "Here! Don't have! Good job!",
-      "dur": 3.73,
-      "hash": "ef06bd2050596d8e"
+      "text": "Here! fridge! Good job!",
+      "dur": 3.28,
+      "hash": "2e3ed7dc677d3d4d"
     },
     "L05_s45_i10": {
       "path": "media/coach/L05/L05_s45_i10.mp3",
-      "text": "no money",
-      "dur": 0.94,
-      "hash": "6ad88c5f371864dc"
+      "text": "water",
+      "dur": 0.84,
+      "hash": "a023313a396ff0b9"
     },
     "L05_s45_q10": {
       "path": "media/coach/L05/L05_s45_q10.mp3",
-      "text": "Tap, no money!",
-      "dur": 2.29,
-      "hash": "8a3a875ffd1e252c"
+      "text": "Where's the water?",
+      "dur": 1.99,
+      "hash": "1f2aeff6e990c51d"
     },
     "L05_s45_ok10": {
       "path": "media/coach/L05/L05_s45_ok10.mp3",
-      "text": "Here! No money! Good job!",
-      "dur": 3.42,
-      "hash": "43869b11c9c4259f"
+      "text": "Here! water! Good job!",
+      "dur": 3.24,
+      "hash": "7a08c2381436cdb3"
     },
     "L05_s45_tap10": {
       "path": "media/coach/L05/L05_s45_tap10.mp3",
-      "text": "That's no money.",
-      "dur": 1.26,
-      "hash": "6d5ad72a8a32a9e8"
+      "text": "That's water.",
+      "dur": 0.87,
+      "hash": "18d92aaf85b2ec60"
     },
     "L05_s45_i11": {
       "path": "media/coach/L05/L05_s45_i11.mp3",
-      "text": "thank you",
-      "dur": 0.9,
-      "hash": "fd92e5657a68b4ff"
+      "text": "food",
+      "dur": 0.76,
+      "hash": "ca027d660fe47c90"
     },
     "L05_s45_q11": {
       "path": "media/coach/L05/L05_s45_q11.mp3",
-      "text": "Where's the thank you?",
-      "dur": 1.34,
-      "hash": "6987caf13cece585"
+      "text": "Where's the food?",
+      "dur": 1.54,
+      "hash": "f8d8f7e78b6dc52d"
     },
     "L05_s45_ok11": {
       "path": "media/coach/L05/L05_s45_ok11.mp3",
-      "text": "Here! Thank you! Good job!",
-      "dur": 3.81,
-      "hash": "8b225c16e1d51b5a"
+      "text": "Here! food! Good job!",
+      "dur": 3.36,
+      "hash": "22822f3b644090fe"
     },
     "L05_s45_tap11": {
       "path": "media/coach/L05/L05_s45_tap11.mp3",
-      "text": "That's thank you.",
-      "dur": 1.65,
-      "hash": "bdb0f7c698b1107d"
+      "text": "That's food.",
+      "dur": 1.04,
+      "hash": "390ba9af79493c41"
+    },
+    "L01_s24_ln1": {
+      "path": "media/coach/L01/L01_s24_ln1.mp3",
+      "text": "Sam: I'm the man!",
+      "dur": 1.19,
+      "hash": "ba18b633ef94d7f0"
+    },
+    "L01_s24_ln0": {
+      "path": "media/coach/L01/L01_s24_ln0.mp3",
+      "text": "Maya: Where's the man?",
+      "dur": 1.94,
+      "hash": "e4e0377cc11f597f"
+    },
+    "L01_s24_ln2": {
+      "path": "media/coach/L01/L01_s24_ln2.mp3",
+      "text": "Maya: Right! Sam is a man.",
+      "dur": 3.55,
+      "hash": "2f55200daae0cdda"
+    },
+    "L05_s31_i2": {
+      "path": "media/coach/L05/L05_s31_i2.mp3",
+      "text": "And I'm a person.",
+      "dur": 1.61,
+      "hash": "444d5d7b6be7e4af"
+    },
+    "L05_s31_i3": {
+      "path": "media/coach/L05/L05_s31_i3.mp3",
+      "text": "We are people. We.",
+      "dur": 2.99,
+      "hash": "d6ff437fb743b6c1"
+    },
+    "L05_s39_i2": {
+      "path": "media/coach/L05/L05_s39_i2.mp3",
+      "text": "Oh, thank you! Now I have some water! Thank you for the water!",
+      "dur": 5.76,
+      "hash": "75c9f0c7519cee63"
+    },
+    "L05_s38_i2": {
+      "path": "media/coach/L05/L05_s38_i2.mp3",
+      "text": "Oh, thank you! Now I have glasses! Thank you for the glasses!",
+      "dur": 6.44,
+      "hash": "e98e4d791e514ebb"
+    },
+    "L05_s40_i2": {
+      "path": "media/coach/L05/L05_s40_i2.mp3",
+      "text": "Oh, thank you! Now I have food. Thank you for the food! Mmm.",
+      "dur": 7.55,
+      "hash": "9ca37d413050bfe2"
+    },
+    "L05_s41_i2": {
+      "path": "media/coach/L05/L05_s41_i2.mp3",
+      "text": "Oh, thank you! Now I have money. One, two, three, four. Four dollars. I have four dollars. Thank you for the money!",
+      "dur": 14.86,
+      "hash": "96e6f1d5126e6fb7"
     }
   }
 }
