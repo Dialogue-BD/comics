@@ -11,21 +11,19 @@ echo "── Setting up Python"
 [ -x "$V/bin/python" ] || python3 -m venv "$V" || exit 1
 "$V/bin/pip" install -q -U google-genai pillow || exit 1
 
-# A Gemini API key from https://aistudio.google.com/apikey (starts with "AIza").
-KEY="${GEMINI_API_KEY:-${GOOGLE_API_KEY:-}}"
-check_key() {
-  "$V/bin/python" -c 'import os,sys
+# Finds the key the Gemini MCP server already uses (or one saved in the
+# Keychain). Asks only if none works, then saves it to the Keychain.
+KEY="$(bash tools/find_gemini_key.sh "$V/bin/python")"
+if [ -z "$KEY" ]; then
+  until [ -n "$KEY" ] && K="$KEY" "$V/bin/python" -c 'import os
 from google import genai
-try:
-    next(iter(genai.Client(api_key=os.environ["K"]).models.list()))
-except Exception as e:
-    sys.exit(str(e)[:160])' 2>/dev/null
-}
-until [ -n "$KEY" ] && K="$KEY" check_key; do
-  [ -n "$KEY" ] && echo "   Google didn't accept that key. It should start with AIza."
-  read -rsp "Paste your Gemini API key and press Enter: " KEY < /dev/tty; echo
-  KEY="$(printf %s "$KEY" | tr -d '[:space:]')"
-done
+next(iter(genai.Client(api_key=os.environ["K"]).models.list()))' >/dev/null 2>&1; do
+    [ -n "$KEY" ] && echo "   Google didn't accept that key. It should start with AIza."
+    read -rsp "Paste your Gemini API key (asked once, then kept in your Keychain): " KEY < /dev/tty; echo
+    KEY="$(printf %s "$KEY" | tr -d '[:space:]')"
+  done
+  security add-generic-password -U -a "$USER" -s gemini-api-key -w "$KEY" 2>/dev/null && echo "   saved to your Keychain"
+fi
 export GEMINI_API_KEY="$KEY" GOOGLE_API_KEY="$KEY"
 echo "   key works"
 
