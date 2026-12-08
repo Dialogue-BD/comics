@@ -58,6 +58,8 @@ def transcribe(client, model: str, mp3: Path) -> str:
         model=model,
         contents=[types.Part.from_bytes(data=mp3.read_bytes(), mime_type="audio/mpeg"), PROMPT],
     )
+    import gemini_usage
+    gemini_usage.log(model, "audio_check", r, note=mp3.name)
     return (r.text or "").strip()
 
 
@@ -68,7 +70,22 @@ def main() -> None:
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--threshold", type=float, default=0.85, help="word match ratio below this is flagged")
     ap.add_argument("--rerecord", action="store_true", help="mark mismatched clips to be recorded again")
+    ap.add_argument("--estimate", action="store_true", help="print the estimated cost of checking unchecked clips, then stop")
     args = ap.parse_args()
+
+    if args.estimate:
+        base = json.loads(gen.BASE_CLIPS_PATH.read_text(encoding="utf-8"))["clips"]
+        mclips = gen.load_manifest().get("clips", {})
+        cp = TOOLS / "audio_audit" / f"unit{args.unit}_cache.json"
+        cache = json.loads(cp.read_text()) if cp.exists() else {}
+        todo = [mclips[c["id"]] for c in base if c.get("unit") == args.unit and c["id"] in mclips
+                and mclips[c["id"]].get("hash") not in cache]
+        sec = sum(float(m.get("dur") or 0) for m in todo)
+        import gemini_usage
+        p = gemini_usage.PRICES.get(args.model, gemini_usage.FALLBACK)
+        usd = (sec * 32 * p["in_audio"] + len(todo) * 60 * p["in"] + len(todo) * 25 * p["out"]) / 1_000_000
+        print(json.dumps({"clipsToCheck": len(todo), "audioSeconds": round(sec), "estUsd": round(usd, 3)}))
+        return
 
     from gemini_key import load_key, HOW_TO_FIX
     key = load_key()

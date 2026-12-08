@@ -29,8 +29,28 @@ export GEMINI_API_KEY="$KEY"
 unset GOOGLE_API_KEY
 echo "   key loaded from Keychain and checked"
 
+PHOTOS=woman_glasses,gesture_no_headshake,gesture_no_finger,gesture_no_crossed_arms,gesture_no_thumbs_down,gesture_yes_nod,gesture_yes_thumbs_up,gesture_yes_ok,gesture_yes_fist
+export GEMINI_RUN_ID="record_cast_$(date +%Y%m%d_%H%M%S)"
+
+echo "── Estimated Gemini cost before starting"
+NEW_PHOTOS=0; for k in ${PHOTOS//,/ }; do [ -e "media/photos/$k.webp" ] || NEW_PHOTOS=$((NEW_PHOTOS+1)); done
+TTS_USD=$("$V/bin/python" tools/generate_coach_audio.py --unit 1 --dry-run 2>/dev/null | "$V/bin/python" -c 'import sys,json,re; t=sys.stdin.read(); m=re.search(r"\{.*\}", t, re.S); print(json.loads(m.group(0)).get("estAudioUsd", 0) if m else 0)')
+AUDIT_USD=$("$V/bin/python" tools/audit_audio.py --unit 1 --estimate | "$V/bin/python" -c 'import sys,json; print(json.load(sys.stdin)["estUsd"])')
+"$V/bin/python" - "$NEW_PHOTOS" "$TTS_USD" "$AUDIT_USD" <<'PY'
+import sys
+photos, tts, audit = int(sys.argv[1]), float(sys.argv[2]), float(sys.argv[3])
+p = photos * 0.08
+rerec = tts * 0.2 + 0.05   # lines the audio check sends back, plus their second check
+total = p + tts + audit + rerec
+print(f"   photos: {photos} new  ~${p:.2f}")
+print(f"   voices: new and changed lines  ~${tts:.2f}")
+print(f"   audio check of every Unit 1 line  ~${audit:.2f}")
+print(f"   re-recording lines that fail the check  ~${rerec:.2f}")
+print(f"   ESTIMATED TOTAL ~${total:.2f}")
+PY
+
 echo "── 1/6 Photos (only missing ones are made)"
-"$V/bin/python" tools/make_unit1_photos.py --only woman_glasses,gesture_no_headshake,gesture_no_finger,gesture_no_crossed_arms,gesture_no_thumbs_down,gesture_yes_nod,gesture_yes_thumbs_up,gesture_yes_ok,gesture_yes_fist \
+"$V/bin/python" tools/make_unit1_photos.py --only "$PHOTOS" \
   || echo "   (some photos failed; run this script again to retry them)"
 
 echo "── 2/6 Record new and changed lines (Lily's voice is designed if missing)"
@@ -43,11 +63,14 @@ echo "── 4/6 Record the marked lines again, then check them"
 "$V/bin/python" tools/generate_coach_audio.py --unit 1 || echo "   (some clips failed; run this script again to retry them)"
 "$V/bin/python" tools/audit_audio.py --unit 1 || true
 
+echo "── Gemini spend for this run (real token counts from Google)"
+"$V/bin/python" tools/gemini_usage.py --since "$GEMINI_RUN_ID"
+
 echo "── 5/6 Rebuild"
 node tools/build_standalone.mjs || echo "   rebuild failed: the preview still works"
 
 echo "── 6/6 Commit and push"
-for f in media/photos media/coach media/CREDITS.json index.html js/media-manifest.js tools/lily_voice.json tools/audio_audit; do
+for f in media/photos media/coach media/CREDITS.json index.html js/media-manifest.js tools/lily_voice.json tools/audio_audit tools/gemini_usage.jsonl; do
   [ -e "$f" ] && git add "$f"
 done
 git commit -qm "Record Unit 1 fixes and check every line against its text" || echo "   nothing new to commit"

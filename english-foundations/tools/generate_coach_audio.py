@@ -219,6 +219,8 @@ def synth_clip(api_key: str, model: str, voice: str, spoken: str, style: str) ->
         generation_config={"speech_config": [{"voice": voice}]},
         store=False,
     )
+    import gemini_usage
+    gemini_usage.log(model, "tts", interaction, note=spoken[:60])
     if interaction.output_audio and interaction.output_audio.data:
         return base64.b64decode(interaction.output_audio.data)
     raise RuntimeError(f"No output_audio returned by interactions.create for text={spoken[:40]!r}")

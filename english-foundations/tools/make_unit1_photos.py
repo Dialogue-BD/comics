@@ -135,6 +135,8 @@ def gemini(key, prompt, client):
                 model=IMAGE_MODEL, input=full,
                 response_format={"type": "image", "mime_type": "image/jpeg", "aspect_ratio": "4:3"},
             )
+            import gemini_usage
+            gemini_usage.log(IMAGE_MODEL, "photos", it, note=key)
             save_webp(base64.b64decode(it.output_image.data), key)
             return {"title": prompt, "creator": f"Generated with Gemini ({IMAGE_MODEL})", "license": "generated",
                     "source": "gemini", "url": ""}
