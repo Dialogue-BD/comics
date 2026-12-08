@@ -227,6 +227,7 @@ function quizHitLine(prompt, target) {
   if ((m = /^Where's the (.+)\?$/.exec(prompt))) return `Here's the ${m[1]}! Good job!`;
   if ((m = /^Where are the (.+)\?$/.exec(prompt))) return `Here are the ${m[1]}! Good job!`;
   if ((m = /^Where is (.+)\?$/.exec(prompt))) return `Here's ${m[1]}! Good job!`;
+  if ((m = /^Show me (.+)!$/.exec(prompt))) return `Yes! That's ${m[1]}! Good job!`;
   return `Yes! ${target}! Good job!`;
 }
 function quizTapLine(tappedPrompt, tapped) {
@@ -235,6 +236,7 @@ function quizTapLine(tappedPrompt, tapped) {
   if ((m = /^Where's the (.+)\?$/.exec(tappedPrompt))) return `That's the ${m[1]}.`;
   if ((m = /^Where are the (.+)\?$/.exec(tappedPrompt))) return `Those are the ${m[1]}.`;
   if ((m = /^Where is (.+)\?$/.exec(tappedPrompt))) return `That's ${m[1]}.`;
+  if ((m = /^Show me (.+)!$/.exec(tappedPrompt))) return `That's ${m[1]}.`;
   return 'Not that one.';
 }
 
@@ -243,7 +245,7 @@ function buildWherePrompt(label) {
   if (!word) return 'Tap this picture.';
   const lower = word.toLowerCase();
   if (PROPER_NAMES.has(lower)) return `Where is ${word}?`;
-  if (/^(no|not|yes)\b/i.test(lower) || FUNCTION_WORDS.has(lower)) return `Tap: ${word}!`;
+  if (/^(no|not|yes)\b/i.test(lower) || /^(me|you|we|they|us|them|him|her)\b/i.test(lower) || FUNCTION_WORDS.has(lower)) return `Tap: ${word}!`;
   if (
     NON_NOUN_PROMPTS.has(lower) ||
     /\b[a-z]+ing\b/i.test(lower) ||
@@ -252,6 +254,8 @@ function buildWherePrompt(label) {
   ) {
     return `Find: ${word}!`;
   }
+  // Quantities are not things to point at: "Show me a few eggs!" (not "Where are the a few eggs?").
+  if (/^(a few|a lot of|lots of|a little|many|some)\s/i.test(lower)) return `Show me ${word}!`;
   const hasContraction = lower.includes("'") || lower.includes('’');
   if (IRREGULAR_PLURALS.has(lower) || (!hasContraction && lower.endsWith('s') && !lower.endsWith('ss') && !SINGULAR_S.has(lower))) {
     return `Where are the ${word}?`;
@@ -520,7 +524,12 @@ for (const L of EFZ.LESSONS) {
         // The name label stays on screen but is not read aloud.
         const m = line.match(/^(Sam|Maya|Lily):\s*(.+)$/);
         if (m) addClip(`ln${i}`, 'story_line', m[2], line, m[1] === 'Maya' ? undefined : m[1].toLowerCase());
-        else addClip(`ln${i}`, 'story_line', line, line);
+        else {
+          // A one-off character ("Mermaid: …") is Maya acting the part; the label is not read aloud.
+          const o = line.match(/^([A-Z][a-z]+):\s*(.+)$/);
+          if (o) addClip(`ln${i}`, 'story_line', o[2], line, undefined, `a ${o[1].toLowerCase()}`);
+          else addClip(`ln${i}`, 'story_line', line, line);
+        }
       });
       return;
     }

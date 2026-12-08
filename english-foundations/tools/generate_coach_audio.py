@@ -96,7 +96,7 @@ def load_api_key() -> str:
 def get_client(api_key: str) -> genai.Client:
     client = getattr(_thread_local, "client", None)
     if client is None:
-        client = genai.Client(api_key=api_key, http_options={"api_version": "v1beta"})
+        client = genai.Client(api_key=api_key, http_options={"api_version": "v1beta", "timeout": 120000})  # ms: a hung request fails and is retried
         _thread_local.client = client
     return client
 

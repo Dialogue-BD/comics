@@ -98,7 +98,7 @@ def load_api_key() -> str:
 def get_client(api_key: str) -> genai.Client:
     client = getattr(_thread_local, "client", None)
     if client is None:
-        client = genai.Client(api_key=api_key)
+        client = genai.Client(api_key=api_key, http_options={"timeout": 600000})
         _thread_local.client = client
     return client
 

@@ -1,0 +1,19 @@
+{
+ "checked": 1230,
+ "mismatched": [
+  {
+   "id": "L07_s31_i3",
+   "ratio": 0.5,
+   "shown": "We're dogs and we're animals! We're dogs and we're animals!",
+   "heard": "weird dogs and weird animals weird dogs and weird animals",
+   "path": "media/coach/L07/L07_s31_i3.mp3"
+  },
+  {
+   "id": "L09_s11_f1",
+   "ratio": 0.0,
+   "shown": "Shhh, shhh. Sss, shhh.",
+   "heard": "shh shh s shh",
+   "path": "media/coach/L09/L09_s11_f1.mp3"
+  }
+ ]
+}

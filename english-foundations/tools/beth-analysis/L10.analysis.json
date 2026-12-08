@@ -1,0 +1,1589 @@
+{
+  "lessonId": "L10",
+  "youtubeId": "633kdTFRzV8",
+  "model": "gemini-4-hydrogen",
+  "fps": 1.0,
+  "analyzedAt": "2026-12-08T06:02:07Z",
+  "usage": {
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 8033
+      },
+      {
+        "modality": "video",
+        "tokens": 156042
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 20217
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 164075,
+    "total_output_tokens": 20217,
+    "total_thought_tokens": 13516,
+    "total_tokens": 197808,
+    "total_tool_use_tokens": 0,
+    "initial_input_tokens": 164075
+  },
+  "title": "Lesson 10: Guy/Lady, Dress, White & Yellow, Flower, Tree, Chair, Seat, Table, and Prepositions In/On",
+  "durationSeconds": 1544,
+  "oneParagraphSummary": "Lesson 10 of Easy English with Beth opens with counting 1 to 10 on fingers before introducing everyday people synonyms (guy, lady) alongside the plural spelling rule changing -y to -ies (baby/babies, lady/ladies), followed by clothing vocabulary (dress/dresses) and a major color unit on white and yellow (including a white house vs. the White House, the U.S. flag's 50 white stars for 50 states, and black-and-white combinations). The lesson then teaches nature and furniture nouns (flower/flowers, tree/trees, treehouse, chair/chairs, seat/seats including bicycle seat and car seat, table/tables, and coffee table) supplemented by a minimal-pair pronunciation drill (three vs. tree) and a quick phonics check on four consonant digraphs (th, ph, sh, ch). Finally, Beth devotes nearly seven minutes to contrasting the prepositions in and on across physical locations, vehicles (small in vs. large on), clothing inversion (girl in a dress vs. dress on the girl), idiomatic usage (on the phone), and Q&A practice (What's on...? / What are on...?), using real-life clips with her daughter Naomi, comic dialogues, and review checklists.",
+  "segments": [
+    {
+      "start": "00:00",
+      "end": "00:18",
+      "name": "Lesson Opening and Counting 1 to 10",
+      "purpose": "Introduce Lesson 10 and drill counting numbers 1 to 10 using finger gestures and written number words.",
+      "language": [
+        "Lesson 10",
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six",
+        "seven",
+        "eight",
+        "nine",
+        "ten"
+      ],
+      "exactUtterances": [
+        "Lesson 10.",
+        "One, two, three, four, five, six, seven, eight, nine, ten.",
+        "Lesson 10."
+      ],
+      "visuals": "Beth on a white studio background holding up 10 fingers, then counting 1 through 10 sequentially on her fingers; on-screen text 'Lesson 10' and stacked words 'one' to 'five' on the left and 'six' to 'ten' on the right.",
+      "teachingMoves": [
+        "Greets learners with lesson number and ten-finger visual cue",
+        "Models slow, clear counting 1-10 with synchronized finger display and matching written words",
+        "Repeats lesson title to frame the lesson"
+      ]
+    },
+    {
+      "start": "00:18",
+      "end": "01:47",
+      "name": "People Synonyms (Guy, Lady) and Plural -y to -ies",
+      "purpose": "Introduce 'guy' as an informal synonym for 'man' and 'lady' for 'woman', teach the -y to -ies plural rule (babies, ladies), and recycle 'old' and 'little' in mini-dialogues.",
+      "language": [
+        "This man has a phone and a cup of coffee.",
+        "This guy has a phone and a cup of coffee.",
+        "guy",
+        "This woman has a glass of milk.",
+        "This lady has a glass of milk.",
+        "lady",
+        "baby -> babies",
+        "lady -> ladies",
+        "Two ladies and two babies",
+        "You're a little boy and I'm an old guy.",
+        "An old lady and a little dog",
+        "I'm a little old lady!"
+      ],
+      "exactUtterances": [
+        "This man has a phone and a cup of coffee.",
+        "Or, this guy has a phone and a cup of coffee.",
+        "Guy. Guy.",
+        "This woman has a glass of milk.",
+        "Or, this lady has a glass of milk.",
+        "This lady has a glass of milk.",
+        "Lady. Lady.",
+        "Guy. Guy.",
+        "Lady. Lady.",
+        "Baby, babies.",
+        "Lady, ladies.",
+        "Two ladies and two babies.",
+        "You're a little boy, and I'm an old guy.",
+        "An old lady and a little dog.",
+        "I'm a little old lady!"
+      ],
+      "visuals": "Video clips of a man with a phone and coffee mug and a woman drinking milk with blue/pink color-coded captions swapping man->guy and woman->lady; four portrait clips showing diverse ages/ethnicities for guy and lady; split-screen showing sleeping twin babies and three smiling women with pink-highlighted spelling transformation 'baby -> babies' and 'lady -> ladies'; photo of two mothers with two babies; clip of grandfather buttoning boy's shirt with speech bubbles; older woman holding Chihuahua; animated old lady with walker and speech bubble.",
+      "teachingMoves": [
+        "Introduces new words by pairing full sentences with already-known synonyms ('man' -> 'guy', 'woman' -> 'lady') using color-highlighted text",
+        "Isolates each new word and repeats it twice",
+        "Broadens meaning with diverse visual exemplars across age and race",
+        "Explicitly contrasts singular and plural spelling (-y -> -ies) using pink letter highlighting",
+        "Contextualizes words in playful voiced speech bubbles"
+      ]
+    },
+    {
+      "start": "01:48",
+      "end": "02:53",
+      "name": "Clothing Vocabulary: Dress and Dresses",
+      "purpose": "Introduce 'dress' and its plural 'dresses', demonstrate usage with adjectives and 'have'/'need', and add a humorous negative contrast with a Scottish kilt.",
+      "language": [
+        "What's this?",
+        "This is a dress.",
+        "dress",
+        "dresses",
+        "Dresses are for girls and women.",
+        "an old dress",
+        "This lady has a red dress.",
+        "These two girls have socks and shoes and dresses.",
+        "Hmmm, I need a little black dress.",
+        "Ha! You have a dress!",
+        "This is not a dress."
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is a dress.",
+        "Dress. Dress. Dress.",
+        "Dresses. Dresses.",
+        "Dresses are for girls and women.",
+        "An old dress. An old dress.",
+        "This lady has a red dress.",
+        "These two girls have socks and shoes and dresses.",
+        "Hmmm, I need a little black dress.",
+        "Ha! You have a dress!",
+        "This is not a dress."
+      ],
+      "visuals": "Beth holding her hand under a floating blue dress icon with text 'dress'; graphic of five varied dresses labeled 'dresses'; woman browsing a clothing rack; historical Elizabethan gown on stone background ('an old dress'); woman in red dress in poppy field; two little girls swinging feet in dresses, socks, and shoes; woman in green shirt thinking with thought bubble and floating black dress graphic; comic composite of a Scottish warrior in a kilt and a laughing man pointing with speech bubbles ('not' italicized).",
+      "teachingMoves": [
+        "Elicits item with 'What's this?' and models 'This is a dress' before drilling 'dress' three times",
+        "Shows singular-to-plural shift ('dress' -> 'dresses') visually and orally",
+        "States general truth with generic plural ('Dresses are for girls and women')",
+        "Contrasts 'an old dress' and models 'have' vs. 'need'",
+        "Uses humor (man in a kilt) to practice negative 'This is not a dress'"
+      ]
+    },
+    {
+      "start": "02:53",
+      "end": "05:34",
+      "name": "Color Focus: White (Categories, White House, US Flag, Me Too)",
+      "purpose": "Introduce the color 'white' after reviewing 'black', 'blue', and 'red'; categorize white items; contrast 'a white house' vs. 'the White House'; teach flag/star vocabulary and numbers (50); and model 'does too' / 'Me too!'.",
+      "language": [
+        "black",
+        "blue",
+        "red",
+        "white",
+        "white animals",
+        "white food",
+        "white things",
+        "a large white bird",
+        "This guy and this lady have white shoes, and the lady has a white dress.",
+        "white dresses",
+        "What things are white?",
+        "Milk is white.",
+        "Many eggs are white.",
+        "Many socks and shoes are white too.",
+        "And many houses are white.",
+        "a white house",
+        "the White House",
+        "the red, white and blue",
+        "lots of white stars",
+        "how many stars?",
+        "fifty stars",
+        "50 for fifty states",
+        "This girl has a white dress.",
+        "This girl does too.",
+        "I have a white dress.",
+        "Me too!",
+        "I have a white dress, and a black dress, and two blue dresses."
+      ],
+      "exactUtterances": [
+        "Black, blue, red, white. White.",
+        "White.",
+        "White animals. White animals.",
+        "White food. White food.",
+        "White things. White things.",
+        "A large white bird.",
+        "This guy and this lady have white shoes, and the lady has a white dress.",
+        "These are white dresses. White dresses.",
+        "What things are white? Hmm...",
+        "Milk is white.",
+        "Many eggs are white.",
+        "Many socks and shoes are white too.",
+        "And many houses are white.",
+        "A white house. A white house.",
+        "This is the White House. The White House.",
+        "A white house, and the White House. The White House.",
+        "The red, white and blue. The red, white and blue.",
+        "Lots of white stars.",
+        "How many stars? Fifty stars. Fifty stars. For fifty states. Fifty stars for fifty states.",
+        "This girl has a white dress. This girl does too.",
+        "I have a white dress.",
+        "Me too!",
+        "I have a white dress, and a black dress, and two blue dresses."
+      ],
+      "visuals": "Wooden background with four paint circles ('black', 'blue', 'red', 'white'); paint roller painting a wall white; collage slides for 'white animals', 'white food', 'white things'; flying white egret; couple's white shoes and dress; rack of white wedding dresses; Beth thinking and gesturing at floating icons ('milk', 'eggs', 'socks & shoes', 'houses'); photos contrasting two regular white houses with two views of the White House; waving U.S. flag with purple arrow pointing to stars and animated U.S. map showing 50 states; split-screen of two women in white dresses with arrows and speech bubbles; Beth in front of her real closet holding white, black, and blue dresses on hangers.",
+      "teachingMoves": [
+        "Anchors new color 'white' beside three previously learned colors",
+        "Groups vocabulary conceptually into animals, food, and things",
+        "Presents a reflective brainstorming question ('What things are white?') using review nouns and 'many'",
+        "Explicitly contrasts indefinite 'a white house' with proper definite 'the White House'",
+        "Integrates cultural knowledge (US flag, 50 stars, 50 states) with a counting check",
+        "Models agreement structures ('does too', 'Me too!') and first-person realia demonstration at her closet"
+      ]
+    },
+    {
+      "start": "05:34",
+      "end": "07:42",
+      "name": "Black-and-White Combinations, Horses with Naomi, and Store Dialogue",
+      "purpose": "Teach the compound color phrase 'black-and-white' / 'black and white', apply color descriptions to real-life horses with daughter Naomi, and review dress/color requests in a clothing store conversation.",
+      "language": [
+        "black and white",
+        "a black-and-white dog",
+        "a black-and-white bird",
+        "Zebras are black-and-white too!",
+        "black people",
+        "white people",
+        "an old black-and-white photograph",
+        "an old black-and-white movie",
+        "Me and a black horse.",
+        "Me and a big old black horse.",
+        "Me and a black-and-white horse.",
+        "Naomi, this is a horse.",
+        "This horse is black.",
+        "Hi, horse!",
+        "This horse is white and black.",
+        "Hi, I need a new dress.",
+        "Sure, we have this white dress here.",
+        "Yeah but, I already have a white dress.",
+        "I don't need two white dresses.",
+        "Do you have any blue dresses?"
+      ],
+      "exactUtterances": [
+        "Black and white.",
+        "A black-and-white dog.",
+        "A black-and-white bird.",
+        "Zebras are black-and-white too!",
+        "Black people, white people.",
+        "This is an old black-and-white photograph. An old black-and-white photograph.",
+        "And this is an old black-and-white movie. An old black-and-white movie.",
+        "Me and a black horse.",
+        "Me and a big old black horse.",
+        "Me and a black-and-white horse. Me and a black-and-white horse.",
+        "Naomi, this is a horse. This is a horse. This horse is black. This horse is black.",
+        "Hi, horse! This horse is white and black. White and black. Black and white.",
+        "Hi, I need a new dress.",
+        "Sure, we have this white dress here.",
+        "Yeah but, I already have a white dress. I don't need two white dresses. Do you have any blue dresses?"
+      ],
+      "visuals": "Black-and-white checkered floor; puppy, magpie, and zebra clips; split photo of two smiling families labeled 'black people' and 'white people'; Beth holding a black-and-white portrait and pointing to a black-and-white movie clip; outdoor clips of Beth petting a solid black horse and a black-and-white pinto horse, then holding toddler Naomi while pointing out colors on both horses; three-frame boutique dialogue with speech bubbles.",
+      "teachingMoves": [
+        "Combines two colors into hyphenated compound adjective 'black-and-white'",
+        "Extends compound modifier to media nouns ('photograph', 'movie') and reviews 'old'",
+        "Transitions to authentic family footage with Naomi to reinforce 'horse', 'black', and 'white and black' naturally",
+        "Recycles 'need', 'have', 'don't need', 'any', and dress colors in a realistic shopping dialogue"
+      ]
+    },
+    {
+      "start": "07:42",
+      "end": "09:05",
+      "name": "Color Focus: Yellow",
+      "purpose": "Introduce the color 'yellow' through paint visuals, categorized collages, clothing, a humorous singing fish, and Naomi playing with a ball.",
+      "language": [
+        "white",
+        "yellow",
+        "yellow animals",
+        "yellow food",
+        "yellow things",
+        "This kid has yellow shoes.",
+        "This girl has a yellow dress.",
+        "This girl does too.",
+        "I have a yellow dress.",
+        "Me too!",
+        "I'm a yellow fish.",
+        "This lady has black-and-white shoes and yellow socks.",
+        "Naomi and a yellow ball."
+      ],
+      "exactUtterances": [
+        "White, yellow. Yellow. Yellow.",
+        "Yellow. Yellow.",
+        "Yellow animals.",
+        "Yellow food.",
+        "Yellow things.",
+        "This kid has yellow shoes.",
+        "This girl has a yellow dress. This girl does too.",
+        "I have a yellow dress.",
+        "Me too!",
+        "Doo doo doo doo doo doo... I'm a yellow fish. I'm a yellow fish. Doo doo doo doo doo.",
+        "This lady has black-and-white shoes and yellow socks.",
+        "Naomi and a yellow ball. Naomi and a yellow ball."
+      ],
+      "visuals": "Color circle display adding yellow next to black, blue, red, white; rolling yellow paint and stirring yellow paint can; collages for 'yellow animals', 'yellow food', 'yellow things'; child putting on yellow clogs; split-screen of two women in yellow dresses with speech bubbles; yellow boxfish swimming with speech bubble; woman jumping rope in yellow socks and black-and-white sneakers; Naomi playing tetherball with a yellow ball.",
+      "teachingMoves": [
+        "Mirrors the exact structure used for 'white' (paint circles -> paint clips -> animals/food/things collages -> sentences)",
+        "Reuses the two-girl 'I have... / Me too!' pattern to cement 'yellow dress'",
+        "Adds humor via a singing cartoon-voiced fish clip",
+        "Combines previous colors ('black-and-white shoes and yellow socks') and family footage"
+      ]
+    },
+    {
+      "start": "09:06",
+      "end": "12:40",
+      "name": "Vocabulary: Flower and Flowers (Counting, Giving, and Dresses)",
+      "purpose": "Introduce 'flower' and 'flowers', contrast singular vs. plural forms with colors, practice counting and comprehension with Naomi, model flower-giving dialogues, and review dress colors.",
+      "language": [
+        "What are these?",
+        "These are flowers.",
+        "flowers",
+        "one flower",
+        "many flowers",
+        "This lady has blue flowers.",
+        "a red flower",
+        "a white flower",
+        "a yellow flower",
+        "red flowers",
+        "white flowers",
+        "lots and lots of yellow flowers",
+        "This little old lady has white flowers and one red flower.",
+        "This guy has yellow flowers.",
+        "This girl has a yellow dress and yellow flowers.",
+        "How many are there? Can you count the blue flowers?",
+        "one, two, three, four",
+        "You have two flowers! a blue flower and a yellow flower!",
+        "Naomi has two flowers!",
+        "Where's your yellow flower?",
+        "Where's your blue flower?",
+        "Here are flowers for you!",
+        "Thank you!",
+        "These flowers are for you!",
+        "Thank you for the flowers!",
+        "Naomi has a blue dress",
+        "Naomi has a yellow dress too",
+        "Naomi has a white dress",
+        "a white dress with flowers",
+        "Naomi has a white dress with flowers",
+        "Naomi has a red dress with yellow flowers too"
+      ],
+      "exactUtterances": [
+        "What are these?",
+        "These are flowers. Flowers. Flowers.",
+        "One flower. Many flowers. Flowers.",
+        "Flowers. Flowers. Flowers. Flowers. Flowers.",
+        "This lady has blue flowers. This lady has blue flowers.",
+        "A red flower. A white flower. A yellow flower.",
+        "Red flowers. White flowers. Lots and lots of yellow flowers.",
+        "This little old lady has white flowers and one red flower.",
+        "This guy has yellow flowers.",
+        "This girl has a yellow dress and yellow flowers.",
+        "How many are there? Can you count the blue flowers? One, two, three, four! Good job!",
+        "You have two flowers! A blue flower and a yellow flower! Naomi has two flowers! Where's your yellow flower? Yeah! Where's your blue flower? Yeah! That's your blue flower!",
+        "Here are flowers for you!",
+        "Thank you!",
+        "These flowers are for you!",
+        "Oh, thank you! Thank you for the flowers!",
+        "Naomi has a blue dress. Naomi has a yellow dress too. Naomi has a white dress. A white dress with flowers. Naomi has a white dress with flowers. Naomi has a red dress with yellow flowers too."
+      ],
+      "visuals": "Beth holding hand under red-and-white bouquet graphic, then single pink dahlia ('one flower') and multi-flower cluster ('many flowers'); vibrant clips of tulip fields, hydrangeas, and lilacs labeled 'flowers'; woman holding blue flowers; isolated flower clips contrasting single (red, white, yellow) vs. plural (tulips, cherry blossoms, sunflower field); elderly woman with cane holding white lilies-of-the-valley and one red carnation; young man holding yellow daffodils; blonde woman placing yellow tulips in vase; Naomi counting four blue hydrangeas; Beth holding Naomi with a yellow and a blue flower prompting Naomi to show each; two parent-child flower-gifting clips with speech bubbles; Naomi modeling blue, yellow, floral white, and floral red dresses against a red backdrop.",
+      "teachingMoves": [
+        "Uses plural question 'What are these?' -> 'These are flowers' before contrasting 'one flower' vs. 'many flowers'",
+        "Systematically pairs singular ('a red/white/yellow flower') against plural ('red/white/yellow flowers') with color recycling",
+        "Demonstrates interactive comprehension checks with Naomi ('Can you count...?', 'Where's your yellow/blue flower?')",
+        "Models polite social exchanges ('Here are/These flowers are for you!' -> 'Thank you for the flowers!')",
+        "Links new 'flowers' vocabulary back to 'dress' using 'with' ('a white dress with flowers')"
+      ]
+    },
+    {
+      "start": "12:40",
+      "end": "14:29",
+      "name": "Vocabulary: Tree, Treehouse, Minimal Pair Three/Tree, and Mini-Review",
+      "purpose": "Introduce 'tree', 'trees', and compound 'treehouse'; explicitly contrast pronunciation of 'three' [th] vs. 'tree' [t]; and recap the first four target nouns.",
+      "language": [
+        "What's this?",
+        "This is a tree.",
+        "tree",
+        "trees",
+        "many trees",
+        "three 3",
+        "tree",
+        "three trees",
+        "A little red house and yellow trees",
+        "This is a treehouse.",
+        "treehouse",
+        "dress",
+        "flower",
+        "tree",
+        "treehouse"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is a tree. Tree. Tree.",
+        "Tree. Tree. Tree. Tree.",
+        "Trees. Trees. Many trees.",
+        "Three, tree. Three, tree. Th-, t-. Three, tree.",
+        "Three trees. Three trees.",
+        "A little red house and yellow trees. A little red house and yellow trees.",
+        "This is a treehouse. A treehouse. Treehouse. Treehouse.",
+        "Dress, flower, tree, treehouse."
+      ],
+      "visuals": "Beth holding hand under tree graphic; clips of sunlit tree, hand touching bark, redwood forest ('trees'), aerial forest canopy ('many trees'); Beth contrasting written 'three 3' and 'tree' with tree emoji, then highlighting 'th' in red and 't' in pink; three illustrated trees labeled 'three trees'; red cabin surrounded by autumn yellow trees; POV climb up wooden ladder into a leafy treehouse and exterior shot; Beth displaying four floating icons (purple dress, red flower, tree, treehouse).",
+      "teachingMoves": [
+        "Introduces 'tree' via 'What's this?' and transitions to plural 'trees' / 'many trees'",
+        "Runs an explicit pronunciation contrast between 'three' (/θ/) and 'tree' (/t/) with color-coded onset letters, then combines them in 'three trees'",
+        "Introduces transparent compound noun 'treehouse'",
+        "Conducts a quick 4-word visual recap before moving to furniture"
+      ]
+    },
+    {
+      "start": "14:30",
+      "end": "15:54",
+      "name": "Vocabulary: Chair/Chairs and Consonant Digraphs Phonics (th, ph, sh, ch)",
+      "purpose": "Introduce 'chair' and 'chairs', teach a focused mini-lesson on consonant digraph sounds (th, ph, sh, ch), and practice counting and adjective order with chairs.",
+      "language": [
+        "What's this?",
+        "This is a chair.",
+        "chair",
+        "th [θ] [ð]",
+        "ph [f]",
+        "sh [ʃ]",
+        "ch [tʃ]",
+        "one white chair",
+        "lots of yellow chairs",
+        "lots of white chairs",
+        "an old yellow chair and a new yellow chair",
+        "One yellow chair, and how many blue chairs?",
+        "1, 2, 3, 4, 5, 6",
+        "six blue chairs"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is a chair. Chair. Chair. This is a chair.",
+        "T-h: [θ] or [ð]. P-h: [f]. S-h: [ʃ]. C-h: [tʃ], [tʃ], [tʃ].",
+        "Chair. Chair.",
+        "One white chair. One white chair.",
+        "Lots of yellow chairs.",
+        "Lots of white chairs.",
+        "An old yellow chair and a new yellow chair.",
+        "One yellow chair, and how many blue chairs? One, two, three, four, five, six. Six blue chairs."
+      ],
+      "visuals": "Beth displaying four varied chair graphics ('chair'); extreme close-up of Beth's mouth articulating sounds while digraphs and pink IPA symbols appear on screen (th [θ] [ð], ph [f], sh [ʃ], ch [tʃ]); chair graphic with purple 'ch' in 'chair'; single white chair; rows of yellow folding chairs and white plastic chairs; split photo of antique gold/yellow armchair and modern yellow armchair; 3D render of six blue chairs and one yellow chair with numbers 1 to 6 appearing sequentially on the blue chairs.",
+      "teachingMoves": [
+        "Models 'chair' across multiple styles",
+        "Pauses for a direct phonics/articulation zoom-in on four digraphs, connecting 'ch' directly to 'chair'",
+        "Contrasts singular vs. 'lots of', 'old' vs. 'new', and guides a visual counting check (1-6)"
+      ]
+    },
+    {
+      "start": "15:55",
+      "end": "17:21",
+      "name": "Vocabulary Contrast: Chair vs. Seat (Car Seat, Bicycle Seat)",
+      "purpose": "Teach 'seat' and 'seats' by explicitly contrasting them with 'chair', introduce compound nouns ('airplane seats', 'bicycle seat', 'car seat'), and contrast quantifiers 'a few' vs. 'lots of'.",
+      "language": [
+        "What's this?",
+        "Is this a chair?",
+        "No, it's not a chair.",
+        "This is a seat.",
+        "seat",
+        "the seat of a car",
+        "seats",
+        "airplane seats",
+        "lots of red seats",
+        "red seats in a movie theater",
+        "old seats in a car",
+        "A car has a few seats.",
+        "A big airplane has lots of seats.",
+        "bicycle seat",
+        "This bicycle needs a new seat.",
+        "car seat",
+        "Car seats are for babies and little kids."
+      ],
+      "exactUtterances": [
+        "What's this? Is this a chair? No, it's not a chair. This is a seat. Seat. The seat of a car. The seat of a car.",
+        "Seats. Seats.",
+        "Airplane seats. Airplane seats.",
+        "Lots of red seats. Red seats in a movie theater.",
+        "Old seats in a car.",
+        "A car has a few seats. A big airplane has lots of seats.",
+        "This is a bicycle seat. Bicycle seat. This bicycle needs a new seat.",
+        "This is a car seat. Car seats are for babies and little kids."
+      ],
+      "visuals": "Woman entering a car with red arrow pointing to driver's seat, text 'chair?' crossed out with red X, then replaced by 'seat' and 'the seat of a car'; van interior seats, airplane cabin seats, red movie theater seats, worn beige car seats; Beth with cartoon car interior ('A car has a few seats') and airplane cabin ('A big airplane has lots of seats'); close-ups of two bicycle seats and one torn leather seat; sleeping toddler in a rear car seat.",
+      "teachingMoves": [
+        "Uses deliberate semantic contrast ('Is this a chair? No, it's not a chair. This is a seat.') to prevent overgeneralization",
+        "Demonstrates broad contexts for 'seat' (car, van, airplane, movie theater, bicycle, child car seat)",
+        "Contrasts quantifiers 'a few' and 'lots of' using car vs. big airplane"
+      ]
+    },
+    {
+      "start": "17:22",
+      "end": "18:38",
+      "name": "Vocabulary: Table, Coffee Table, and Nine-Word Noun Review",
+      "purpose": "Introduce 'table' and 'coffee table', combine them with 'chair' and numbers, and review all nine nouns taught so far in Lesson 10.",
+      "language": [
+        "What's this?",
+        "This is a table.",
+        "table",
+        "a table and a chair",
+        "tables and chairs",
+        "a table and seven white chairs",
+        "a table and two yellow chairs",
+        "This is a coffee table.",
+        "coffee table",
+        "a white coffee table",
+        "dress",
+        "flower",
+        "tree",
+        "treehouse",
+        "chair",
+        "table",
+        "coffee table",
+        "seat",
+        "car seat"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is a table. Table. Table.",
+        "A table and a chair. A table and a chair.",
+        "Tables and chairs. Tables and chairs.",
+        "A table and seven white chairs.",
+        "A table and two yellow chairs.",
+        "This is a coffee table. Coffee table. This is a coffee table. A white coffee table. Coffee table.",
+        "Dress, flower, tree, treehouse, chair, table, coffee table, seat, car seat."
+      ],
+      "visuals": "Beth with wooden table graphic, then table + chair graphic; seaside cafe with tables and chairs; white dining table with seven white chairs at night; living room table with two yellow chairs; three clips with red arrows pointing to black, white, and metal/wood coffee tables; Beth displaying all nine illustrated icons around her on the white background.",
+      "teachingMoves": [
+        "Introduces 'table' and immediately pairs it with previously taught 'chair' in singular and plural",
+        "Teaches compound noun 'coffee table' with red pointing arrows across multiple styles",
+        "Consolidates all nine new nouns in a fast-paced visual and oral summary"
+      ]
+    },
+    {
+      "start": "18:39",
+      "end": "25:27",
+      "name": "Central Grammar Focus: Prepositions In and On",
+      "purpose": "Systematically teach and contrast 'in' and 'on' across spatial containment vs. surface contact, chairs (both in/on), vehicles by size (in small vs. on big), clothing inversion, idiomatic 'on the phone', and Q&A practice.",
+      "language": [
+        "in",
+        "on",
+        "people in a car",
+        "people on a car",
+        "fish in the water",
+        "a boat on the water",
+        "people in the house",
+        "people on the house",
+        "a kid in bed",
+        "a kid on a bed",
+        "Naomi is in a little house for kids.",
+        "Naomi is in the house.",
+        "Naomi is in the car on the seat.",
+        "a guy in a chair",
+        "a guy on a chair",
+        "a dog with glasses in an airplane seat",
+        "a new baby in a new car seat",
+        "coffee in a white cup",
+        "food on a table",
+        "flowers in a glass",
+        "a cup on a bicycle seat",
+        "kids in a treehouse",
+        "a little dog on a red chair",
+        "a little boy in a car seat",
+        "a girl on a bike",
+        "kids in a tree",
+        "an animal in a tree",
+        "a birdhouse in a tree",
+        "The girl is in a red dress.",
+        "The red dress is on the girl.",
+        "The man is in white shoes.",
+        "The white shoes are on the man.",
+        "A lady in a white dress on a horse.",
+        "people in a small boat",
+        "people on a big boat",
+        "a guy in a small plane",
+        "people on a big plane",
+        "I'm on the plane now",
+        "A lady in a red dress on a plane.",
+        "This guy is on the phone.",
+        "This lady is on the phone too.",
+        "Sorry, babe, I'm on the phone.",
+        "The water is in the glass and the glass is on the table.",
+        "An old table and an old chair.",
+        "What's on the table?",
+        "Food and a glass of water are on the table.",
+        "What's on the coffee table?",
+        "Two white cups and yellow flowers are on the table.",
+        "What are on these coffee tables?",
+        "two cups of coffee, and food, and flowers",
+        "This guy is in a small red boat on the water.",
+        "This girl is on the phone in a yellow chair.",
+        "We need a coffee table in here.",
+        "Yes we do!",
+        "This old lady needs a seat.",
+        "Here, have a seat!",
+        "Thank you!",
+        "We're in the house, sitting on chairs.",
+        "Naomi's on the blue chair.",
+        "Naomi is in the little house on the blue chair."
+      ],
+      "exactUtterances": [
+        "In, on. In and on.",
+        "In and on. In, on.",
+        "People in a car. People on a car.",
+        "Fish in the water. A boat on the water.",
+        "People in the house. People on the house.",
+        "A kid in bed. A kid on a bed.",
+        "Naomi's in the house. Naomi is in a little house for kids. Naomi is in the house.",
+        "Naomi is in the car, on the seat. Naomi is in the car, on the seat.",
+        "A guy in a chair, or a guy on a chair.",
+        "A dog with glasses in an airplane seat.",
+        "A new baby in a new car seat.",
+        "Coffee in a white cup. Food on a table.",
+        "Flowers in a glass. A cup on a bicycle seat.",
+        "Kids in a treehouse. A little dog on a red chair.",
+        "A little boy in a car seat. A girl on a bike.",
+        "Kids in a tree. An animal in a tree. A birdhouse in a tree.",
+        "The girl is in a red dress. The red dress is on the girl.",
+        "The man is in white shoes. The white shoes are on the man.",
+        "A lady in a white dress on a horse.",
+        "People in a small boat. People on a big boat.",
+        "A guy in a small plane. People on a big plane.",
+        "A lady in a red dress on a plane.",
+        "This guy is on the phone. This guy is on the phone. This lady is on the phone too. Sorry, babe, I'm on the phone.",
+        "The water is in the glass and the glass is on the table.",
+        "An old table and an old chair. What's on the table? Food and a glass of water are on the table.",
+        "What's on the coffee table? Two white cups and yellow flowers. Two white cups and yellow flowers are on the table.",
+        "What are on these coffee tables? Two cups of coffee, and food, and flowers.",
+        "This guy is in a small red boat on the water. This girl is on the phone in a yellow chair.",
+        "We need a coffee table in here.",
+        "Yes we do!",
+        "This old lady needs a seat.",
+        "Here, have a seat!",
+        "Thank you!",
+        "Here we are! We're in the house! We're in the house, sitting on chairs. Naomi's on the blue chair. Naomi is in the little house on the blue chair. Naomi is in the little house on the blue chair."
+      ],
+      "visuals": "Basketball inside vs. on top of a cardboard box; Beth holding hands under puppy-in-box and puppy-on-box icons; minimal-contrast video pairs (family inside car vs. friends on car roof; reef fish vs. sailboat; friends sitting in living room vs. workers shoveling snow off roof; sleeping boy under covers vs. boy jumping on bed); Naomi in wooden playhouse and inside driver's seat of car; man sitting in armchair; golden retriever wearing sunglasses in plane seat; newborn in car seat; coffee mug being stirred; dinner table; vase of tulips; white teacup balanced on brown leather bike seat; kids on treehouse deck; Frenchie puppy on red chair; toddler in car seat; girl biking; kids/monkey/birdhouse in trees; woman twirling in red dress; man tapping white sneakers; woman riding horse along beach in white dress; small rowboat vs. yacht; Cessna cockpit vs. airliner cabin; man texting 'I'm on the plane now'; woman on private jet; three phone-call clips including man holding hand up to partner; water pouring into glass on counter; rustic dining table, glass coffee table, and dome coffee tables with Q&A captions; man canoeing; woman on phone in yellow armchair; family eating noodles on couch without coffee table; young woman offering bus seat to older woman; Beth and Naomi sitting inside playhouse on blue plastic chair.",
+      "teachingMoves": [
+        "Introduces spatial core via clear visual binary (ball/dog in box vs. on box) with color-coded text (yellow 'in', blue 'on')",
+        "Drills rapid minimal-pair contrasts (car, water, house, bed) to distinguish interior/enclosure from exterior/top surface",
+        "Explicitly addresses English overlap/idioms: both 'in' and 'on' acceptable for a chair; 'in' for trees (not 'on'); 'in' for small boats/planes vs. 'on' for big boats/planes; 'on the phone'",
+        "Shows reversible perspective for clothing ('girl in a dress' <-> 'dress on the girl')",
+        "Chains multiple prepositions together in natural multi-phrase descriptions",
+        "Checks understanding with 'What's on...?' / 'What are on...?' photo prompts before concluding with real-life application inside Naomi's playhouse"
+      ]
+    },
+    {
+      "start": "25:27",
+      "end": "25:44",
+      "name": "Lesson Closing and End Screen",
+      "purpose": "Wrap up Lesson 10 and direct learners to the next lesson and playlist.",
+      "language": [
+        "Bye!"
+      ],
+      "exactUtterances": [
+        "Bye!"
+      ],
+      "visuals": "Beth waving goodbye on white background, transitioning to yellow flowers against blue sky with text 'Next lesson! Coming soon! Subscribe. Playlist of lessons.' and hand-drawn arrows.",
+      "teachingMoves": [
+        "Waves and gives friendly sign-off"
+      ]
+    }
+  ],
+  "grammarPoints": [
+    {
+      "point": "Prepositions of place and collocations: 'in' vs. 'on'",
+      "emphasis": "central",
+      "approxSecondsSpent": 407,
+      "timestamps": [
+        "18:39",
+        "18:58",
+        "19:44",
+        "20:11",
+        "21:04",
+        "21:48",
+        "22:17",
+        "22:51",
+        "23:11",
+        "24:01",
+        "24:44"
+      ],
+      "howTaught": "Introduced with minimal spatial diagrams (ball in/on box, dog in/on box), then drilled via direct minimal-pair photo/video contrasts (car, water, house, bed). She explicitly notes where both work ('in a chair' / 'on a chair'), teaches idiomatic collocations ('in a tree', 'in a small boat/plane' vs. 'on a big boat/plane', 'on the phone', 'on a horse', 'on a bike'), reverses perspective for clothing ('person in clothing' <-> 'clothing on person'), stacks 2-3 prepositions per sentence, and checks comprehension with 'What's on...?' / 'What are on...?' prompts.",
+      "formsContrasted": [
+        "in a box <-> on a box",
+        "in a car <-> on a car",
+        "in the water <-> on the water",
+        "in the house <-> on the house",
+        "in bed <-> on a bed",
+        "a guy in a chair <-> a guy on a chair",
+        "The girl is in a red dress. <-> The red dress is on the girl.",
+        "The man is in white shoes. <-> The white shoes are on the man.",
+        "in a small boat / plane <-> on a big boat / plane",
+        "What's on the table? <-> What are on these coffee tables?"
+      ],
+      "onScreenText": [
+        "in",
+        "on",
+        "people in a car / people on a car",
+        "fish in the water / a boat on the water",
+        "people in the house / people on the house",
+        "a kid in bed / a kid on a bed",
+        "Naomi is in the car on the seat.",
+        "a guy in a chair / a guy on a chair",
+        "The girl is in a red dress. / The red dress is on the girl.",
+        "The man is in white shoes. / The white shoes are on the man.",
+        "people in a small boat / people on a big boat",
+        "a guy in a small plane / people on a big plane",
+        "I'm on the plane now",
+        "This guy is on the phone.",
+        "The water is in the glass and the glass is on the table.",
+        "What's on the table?",
+        "What's on the coffee table?",
+        "What are on these coffee tables?"
+      ],
+      "allExamples": [
+        "in",
+        "on",
+        "in and on",
+        "people in a car",
+        "people on a car",
+        "fish in the water",
+        "a boat on the water",
+        "people in the house",
+        "people on the house",
+        "a kid in bed",
+        "a kid on a bed",
+        "Naomi's in the house.",
+        "Naomi is in a little house for kids.",
+        "Naomi is in the house.",
+        "Naomi is in the car, on the seat.",
+        "a guy in a chair, or a guy on a chair",
+        "a dog with glasses in an airplane seat",
+        "a new baby in a new car seat",
+        "coffee in a white cup",
+        "food on a table",
+        "flowers in a glass",
+        "a cup on a bicycle seat",
+        "kids in a treehouse",
+        "a little dog on a red chair",
+        "a little boy in a car seat",
+        "a girl on a bike",
+        "kids in a tree",
+        "an animal in a tree",
+        "a birdhouse in a tree",
+        "The girl is in a red dress. The red dress is on the girl.",
+        "The man is in white shoes. The white shoes are on the man.",
+        "A lady in a white dress on a horse.",
+        "people in a small boat",
+        "people on a big boat",
+        "a guy in a small plane",
+        "people on a big plane",
+        "I'm on the plane now",
+        "A lady in a red dress on a plane.",
+        "This guy is on the phone.",
+        "This lady is on the phone too.",
+        "Sorry, babe, I'm on the phone.",
+        "The water is in the glass and the glass is on the table.",
+        "What's on the table? Food and a glass of water are on the table.",
+        "What's on the coffee table? Two white cups and yellow flowers are on the table.",
+        "What are on these coffee tables? Two cups of coffee, and food, and flowers.",
+        "This guy is in a small red boat on the water.",
+        "This girl is on the phone in a yellow chair.",
+        "We need a coffee table in here.",
+        "We're in the house, sitting on chairs.",
+        "Naomi's on the blue chair.",
+        "Naomi is in the little house on the blue chair."
+      ],
+      "exampleCount": 51
+    },
+    {
+      "point": "Plural noun formation (-y -> -ies, -s -> -es, regular -s)",
+      "emphasis": "major",
+      "approxSecondsSpent": 145,
+      "timestamps": [
+        "01:08",
+        "02:04",
+        "09:17",
+        "10:07",
+        "13:10",
+        "15:25",
+        "16:19",
+        "17:40"
+      ],
+      "howTaught": "Explicitly taught visually for nouns ending in consonant + -y using pink color coding ('baby -> babies', 'lady -> ladies'), then reinforced systematically for every new countable noun by immediately pairing singular images/text with plural groups ('dress -> dresses', 'one flower -> many flowers', 'tree -> trees', 'one white chair -> lots of yellow chairs', 'seat -> seats', 'table -> tables').",
+      "formsContrasted": [
+        "baby -> babies",
+        "lady -> ladies",
+        "dress -> dresses",
+        "one flower <-> many flowers",
+        "a red flower <-> red flowers",
+        "a white flower <-> white flowers",
+        "a yellow flower <-> lots and lots of yellow flowers",
+        "tree <-> trees / many trees / three trees",
+        "one white chair <-> lots of yellow chairs / six blue chairs",
+        "seat <-> seats",
+        "table <-> tables"
+      ],
+      "onScreenText": [
+        "baby -> babies",
+        "lady -> ladies",
+        "Two ladies and two babies",
+        "dresses",
+        "one flower / many flowers",
+        "red flowers / white flowers / lots and lots of yellow flowers",
+        "trees / many trees / three trees",
+        "lots of yellow chairs / lots of white chairs / six blue chairs",
+        "seats",
+        "tables and chairs"
+      ],
+      "allExamples": [
+        "baby, babies",
+        "lady, ladies",
+        "Two ladies and two babies.",
+        "dresses",
+        "Dresses are for girls and women.",
+        "These two girls have socks and shoes and dresses.",
+        "These are white dresses.",
+        "one flower, many flowers",
+        "red flowers",
+        "white flowers",
+        "lots and lots of yellow flowers",
+        "trees",
+        "many trees",
+        "three trees",
+        "lots of yellow chairs",
+        "lots of white chairs",
+        "six blue chairs",
+        "seats",
+        "airplane seats",
+        "tables and chairs",
+        "a table and seven white chairs",
+        "a table and two yellow chairs"
+      ],
+      "exampleCount": 22
+    },
+    {
+      "point": "Adjective order, compound color modifiers, and noun+noun compounds",
+      "emphasis": "minor",
+      "approxSecondsSpent": 120,
+      "timestamps": [
+        "01:26",
+        "02:37",
+        "03:28",
+        "05:39",
+        "06:30",
+        "10:23",
+        "13:46",
+        "15:35",
+        "16:56",
+        "18:01"
+      ],
+      "howTaught": "Taught implicitly through abundant spoken and captioned models placing size/age/opinion before color ('little black dress', 'large white bird', 'big old black horse', 'old yellow chair', 'new yellow chair', 'small red boat'), hyphenating 'black-and-white' before nouns, and combining familiar nouns into compound nouns ('treehouse', 'coffee table', 'bicycle seat', 'car seat', 'airplane seats', 'birdhouse').",
+      "formsContrasted": [
+        "an old yellow chair <-> a new yellow chair",
+        "black and white <-> black-and-white",
+        "tree + house -> treehouse",
+        "coffee + table -> coffee table",
+        "car + seat -> car seat"
+      ],
+      "onScreenText": [
+        "a little old lady",
+        "a little black dress",
+        "a large white bird",
+        "a black-and-white dog",
+        "a black-and-white bird",
+        "an old black-and-white photograph",
+        "an old black-and-white movie",
+        "a little red house and yellow trees",
+        "treehouse",
+        "an old yellow chair and a new yellow chair",
+        "bicycle seat",
+        "car seat",
+        "coffee table",
+        "a small red boat"
+      ],
+      "allExamples": [
+        "I'm a little old lady!",
+        "a little black dress",
+        "a large white bird",
+        "a black-and-white dog",
+        "a black-and-white bird",
+        "Zebras are black-and-white too!",
+        "an old black-and-white photograph",
+        "an old black-and-white movie",
+        "Me and a big old black horse.",
+        "This little old lady has white flowers and one red flower.",
+        "a little red house and yellow trees",
+        "This is a treehouse.",
+        "an old yellow chair and a new yellow chair",
+        "This is a bicycle seat.",
+        "This is a car seat.",
+        "This is a coffee table.",
+        "a white coffee table",
+        "a new baby in a new car seat",
+        "a little boy in a car seat",
+        "a birdhouse in a tree",
+        "This guy is in a small red boat on the water."
+      ],
+      "exampleCount": 21
+    },
+    {
+      "point": "Articles (a / an vs. the) and generic bare plurals",
+      "emphasis": "minor",
+      "approxSecondsSpent": 90,
+      "timestamps": [
+        "01:30",
+        "02:12",
+        "02:19",
+        "04:16",
+        "09:56",
+        "15:35",
+        "17:15",
+        "19:47"
+      ],
+      "howTaught": "Explicitly contrasted between indefinite 'a white house' (twice, different houses) and definite proper noun 'the White House' (twice). Also models 'an' before vowel-initial adjectives/nouns ('an old...', 'an animal', 'an airplane seat') and bare plurals for general statements ('Dresses are for...', 'Car seats are for...', 'Zebras are...').",
+      "formsContrasted": [
+        "a white house <-> the White House",
+        "a little boy <-> an old guy",
+        "a new yellow chair <-> an old yellow chair",
+        "a white dress <-> Dresses are for girls and women.",
+        "a car seat <-> Car seats are for babies and little kids.",
+        "a little house for kids -> the house"
+      ],
+      "onScreenText": [
+        "a white house",
+        "the White House",
+        "an old dress",
+        "an old yellow chair and a new yellow chair",
+        "Dresses are for girls and women.",
+        "Car seats are for babies and little kids."
+      ],
+      "allExamples": [
+        "You're a little boy and I'm an old guy.",
+        "An old lady and a little dog.",
+        "Dresses are for girls and women.",
+        "an old dress",
+        "a white house",
+        "This is the White House.",
+        "a white house, and the White House",
+        "Zebras are black-and-white too!",
+        "an old black-and-white photograph",
+        "an old black-and-white movie",
+        "an old yellow chair and a new yellow chair",
+        "Car seats are for babies and little kids.",
+        "Naomi is in a little house for kids. Naomi is in the house.",
+        "an animal in a tree"
+      ],
+      "exampleCount": 14
+    },
+    {
+      "point": "Subject-verb agreement: have/has, need/needs/don't need, and is/are",
+      "emphasis": "minor",
+      "approxSecondsSpent": 110,
+      "timestamps": [
+        "00:18",
+        "02:29",
+        "03:51",
+        "05:13",
+        "07:22",
+        "11:21",
+        "16:45",
+        "17:05",
+        "23:22",
+        "24:23"
+      ],
+      "howTaught": "Modeled throughout sentence captions and dialogues: 3rd-person singular 'has'/'needs' vs. 1st/3rd-person plural 'have'/'need' and negative 'don't need'; singular 'What's on...?' vs. plural 'What are on...?' and compound subject agreement ('Food and a glass of water are on the table').",
+      "formsContrasted": [
+        "This man/lady/girl has <-> These two girls have / I have",
+        "I need / We need <-> This bicycle/old lady needs <-> I don't need",
+        "What's on the table? <-> What are on these coffee tables?",
+        "Milk is white. <-> Many eggs are white."
+      ],
+      "onScreenText": [
+        "This man has a phone and a cup of coffee.",
+        "These two girls have socks and shoes and dresses.",
+        "I have a white dress.",
+        "I need a new dress. / I don't need two white dresses.",
+        "This bicycle needs a new seat.",
+        "This old lady needs a seat.",
+        "We need a coffee table in here.",
+        "What's on the table? Food and a glass of water are on the table.",
+        "What are on these coffee tables?"
+      ],
+      "allExamples": [
+        "This man has a phone and a cup of coffee.",
+        "This woman has a glass of milk.",
+        "These two girls have socks and shoes and dresses.",
+        "I need a little black dress.",
+        "Milk is white.",
+        "Many eggs are white.",
+        "I have a white dress.",
+        "I have a white dress, and a black dress, and two blue dresses.",
+        "Hi, I need a new dress.",
+        "I already have a white dress. I don't need two white dresses.",
+        "A car has a few seats. A big airplane has lots of seats.",
+        "This bicycle needs a new seat.",
+        "What's on the table? Food and a glass of water are on the table.",
+        "Two white cups and yellow flowers are on the table.",
+        "What are on these coffee tables?",
+        "We need a coffee table in here.",
+        "This old lady needs a seat."
+      ],
+      "exampleCount": 17
+    },
+    {
+      "point": "Quantifiers (numbers 1-50, a few, many, lots of, lots and lots of, any)",
+      "emphasis": "minor",
+      "approxSecondsSpent": 75,
+      "timestamps": [
+        "00:04",
+        "04:00",
+        "04:50",
+        "07:38",
+        "09:20",
+        "10:16",
+        "13:16",
+        "15:25",
+        "16:45"
+      ],
+      "howTaught": "Taught via counting drills (1-10, 1-4 flowers, 1-6 chairs, 50 stars), paired singular vs. large-quantity contrasts ('one flower / many flowers', 'lots and lots of yellow flowers'), explicit sentence contrast ('A car has a few seats' vs. 'A big airplane has lots of seats'), and 'any' in a store question.",
+      "formsContrasted": [
+        "one flower <-> many flowers",
+        "one white chair <-> lots of yellow/white chairs",
+        "A car has a few seats. <-> A big airplane has lots of seats.",
+        "fifty stars <-> fifty states"
+      ],
+      "onScreenText": [
+        "one..ten",
+        "lots of white stars",
+        "50 fifty stars / 50 for fifty states",
+        "many flowers",
+        "lots and lots of yellow flowers",
+        "many trees",
+        "lots of yellow chairs / lots of white chairs",
+        "A car has a few seats. / A big airplane has lots of seats.",
+        "Do you have any blue dresses?"
+      ],
+      "allExamples": [
+        "one, two, three, four, five, six, seven, eight, nine, ten",
+        "Many eggs are white.",
+        "lots of white stars",
+        "fifty stars for fifty states",
+        "Do you have any blue dresses?",
+        "one flower, many flowers",
+        "lots and lots of yellow flowers",
+        "many trees",
+        "lots of yellow chairs",
+        "lots of white chairs",
+        "A car has a few seats.",
+        "A big airplane has lots of seats."
+      ],
+      "exampleCount": 12
+    },
+    {
+      "point": "Demonstratives (this/these) and negative statements (not)",
+      "emphasis": "minor",
+      "approxSecondsSpent": 40,
+      "timestamps": [
+        "01:48",
+        "02:29",
+        "02:44",
+        "09:06",
+        "11:33",
+        "12:41",
+        "14:30",
+        "15:55",
+        "17:22"
+      ],
+      "howTaught": "Contrasted in recurring object-introduction prompts ('What's this? This is a...' vs. 'What are these? These are...') and in two negative clarifications ('This is not a dress' with italicized 'not'; 'Is this a chair? No, it's not a chair.' with red X over 'chair?').",
+      "formsContrasted": [
+        "What's this? This is a... <-> What are these? These are...",
+        "This is a dress. <-> This is not a dress.",
+        "Is this a chair? <-> No, it's not a chair."
+      ],
+      "onScreenText": [
+        "This is not a dress.",
+        "These two girls have...",
+        "chair? [crossed out with red X]",
+        "These flowers are for you!"
+      ],
+      "allExamples": [
+        "What's this? This is a dress.",
+        "These two girls have socks and shoes and dresses.",
+        "This is not a dress.",
+        "What are these? These are flowers.",
+        "These flowers are for you!",
+        "What's this? This is a tree.",
+        "What's this? This is a chair.",
+        "Is this a chair? No, it's not a chair. This is a seat.",
+        "What's this? This is a table."
+      ],
+      "exampleCount": 9
+    },
+    {
+      "point": "Agreement phrases ('does too', 'Me too!') and contractions (I'm, You're, What's, Naomi's, We're, It's, don't)",
+      "emphasis": "incidental",
+      "approxSecondsSpent": 30,
+      "timestamps": [
+        "01:26",
+        "01:42",
+        "05:16",
+        "07:34",
+        "08:23",
+        "16:00",
+        "19:47",
+        "24:48",
+        "24:58"
+      ],
+      "howTaught": "Modeled naturally in dialogues and captions; 'Naomi's' in speech/caption ('Naomi's in the house', 'Naomi's on the blue chair') alternates directly with full form ('Naomi is in the house', 'Naomi is in the little house...').",
+      "formsContrasted": [
+        "Naomi's in the house. <-> Naomi is in the house.",
+        "Naomi's on the blue chair. <-> Naomi is in the little house on the blue chair.",
+        "This girl has... This girl does too. <-> I have... / Me too!"
+      ],
+      "onScreenText": [
+        "You're a little boy and I'm an old guy.",
+        "I'm a little old lady!",
+        "I have a white dress. / Me too!",
+        "I don't need two white dresses.",
+        "I have a yellow dress. / Me too!",
+        "I'm a yellow fish.",
+        "I'm on the plane now",
+        "Sorry, babe, I'm on the phone.",
+        "Naomi's on the blue chair."
+      ],
+      "allExamples": [
+        "You're a little boy, and I'm an old guy.",
+        "I'm a little old lady!",
+        "This girl has a white dress. This girl does too.",
+        "I have a white dress. / Me too!",
+        "I don't need two white dresses.",
+        "This girl has a yellow dress. This girl does too.",
+        "I have a yellow dress. / Me too!",
+        "I'm a yellow fish.",
+        "No, it's not a chair.",
+        "Naomi's in the house. Naomi is in the house.",
+        "I'm on the plane now",
+        "Sorry, babe, I'm on the phone.",
+        "We're in the house!",
+        "Naomi's on the blue chair."
+      ],
+      "exampleCount": 14
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "guy",
+      "firstAt": "00:24",
+      "howShown": "Blue-highlighted word swap from 'man' in sentence, followed by isolated caption and diverse men's portraits",
+      "timesSaid": 15,
+      "newOrReview": "new"
+    },
+    {
+      "word": "lady / ladies",
+      "firstAt": "00:42",
+      "howShown": "Pink-highlighted word swap from 'woman', isolated caption, diverse women's portraits, and -y to -ies plural chart",
+      "timesSaid": 22,
+      "newOrReview": "new"
+    },
+    {
+      "word": "baby / babies",
+      "firstAt": "01:08",
+      "howShown": "Split-screen photo of twin babies with pink -y -> -ies spelling rule and photo of two babies with mothers",
+      "timesSaid": 3,
+      "newOrReview": "review"
+    },
+    {
+      "word": "dress / dresses",
+      "firstAt": "01:51",
+      "howShown": "Beth holding hand under blue dress icon, multi-dress graphic, clothing rack, historical dress, red/black/white/yellow dresses, and kilt joke",
+      "timesSaid": 42,
+      "newOrReview": "new"
+    },
+    {
+      "word": "white",
+      "firstAt": "02:59",
+      "howShown": "Paint circle next to black/blue/red, paint roller, animals/food/things collages, white houses vs. White House, US flag stars, dresses, and horses",
+      "timesSaid": 70,
+      "newOrReview": "new"
+    },
+    {
+      "word": "black-and-white / black and white",
+      "firstAt": "05:35",
+      "howShown": "Checkered floor, dog, magpie, zebra, old photo, old movie clip, and pinto horse",
+      "timesSaid": 11,
+      "newOrReview": "new"
+    },
+    {
+      "word": "yellow",
+      "firstAt": "07:45",
+      "howShown": "Paint circle, rolling/stirring yellow paint, animals/food/things collages, clogs, dresses, singing fish, socks, and Naomi's ball",
+      "timesSaid": 35,
+      "newOrReview": "new"
+    },
+    {
+      "word": "flower / flowers",
+      "firstAt": "09:09",
+      "howShown": "Beth holding bouquet graphic, single vs. many flower icons, color-contrasted blossoms, Naomi counting and holding flowers, gift scenes, and floral dresses",
+      "timesSaid": 43,
+      "newOrReview": "new"
+    },
+    {
+      "word": "tree / trees",
+      "firstAt": "12:44",
+      "howShown": "Beth holding tree icon, forest/bark videos, pronunciation minimal pair 'three 3 / tree', and yellow trees by red house",
+      "timesSaid": 22,
+      "newOrReview": "new"
+    },
+    {
+      "word": "treehouse",
+      "firstAt": "14:03",
+      "howShown": "POV climb up ladder into wooden treehouse, exterior view, and review icon",
+      "timesSaid": 7,
+      "newOrReview": "new"
+    },
+    {
+      "word": "chair / chairs",
+      "firstAt": "14:33",
+      "howShown": "Four different chair graphics with Beth, 'ch' phonics link, white/yellow/blue chair groupings, and red/yellow armchairs",
+      "timesSaid": 33,
+      "newOrReview": "new"
+    },
+    {
+      "word": "seat / seats",
+      "firstAt": "16:06",
+      "howShown": "Red arrow in car contrasted against crossed-out 'chair?', van/airplane/movie theater seats, bicycle seat, and car seat",
+      "timesSaid": 28,
+      "newOrReview": "new"
+    },
+    {
+      "word": "bicycle seat",
+      "firstAt": "16:57",
+      "howShown": "Red arrow pointing to bike saddle, close-up of black/yellow saddle, worn saddle, and teacup on bike seat",
+      "timesSaid": 3,
+      "newOrReview": "new"
+    },
+    {
+      "word": "car seat",
+      "firstAt": "17:11",
+      "howShown": "Red arrow on child car seat with sleeping toddler, review icon, newborn in car seat, and boy in car seat",
+      "timesSaid": 5,
+      "newOrReview": "new"
+    },
+    {
+      "word": "table / tables",
+      "firstAt": "17:25",
+      "howShown": "Wooden table graphic with Beth, dining sets with 2 and 7 chairs, cafe tables, and food on rustic table",
+      "timesSaid": 25,
+      "newOrReview": "new"
+    },
+    {
+      "word": "coffee table / coffee tables",
+      "firstAt": "18:02",
+      "howShown": "Red arrows pointing to black round, white round, and rectangular coffee tables, plus Q&A slides and family sofa scene",
+      "timesSaid": 9,
+      "newOrReview": "new"
+    },
+    {
+      "word": "in",
+      "firstAt": "18:40",
+      "howShown": "Yellow-highlighted preposition in box diagrams and 30+ real-life/stock clips",
+      "timesSaid": 39,
+      "newOrReview": "new"
+    },
+    {
+      "word": "on",
+      "firstAt": "18:43",
+      "howShown": "Blue-highlighted preposition in box diagrams and 30+ real-life/stock clips including 'on the phone' and big vehicles",
+      "timesSaid": 38,
+      "newOrReview": "new"
+    },
+    {
+      "word": "one to ten",
+      "firstAt": "00:04",
+      "howShown": "Finger counting and left/right on-screen text columns at start; 1-4 flowers and 1-6 chairs counted later",
+      "timesSaid": 1,
+      "newOrReview": "review"
+    },
+    {
+      "word": "fifty",
+      "firstAt": "04:59",
+      "howShown": "On-screen '50 fifty stars' and '50 for fifty states' over US flag and US map",
+      "timesSaid": 5,
+      "newOrReview": "new"
+    },
+    {
+      "word": "stars / states",
+      "firstAt": "04:51",
+      "howShown": "Purple arrow on US flag stars and animated blue map of 50 US states",
+      "timesSaid": 7,
+      "newOrReview": "new"
+    },
+    {
+      "word": "photograph / movie",
+      "firstAt": "06:06",
+      "howShown": "Beth holding vintage photo and pointing to classic black-and-white film clip",
+      "timesSaid": 4,
+      "newOrReview": "new"
+    },
+    {
+      "word": "a few / lots of",
+      "firstAt": "15:26",
+      "howShown": "Contrasted in cartoon car ('a few seats') vs. airplane ('lots of seats') and large groups of chairs/flowers/stars",
+      "timesSaid": 7,
+      "newOrReview": "new"
+    },
+    {
+      "word": "black / blue / red",
+      "firstAt": "02:53",
+      "howShown": "Paint circles used to introduce white and yellow, then recycled across dresses, horses, flowers, chairs, seats, and boats",
+      "timesSaid": 56,
+      "newOrReview": "review"
+    }
+  ],
+  "questionAnswerPatterns": [
+    {
+      "question": "What's this?",
+      "answers": [
+        "This is a dress.",
+        "This is a tree.",
+        "This is a chair.",
+        "No, it's not a chair. This is a seat.",
+        "This is a table."
+      ],
+      "timestamps": [
+        "01:48",
+        "12:41",
+        "14:30",
+        "15:55",
+        "17:22"
+      ]
+    },
+    {
+      "question": "What are these?",
+      "answers": [
+        "These are flowers."
+      ],
+      "timestamps": [
+        "09:06"
+      ]
+    },
+    {
+      "question": "Is this a chair?",
+      "answers": [
+        "No, it's not a chair. This is a seat."
+      ],
+      "timestamps": [
+        "15:57"
+      ]
+    },
+    {
+      "question": "What things are white?",
+      "answers": [
+        "Milk is white. Many eggs are white. Many socks and shoes are white too. And many houses are white."
+      ],
+      "timestamps": [
+        "03:51"
+      ]
+    },
+    {
+      "question": "How many stars?",
+      "answers": [
+        "Fifty stars. Fifty stars for fifty states."
+      ],
+      "timestamps": [
+        "04:55"
+      ]
+    },
+    {
+      "question": "Do you have any blue dresses?",
+      "answers": [
+        "Unanswered in dialogue clip (store clerk is only shown holding a white dress)."
+      ],
+      "timestamps": [
+        "07:38"
+      ]
+    },
+    {
+      "question": "How many are there? Can you count the blue flowers?",
+      "answers": [
+        "One, two, three, four!"
+      ],
+      "timestamps": [
+        "10:45"
+      ]
+    },
+    {
+      "question": "Where's your yellow flower? / Where's your blue flower?",
+      "answers": [
+        "(Naomi holds up each requested flower) Yeah! / Yeah! That's your blue flower!"
+      ],
+      "timestamps": [
+        "11:10",
+        "11:15"
+      ]
+    },
+    {
+      "question": "One yellow chair, and how many blue chairs?",
+      "answers": [
+        "One, two, three, four, five, six. Six blue chairs."
+      ],
+      "timestamps": [
+        "15:45"
+      ]
+    },
+    {
+      "question": "What's on the table?",
+      "answers": [
+        "Food and a glass of water are on the table."
+      ],
+      "timestamps": [
+        "23:22"
+      ]
+    },
+    {
+      "question": "What's on the coffee table?",
+      "answers": [
+        "Two white cups and yellow flowers. Two white cups and yellow flowers are on the table."
+      ],
+      "timestamps": [
+        "23:33"
+      ]
+    },
+    {
+      "question": "What are on these coffee tables?",
+      "answers": [
+        "Two cups of coffee, and food, and flowers."
+      ],
+      "timestamps": [
+        "23:50"
+      ]
+    }
+  ],
+  "practiceAndChecks": [
+    {
+      "at": "00:04",
+      "prompt": "Counting 1 to 10 with fingers and on-screen words",
+      "expectedAnswer": "one, two, three, four, five, six, seven, eight, nine, ten",
+      "type": "choral counting warm-up"
+    },
+    {
+      "at": "01:48",
+      "prompt": "What's this? (pointing to blue dress icon)",
+      "expectedAnswer": "This is a dress.",
+      "type": "elicitation with pause"
+    },
+    {
+      "at": "03:51",
+      "prompt": "What things are white?",
+      "expectedAnswer": "Milk is white. Many eggs are white. Many socks and shoes are white too. Many houses are white.",
+      "type": "brainstorming check with pause"
+    },
+    {
+      "at": "04:55",
+      "prompt": "how many stars? (showing U.S. flag)",
+      "expectedAnswer": "fifty stars / 50",
+      "type": "counting/knowledge check"
+    },
+    {
+      "at": "09:06",
+      "prompt": "What are these? (showing bouquet of flowers)",
+      "expectedAnswer": "These are flowers.",
+      "type": "elicitation with pause"
+    },
+    {
+      "at": "10:45",
+      "prompt": "How many are there? Can you count the blue flowers?",
+      "expectedAnswer": "One, two, three, four!",
+      "type": "counting check"
+    },
+    {
+      "at": "11:10",
+      "prompt": "Where's your yellow flower? / Where's your blue flower?",
+      "expectedAnswer": "Identifying and holding up the yellow flower, then the blue flower",
+      "type": "TPR comprehension check (modeled by Naomi)"
+    },
+    {
+      "at": "12:41",
+      "prompt": "What's this? (showing tree icon)",
+      "expectedAnswer": "This is a tree.",
+      "type": "elicitation with pause"
+    },
+    {
+      "at": "13:21",
+      "prompt": "three vs. tree pronunciation contrast (th vs. t)",
+      "expectedAnswer": "Distinct /θ/ in 'three' vs. /t/ in 'tree'; 'three trees'",
+      "type": "minimal-pair pronunciation drill"
+    },
+    {
+      "at": "14:18",
+      "prompt": "Visual recall sequence of 4 icons (dress, flower, tree, treehouse)",
+      "expectedAnswer": "dress, flower, tree, treehouse",
+      "type": "vocabulary recap"
+    },
+    {
+      "at": "14:30",
+      "prompt": "What's this? (showing wooden chair icon)",
+      "expectedAnswer": "This is a chair.",
+      "type": "elicitation with pause"
+    },
+    {
+      "at": "14:45",
+      "prompt": "Digraph sound drill: th, ph, sh, ch -> chair",
+      "expectedAnswer": "[θ]/[ð], [f], [ʃ], [tʃ] -> chair",
+      "type": "phonics articulation drill"
+    },
+    {
+      "at": "15:45",
+      "prompt": "One yellow chair, and how many blue chairs?",
+      "expectedAnswer": "1, 2, 3, 4, 5, 6. Six blue chairs.",
+      "type": "counting check with visual numbers"
+    },
+    {
+      "at": "15:55",
+      "prompt": "What's this? Is this a chair? (red arrow on car seat)",
+      "expectedAnswer": "No, it's not a chair. This is a seat.",
+      "type": "concept discrimination check"
+    },
+    {
+      "at": "17:22",
+      "prompt": "What's this? (showing table icon)",
+      "expectedAnswer": "This is a table.",
+      "type": "elicitation with pause"
+    },
+    {
+      "at": "18:18",
+      "prompt": "Visual recall sequence of 9 icons (dress, flower, tree, treehouse, chair, table, coffee table, seat, car seat)",
+      "expectedAnswer": "dress, flower, tree, treehouse, chair, table, coffee table, seat, car seat",
+      "type": "cumulative vocabulary review"
+    },
+    {
+      "at": "23:22",
+      "prompt": "What's on the table?",
+      "expectedAnswer": "Food and a glass of water are on the table.",
+      "type": "picture description check"
+    },
+    {
+      "at": "23:33",
+      "prompt": "What's on the coffee table?",
+      "expectedAnswer": "Two white cups and yellow flowers (are on the table).",
+      "type": "picture description check"
+    },
+    {
+      "at": "23:50",
+      "prompt": "What are on these coffee tables?",
+      "expectedAnswer": "Two cups of coffee, and food, and flowers.",
+      "type": "picture description check"
+    }
+  ],
+  "reviewOfEarlierLessons": [
+    "Numbers 1-10 (00:04, 10:48, 15:48, 17:48)",
+    "People & family words: man, woman, boy, girl/girls, baby/babies, kid/kids, people (00:18-01:40, 02:12-02:35, 05:56, 18:58-21:35)",
+    "Basic adjectives: little, old, new, big, large (01:26-01:45, 02:19, 03:30, 06:32, 13:47, 15:36, 16:51, 22:23)",
+    "Previously taught colors: black, blue, red (02:53-02:58, 04:42, 05:27-05:31, 07:43, 09:56, 11:46-12:38)",
+    "Everyday objects and food/drink: phone, cup, coffee, glass, milk, water, food, eggs, socks, shoes, house/houses, bed, ball, book, box (00:19-00:48, 02:30, 03:17-04:12, 08:52, 19:19-19:40, 20:40-20:55)",
+    "Animals: dog, bird, horse, fish (01:34, 03:30, 05:40-05:47, 06:26-07:20, 08:33, 19:09, 20:22, 21:10)",
+    "Vehicles: car, bike/bicycle, boat, plane/airplane (16:12-17:15, 18:58-19:16, 21:23, 22:17-22:50)"
+  ],
+  "humorAndStory": [
+    "01:26-01:33: Grandfather buttoning a young boy's shirt says affectionately, 'You're a little boy, and I'm an old guy.'",
+    "01:41-01:47: Animated cartoon grandmother with a walker announces in a squeaky voice, 'I'm a little old lady!'",
+    "02:43-02:52: A laughing man points at a fierce Scottish warrior in a tartan kilt and shield, teasing 'Ha! You have a dress!', and the warrior sternly replies, 'This is not a dress.'",
+    "07:21-07:41: Boutique mini-story where a customer declines a white dress ('Yeah but, I already have a white dress. I don't need two white dresses.') and asks for blue dresses.",
+    "08:31-08:40: A yellow boxfish hums and sings underwater in a speech bubble: 'I'm a yellow fish.'",
+    "11:21-11:45: Two warm Mother's Day-style mini-stories where children surprise their mothers with bouquets and cards ('Here are flowers for you!' / 'These flowers are for you!' -> 'Thank you for the flowers!').",
+    "11:46-12:39: Mini fashion show of toddler Naomi twirling, jumping, and tumbling on a bed while modeling four dresses (blue, yellow, white with flowers, red with yellow flowers).",
+    "20:22-20:30: Humorous visual of a golden retriever wearing sunglasses and a flower lei sitting like a passenger in an airplane window seat ('a dog with glasses in an airplane seat').",
+    "20:57-21:03: Absurd visual pairing a white teacup and saucer balanced delicately on top of a brown leather bicycle seat ('a cup on a bicycle seat').",
+    "23:05-23:10: Man holds a stop hand up to his frustrated partner in a park while gesturing to his phone: 'Sorry, babe, I'm on the phone.'",
+    "24:23-24:31: Family happily eating bowls of noodles on a couch says, 'We need a coffee table in here.' -> 'Yes we do!'",
+    "24:32-24:43: Polite bus vignette where a young passenger stands up for a standing senior: 'Here, have a seat!' -> 'Thank you!'",
+    "24:44-25:26: Closing real-life vignette of Beth and Naomi inside a wooden playground house sitting on a blue plastic chair to recap 'in the little house on the blue chair'."
+  ],
+  "uncertain": [
+    "Exact lesson numbers in which review vocabulary (such as man, woman, old, little, black, blue, red, horse, car, boat, plane, socks, shoes, coffee, milk) were originally introduced cannot be verified from Lesson 10 alone.",
+    "Whether incidental contextual words not included in Beth's 14:18 or 18:18 icon recaps (such as 'fifty', 'stars', 'states', 'zebras', 'photograph', 'movie', 'birdhouse') are intended for active mastery or passive exposure in this curriculum.",
+    "The title of the old black-and-white movie clip shown at 06:14-06:24 is not named on screen or in audio."
+  ]
+}

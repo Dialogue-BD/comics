@@ -1,552 +1,2259 @@
 {
   "lessonId": "L09",
   "youtubeId": "QjB-2MyWMmA",
-  "model": "gemini-3.5-flash-lite",
-  "fps": 0.2,
-  "directedAt": "2026-12-07T16:12:53Z",
-  "lessonSummary": "Lesson 9 introduces pronouns you and you are, modal-like verb need, adverb too, along with everyday items like socks, shoes, milk, and black coffee.",
+  "model": "gemini-4-hydrogen",
+  "fps": 1.0,
+  "directedAt": "2026-12-08T08:34:46Z",
+  "lessonSummary": "Lesson 9 introduces the number nine, drinks (milk, black coffee), footwear (shoes, socks), pronouns and contractions (you, you're, we're), the additive word 'too', negative statements with 'don't' and 'doesn't', and the verb 'need', all delivered with Maya's playful, expressive Comprehension-Led pacing and TPR gestures.",
   "usageMetadata": {
-    "initial_input_tokens": 51357,
     "input_tokens_by_modality": [
       {
         "modality": "text",
-        "tokens": 4541
+        "tokens": 24089
       },
       {
         "modality": "video",
-        "tokens": 46816
+        "tokens": 123822
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 24524
       }
     ],
     "total_cached_tokens": 0,
-    "total_input_tokens": 51357,
-    "total_output_tokens": 4988,
-    "total_thought_tokens": 0,
-    "total_tokens": 56345,
-    "total_tool_use_tokens": 0
+    "total_input_tokens": 147911,
+    "total_output_tokens": 24524,
+    "total_thought_tokens": 1602,
+    "total_tokens": 174037,
+    "total_tool_use_tokens": 0,
+    "initial_input_tokens": 147911
   },
-  "estimatedUsd": 0.02788,
+  "estimatedUsd": 0.41781,
   "clips": {
     "L09_s0_title": {
       "id": "L09_s0_title",
       "role": "title",
       "slideIdx": 0,
-      "spoken": "Hi! I am Maya... and YOU! <short pause> You! Today we learn: you, you are, need, too, socks, and shoes!",
-      "displayText": "Hi! I’m Maya... and YOU! You! Today we learn: you, you’re, need, too, socks, and shoes!",
-      "style": "Warm and enthusiastic greeting with bright pitch on Maya and strong pointing emphasis on YOU.",
-      "actingNotes": "00:07 — waves warmly to the camera, tilts head with a bright smile, points forward invitingly on YOU."
+      "spoken": "Lesson nine. <short pause> Lesson nine. <short pause> Hi! I'm Maya.",
+      "displayText": "Lesson nine. Lesson nine. Hi! I'm Maya.",
+      "style": "Warm, bright, and welcoming with an upbeat rising inflection on the greeting and clear pacing on the lesson number.",
+      "actingNotes": "00:00 — holds up nine fingers with a big welcoming smile, repeats the title clearly, then waves warmly to the camera."
     },
     "L09_s1_i0": {
       "id": "L09_s1_i0",
-      "role": "contrast_item",
+      "role": "intro_item",
       "slideIdx": 1,
-      "spoken": "I, I AM. <short pause> I am a person.",
-      "displayText": "I, I’m. I'm a person.",
-      "style": "Clear, grounded, self-referential tone tapping her chest.",
-      "actingNotes": "12:10 — taps chest gently on I AM with a warm, steady gaze."
+      "spoken": "Lesson nine. <short pause> One, two, three, four, five, six, seven, eight, nine.",
+      "displayText": "Lesson nine. One, two, three, four, five, six, seven, eight, nine.",
+      "style": "Steady, rhythmic counting cadence, stepping slightly upward in pitch on each number before landing firmly on nine.",
+      "actingNotes": "00:01 — counts upward clearly on fingers, giving a clean beat between each number."
     },
     "L09_s1_i1": {
       "id": "L09_s1_i1",
-      "role": "contrast_item",
+      "role": "intro_item",
       "slideIdx": 1,
-      "spoken": "YOU, YOU ARE. <short pause> You are a person TOO!",
-      "displayText": "YOU, YOU’RE. You're a person TOO!",
-      "style": "Energetic, engaging projection with emphasis on YOU and TOO.",
-      "actingNotes": "12:20 — points directly forward at the viewer with an open hand, brightening voice on TOO."
+      "spoken": "These are blue eggs. <short pause> How many blue eggs? <short pause> One, two, three, four, five, six, seven. <short pause> SEVEN blue eggs.",
+      "displayText": "These are blue eggs. How many blue eggs? One, two, three, four, five, six, seven. Seven blue eggs.",
+      "style": "Curious rising question pitch on 'How many', then crisp rhythmic counting that lands happily on the final total.",
+      "actingNotes": "00:10 — pauses over the bowl of patterned blue eggs, counts each one cleanly as numbers appear, and stresses 'seven'."
+    },
+    "L09_s1_i2": {
+      "id": "L09_s1_i2",
+      "role": "intro_item",
+      "slideIdx": 1,
+      "spoken": "Lily has two eggs. <short pause> One egg is blue, <short pause> and one egg is red. <short pause> Lily has one BLUE egg and one RED egg.",
+      "displayText": "Lily has two eggs. One egg is blue, and one egg is red. Lily has one blue egg and one red egg.",
+      "style": "Gentle, affectionate storytelling tone with clear color contrast stress on 'blue' and 'red'.",
+      "actingNotes": "00:26 — warm, tender voice matching the toddler holding two bright plastic eggs in the yard."
     },
     "L09_s2_i0": {
       "id": "L09_s2_i0",
       "role": "intro_item",
       "slideIdx": 2,
-      "spoken": "sock <short pause> or socks",
-      "displayText": "sock or socks",
-      "style": "Friendly, instructional tone with a clear contrast between singular and plural.",
-      "actingNotes": "05:58 — holds up one sock then two, smiling with crisp articulation."
+      "spoken": "This is an OLD man. <short pause> Old man. <short pause> Old man.",
+      "displayText": "This is an old man. Old man. Old man.",
+      "style": "Lowered, gentle descriptive tone with deliberate pacing and mild stress on 'old'.",
+      "actingNotes": "00:44 — calm, measured delivery over the close-up portrait, repeating the phrase cleanly for retention."
     },
     "L09_s2_i1": {
       "id": "L09_s2_i1",
       "role": "intro_item",
       "slideIdx": 2,
-      "spoken": "shoe <short pause> or shoes",
-      "displayText": "shoe or shoes",
-      "style": "Upbeat, descriptive tone highlighting footwear vocabulary.",
-      "actingNotes": "03:55 — lifts brown leather shoes, pointing to them with an encouraging nod."
+      "spoken": "Old woman. <short pause> Old woman.",
+      "displayText": "Old woman. Old woman.",
+      "style": "Warm, respectful, and unhurried with soft downward cadence at the end of each phrase.",
+      "actingNotes": "00:53 — steady, gentle repetition while the older woman rests her hand on her cane."
     },
-    "L09_s3_main": {
-      "id": "L09_s3_main",
-      "role": "scene",
+    "L09_s2_i2": {
+      "id": "L09_s2_i2",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Old people and NEW computers. <short pause> Old people and new computers.",
+      "displayText": "Old people and new computers. Old people and new computers.",
+      "style": "Bright and lightly contrasted, giving 'new' a subtle lift against 'old'.",
+      "actingNotes": "01:01 — clear phrase grouping between the group of seniors and their bright laptops."
+    },
+    "L09_s3_i0": {
+      "id": "L09_s3_i0",
+      "role": "intro_item",
       "slideIdx": 3,
-      "spoken": "Do you have shoes? <short pause> Wait, <short pause> you NEED socks and shoes! <short pause> I need water! <short pause> A baby needs milk! <short pause> You need food and water!",
-      "displayText": "Do you have shoes? Wait, you NEED socks and shoes! I need water! A baby needs milk! You need food and water!",
-      "style": "Expressive storytelling tone with emphasis on NEED and varied dramatic pauses.",
-      "actingNotes": "15:15 — gestures earnestly toward chest with both hands on NEED, switching expressions for baby and water."
+      "spoken": "I drink LOTS of coffee! <short pause> I drink lots of coffee.",
+      "displayText": "I drink lots of coffee! I drink lots of coffee.",
+      "style": "Enthusiastic and cheerful on the exclamation, followed by a relaxed, natural repeat.",
+      "actingNotes": "01:12 — upbeat male-style energy miming pouring and sipping coffee happily."
     },
-    "L09_s4_i0": {
-      "id": "L09_s4_i0",
-      "role": "contrast_item",
+    "L09_s3_i1": {
+      "id": "L09_s3_i1",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "Lily has a little glass. <short pause> Lily has a little glass.",
+      "displayText": "Lily has a little glass. Lily has a little glass.",
+      "style": "Sweet, light, and delicate, softening pitch slightly on 'little'.",
+      "actingNotes": "01:21 — gentle, smiling delivery as the toddler takes a small sip at the table."
+    },
+    "L09_s4_ln0": {
+      "id": "L09_s4_ln0",
+      "role": "story_line",
       "slideIdx": 4,
-      "spoken": "milk",
-      "displayText": "milk",
-      "style": "Soft, creamy vocal texture with warm rising inflection.",
-      "actingNotes": "01:50 — points to a glass of milk with a gentle, inviting smile."
+      "spoken": "This cat has a cup of coffee.",
+      "displayText": "This cat has a cup of coffee.",
+      "style": "Matter-of-fact yet faintly amused storytelling setup.",
+      "actingNotes": "01:30 — straightforward, slightly playful setup over the cat wearing a shirt and tie."
     },
-    "L09_s4_i1": {
-      "id": "L09_s4_i1",
-      "role": "contrast_item",
+    "L09_s4_ln1": {
+      "id": "L09_s4_ln1",
+      "role": "story_line",
       "slideIdx": 4,
-      "spoken": "black coffee",
-      "displayText": "black coffee",
-      "style": "Crisp, distinct pronunciation emphasizing black.",
-      "actingNotes": "02:50 — points down at a cup of dark coffee with a knowing nod."
+      "spoken": "What? Cats don't drink coffee.",
+      "displayText": "What? Cats don't drink coffee.",
+      "style": "Puzzled, skeptical tone with a sharp upward inflection on 'What?' and firm disbelief.",
+      "actingNotes": "01:34 — quizzical, deadpan reaction questioning the absurdity of a coffee-drinking cat."
     },
-    "L09_s5_q0": {
-      "id": "L09_s5_q0",
-      "role": "quiz_prompt",
-      "slideIdx": 5,
-      "spoken": "Where is the shoe?",
-      "displayText": "Where's the shoe?",
-      "style": "Inquisitive, playful tone with rising pitch.",
-      "actingNotes": "04:00 — tilts head with a curious expression, palms up."
-    },
-    "L09_s5_ok0": {
-      "id": "L09_s5_ok0",
-      "role": "quiz_hit",
-      "slideIdx": 5,
-      "spoken": "Here! <short pause> shoe! <short pause> Good job!",
-      "displayText": "Here! shoe! Good job!",
-      "style": "Triumphant, cheerful praise with bright energy.",
-      "actingNotes": "04:02 — points brightly to the screen with an approving nod."
-    },
-    "L09_s5_tap0": {
-      "id": "L09_s5_tap0",
-      "role": "quiz_tap",
-      "slideIdx": 5,
-      "spoken": "That is shoe.",
-      "displayText": "That's shoe.",
-      "style": "Affirming, clear instructional statement.",
-      "actingNotes": "04:05 — gestures toward the correct image with a satisfied smile."
+    "L09_s4_ln2": {
+      "id": "L09_s4_ln2",
+      "role": "story_line",
+      "slideIdx": 4,
+      "spoken": "This cat does!",
+      "displayText": "This cat does!",
+      "style": "Cheeky, amused, and emphatic, with a light chuckle leading into a punchy stress on 'this'.",
+      "actingNotes": "01:39 — playful comeback pointing cheerfully right back at the cat."
     },
     "L09_s5_i0": {
       "id": "L09_s5_i0",
       "role": "intro_item",
       "slideIdx": 5,
-      "spoken": "shoe",
-      "displayText": "shoe",
-      "style": "Clear, isolated vocabulary pronunciation.",
-      "actingNotes": "04:08 — holds up a single shoe clearly."
-    },
-    "L09_s5_q1": {
-      "id": "L09_s5_q1",
-      "role": "quiz_prompt",
-      "slideIdx": 5,
-      "spoken": "Where are the two shoes?",
-      "displayText": "Where are the two shoes?",
-      "style": "Curious, searching tone emphasizing two.",
-      "actingNotes": "05:23 — holds up two fingers with an inquiring look."
-    },
-    "L09_s5_ok1": {
-      "id": "L09_s5_ok1",
-      "role": "quiz_hit",
-      "slideIdx": 5,
-      "spoken": "Here! <short pause> two shoes! <short pause> Good job!",
-      "displayText": "Here! two shoes! Good job!",
-      "style": "Enthusiastic and rewarding affirmation.",
-      "actingNotes": "05:25 — beams with a bright smile and approving nod."
-    },
-    "L09_s5_tap1": {
-      "id": "L09_s5_tap1",
-      "role": "quiz_tap",
-      "slideIdx": 5,
-      "spoken": "That is two shoes.",
-      "displayText": "That's two shoes.",
-      "style": "Calm, educational confirmation.",
-      "actingNotes": "05:27 — points smoothly to the dual shoes."
+      "spoken": "What's this? <long pause> This is MILK. <short pause> Milk. <short pause> Milk.",
+      "displayText": "What's this? This is milk. Milk. Milk.",
+      "style": "Curiously stretched question pitch on 'What's this?', pausing to let the learner guess before a bright, clear reveal.",
+      "actingNotes": "01:45 — rising curiosity over the pouring bucket, pausing clearly before naming 'milk' three times."
     },
     "L09_s5_i1": {
       "id": "L09_s5_i1",
       "role": "intro_item",
       "slideIdx": 5,
-      "spoken": "two shoes",
-      "displayText": "two shoes",
-      "style": "Rhythmic, crisp counting tone.",
-      "actingNotes": "05:29 — presents both shoes side by side."
-    },
-    "L09_s5_q2": {
-      "id": "L09_s5_q2",
-      "role": "quiz_prompt",
-      "slideIdx": 5,
-      "spoken": "Where is the sock?",
-      "displayText": "Where's the sock?",
-      "style": "Playful, questioning pitch contour.",
-      "actingNotes": "06:05 — gestures toward sock graphic with raised brows."
-    },
-    "L09_s5_ok2": {
-      "id": "L09_s5_ok2",
-      "role": "quiz_hit",
-      "slideIdx": 5,
-      "spoken": "Here! <short pause> sock! <short pause> Good job!",
-      "displayText": "Here! sock! Good job!",
-      "style": "Upbeat, celebratory encouragement.",
-      "actingNotes": "06:07 — claps hands lightly in praise."
-    },
-    "L09_s5_tap2": {
-      "id": "L09_s5_tap2",
-      "role": "quiz_tap",
-      "slideIdx": 5,
-      "spoken": "That is sock.",
-      "displayText": "That's sock.",
-      "style": "Clear, informative tone.",
-      "actingNotes": "06:10 — points directly to the single sock."
+      "spoken": "This is milk. <short pause> Milk. <short pause> I have a glass of milk. <short pause> I drink milk.",
+      "displayText": "This is milk. Milk. I have a glass of milk. I drink milk.",
+      "style": "Clear, inviting teacher voice with bright demonstration energy and crisp pauses between sentences.",
+      "actingNotes": "01:55 — Maya holds up a clear glass of milk, points directly to it, then mimes taking a refreshing sip."
     },
     "L09_s5_i2": {
       "id": "L09_s5_i2",
       "role": "intro_item",
       "slideIdx": 5,
-      "spoken": "sock",
-      "displayText": "sock",
-      "style": "Crisp single-word model.",
-      "actingNotes": "06:12 — holds up one colorful sock."
+      "spoken": "Milk. <short pause> Milk.",
+      "displayText": "Milk. Milk.",
+      "style": "Smooth, calm, and crisp pronunciation over the pouring sound.",
+      "actingNotes": "02:07 — clean two-beat repetition as milk pours into a tall glass."
     },
-    "L09_s5_q3": {
-      "id": "L09_s5_q3",
-      "role": "quiz_prompt",
-      "slideIdx": 5,
-      "spoken": "Where are the two socks?",
-      "displayText": "Where are the two socks?",
-      "style": "Inquiring, lively tone.",
-      "actingNotes": "06:06 — gestures toward a pair of socks with a smile."
-    },
-    "L09_s5_ok3": {
-      "id": "L09_s5_ok3",
-      "role": "quiz_hit",
-      "slideIdx": 5,
-      "spoken": "Here! <short pause> two socks! <short pause> Good job!",
-      "displayText": "Here! two socks! Good job!",
-      "style": "Joyful, validating affirmation.",
-      "actingNotes": "06:08 — nods encouragingly with bright eyes."
-    },
-    "L09_s5_tap3": {
-      "id": "L09_s5_tap3",
-      "role": "quiz_tap",
-      "slideIdx": 5,
-      "spoken": "That is two socks.",
-      "displayText": "That's two socks.",
-      "style": "Steady educational confirmation.",
-      "actingNotes": "06:11 — indicates the sock pair clearly."
-    },
-    "L09_s5_i3": {
-      "id": "L09_s5_i3",
-      "role": "intro_item",
-      "slideIdx": 5,
-      "spoken": "two socks",
-      "displayText": "two socks",
-      "style": "Clear plural vocabulary delivery.",
-      "actingNotes": "06:13 — holds up a matching pair of socks."
-    },
-    "L09_s5_q4": {
-      "id": "L09_s5_q4",
-      "role": "quiz_prompt",
-      "slideIdx": 5,
-      "spoken": "Where is the milk?",
-      "displayText": "Where's the milk?",
-      "style": "Curious, soft melodic tone.",
-      "actingNotes": "01:55 — points toward the milk glass with a gentle smile."
-    },
-    "L09_s5_ok4": {
-      "id": "L09_s5_ok4",
-      "role": "quiz_hit",
-      "slideIdx": 5,
-      "spoken": "Here! <short pause> milk! <short pause> Good job!",
-      "displayText": "Here! milk! Good job!",
-      "style": "Warm, encouraging praise.",
-      "actingNotes": "01:57 — smiles warmly and nods."
-    },
-    "L09_s5_tap4": {
-      "id": "L09_s5_tap4",
-      "role": "quiz_tap",
-      "slideIdx": 5,
-      "spoken": "That is milk.",
-      "displayText": "That's milk.",
-      "style": "Calm, instructional confirmation.",
-      "actingNotes": "02:00 — points to the white glass."
-    },
-    "L09_s5_i4": {
-      "id": "L09_s5_i4",
-      "role": "intro_item",
-      "slideIdx": 5,
-      "spoken": "milk",
-      "displayText": "milk",
-      "style": "Smooth, gentle articulation.",
-      "actingNotes": "02:02 — presents the milk container clearly."
-    },
-    "L09_s5_q5": {
-      "id": "L09_s5_q5",
-      "role": "quiz_prompt",
-      "slideIdx": 5,
-      "spoken": "Where is the black coffee?",
-      "displayText": "Where's the black coffee?",
-      "style": "Inquisitive tone emphasizing black coffee.",
-      "actingNotes": "03:28 — raises eyebrows playfully toward the coffee cup."
-    },
-    "L09_s5_ok5": {
-      "id": "L09_s5_ok5",
-      "role": "quiz_hit",
-      "slideIdx": 5,
-      "spoken": "Here! <short pause> black coffee! <short pause> Good job!",
-      "displayText": "Here! black coffee! Good job!",
-      "style": "Upbeat, satisfying affirmation.",
-      "actingNotes": "03:30 — nods with a bright, pleased smile."
-    },
-    "L09_s5_tap5": {
-      "id": "L09_s5_tap5",
-      "role": "quiz_tap",
-      "slideIdx": 5,
-      "spoken": "That is black coffee.",
-      "displayText": "That's black coffee.",
-      "style": "Clear, descriptive statement.",
-      "actingNotes": "03:33 — points to the dark cup."
-    },
-    "L09_s5_i5": {
-      "id": "L09_s5_i5",
-      "role": "intro_item",
-      "slideIdx": 5,
-      "spoken": "black coffee",
-      "displayText": "black coffee",
-      "style": "Rich, deliberate vocabulary model.",
-      "actingNotes": "03:35 — holds up the mug of dark coffee."
-    },
-    "L09_s6_main": {
-      "id": "L09_s6_main",
-      "role": "tpr",
+    "L09_s6_i0": {
+      "id": "L09_s6_i0",
+      "role": "contrast_item",
       "slideIdx": 6,
-      "spoken": "I have two shoes! <short pause> Do YOU have shoes? <short pause> Yes, you have shoes TOO! <short pause> Do we need water? <short pause> Yes, we need water!",
-      "displayText": "I have two shoes! Do YOU have shoes? Yes, you have shoes TOO! Do we need water? Yes, we need water!",
-      "style": "Lively, interactive conversational tone with dynamic emphasis on YOU and TOO.",
-      "actingNotes": "06:54 — gestures to her own feet, points outward to student, and nods vigorously on affirmation."
+      "spoken": "A GLASS of milk. <short pause> A glass of milk.",
+      "displayText": "A glass of milk. A glass of milk.",
+      "style": "Measured contrast stress on 'glass', keeping the phrase crisp and easy to echo.",
+      "actingNotes": "02:14 — emphasizes the container word clearly while the arrow points to the glass."
     },
-    "L09_s7_intro": {
-      "id": "L09_s7_intro",
-      "role": "review_intro",
-      "slideIdx": 7,
-      "spoken": "You, you are, need, too, milk, shoe, sock, black coffee! <short pause> Bye!",
-      "displayText": "You, you’re, need, too, milk, shoe, sock, black coffee! Bye!",
-      "style": "Fast-paced, cheerful wrap-up review ending with a friendly wave.",
-      "actingNotes": "20:12 — rapid-fire gestures ticking off items, concluding with a bright wave and warm smile."
+    "L09_s6_i1": {
+      "id": "L09_s6_i1",
+      "role": "contrast_item",
+      "slideIdx": 6,
+      "spoken": "A CUP of milk. <short pause> A cup of milk.",
+      "displayText": "A cup of milk. A cup of milk.",
+      "style": "Clear contrast emphasis on 'cup' to distinguish it cleanly from 'glass'.",
+      "actingNotes": "02:20 — steady, parallel cadence matching the previous glass contrast."
     },
     "L09_s7_i0": {
       "id": "L09_s7_i0",
-      "role": "review_item",
+      "role": "intro_item",
       "slideIdx": 7,
-      "spoken": "you, you are",
-      "displayText": "you, you're",
-      "style": "Clear, foundational pronoun pairing.",
-      "actingNotes": "10:08 — points forward with both hands on pronouns."
-    },
-    "L09_s7_q0": {
-      "id": "L09_s7_q0",
-      "role": "review_quiz_prompt",
-      "slideIdx": 7,
-      "spoken": "Tap: you!",
-      "displayText": "Tap: you!",
-      "style": "Direct, encouraging prompt tone.",
-      "actingNotes": "10:15 — points encouragingly to the camera."
-    },
-    "L09_s7_ok0": {
-      "id": "L09_s7_ok0",
-      "role": "review_quiz_hit",
-      "slideIdx": 7,
-      "spoken": "Here! <short pause> you! <short pause> Good job!",
-      "displayText": "Here! you! Good job!",
-      "style": "Enthusiastic and supportive praise.",
-      "actingNotes": "10:18 — smiles warmly with an approving nod."
-    },
-    "L09_s7_tap0": {
-      "id": "L09_s7_tap0",
-      "role": "review_quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That is you.",
-      "displayText": "That's you.",
-      "style": "Calm educational confirmation.",
-      "actingNotes": "10:20 — gestures smoothly toward the screen."
+      "spoken": "Who drinks milk? <long pause> Babies drink milk.",
+      "displayText": "Who drinks milk? Babies drink milk.",
+      "style": "Inquisitive shrug in the voice on 'Who drinks milk?', then softening into a tender, warm tone for 'Babies'.",
+      "actingNotes": "02:27 — Maya shrugs both palms out curiously, then softens her voice warmly as a mother holds a newborn."
     },
     "L09_s7_i1": {
       "id": "L09_s7_i1",
-      "role": "review_item",
+      "role": "intro_item",
       "slideIdx": 7,
-      "spoken": "need",
-      "displayText": "need",
-      "style": "Earnest, expressive vocabulary model.",
-      "actingNotes": "15:08 — brings hands to chest gently on need."
-    },
-    "L09_s7_q1": {
-      "id": "L09_s7_q1",
-      "role": "review_quiz_prompt",
-      "slideIdx": 7,
-      "spoken": "Where is the need?",
-      "displayText": "Where's the need?",
-      "style": "Curious, inquiring pitch contour.",
-      "actingNotes": "15:10 — tilts head with a questioning smile."
-    },
-    "L09_s7_ok1": {
-      "id": "L09_s7_ok1",
-      "role": "review_quiz_hit",
-      "slideIdx": 7,
-      "spoken": "Here! <short pause> need! <short pause> Good job!",
-      "displayText": "Here! need! Good job!",
-      "style": "Bright, rewarding affirmation.",
-      "actingNotes": "15:12 — nods cheerfully with glowing approval."
-    },
-    "L09_s7_tap1": {
-      "id": "L09_s7_tap1",
-      "role": "review_quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That is need.",
-      "displayText": "That's need.",
-      "style": "Steady instructional statement.",
-      "actingNotes": "15:14 — points to the gesture graphic."
+      "spoken": "Baby animals drink milk.",
+      "displayText": "Baby animals drink milk.",
+      "style": "Warm, gentle, and affectionate with light upward melody.",
+      "actingNotes": "02:35 — Maya smiles gently in the center frame surrounded by nursing piglets, a lamb, puppies, and kittens."
     },
     "L09_s7_i2": {
       "id": "L09_s7_i2",
-      "role": "review_item",
+      "role": "intro_item",
       "slideIdx": 7,
-      "spoken": "too, shoes",
-      "displayText": "too, shoes",
-      "style": "Upbeat vocabulary review pairing.",
-      "actingNotes": "05:23 — holds up shoes with an energetic smile."
-    },
-    "L09_s7_q2": {
-      "id": "L09_s7_q2",
-      "role": "review_quiz_prompt",
-      "slideIdx": 7,
-      "spoken": "Where are the shoes?",
-      "displayText": "Where are the shoes?",
-      "style": "Playful, questioning tone.",
-      "actingNotes": "05:25 — gestures broadly toward footwear."
-    },
-    "L09_s7_ok2": {
-      "id": "L09_s7_ok2",
-      "role": "review_quiz_hit",
-      "slideIdx": 7,
-      "spoken": "Here! <short pause> shoes! <short pause> Good job!",
-      "displayText": "Here! shoes! Good job!",
-      "style": "Enthusiastic celebratory praise.",
-      "actingNotes": "05:27 — claps lightly with a bright smile."
-    },
-    "L09_s7_tap2": {
-      "id": "L09_s7_tap2",
-      "role": "review_quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That is shoes.",
-      "displayText": "That's shoes.",
-      "style": "Clear, definitive confirmation.",
-      "actingNotes": "05:29 — points to the shoes clearly."
+      "spoken": "Kids drink milk.",
+      "displayText": "Kids drink milk.",
+      "style": "Cheerful and playful with a bright smile in the voice.",
+      "actingNotes": "02:42 — lighthearted tone as the boy gets a big milk mustache."
     },
     "L09_s7_i3": {
       "id": "L09_s7_i3",
-      "role": "review_item",
+      "role": "intro_item",
       "slideIdx": 7,
-      "spoken": "sock or socks",
-      "displayText": "sock or socks",
-      "style": "Friendly, structured vocabulary review.",
-      "actingNotes": "05:58 — displays sock graphics with an encouraging nod."
+      "spoken": "Lots of people drink milk.",
+      "displayText": "Lots of people drink milk.",
+      "style": "Open, inclusive, and concluding with a pleasant downward cadence.",
+      "actingNotes": "02:45 — Maya nods warmly while gesturing inclusively."
     },
-    "L09_s7_q3": {
-      "id": "L09_s7_q3",
-      "role": "review_quiz_prompt",
-      "slideIdx": 7,
-      "spoken": "Where is the sock?",
-      "displayText": "Where's the sock?",
-      "style": "Inquisitive, melodic pitch.",
-      "actingNotes": "06:01 — raises eyebrows with a curious look."
+    "L09_s8_f0": {
+      "id": "L09_s8_f0",
+      "role": "form_step",
+      "slideIdx": 8,
+      "spoken": "This is BLACK coffee. <short pause> Black coffee.",
+      "displayText": "This is black coffee. Black coffee.",
+      "style": "Focused, clear instructional tone highlighting 'black' as the key modifier.",
+      "actingNotes": "02:51 — crisp, deliberate introduction over the dark coffee being stirred."
     },
-    "L09_s7_ok3": {
-      "id": "L09_s7_ok3",
-      "role": "review_quiz_hit",
-      "slideIdx": 7,
-      "spoken": "Here! <short pause> sock! <short pause> Good job!",
-      "displayText": "Here! sock! Good job!",
-      "style": "Warm, rewarding affirmation.",
-      "actingNotes": "06:04 — smiles brightly and approves."
+    "L09_s8_f1": {
+      "id": "L09_s8_f1",
+      "role": "form_step",
+      "slideIdx": 8,
+      "spoken": "Black coffee has NO milk and NO sugar. <short pause> Black coffee: no milk and no sugar.",
+      "displayText": "Black coffee has no milk and no sugar. Black coffee: no milk and no sugar.",
+      "style": "Firm, rhythmic negative emphasis on 'no' each time to make the rule unmistakable.",
+      "actingNotes": "02:58 — clear contrast pauses aligned with red X marks appearing over milk and sugar."
     },
-    "L09_s7_tap3": {
-      "id": "L09_s7_tap3",
-      "role": "review_quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That is sock.",
-      "displayText": "That's sock.",
-      "style": "Calm instructional confirmation.",
-      "actingNotes": "06:06 — points to the sock image."
+    "L09_s8_f2": {
+      "id": "L09_s8_f2",
+      "role": "form_step",
+      "slideIdx": 8,
+      "spoken": "This coffee is black. <short pause> Oh! <short pause> Now it's NOT black. <short pause> Now it's not black coffee. <short pause> This is NOT black coffee.",
+      "displayText": "This coffee is black. Oh! Now it's not black. Now it's not black coffee. This is not black coffee.",
+      "style": "Starts calm, shifts into a surprised 'Oh!' as milk swirls in, then uses crisp negation stress on 'not'.",
+      "actingNotes": "03:15 — reacts right on cue as milk pours into the black coffee and lightens its color."
     },
-    "L09_s7_i4": {
-      "id": "L09_s7_i4",
-      "role": "review_item",
-      "slideIdx": 7,
-      "spoken": "milk",
-      "displayText": "milk",
-      "style": "Soft, welcoming vocabulary tone.",
-      "actingNotes": "01:50 — presents the milk visual smoothly."
+    "L09_s9_i0": {
+      "id": "L09_s9_i0",
+      "role": "contrast_item",
+      "slideIdx": 9,
+      "spoken": "This is a black CUP of coffee.",
+      "displayText": "This is a black cup of coffee.",
+      "style": "Careful word-order emphasis, leaning brightly on 'cup' to spotlight the adjective placement.",
+      "actingNotes": "03:41 — deliberate stress on 'cup' as coffee pours from a French press into a black mug."
     },
-    "L09_s7_q4": {
-      "id": "L09_s7_q4",
-      "role": "review_quiz_prompt",
-      "slideIdx": 7,
-      "spoken": "Where is the milk?",
+    "L09_s9_i1": {
+      "id": "L09_s9_i1",
+      "role": "contrast_item",
+      "slideIdx": 9,
+      "spoken": "And this is a cup of BLACK coffee.",
+      "displayText": "And this is a cup of black coffee.",
+      "style": "Clear parallel contrast, shifting the stress cleanly onto 'black' before 'coffee'.",
+      "actingNotes": "03:46 — highlights the contrast with the white mug full of black coffee."
+    },
+    "L09_s9_i2": {
+      "id": "L09_s9_i2",
+      "role": "contrast_item",
+      "slideIdx": 9,
+      "spoken": "I drink coffee, <short pause> but I DON'T drink black coffee. <short pause> I drink coffee with milk, <short pause> not black coffee.",
+      "displayText": "I drink coffee, but I don't drink black coffee. I drink coffee with milk, not black coffee.",
+      "style": "Conversational, expressive personal preference with a gentle head-shake inflection on 'don't'.",
+      "actingNotes": "03:28 — Maya holds her patterned mug, shakes her head slightly on 'don't drink black coffee', and smiles warmly."
+    },
+    "L09_s10_i0": {
+      "id": "L09_s10_i0",
+      "role": "intro_item",
+      "slideIdx": 10,
+      "spoken": "What are these? <long pause> These are SHOES. <short pause> Shoes.",
+      "displayText": "What are these? These are shoes. Shoes.",
+      "style": "Curious upward question lift, a beat of wait time, then a bright, clear reveal on 'shoes'.",
+      "actingNotes": "03:53 — Maya holds up a pair of brown loafers, points to them with an inquisitive smile, then names them."
+    },
+    "L09_s10_i1": {
+      "id": "L09_s10_i1",
+      "role": "intro_item",
+      "slideIdx": 10,
+      "spoken": "ONE shoe, <short pause> TWO shoes. <short pause> Shoes. <short pause> These are shoes.",
+      "displayText": "One shoe, two shoes. Shoes. These are shoes.",
+      "style": "Playful, rhythmic singular-to-plural contrast with clear voicing of the plural ending.",
+      "actingNotes": "04:01 — holds one shoe high in her right hand, then lifts the second in her left to show singular vs plural."
+    },
+    "L09_s11_f0": {
+      "id": "L09_s11_f0",
+      "role": "form_step",
+      "slideIdx": 11,
+      "spoken": "Sss, <short pause> sss.",
+      "displayText": "Sss, sss.",
+      "style": "Crisp, sustained voiceless hiss with bright focus on clear articulation.",
+      "actingNotes": "04:10 — close-up on Maya's mouth smiling wide while holding a crisp 's' sound."
+    },
+    "L09_s11_f1": {
+      "id": "L09_s11_f1",
+      "role": "form_step",
+      "slideIdx": 11,
+      "spoken": "Shhh, <short pause> shhh. <short pause> Sss, <short pause> shhh.",
+      "displayText": "Shhh, shhh. Sss, shhh.",
+      "style": "Soft, rounded, focused pronunciation drill contrasting sharp 's' against rounded 'sh'.",
+      "actingNotes": "04:15 — Maya pushes her lips forward for 'sh', then alternates clearly between smiling 's' and rounded 'sh'."
+    },
+    "L09_s11_f2": {
+      "id": "L09_s11_f2",
+      "role": "form_step",
+      "slideIdx": 11,
+      "spoken": "Shoe, <short pause> shoe, <short pause> shoe.",
+      "displayText": "Shoe, shoe, shoe.",
+      "style": "Slow, clean articulation focusing on the soft rounded onset and smooth vowel.",
+      "actingNotes": "04:24 — exaggerated, helpful lip rounding for beginner learners to mimic."
+    },
+    "L09_s11_f3": {
+      "id": "L09_s11_f3",
+      "role": "form_step",
+      "slideIdx": 11,
+      "spoken": "Fish. <short pause> Shoe. <short pause> Fish.",
+      "displayText": "Fish. Shoe. Fish.",
+      "style": "Clear, deliberate pronunciation contrast showing the same sound at the end and at the start.",
+      "actingNotes": "04:32 — holds the final 'sh' sound softly on 'fish' and contrasts it cleanly with 'shoe'."
+    },
+    "L09_s12_i0": {
+      "id": "L09_s12_i0",
+      "role": "intro_item",
+      "slideIdx": 12,
+      "spoken": "Shoes. <short pause> Shoes.",
+      "displayText": "Shoes. Shoes.",
+      "style": "Calm, steady, clear vocabulary reinforcement.",
+      "actingNotes": "04:41 — neutral, crisp repetition as someone reaches for gray sneakers."
+    },
+    "L09_s12_i1": {
+      "id": "L09_s12_i1",
+      "role": "intro_item",
+      "slideIdx": 12,
+      "spoken": "Shoes. <short pause> Shoes.",
+      "displayText": "Shoes. Shoes.",
+      "style": "Crisp, rhythmic two-beat naming matching the animation.",
+      "actingNotes": "04:47 — clean repetition as shoelaces tie themselves, then pink heels appear."
+    },
+    "L09_s12_i2": {
+      "id": "L09_s12_i2",
+      "role": "intro_item",
+      "slideIdx": 12,
+      "spoken": "Lots of NEW shoes. <short pause> Lots of new shoes.",
+      "displayText": "Lots of new shoes. Lots of new shoes.",
+      "style": "Bright, admiring tone with gentle lift on 'lots' and 'new'.",
+      "actingNotes": "04:58 — smooth panning energy matching the long store wall of colorful sneakers."
+    },
+    "L09_s12_i3": {
+      "id": "L09_s12_i3",
+      "role": "intro_item",
+      "slideIdx": 12,
+      "spoken": "These are RED shoes. <short pause> Red shoes.",
+      "displayText": "These are red shoes. Red shoes.",
+      "style": "Clear, lively descriptive tone stressing the color 'red'.",
+      "actingNotes": "05:05 — warm, steady pacing while bright red sneakers are laced up."
+    },
+    "L09_s12_i4": {
+      "id": "L09_s12_i4",
+      "role": "intro_item",
+      "slideIdx": 12,
+      "spoken": "New BLACK shoes. <short pause> New black shoes.",
+      "displayText": "New black shoes. New black shoes.",
+      "style": "Crisp, grounded tone giving clean emphasis to 'black'.",
+      "actingNotes": "05:11 — clear two-phrase delivery over close-up black athletic shoes."
+    },
+    "L09_s12_i5": {
+      "id": "L09_s12_i5",
+      "role": "intro_item",
+      "slideIdx": 12,
+      "spoken": "BLUE shoes. <short pause> Blue shoes.",
+      "displayText": "Blue shoes. Blue shoes.",
+      "style": "Smooth, bright, and steady with clear emphasis on 'blue'.",
+      "actingNotes": "05:17 — clean, unhurried repetition over blue high heels."
+    },
+    "L09_s13_i0": {
+      "id": "L09_s13_i0",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "BIG shoes, <short pause> SMALL shoes.",
+      "displayText": "Big shoes, small shoes.",
+      "style": "Playful size contrast: deeper, broader vocal weight on 'big', light higher pitch on 'small'.",
+      "actingNotes": "05:23 — Maya holds up huge brown shoes, then lifts tiny pink baby shoes for sharp visual contrast."
+    },
+    "L09_s13_i1": {
+      "id": "L09_s13_i1",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "These are baby shoes. <short pause> Shoes for babies.",
+      "displayText": "These are baby shoes. Shoes for babies.",
+      "style": "Soft, affectionate, and gentle, matching the tiny sneakers.",
+      "actingNotes": "05:29 — tender, warm tone as tiny canvas baby sneakers rest on a pregnant belly."
+    },
+    "L09_s13_i2": {
+      "id": "L09_s13_i2",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "This little dog has clothes <short pause> and four little shoes. <short pause> <chuckle> What? Shoes for a dog? <short pause> Poor little dog.",
+      "displayText": "This little dog has clothes and four little shoes. What? Shoes for a dog? Poor little dog.",
+      "style": "Starts sweet and descriptive, breaks into a surprised, amused 'What?', then ends with playful mock sympathy.",
+      "actingNotes": "05:37 — chuckles gently at the tiny Pomeranian in a teddy sweater and four yellow booties walking clumsily."
+    },
+    "L09_s14_i0": {
+      "id": "L09_s14_i0",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "What are these? <long pause> These are SOCKS. <short pause> Socks. <short pause> Socks.",
+      "displayText": "What are these? These are socks. Socks. Socks.",
+      "style": "Curious upward question pitch, wait pause, then bright, clear naming of 'socks'.",
+      "actingNotes": "05:56 — Maya holds up bright teal socks, asks with raised eyebrows, then points and names them."
+    },
+    "L09_s14_i1": {
+      "id": "L09_s14_i1",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "ONE sock, <short pause> TWO socks. <short pause> Socks.",
+      "displayText": "One sock, two socks. Socks.",
+      "style": "Crisp singular-to-plural rhythm, clearly pronouncing the final 's' on 'socks'.",
+      "actingNotes": "06:06 — holds one sock in each hand to demonstrate singular vs plural before bringing them together."
+    },
+    "L09_s14_i2": {
+      "id": "L09_s14_i2",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "These are socks. <short pause> Socks.",
+      "displayText": "These are socks. Socks.",
+      "style": "Clean, bright, and steady reinforcement.",
+      "actingNotes": "06:13 — simple, clear delivery over striped pink and teal socks."
+    },
+    "L09_s14_i3": {
+      "id": "L09_s14_i3",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "Small socks. <short pause> Baby socks.",
+      "displayText": "Small socks. Baby socks.",
+      "style": "Light, gentle, high-warmth voice matching tiny toddler feet.",
+      "actingNotes": "06:19 — soft, affectionate cadence as a baby's feet wiggle in tiny socks."
+    },
+    "L09_s14_i4": {
+      "id": "L09_s14_i4",
+      "role": "intro_item",
+      "slideIdx": 14,
+      "spoken": "THREE blue socks for babies.",
+      "displayText": "Three blue socks for babies.",
+      "style": "Light and slightly amused at the odd number 'three'.",
+      "actingNotes": "06:25 — clear counting stress on 'three' for the three striped socks clipped to a line."
+    },
+    "L09_s15_i0": {
+      "id": "L09_s15_i0",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "Lots of socks.",
+      "displayText": "Lots of socks.",
+      "style": "Bright, lively, and sweeping to match a colorful pile.",
+      "actingNotes": "06:30 — upbeat delivery over a colorful spread of patterned socks."
+    },
+    "L09_s15_i1": {
+      "id": "L09_s15_i1",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "Lots of NEW socks.",
+      "displayText": "Lots of new socks.",
+      "style": "Steady, clear tone highlighting 'new' on the store rack.",
+      "actingNotes": "06:34 — crisp pacing as a shopper browses racks of new socks."
+    },
+    "L09_s15_i2": {
+      "id": "L09_s15_i2",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "This is a BIG black sock, <short pause> and this is a SMALL blue sock. <short pause> A big black sock and a small blue sock.",
+      "displayText": "This is a big black sock, and this is a small blue sock. A big black sock and a small blue sock.",
+      "style": "Clear adjective contrast: heavier pitch on 'big black', lighter higher tone on 'small blue'.",
+      "actingNotes": "06:40 — Maya holds up a large black sock on her left and a tiny blue sock on her right, looking back and forth."
+    },
+    "L09_s15_i3": {
+      "id": "L09_s15_i3",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "Shoes <short pause> and socks.",
+      "displayText": "Shoes and socks.",
+      "style": "Clear, balanced pairing with a neat beat between the two items.",
+      "actingNotes": "06:54 — Maya holds shoes in one hand and teal socks in the other, smiling brightly."
+    },
+    "L09_s16_i0": {
+      "id": "L09_s16_i0",
+      "role": "contrast_item",
+      "slideIdx": 16,
+      "spoken": "OLD shoes,",
+      "displayText": "Old shoes,",
+      "style": "Slightly drooped, low-energy playful tone for 'old', leaving an open comma rise.",
+      "actingNotes": "06:59 — Maya gestures toward worn-out muddy boots with a slightly sympathetic face."
+    },
+    "L09_s16_i1": {
+      "id": "L09_s16_i1",
+      "role": "contrast_item",
+      "slideIdx": 16,
+      "spoken": "NEW shoes.",
+      "displayText": "New shoes.",
+      "style": "Bright, crisp, enthusiastic upward-and-clean landing for 'new'.",
+      "actingNotes": "07:02 — Maya smiles brightly as clean blue-and-black running shoes pop into view."
+    },
+    "L09_s16_i2": {
+      "id": "L09_s16_i2",
+      "role": "contrast_item",
+      "slideIdx": 16,
+      "spoken": "OLD socks,",
+      "displayText": "Old socks,",
+      "style": "Lightly comical, slightly flat tone for the worn pile, rising slightly for the contrast.",
+      "actingNotes": "07:06 — Maya looks playfully at the messy pile of faded gray socks."
+    },
+    "L09_s16_i3": {
+      "id": "L09_s16_i3",
+      "role": "contrast_item",
+      "slideIdx": 16,
+      "spoken": "NEW socks.",
+      "displayText": "New socks.",
+      "style": "Fresh, cheerful, and crisp to contrast with the old pile.",
+      "actingNotes": "07:08 — Maya lights up as neatly folded socks tied with a ribbon appear."
+    },
+    "L09_s17_i0": {
+      "id": "L09_s17_i0",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "RED socks, <short pause> BLUE socks, <short pause> BLACK socks.",
+      "displayText": "Red socks, blue socks, black socks.",
+      "style": "Rhythmic three-item color list with even beats and clean stress on each color.",
+      "actingNotes": "07:12 — Maya turns her head toward each new pair popping in over her hand."
+    },
+    "L09_s17_i1": {
+      "id": "L09_s17_i1",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "This person has black shoes <short pause> and NO socks.",
+      "displayText": "This person has black shoes and no socks.",
+      "style": "Observant, clear, with a crisp negative accent on 'no'.",
+      "actingNotes": "07:21 — clean phrasing while bare ankles walk across a dark stage in black dress shoes."
+    },
+    "L09_s17_i2": {
+      "id": "L09_s17_i2",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "This DOG has socks! <short pause> This dog has socks.",
+      "displayText": "This dog has socks! This dog has socks.",
+      "style": "Amused and delighted on the first line, then a calm clear repeat.",
+      "actingNotes": "07:31 — cheerful surprise for the golden retriever wearing bright pink socks."
+    },
+    "L09_s17_i3": {
+      "id": "L09_s17_i3",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "This little girl has little socks.",
+      "displayText": "This little girl has little socks.",
+      "style": "Sweet, gentle, and tender, softening warmly on 'little'.",
+      "actingNotes": "07:38 — warm tone matching toddler steps on a soft rug."
+    },
+    "L09_s17_i4": {
+      "id": "L09_s17_i4",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "WE have socks!",
+      "displayText": "We have socks!",
+      "style": "Fun, inclusive, collective cheer with upbeat energy.",
+      "actingNotes": "07:45 — lively group delivery over a circle of colorful patterned socks."
+    },
+    "L09_s18_f0": {
+      "id": "L09_s18_f0",
+      "role": "form_step",
+      "slideIdx": 18,
+      "spoken": "Too. <short pause> Too.",
+      "displayText": "Too. Too.",
+      "style": "Clear, isolated word model with crisp initial 't' and smooth rounded vowel.",
+      "actingNotes": "07:58 — clean, unhurried pronunciation as the word 'too' appears on screen."
+    },
+    "L09_s18_f1": {
+      "id": "L09_s18_f1",
+      "role": "form_step",
+      "slideIdx": 18,
+      "spoken": "I'm a baby turtle! <short pause> I'm a baby turtle TOO!",
+      "displayText": "I'm a baby turtle! I'm a baby turtle too!",
+      "style": "Cute, high, playful character voices with an excited bounce on 'too!'.",
+      "actingNotes": "08:03 — switches playfully between the two hatching cartoon turtles."
+    },
+    "L09_s18_f2": {
+      "id": "L09_s18_f2",
+      "role": "form_step",
+      "slideIdx": 18,
+      "spoken": "I'm a small bird. <short pause> Me TOO! <short pause> I'm a small bird too!",
+      "displayText": "I'm a small bird. Me too! I'm a small bird too!",
+      "style": "Gentle conversational dialogue between two distinct voices, lifting warmly on 'too'.",
+      "actingNotes": "08:12 — voiced cleanly as the two colorful birds chat on a branch."
+    },
+    "L09_s18_f3": {
+      "id": "L09_s18_f3",
+      "role": "form_step",
+      "slideIdx": 18,
+      "spoken": "We're small birds. <short pause> Yes, we ARE!",
+      "displayText": "We're small birds. Yes, we are!",
+      "style": "Warm, united agreement with a cheerful lift on 'are!'.",
+      "actingNotes": "08:23 — bright back-and-forth closure as the two birds sit side by side."
+    },
+    "L09_s19_i0": {
+      "id": "L09_s19_i0",
+      "role": "contrast_item",
+      "slideIdx": 19,
+      "spoken": "T, W, O. <short pause> Two.",
+      "displayText": "T, w, o. Two.",
+      "style": "Clear, crisp spelling cadence followed by the whole word.",
+      "actingNotes": "08:30 — Maya holds out her hand under the number 2 and 'two'."
+    },
+    "L09_s19_i1": {
+      "id": "L09_s19_i1",
+      "role": "contrast_item",
+      "slideIdx": 19,
+      "spoken": "Too. <short pause> They sound the SAME: <short pause> two, too. <short pause> But they're NOT written the same. <short pause> Two: T, W, O. <short pause> Too: T, O, O.",
+      "displayText": "Too. They sound the same: two, too. But they're not written the same. Two: t, w, o. Too: t, o, o.",
+      "style": "Helpful, crystal-clear teacher explanation, cupping an ear in the voice on 'sound' and stressing 'not' before neat spelling.",
+      "actingNotes": "08:33 — Maya cups her ear to show same sound, mimes writing with a shake of the head, then spells both clearly."
+    },
+    "L09_s20_i0": {
+      "id": "L09_s20_i0",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "I have eggs!",
+      "displayText": "I have eggs!",
+      "style": "Proud, cheerful childlike excitement.",
+      "actingNotes": "08:57 — bright, smiling delivery as a girl holds up a basket of colorful eggs."
+    },
+    "L09_s20_i1": {
+      "id": "L09_s20_i1",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "We have eggs TOO!",
+      "displayText": "We have eggs too!",
+      "style": "Warm, joyful family reply leaning happily on 'too'.",
+      "actingNotes": "09:00 — friendly, shared warmth for the grandparents and girl holding their basket."
+    },
+    "L09_s20_i2": {
+      "id": "L09_s20_i2",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "I have one little kid. <short pause> I have one little kid TOO.",
+      "displayText": "I have one little kid. I have one little kid too.",
+      "style": "Calm, friendly conversational sharing between two mothers.",
+      "actingNotes": "09:04 — natural, warm pacing as the two women sit on the grass with their toddlers."
+    },
+    "L09_s20_i3": {
+      "id": "L09_s20_i3",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "I have a little red plane!",
+      "displayText": "I have a little red plane!",
+      "style": "Bright, excited child's brag with upbeat energy.",
+      "actingNotes": "09:12 — enthusiastic tone as a young child waves a red toy airplane on a hay bale."
+    },
+    "L09_s20_i4": {
+      "id": "L09_s20_i4",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "Me TOO!",
+      "displayText": "Me too!",
+      "style": "Happy, eager matching response with a bright bounce on 'too'.",
+      "actingNotes": "09:17 — cheerful reply from the second child holding the same red plane."
+    },
+    "L09_s21_i0": {
+      "id": "L09_s21_i0",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "I drink coffee. <short pause> Me too. <short pause> I drink coffee TOO.",
+      "displayText": "I drink coffee. Me too. I drink coffee too.",
+      "style": "Cozy, relaxed conversational rhythm between two friends outdoors.",
+      "actingNotes": "09:21 — warm chatty pacing as two women sip from mugs on a park bench."
+    },
+    "L09_s21_i1": {
+      "id": "L09_s21_i1",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "I have a cup of black coffee. <short pause> Me TOO!",
+      "displayText": "I have a cup of black coffee. Me too!",
+      "style": "Crisp statement followed by a cheerful, crisp agreement.",
+      "actingNotes": "09:29 — clear two-person exchange from above two dark coffee mugs."
+    },
+    "L09_s21_i2": {
+      "id": "L09_s21_i2",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "I have socks and shoes.",
+      "displayText": "I have socks and shoes.",
+      "style": "Upbeat, matter-of-fact youthful tone.",
+      "actingNotes": "09:35 — brisk, rhythmic walking cadence."
+    },
+    "L09_s21_i3": {
+      "id": "L09_s21_i3",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "Me too! <short pause> I have socks and shoes TOO!",
+      "displayText": "Me too! I have socks and shoes too!",
+      "style": "Bright, friendly boyish echo with upbeat emphasis on 'too'.",
+      "actingNotes": "09:38 — cheerful reply from the boy walking beside his sister."
+    },
+    "L09_s21_i4": {
+      "id": "L09_s21_i4",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "I drink milk. <short pause> I drink milk TOO!",
+      "displayText": "I drink milk. I drink milk too!",
+      "style": "Sweet, soft, sleepy morning voices matching the two little sisters in bed.",
+      "actingNotes": "09:43 — gentle, matching delivery between the two blond toddlers holding glasses of milk."
+    },
+    "L09_s21_i5": {
+      "id": "L09_s21_i5",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "I have a small dog. <short pause> Me too, <short pause> I have a small dog TOO.",
+      "displayText": "I have a small dog. Me too, I have a small dog too.",
+      "style": "Friendly, casual buddy tone with easy conversational rhythm.",
+      "actingNotes": "09:50 — relaxed exchange between two men walking small dogs in the park."
+    },
+    "L09_s22_i0": {
+      "id": "L09_s22_i0",
+      "role": "intro_item",
+      "slideIdx": 22,
+      "spoken": "Babies drink milk.",
+      "displayText": "Babies drink milk.",
+      "style": "Soft, tender, soothing narration.",
+      "actingNotes": "09:57 — gentle voice while a baby drinks from a bottle."
+    },
+    "L09_s22_i1": {
+      "id": "L09_s22_i1",
+      "role": "intro_item",
+      "slideIdx": 22,
+      "spoken": "Cats drink milk TOO.",
+      "displayText": "Cats drink milk too.",
+      "style": "Sweetly amused, light tone highlighting 'too' at the end.",
+      "actingNotes": "10:01 — affectionate delivery as an orange cat laps milk from a yellow mug."
+    },
+    "L09_s23_ln0": {
+      "id": "L09_s23_ln0",
+      "role": "story_line",
+      "slideIdx": 23,
+      "spoken": "I.",
+      "displayText": "I.",
+      "style": "Clear, warm, self-pointing pronoun model.",
+      "actingNotes": "10:08 — Maya points her thumb smoothly to her own chest."
+    },
+    "L09_s23_ln1": {
+      "id": "L09_s23_ln1",
+      "role": "story_line",
+      "slideIdx": 23,
+      "spoken": "I.",
+      "displayText": "I.",
+      "style": "Grounded, friendly male echo matching Maya's pace.",
+      "actingNotes": "10:10 — Sam taps his chest clearly in turn."
+    },
+    "L09_s23_ln2": {
+      "id": "L09_s23_ln2",
+      "role": "story_line",
+      "slideIdx": 23,
+      "spoken": "We.",
+      "displayText": "We.",
+      "style": "Warm, inclusive, gesturing to both together.",
+      "actingNotes": "10:12 — Maya gestures back and forth between herself and Sam."
+    },
+    "L09_s23_ln3": {
+      "id": "L09_s23_ln3",
+      "role": "story_line",
+      "slideIdx": 23,
+      "spoken": "We.",
+      "displayText": "We.",
+      "style": "Friendly, matching inclusive echo.",
+      "actingNotes": "10:14 — Sam motions between Maya and himself with a smile."
+    },
+    "L09_s23_ln4": {
+      "id": "L09_s23_ln4",
+      "role": "story_line",
+      "slideIdx": 23,
+      "spoken": "You.",
+      "displayText": "You.",
+      "style": "Direct, friendly pointing tone.",
+      "actingNotes": "10:16 — Maya points directly toward Sam."
+    },
+    "L09_s23_ln5": {
+      "id": "L09_s23_ln5",
+      "role": "story_line",
+      "slideIdx": 23,
+      "spoken": "You.",
+      "displayText": "You.",
+      "style": "First direct to partner, then bright and engaging straight to the viewer.",
+      "actingNotes": "10:18 — Sam points to Maya, then both point forward together straight into the camera."
+    },
+    "L09_s24_i0": {
+      "id": "L09_s24_i0",
+      "role": "intro_item",
+      "slideIdx": 24,
+      "spoken": "You. <short pause> To a man: <short pause> you.",
+      "displayText": "You. To a man: you.",
+      "style": "Crisp, clear instructional framing with neat pauses before the pronoun.",
+      "actingNotes": "10:23 — points firmly toward the young man standing opposite."
+    },
+    "L09_s24_i1": {
+      "id": "L09_s24_i1",
+      "role": "intro_item",
+      "slideIdx": 24,
+      "spoken": "To a woman: <short pause> you.",
+      "displayText": "To a woman: you.",
+      "style": "Even, steady instructional cadence.",
+      "actingNotes": "10:28 — points cleanly toward the woman."
+    },
+    "L09_s24_i2": {
+      "id": "L09_s24_i2",
+      "role": "intro_item",
+      "slideIdx": 24,
+      "spoken": "To a man and a woman: <short pause> you.",
+      "displayText": "To a man and a woman: you.",
+      "style": "Clear, balanced cadence showing 'you' works for two people too.",
+      "actingNotes": "10:31 — keeps the pronoun crisp for the pair."
+    },
+    "L09_s24_i3": {
+      "id": "L09_s24_i3",
+      "role": "intro_item",
+      "slideIdx": 24,
+      "spoken": "To men: <short pause> you. <short pause> To women: <short pause> you.",
+      "displayText": "To men: you. To women: you.",
+      "style": "Rhythmic, clear plural reinforcement.",
+      "actingNotes": "10:35 — steady beat as the group switches from three men to two women."
+    },
+    "L09_s24_i4": {
+      "id": "L09_s24_i4",
+      "role": "intro_item",
+      "slideIdx": 24,
+      "spoken": "To a kid: <short pause> you.",
+      "displayText": "To a kid: you.",
+      "style": "Warm, friendly, simple cadence.",
+      "actingNotes": "10:42 — clear phrasing as a boy stands facing the speaker."
+    },
+    "L09_s24_i5": {
+      "id": "L09_s24_i5",
+      "role": "intro_item",
+      "slideIdx": 24,
+      "spoken": "To an old person: <short pause> you.",
+      "displayText": "To an old person: you.",
+      "style": "Polite, clear, concluding instructional cadence.",
+      "actingNotes": "10:45 — steady closing beat over the older gentleman."
+    },
+    "L09_s25_ln0": {
+      "id": "L09_s25_ln0",
+      "role": "story_line",
+      "slideIdx": 25,
+      "spoken": "Maya, do you have blue shoes?",
+      "displayText": "Maya, do you have blue shoes?",
+      "style": "Friendly, inquisitive rising question intonation focusing on 'blue'.",
+      "actingNotes": "10:49 — Sam turns to Maya curiously, gesturing politely toward himself and asking."
+    },
+    "L09_s25_ln1": {
+      "id": "L09_s25_ln1",
+      "role": "story_line",
+      "slideIdx": 25,
+      "spoken": "Yes, I do!",
+      "displayText": "Yes, I do!",
+      "style": "Bright, proud, enthusiastic affirmation.",
+      "actingNotes": "10:54 — Maya beams and lifts a pair of flat blue shoes into frame."
+    },
+    "L09_s25_ln2": {
+      "id": "L09_s25_ln2",
+      "role": "story_line",
+      "slideIdx": 25,
+      "spoken": "Oh. Do you have black shoes?",
+      "displayText": "Oh. Do you have black shoes?",
+      "style": "Mildly impressed 'Oh', shifting into a hopeful rising question on 'black shoes?'.",
+      "actingNotes": "10:56 — Sam nods appreciatively, then asks the next color question."
+    },
+    "L09_s25_ln3": {
+      "id": "L09_s25_ln3",
+      "role": "story_line",
+      "slideIdx": 25,
+      "spoken": "Yes, I do!",
+      "displayText": "Yes, I do!",
+      "style": "Playfully triumphant, crisp reply.",
+      "actingNotes": "11:02 — Maya grins and pops up a pair of black heels."
+    },
+    "L09_s25_ln4": {
+      "id": "L09_s25_ln4",
+      "role": "story_line",
+      "slideIdx": 25,
+      "spoken": "Do you have red shoes?",
+      "displayText": "Do you have red shoes?",
+      "style": "Curious rising pitch leaning expectantly on 'red'.",
+      "actingNotes": "11:07 — Sam asks hopefully, raising his eyebrows."
+    },
+    "L09_s25_ln5": {
+      "id": "L09_s25_ln5",
+      "role": "story_line",
+      "slideIdx": 25,
+      "spoken": "No, I don't have any red shoes.",
+      "displayText": "No, I don't have any red shoes.",
+      "style": "Gentle, apologetic shake of the head in the voice, stressing 'don't' cleanly.",
+      "actingNotes": "11:10 — Maya shakes her head softly with a small shrug."
+    },
+    "L09_s26_f0": {
+      "id": "L09_s26_f0",
+      "role": "form_step",
+      "slideIdx": 26,
+      "spoken": "You have blue shoes. <short pause> DO you have blue shoes?",
+      "displayText": "You have blue shoes. Do you have blue shoes?",
+      "style": "Clear grammatical transformation: flat statement downward, then bright rising question stress on 'Do'.",
+      "actingNotes": "10:50 — structured contrast showing how 'Do' moves to the front to make a question."
+    },
+    "L09_s26_f1": {
+      "id": "L09_s26_f1",
+      "role": "form_step",
+      "slideIdx": 26,
+      "spoken": "Yes, I do!",
+      "displayText": "Yes, I do!",
+      "style": "Crisp, upbeat short-answer model.",
+      "actingNotes": "10:54 — bright, confident short positive answer."
+    },
+    "L09_s26_f2": {
+      "id": "L09_s26_f2",
+      "role": "form_step",
+      "slideIdx": 26,
+      "spoken": "No, I don't. <short pause> No, I don't have any red shoes.",
+      "displayText": "No, I don't. No, I don't have any red shoes.",
+      "style": "Clear negative rhythm, pairing the short answer with the full negative sentence.",
+      "actingNotes": "11:10 — calm, deliberate modeling of both short and long negative answers."
+    },
+    "L09_s27_i0": {
+      "id": "L09_s27_i0",
+      "role": "intro_item",
+      "slideIdx": 27,
+      "spoken": "You have RED socks!",
+      "displayText": "You have red socks!",
+      "style": "Cheerful, warm adult delight noticing the child's bright socks.",
+      "actingNotes": "11:16 — playful, smiling observation while the toddler tugs on a red sock."
+    },
+    "L09_s27_i1": {
+      "id": "L09_s27_i1",
+      "role": "intro_item",
+      "slideIdx": 27,
+      "spoken": "Lily, what do you have? <short pause> What do you have? <short pause> GLASSES? <short pause> Lily, what do you have? <short pause> You have glasses!",
+      "displayText": "Lily, what do you have? What do you have? Glasses? Lily, what do you have? You have glasses!",
+      "style": "Tender, playful parent-child banter with rising curiosity, a joyful guess on 'Glasses?', and warm celebration.",
+      "actingNotes": "11:21 — gentle, loving conversation as little Lily adjusts her striped sunglasses on the stairs."
+    },
+    "L09_s28_ln0": {
+      "id": "L09_s28_ln0",
+      "role": "story_line",
+      "slideIdx": 28,
+      "spoken": "Hi, do you have coffee?",
+      "displayText": "Hi, do you have coffee?",
+      "style": "Polite, friendly cafe-counter customer tone with natural upward question inflection.",
+      "actingNotes": "11:38 — bright, courteous greeting to the smiling barista."
+    },
+    "L09_s28_ln1": {
+      "id": "L09_s28_ln1",
+      "role": "story_line",
+      "slideIdx": 28,
+      "spoken": "Yes, we do.",
+      "displayText": "Yes, we do.",
+      "style": "Warm, helpful, customer-service cheer.",
+      "actingNotes": "11:41 — upbeat, welcoming reply from the barista holding a notepad."
+    },
+    "L09_s28_ln2": {
+      "id": "L09_s28_ln2",
+      "role": "story_line",
+      "slideIdx": 28,
+      "spoken": "Okay, one small coffee please.",
+      "displayText": "Okay, one small coffee please.",
+      "style": "Crisp, polite ordering cadence with clear stress on 'one small coffee'.",
+      "actingNotes": "11:43 — smooth, polite order finishing cleanly on 'please'."
+    },
+    "L09_s29_ln0": {
+      "id": "L09_s29_ln0",
+      "role": "story_line",
+      "slideIdx": 29,
+      "spoken": "Do you drink coffee?",
+      "displayText": "Do you drink coffee?",
+      "style": "Calm, attentive doctor's inquiry with a measured rising inflection.",
+      "actingNotes": "11:51 — professional, caring tone holding a clipboard."
+    },
+    "L09_s29_ln1": {
+      "id": "L09_s29_ln1",
+      "role": "story_line",
+      "slideIdx": 29,
+      "spoken": "Yes, I drink a lot of coffee.",
+      "displayText": "Yes, I drink a lot of coffee.",
+      "style": "Slightly sheepish, candid admission leaning earnestly on 'lot'.",
+      "actingNotes": "11:53 — slightly guilty, honest patient tone."
+    },
+    "L09_s29_ln2": {
+      "id": "L09_s29_ln2",
+      "role": "story_line",
+      "slideIdx": 29,
+      "spoken": "Okay, don't drink coffee, and don't drink milk. Drink a lot of water!",
+      "displayText": "Okay, don't drink coffee, and don't drink milk. Drink a lot of water!",
+      "style": "Firm yet caring doctor's advice, stressing 'don't' cleanly before giving an encouraging push on 'water!'.",
+      "actingNotes": "11:57 — gestures emphatically with a pen while giving clear instructions."
+    },
+    "L09_s30_f0": {
+      "id": "L09_s30_f0",
+      "role": "form_step",
+      "slideIdx": 30,
+      "spoken": "I am, <short pause> we are, <short pause> you are, <short pause> a person is, <short pause> people are.",
+      "displayText": "I am, we are, you are, a person is, people are.",
+      "style": "Clean, rhythmic grammar-chart pacing, stepping clearly down each subject-verb pair.",
+      "actingNotes": "12:09 — steady, clear cadence as each line builds down the white screen."
+    },
+    "L09_s30_f1": {
+      "id": "L09_s30_f1",
+      "role": "form_step",
+      "slideIdx": 30,
+      "spoken": "You are: <short pause> YOU'RE, <short pause> or you're. <short pause> You're, <short pause> or you're.",
+      "displayText": "You are: you're, or you're. You're, or you're.",
+      "style": "Clear instructional demonstration showing both natural pronunciations of the contraction.",
+      "actingNotes": "12:21 — Maya presents 'You are' on her palm, watches the 'a' drop, and clearly models both relaxed pronunciations."
+    },
+    "L09_s30_f2": {
+      "id": "L09_s30_f2",
+      "role": "form_step",
+      "slideIdx": 30,
+      "spoken": "I am: <short pause> I'm.",
+      "displayText": "I am: I'm.",
+      "style": "Crisp, clear squeeze from two words into one smooth contraction.",
+      "actingNotes": "12:34 — Maya smiles and demonstrates the drop of 'a' cleanly."
+    },
+    "L09_s30_f3": {
+      "id": "L09_s30_f3",
+      "role": "form_step",
+      "slideIdx": 30,
+      "spoken": "We are: <short pause> we're, <short pause> or we're.",
+      "displayText": "We are: we're, or we're.",
+      "style": "Friendly, patient modeling of both natural vowel colors for 'we're'.",
+      "actingNotes": "12:40 — Maya watches the letters snap together and models both common variants clearly."
+    },
+    "L09_s30_f4": {
+      "id": "L09_s30_f4",
+      "role": "form_step",
+      "slideIdx": 30,
+      "spoken": "I'm a blue cat, <short pause> and YOU'RE a red cat.",
+      "displayText": "I'm a blue cat, and you're a red cat.",
+      "style": "Playful, light storytelling voice putting crisp contrast on 'I'm' and 'you're'.",
+      "actingNotes": "12:55 — cheerful contrast between the sitting blue cat and stretching red cat."
+    },
+    "L09_s31_i0": {
+      "id": "L09_s31_i0",
+      "role": "intro_item",
+      "slideIdx": 31,
+      "spoken": "I'm a blue cat, <short pause> and you're a red cat.",
+      "displayText": "I'm a blue cat, and you're a red cat.",
+      "style": "Clear, upbeat repetition reinforcing the contractions naturally.",
+      "actingNotes": "12:56 — warm, clear phrasing matching the illustrated cats."
+    },
+    "L09_s31_i1": {
+      "id": "L09_s31_i1",
+      "role": "intro_item",
+      "slideIdx": 31,
+      "spoken": "Lily, you're a BIG girl! <short pause> You're not a little baby. <short pause> You're a big girl!",
+      "displayText": "Lily, you're a big girl! You're not a little baby. You're a big girl!",
+      "style": "Warm, encouraging, affectionate parent voice puffing up 'big' with pride.",
+      "actingNotes": "13:04 — gentle, loving dialogue as mom plays with Lily on the couch."
+    },
+    "L09_s31_i2": {
+      "id": "L09_s31_i2",
+      "role": "intro_item",
+      "slideIdx": 31,
+      "spoken": "Are you a little baby?",
+      "displayText": "Are you a little baby?",
+      "style": "Playful, teasing rising question intonation.",
+      "actingNotes": "13:13 — lighthearted tickle-game question while holding Lily's feet."
+    },
+    "L09_s31_i3": {
+      "id": "L09_s31_i3",
+      "role": "intro_item",
+      "slideIdx": 31,
+      "spoken": "No!",
+      "displayText": "No!",
+      "style": "Cute, emphatic toddler giggle-no.",
+      "actingNotes": "13:14 — quick, adorable toddler refusal shaking her head."
+    },
+    "L09_s31_i4": {
+      "id": "L09_s31_i4",
+      "role": "intro_item",
+      "slideIdx": 31,
+      "spoken": "<laugh> No! You're a BIG girl! <short pause> You're a big girl.",
+      "displayText": "No! You're a big girl! You're a big girl.",
+      "style": "Warm, joyful laughter bubbling around affectionate praise.",
+      "actingNotes": "13:15 — cheerful laugh as Lily kicks and giggles happily on the pillow."
+    },
+    "L09_s31_i5": {
+      "id": "L09_s31_i5",
+      "role": "intro_item",
+      "slideIdx": 31,
+      "spoken": "You have socks! <short pause> Mama has socks TOO! <short pause> I have socks too!",
+      "displayText": "You have socks! Mama has socks too! I have socks too!",
+      "style": "Delighted play-time voice, tapping into shared discovery on 'too'.",
+      "actingNotes": "13:26 — lifts Lily's blue-socked foot, then points to Mama's purple sock with happy energy."
+    },
+    "L09_s32_ln0": {
+      "id": "L09_s32_ln0",
+      "role": "story_line",
+      "slideIdx": 32,
+      "spoken": "I'm old!",
+      "displayText": "I'm old!",
+      "style": "Comically dramatic, gloomy sigh inspecting wrinkles in a mirror.",
+      "actingNotes": "13:41 — Sam peers sadly into a hand mirror, touches his hair and chin, and groans dramatically."
+    },
+    "L09_s32_ln1": {
+      "id": "L09_s32_ln1",
+      "role": "story_line",
+      "slideIdx": 32,
+      "spoken": "No, you're not. You're not old.",
+      "displayText": "No, you're not. You're not old.",
+      "style": "Warm, reassuring, gently teasing comfort.",
+      "actingNotes": "13:44 — Maya pats his shoulder kindly and shakes her head softly."
+    },
+    "L09_s32_ln2": {
+      "id": "L09_s32_ln2",
+      "role": "story_line",
+      "slideIdx": 32,
+      "spoken": "Yes, I am.",
+      "displayText": "Yes, I am.",
+      "style": "Stubborn, pouting self-pity.",
+      "actingNotes": "13:47 — Sam keeps frowning into the mirror."
+    },
+    "L09_s32_ln3": {
+      "id": "L09_s32_ln3",
+      "role": "story_line",
+      "slideIdx": 32,
+      "spoken": "No, you're not!",
+      "displayText": "No, you're not!",
+      "style": "Brighter, firmer playful pushback.",
+      "actingNotes": "13:49 — Maya protests with an encouraging smile."
+    },
+    "L09_s32_ln4": {
+      "id": "L09_s32_ln4",
+      "role": "story_line",
+      "slideIdx": 32,
+      "spoken": "Yes, I am.",
+      "displayText": "Yes, I am.",
+      "style": "Comically insistent, downturned droop.",
+      "actingNotes": "13:50 — Sam insists stubbornly while squinting at his forehead."
+    },
+    "L09_s32_ln5": {
+      "id": "L09_s32_ln5",
+      "role": "story_line",
+      "slideIdx": 32,
+      "spoken": "No, you're not! If you're old, then I'm old too.",
+      "displayText": "No, you're not! If you're old, then I'm old too.",
+      "style": "Quick logical protest turning into a playful realization on 'I'm old too'.",
+      "actingNotes": "13:52 — Maya points cleanly between Sam and herself, grinning at the implication."
+    },
+    "L09_s32_ln6": {
+      "id": "L09_s32_ln6",
+      "role": "story_line",
+      "slideIdx": 32,
+      "spoken": "Yes, we're old.",
+      "displayText": "Yes, we're old.",
+      "style": "Deadpan, resigned agreement with comical gloom.",
+      "actingNotes": "14:00 — Sam nods glumly, accepting both of their fates."
+    },
+    "L09_s32_ln7": {
+      "id": "L09_s32_ln7",
+      "role": "story_line",
+      "slideIdx": 32,
+      "spoken": "No, we're not! I'm not old! I'm not old!",
+      "displayText": "No, we're not! I'm not old! I'm not old!",
+      "style": "Sudden, comical alarm and energetic denial, waves of defensive warmth.",
+      "actingNotes": "14:02 — Maya turns toward the camera wide-eyed and shakes both hands fast in playful protest."
+    },
+    "L09_s33_r0": {
+      "id": "L09_s33_r0",
+      "role": "matrix_row",
+      "slideIdx": 33,
+      "spoken": "I. <short pause> I do. <short pause> I don't.",
+      "displayText": "I. I do. I don't.",
+      "style": "Crisp, rhythmic three-column reading with clear affirmative-to-negative contrast.",
+      "actingNotes": "14:09 — steady, clean beat matching the green checkmark and red X."
+    },
+    "L09_s33_r1": {
+      "id": "L09_s33_r1",
+      "role": "matrix_row",
+      "slideIdx": 33,
+      "spoken": "We. <short pause> We do. <short pause> We don't.",
+      "displayText": "We. We do. We don't.",
+      "style": "Even, steady matrix cadence.",
+      "actingNotes": "14:13 — clean three-step rhythm for 'we'."
+    },
+    "L09_s33_r2": {
+      "id": "L09_s33_r2",
+      "role": "matrix_row",
+      "slideIdx": 33,
+      "spoken": "You. <short pause> You do. <short pause> You don't.",
+      "displayText": "You. You do. You don't.",
+      "style": "Crisp, balanced matrix rhythm.",
+      "actingNotes": "14:17 — consistent, clear pace for 'you'."
+    },
+    "L09_s33_r3": {
+      "id": "L09_s33_r3",
+      "role": "matrix_row",
+      "slideIdx": 33,
+      "spoken": "A person. <short pause> A person DOES. <short pause> A person DOESN'T.",
+      "displayText": "A person. A person does. A person doesn't.",
+      "style": "Deliberate emphasis on 'does' and 'doesn't' to spotlight the third-person change.",
+      "actingNotes": "14:21 — leans subtly on the highlighted pink 's' in 'does' and 'doesn't'."
+    },
+    "L09_s33_r4": {
+      "id": "L09_s33_r4",
+      "role": "matrix_row",
+      "slideIdx": 33,
+      "spoken": "People. <short pause> People do. <short pause> People don't.",
+      "displayText": "People. People do. People don't.",
+      "style": "Crisp, concluding matrix cadence returning cleanly to 'do' and 'don't'.",
+      "actingNotes": "14:26 — neat closing rhythm across the bottom row."
+    },
+    "L09_s34_ln0": {
+      "id": "L09_s34_ln0",
+      "role": "story_line",
+      "slideIdx": 34,
+      "spoken": "I drink coffee!",
+      "displayText": "I drink coffee!",
+      "style": "Cheerful, proud declaration holding up a mug.",
+      "actingNotes": "14:32 — Maya smiles brightly and gestures to her patterned mug."
+    },
+    "L09_s34_ln1": {
+      "id": "L09_s34_ln1",
+      "role": "story_line",
+      "slideIdx": 34,
+      "spoken": "I drink coffee too!",
+      "displayText": "I drink coffee too!",
+      "style": "Smug, playful imitation trying to look cool with a mug.",
+      "actingNotes": "14:36 — Sam pops his mug up proudly while Maya eyes him suspiciously."
+    },
+    "L09_s34_ln2": {
+      "id": "L09_s34_ln2",
+      "role": "story_line",
+      "slideIdx": 34,
+      "spoken": "No, you don't!",
+      "displayText": "No, you don't!",
+      "style": "Teasing, skeptical challenge with raised eyebrows.",
+      "actingNotes": "14:38 — Maya squints playfully and calls his bluff."
+    },
+    "L09_s34_ln3": {
+      "id": "L09_s34_ln3",
+      "role": "story_line",
+      "slideIdx": 34,
+      "spoken": "Yes, I do!",
+      "displayText": "Yes, I do!",
+      "style": "Defensive, insistent bluffing tone.",
+      "actingNotes": "14:40 — Sam nods firmly, trying to stay convincing."
+    },
+    "L09_s34_ln4": {
+      "id": "L09_s34_ln4",
+      "role": "story_line",
+      "slideIdx": 34,
+      "spoken": "No, you don't!",
+      "displayText": "No, you don't!",
+      "style": "More emphatic, amused disbelief.",
+      "actingNotes": "14:41 — Maya shakes her head faster with a knowing grin."
+    },
+    "L09_s34_ln5": {
+      "id": "L09_s34_ln5",
+      "role": "story_line",
+      "slideIdx": 34,
+      "spoken": "Yes, I do!",
+      "displayText": "Yes, I do!",
+      "style": "Stubborn, slightly nervous insistence.",
+      "actingNotes": "14:43 — Sam sticks to his claim."
+    },
+    "L09_s34_ln6": {
+      "id": "L09_s34_ln6",
+      "role": "story_line",
+      "slideIdx": 34,
+      "spoken": "Okay, drink the coffee now!",
+      "displayText": "Okay, drink the coffee now!",
+      "style": "Sly, triumphant dare waiting to watch him sip.",
+      "actingNotes": "14:46 — Maya points straight at Sam's mug and watches closely as he reluctantly takes a tiny sip and cringes."
+    },
+    "L09_s34_ln7": {
+      "id": "L09_s34_ln7",
+      "role": "story_line",
+      "slideIdx": 34,
+      "spoken": "Ha! See? You don't drink coffee! Sam doesn't drink coffee!",
+      "displayText": "Ha! See? You don't drink coffee! Sam doesn't drink coffee!",
+      "style": "Gleeful, victorious burst of laughter followed by crisp contrast stress on 'don't' and 'doesn't'.",
+      "actingNotes": "14:56 — Maya points in triumph as Sam makes a bitter face, then tells the camera proudly."
+    },
+    "L09_s35_i0": {
+      "id": "L09_s35_i0",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "Need. <short pause> Need.",
+      "displayText": "Need. Need.",
+      "style": "Clear, earnest, open-handed vocabulary introduction.",
+      "actingNotes": "15:08 — calm, steady delivery over empty open palms."
+    },
+    "L09_s35_i1": {
+      "id": "L09_s35_i1",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "I need money.",
+      "displayText": "I need money.",
+      "style": "Earnest, pleading, simple beginner phrasing.",
+      "actingNotes": "15:14 — sincere tone matching the man holding out an open hand."
+    },
+    "L09_s35_i2": {
+      "id": "L09_s35_i2",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "<sigh> I need a car.",
+      "displayText": "I need a car.",
+      "style": "Tired, wistful sigh while waiting for a ride.",
+      "actingNotes": "15:19 — weary, hopeful delivery as a woman hails a cab on an empty street."
+    },
+    "L09_s35_i3": {
+      "id": "L09_s35_i3",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "I need a computer.",
+      "displayText": "I need a computer.",
+      "style": "Bright, clear student statement.",
+      "actingNotes": "15:25 — clean, helpful phrasing as a student gestures toward a laptop."
+    },
+    "L09_s36_f0": {
+      "id": "L09_s36_f0",
+      "role": "form_step",
+      "slideIdx": 36,
+      "spoken": "I need, <short pause> we need, <short pause> you need, <short pause> a person NEEDS, <short pause> people need.",
+      "displayText": "I need, we need, you need, a person needs, people need.",
+      "style": "Clean conjugation rhythm, giving extra crispness to the final 's' on 'needs'.",
+      "actingNotes": "15:36 — smooth downward list rhythm matching the pink 's' highlight."
+    },
+    "L09_s36_f1": {
+      "id": "L09_s36_f1",
+      "role": "form_step",
+      "slideIdx": 36,
+      "spoken": "This man NEEDS a house and money.",
+      "displayText": "This man needs a house and money.",
+      "style": "Gentle, empathetic tone with clear voicing of 'needs'.",
+      "actingNotes": "15:45 — thoughtful, compassionate delivery highlighting the pink 's'."
+    },
+    "L09_s36_f2": {
+      "id": "L09_s36_f2",
+      "role": "form_step",
+      "slideIdx": 36,
+      "spoken": "This animal NEEDS food.",
+      "displayText": "This animal needs food.",
+      "style": "Serious, sympathetic tone stressing the verb 'needs'.",
+      "actingNotes": "15:52 — steady delivery matching the thin lion walking across dry grass."
+    },
+    "L09_s37_i0": {
+      "id": "L09_s37_i0",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "<sigh> I need a new car.",
+      "displayText": "I need a new car.",
+      "style": "Stressed, exasperated groan holding her forehead.",
+      "actingNotes": "15:58 — dramatic dismay beside the wrecked silver car."
+    },
+    "L09_s37_i1": {
+      "id": "L09_s37_i1",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "I need a new phone.",
+      "displayText": "I need a new phone.",
+      "style": "Frustrated, wincing tone peering at a shattered screen.",
+      "actingNotes": "16:04 — annoyed, dismayed delivery matching the woman's grimace."
+    },
+    "L09_s37_i2": {
+      "id": "L09_s37_i2",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "I need coffee!",
+      "displayText": "I need coffee!",
+      "style": "Groggy, half-asleep morning plea.",
+      "actingNotes": "16:09 — sleepy voice reaching out from under white covers."
+    },
+    "L09_s37_i3": {
+      "id": "L09_s37_i3",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "Here is a cup of coffee for you.",
+      "displayText": "Here is a cup of coffee for you.",
+      "style": "Kind, gentle, comforting helper voice.",
+      "actingNotes": "16:13 — warm, soothing offer of the white cup and saucer."
+    },
+    "L09_s37_i4": {
+      "id": "L09_s37_i4",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "This old woman needs money. <short pause> This old woman needs money.",
+      "displayText": "This old woman needs money. This old woman needs money.",
+      "style": "Gentle, respectful, compassionate narration.",
+      "actingNotes": "16:19 — calm, empathetic repetition over the street scene."
+    },
+    "L09_s38_i0": {
+      "id": "L09_s38_i0",
+      "role": "intro_item",
+      "slideIdx": 38,
+      "spoken": "I need coffee! <short pause> Here, have some coffee.",
+      "displayText": "I need coffee! Here, have some coffee.",
+      "style": "Tired groggy plea answered by a warm, gentle pour.",
+      "actingNotes": "16:28 — shifts cleanly from the sleepy woman on her pillow to the friendly voice pouring coffee."
+    },
+    "L09_s38_i1": {
+      "id": "L09_s38_i1",
+      "role": "intro_item",
+      "slideIdx": 38,
+      "spoken": "I need food! <short pause> I need food! <short pause> I need food!",
+      "displayText": "I need food! I need food! I need food!",
+      "style": "Playfully dramatic, impatient banging-cutlery kid voice.",
+      "actingNotes": "16:39 — rhythmic, insistent bursts matching the girl tapping her fork and knife."
+    },
+    "L09_s38_i2": {
+      "id": "L09_s38_i2",
+      "role": "intro_item",
+      "slideIdx": 38,
+      "spoken": "This man needs food and water. <short pause> This man needs food and water.",
+      "displayText": "This man needs food and water. This man needs food and water.",
+      "style": "Clear, earnest narration with mild dramatic sympathy.",
+      "actingNotes": "16:47 — steady pacing over the man sprawled flat in the desert."
+    },
+    "L09_s38_i3": {
+      "id": "L09_s38_i3",
+      "role": "intro_item",
+      "slideIdx": 38,
+      "spoken": "I need food NOW! <short pause> This woman needs food.",
+      "displayText": "I need food now! This woman needs food.",
+      "style": "Late-night craving intensity, shifting to warm third-person narration.",
+      "actingNotes": "16:59 — hushed midnight urgency by the fridge, then clear descriptive summary."
+    },
+    "L09_s39_f0": {
+      "id": "L09_s39_f0",
+      "role": "form_step",
+      "slideIdx": 39,
+      "spoken": "What do people need?",
+      "displayText": "What do people need?",
+      "style": "Open, thoughtful teacher question with rising curiosity.",
+      "actingNotes": "17:10 — Maya spreads both hands out inquisitively while looking toward the icons."
+    },
+    "L09_s39_f1": {
+      "id": "L09_s39_f1",
+      "role": "form_step",
+      "slideIdx": 39,
+      "spoken": "People need food, <short pause> and water, <short pause> and clothes, <short pause> and money, <short pause> and PEOPLE! <chuckle> And houses!",
+      "displayText": "People need food, and water, and clothes, and money, and people! And houses!",
+      "style": "Warm, rhythmic listing pace building to a heartfelt smile on 'people' and a quick bonus add-on.",
+      "actingNotes": "17:14 — Maya counts off each item clearly on screen and smiles brightly on 'people!'."
+    },
+    "L09_s39_f2": {
+      "id": "L09_s39_f2",
+      "role": "form_step",
+      "slideIdx": 39,
+      "spoken": "What do animals need? <short pause> Animals need food and water.",
+      "displayText": "What do animals need? Animals need food and water.",
+      "style": "Thoughtful question followed by a simple, clear two-item answer.",
+      "actingNotes": "17:25 — Maya counts food and water cleanly on her fingers."
+    },
+    "L09_s39_f3": {
+      "id": "L09_s39_f3",
+      "role": "form_step",
+      "slideIdx": 39,
+      "spoken": "Do animals need clothes? <long pause> No, <short pause> animals DON'T need clothes.",
+      "displayText": "Do animals need clothes? No, animals don't need clothes.",
+      "style": "Playfully amused question, wait pause, then a cheerful smiling 'No' as a red X crosses out clothes.",
+      "actingNotes": "17:34 — Maya raises an eyebrow playfully, waits for the student to think, then shakes her head."
+    },
+    "L09_s39_f4": {
+      "id": "L09_s39_f4",
+      "role": "form_step",
+      "slideIdx": 39,
+      "spoken": "Do animals need money? <long pause> No, <short pause> animals don't need money.",
+      "displayText": "Do animals need money? No, animals don't need money.",
+      "style": "Lighthearted question, brief wait, then warm amused negation.",
+      "actingNotes": "17:41 — Maya chuckles softly as a red X crosses out money for the wild animals."
+    },
+    "L09_s40_i0": {
+      "id": "L09_s40_i0",
+      "role": "intro_item",
+      "slideIdx": 40,
+      "spoken": "I need money. <short pause> Five dollars? <short pause> No, I need LOTS of money.",
+      "displayText": "I need money. Five dollars? No, I need lots of money.",
+      "style": "Matter-of-fact child request, raised-eyebrow adult counter, and big ambitious child reply.",
+      "actingNotes": "17:50 — clean dialogue rhythm between the young girl and her mother holding bills."
+    },
+    "L09_s40_i1": {
+      "id": "L09_s40_i1",
+      "role": "intro_item",
+      "slideIdx": 40,
+      "spoken": "I need milk!",
+      "displayText": "I need milk!",
+      "style": "Playful, dramatic crying-baby voice.",
+      "actingNotes": "18:01 — comical baby-cry delivery matching the fussing infant."
+    },
+    "L09_s40_i2": {
+      "id": "L09_s40_i2",
+      "role": "intro_item",
+      "slideIdx": 40,
+      "spoken": "Sorry, baby, <short pause> I don't have any milk! <short pause> I'm a MAN!",
+      "displayText": "Sorry, baby, I don't have any milk! I'm a man!",
+      "style": "Helpless, amused dad voice with comical emphasis on 'man!'.",
+      "actingNotes": "18:06 — sympathetic, lighthearted male voice as the dad bounces the baby."
+    },
+    "L09_s40_i3": {
+      "id": "L09_s40_i3",
+      "role": "intro_item",
+      "slideIdx": 40,
+      "spoken": "Please, please, I need money! <short pause> Please!",
+      "displayText": "Please, please, I need money! Please!",
+      "style": "Dramatic, fervent begging with palms pressed together.",
+      "actingNotes": "18:15 — earnest, comical pleading eyes closed tight."
+    },
+    "L09_s40_i4": {
+      "id": "L09_s40_i4",
+      "role": "intro_item",
+      "slideIdx": 40,
+      "spoken": "Thank you! <short pause> Now I HAVE money! <short pause> Thank you!",
+      "displayText": "Thank you! Now I have money! Thank you!",
+      "style": "Overjoyed, ecstatic celebration as bills rain down.",
+      "actingNotes": "18:22 — huge celebratory energy clapping hands as cash flutters through the air."
+    },
+    "L09_s41_i0": {
+      "id": "L09_s41_i0",
+      "role": "intro_item",
+      "slideIdx": 41,
+      "spoken": "I need NEW socks.",
+      "displayText": "I need new socks.",
+      "style": "Slightly comical, rueful tone looking at big holes over the toes.",
+      "actingNotes": "18:33 — amused sigh in the voice as toes poke out of mismatched torn socks."
+    },
+    "L09_s41_i1": {
+      "id": "L09_s41_i1",
+      "role": "intro_item",
+      "slideIdx": 41,
+      "spoken": "I need NEW shoes.",
+      "displayText": "I need new shoes.",
+      "style": "Comical dismay looking down at completely ruined sneakers.",
+      "actingNotes": "18:38 — clear, wry emphasis on 'new' over battered shoes."
+    },
+    "L09_s41_i2": {
+      "id": "L09_s41_i2",
+      "role": "intro_item",
+      "slideIdx": 41,
+      "spoken": "I need THOSE shoes! <short pause> No, baby, you have LOTS of shoes! You don't need new shoes now. <short pause> I don't have red shoes! Those shoes are red! <short pause> You don't need red shoes.",
+      "displayText": "I need those shoes! No, baby, you have lots of shoes! You don't need new shoes now. I don't have red shoes! Those shoes are red! You don't need red shoes.",
+      "style": "Lively mother-daughter banter: eager pleading child vs calm, loving, gently firm mom.",
+      "actingNotes": "18:43 — distinct playful contrast between the hopeful girl at the shop window and her patient mother."
+    },
+    "L09_s42_i0": {
+      "id": "L09_s42_i0",
+      "role": "intro_item",
+      "slideIdx": 42,
+      "spoken": "I need WATER!",
+      "displayText": "I need water!",
+      "style": "Parched, dramatic desert-crawl croak.",
+      "actingNotes": "19:08 — theatrical raspy urgency as a man crawls over red rock."
+    },
+    "L09_s42_i1": {
+      "id": "L09_s42_i1",
+      "role": "intro_item",
+      "slideIdx": 42,
+      "spoken": "<sigh> I don't have ANY water! <short pause> I need water.",
+      "displayText": "I don't have any water! I need water.",
+      "style": "Dramatic disappointment shaking an empty plastic bottle.",
+      "actingNotes": "19:16 — frustrated shake and exhausted sigh."
+    },
+    "L09_s42_i2": {
+      "id": "L09_s42_i2",
+      "role": "intro_item",
+      "slideIdx": 42,
+      "spoken": "I need water TOO.",
+      "displayText": "I need water too.",
+      "style": "Wilted, drooping, comical weak plant voice.",
+      "actingNotes": "19:24 — soft, droopy tone matching the slumped houseplant."
+    },
+    "L09_s42_i3": {
+      "id": "L09_s42_i3",
+      "role": "intro_item",
+      "slideIdx": 42,
+      "spoken": "I need a new phone. <short pause> I need a new phone TOO.",
+      "displayText": "I need a new phone. I need a new phone too.",
+      "style": "Shocked, distressed voice followed by a wry matching echo.",
+      "actingNotes": "19:29 — shifts cleanly between two men holding cracked smartphones."
+    },
+    "L09_s42_i4": {
+      "id": "L09_s42_i4",
+      "role": "intro_item",
+      "slideIdx": 42,
+      "spoken": "I need a boat. <short pause> Me too, I need a boat too. <short pause> We need a boat.",
+      "displayText": "I need a boat. Me too, I need a boat too. We need a boat.",
+      "style": "Calm, wistful evening fishing conversation.",
+      "actingNotes": "19:39 — relaxed, friendly dialogue between two fishermen standing on the jetty."
+    },
+    "L09_s43_ln0": {
+      "id": "L09_s43_ln0",
+      "role": "story_line",
+      "slideIdx": 43,
+      "spoken": "I need coffee.",
+      "displayText": "I need coffee.",
+      "style": "Grumpy, half-awake morning mumble.",
+      "actingNotes": "19:50 — sleepy, bleary-eyed voice matching the disheveled woman."
+    },
+    "L09_s43_ln1": {
+      "id": "L09_s43_ln1",
+      "role": "story_line",
+      "slideIdx": 43,
+      "spoken": "Meow! <short pause> I need coffee TOO.",
+      "displayText": "Meow! I need coffee too.",
+      "style": "Cute, cheeky kitty voice pawing at the table.",
+      "actingNotes": "19:54 — playful meow followed by a bright cat request."
+    },
+    "L09_s43_ln2": {
+      "id": "L09_s43_ln2",
+      "role": "story_line",
+      "slideIdx": 43,
+      "spoken": "No, you don't! You're a cat! Cats don't drink coffee!",
+      "displayText": "No, you don't! You're a cat! Cats don't drink coffee!",
+      "style": "Amused, teasing protest wagging a finger at the cat.",
+      "actingNotes": "19:59 — bright, playful scolding from the man in yellow glasses."
+    },
+    "L09_s43_ln3": {
+      "id": "L09_s43_ln3",
+      "role": "story_line",
+      "slideIdx": 43,
+      "spoken": "Yes, we DO.",
+      "displayText": "Yes, we do.",
+      "style": "Cool, deadpan, dignified business-cat reply.",
+      "actingNotes": "20:08 — calm, confident final word from the cat in a striped tie."
+    },
+    "L09_s44_q0": {
+      "id": "L09_s44_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 44,
+      "spoken": "Where's the milk?",
       "displayText": "Where's the milk?",
-      "style": "Curious, searching tone.",
-      "actingNotes": "01:53 — tilts head toward the milk graphic."
+      "style": "Stretched, curious teacher prompt with a warm rising inflection.",
+      "actingNotes": "01:45 — playful searching tone inviting the learner to tap the milk."
     },
-    "L09_s7_ok4": {
-      "id": "L09_s7_ok4",
-      "role": "review_quiz_hit",
-      "slideIdx": 7,
-      "spoken": "Here! <short pause> milk! <short pause> Good job!",
-      "displayText": "Here! milk! Good job!",
-      "style": "Enthusiastic and supportive praise.",
-      "actingNotes": "01:56 — nods warmly with a bright smile."
+    "L09_s44_ok0": {
+      "id": "L09_s44_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 44,
+      "spoken": "Here's the milk! <short pause> Good job!",
+      "displayText": "Here's the milk! Good job!",
+      "style": "Bright, encouraging confirmation with warm upbeat praise.",
+      "actingNotes": "01:55 — happy, rewarding tone celebrating a correct tap."
     },
-    "L09_s7_tap4": {
-      "id": "L09_s7_tap4",
-      "role": "review_quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That is milk.",
-      "displayText": "That's milk.",
-      "style": "Steady confirmation.",
-      "actingNotes": "01:58 — points to the milk."
+    "L09_s44_tap0": {
+      "id": "L09_s44_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 44,
+      "spoken": "That's the milk.",
+      "displayText": "That's the milk.",
+      "style": "Gentle, neutral, clear identification.",
+      "actingNotes": "02:07 — crisp, helpful label confirmation."
     },
-    "L09_s7_i5": {
-      "id": "L09_s7_i5",
-      "role": "review_item",
-      "slideIdx": 7,
-      "spoken": "black coffee",
-      "displayText": "black coffee",
-      "style": "Rich, descriptive vocabulary model.",
-      "actingNotes": "02:50 — points to the coffee cup with a knowing nod."
+    "L09_s44_i0": {
+      "id": "L09_s44_i0",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "Milk.",
+      "displayText": "Milk.",
+      "style": "Clean, isolated vocabulary model.",
+      "actingNotes": "01:52 — single clear word pronunciation."
     },
-    "L09_s7_q5": {
-      "id": "L09_s7_q5",
-      "role": "review_quiz_prompt",
-      "slideIdx": 7,
-      "spoken": "Where is the black coffee?",
+    "L09_s44_q1": {
+      "id": "L09_s44_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 44,
+      "spoken": "Where's the black coffee?",
       "displayText": "Where's the black coffee?",
-      "style": "Inquisitive, playful pitch contour.",
-      "actingNotes": "02:53 — raises brows with a curious smile."
+      "style": "Curious, inviting upward question pitch.",
+      "actingNotes": "02:51 — warm searching prompt for the black coffee tile."
     },
-    "L09_s7_ok5": {
-      "id": "L09_s7_ok5",
+    "L09_s44_ok1": {
+      "id": "L09_s44_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 44,
+      "spoken": "Here's the black coffee! <short pause> Good job!",
+      "displayText": "Here's the black coffee! Good job!",
+      "style": "Enthusiastic, affirming confirmation and warm praise.",
+      "actingNotes": "02:55 — upbeat, supportive feedback on the correct answer."
+    },
+    "L09_s44_tap1": {
+      "id": "L09_s44_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 44,
+      "spoken": "That's the black coffee.",
+      "displayText": "That's the black coffee.",
+      "style": "Calm, steady identification label.",
+      "actingNotes": "02:53 — crisp, clear naming."
+    },
+    "L09_s44_i1": {
+      "id": "L09_s44_i1",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "Black coffee.",
+      "displayText": "Black coffee.",
+      "style": "Clear, balanced two-word model.",
+      "actingNotes": "02:54 — crisp, unhurried pronunciation."
+    },
+    "L09_s44_q2": {
+      "id": "L09_s44_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 44,
+      "spoken": "Where are the shoes?",
+      "displayText": "Where are the shoes?",
+      "style": "Bright, curious searching question with clear plural ending.",
+      "actingNotes": "03:53 — inviting inquiry prompt for the shoes tile."
+    },
+    "L09_s44_ok2": {
+      "id": "L09_s44_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 44,
+      "spoken": "Here are the shoes! <short pause> Good job!",
+      "displayText": "Here are the shoes! Good job!",
+      "style": "Cheerful, celebrating confirmation.",
+      "actingNotes": "03:58 — bright, encouraging feedback."
+    },
+    "L09_s44_tap2": {
+      "id": "L09_s44_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 44,
+      "spoken": "Those are the shoes.",
+      "displayText": "Those are the shoes.",
+      "style": "Clean, gentle identification statement.",
+      "actingNotes": "04:07 — calm, clear label."
+    },
+    "L09_s44_i2": {
+      "id": "L09_s44_i2",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "Shoes.",
+      "displayText": "Shoes.",
+      "style": "Crisp, clear single-word model.",
+      "actingNotes": "03:59 — distinct 'sh' onset and plural ending."
+    },
+    "L09_s44_q3": {
+      "id": "L09_s44_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 44,
+      "spoken": "Where are the socks?",
+      "displayText": "Where are the socks?",
+      "style": "Playful, curious rising prompt.",
+      "actingNotes": "05:56 — inquisitive, friendly prompt for the socks tile."
+    },
+    "L09_s44_ok3": {
+      "id": "L09_s44_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 44,
+      "spoken": "Here are the socks! <short pause> Good job!",
+      "displayText": "Here are the socks! Good job!",
+      "style": "Warm, upbeat affirmation.",
+      "actingNotes": "06:02 — smiling, encouraging praise."
+    },
+    "L09_s44_tap3": {
+      "id": "L09_s44_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 44,
+      "spoken": "Those are the socks.",
+      "displayText": "Those are the socks.",
+      "style": "Steady, clear label confirmation.",
+      "actingNotes": "06:14 — simple, calm naming."
+    },
+    "L09_s44_i3": {
+      "id": "L09_s44_i3",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "Socks.",
+      "displayText": "Socks.",
+      "style": "Clean, crisp vocabulary model.",
+      "actingNotes": "06:03 — crisp 's' onset and ending."
+    },
+    "L09_s44_q4": {
+      "id": "L09_s44_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 44,
+      "spoken": "Where are the baby shoes?",
+      "displayText": "Where are the baby shoes?",
+      "style": "Soft, curious searching question.",
+      "actingNotes": "05:29 — gentle rising inflection asking for baby shoes."
+    },
+    "L09_s44_ok4": {
+      "id": "L09_s44_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 44,
+      "spoken": "Here are the baby shoes! <short pause> Good job!",
+      "displayText": "Here are the baby shoes! Good job!",
+      "style": "Bright, affectionate praise.",
+      "actingNotes": "05:31 — warm, happy confirmation."
+    },
+    "L09_s44_tap4": {
+      "id": "L09_s44_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 44,
+      "spoken": "Those are the baby shoes.",
+      "displayText": "Those are the baby shoes.",
+      "style": "Soft, clear identification.",
+      "actingNotes": "05:30 — clear, gentle naming."
+    },
+    "L09_s44_i4": {
+      "id": "L09_s44_i4",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "Baby shoes.",
+      "displayText": "Baby shoes.",
+      "style": "Clean, gentle two-word model.",
+      "actingNotes": "05:31 — crisp, warm pronunciation."
+    },
+    "L09_s44_q5": {
+      "id": "L09_s44_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 44,
+      "spoken": "Where are the red shoes?",
+      "displayText": "Where are the red shoes?",
+      "style": "Curious, bright question stressing 'red'.",
+      "actingNotes": "05:06 — upbeat searching prompt."
+    },
+    "L09_s44_ok5": {
+      "id": "L09_s44_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 44,
+      "spoken": "Here are the red shoes! <short pause> Good job!",
+      "displayText": "Here are the red shoes! Good job!",
+      "style": "Warm, enthusiastic reward.",
+      "actingNotes": "05:08 — happy, affirming response."
+    },
+    "L09_s44_tap5": {
+      "id": "L09_s44_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 44,
+      "spoken": "Those are the red shoes.",
+      "displayText": "Those are the red shoes.",
+      "style": "Clear, steady identification.",
+      "actingNotes": "05:09 — calm, helpful naming."
+    },
+    "L09_s44_i5": {
+      "id": "L09_s44_i5",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "Red shoes.",
+      "displayText": "Red shoes.",
+      "style": "Crisp, clear vocabulary model.",
+      "actingNotes": "05:09 — distinct pronunciation of both words."
+    },
+    "L09_s44_q6": {
+      "id": "L09_s44_q6",
+      "role": "quiz_prompt",
+      "slideIdx": 44,
+      "spoken": "Where is the dog with socks?",
+      "displayText": "Where is the dog with socks?",
+      "style": "Lightly amused, curious question.",
+      "actingNotes": "07:31 — smiling, playful prompt for the dog wearing socks."
+    },
+    "L09_s44_ok6": {
+      "id": "L09_s44_ok6",
+      "role": "quiz_hit",
+      "slideIdx": 44,
+      "spoken": "Here is the dog with socks! <short pause> Good job!",
+      "displayText": "Here is the dog with socks! Good job!",
+      "style": "Cheerful, delighted praise.",
+      "actingNotes": "07:33 — warm, happy confirmation."
+    },
+    "L09_s44_tap6": {
+      "id": "L09_s44_tap6",
+      "role": "quiz_tap",
+      "slideIdx": 44,
+      "spoken": "That's the dog with socks.",
+      "displayText": "That's the dog with socks.",
+      "style": "Friendly, clear identification.",
+      "actingNotes": "07:35 — neat, steady naming."
+    },
+    "L09_s44_i6": {
+      "id": "L09_s44_i6",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "Dog with socks.",
+      "displayText": "Dog with socks.",
+      "style": "Clear, playful phrase model.",
+      "actingNotes": "07:34 — crisp, simple pacing."
+    },
+    "L09_s44_q7": {
+      "id": "L09_s44_q7",
+      "role": "quiz_prompt",
+      "slideIdx": 44,
+      "spoken": "Where's the old man?",
+      "displayText": "Where's the old man?",
+      "style": "Gentle, curious rising question.",
+      "actingNotes": "00:44 — calm, inviting prompt."
+    },
+    "L09_s44_ok7": {
+      "id": "L09_s44_ok7",
+      "role": "quiz_hit",
+      "slideIdx": 44,
+      "spoken": "Here's the old man! <short pause> Good job!",
+      "displayText": "Here's the old man! Good job!",
+      "style": "Warm, encouraging confirmation.",
+      "actingNotes": "00:48 — upbeat praise."
+    },
+    "L09_s44_tap7": {
+      "id": "L09_s44_tap7",
+      "role": "quiz_tap",
+      "slideIdx": 44,
+      "spoken": "That's the old man.",
+      "displayText": "That's the old man.",
+      "style": "Gentle, clear identification.",
+      "actingNotes": "00:50 — calm label."
+    },
+    "L09_s44_i7": {
+      "id": "L09_s44_i7",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "Old man.",
+      "displayText": "Old man.",
+      "style": "Steady, clear two-word model.",
+      "actingNotes": "00:48 — crisp, warm pronunciation."
+    },
+    "L09_s44_q8": {
+      "id": "L09_s44_q8",
+      "role": "quiz_prompt",
+      "slideIdx": 44,
+      "spoken": "Where's the old woman?",
+      "displayText": "Where's the old woman?",
+      "style": "Warm, curious question prompt.",
+      "actingNotes": "00:54 — clear rising question inflection."
+    },
+    "L09_s44_ok8": {
+      "id": "L09_s44_ok8",
+      "role": "quiz_hit",
+      "slideIdx": 44,
+      "spoken": "Here's the old woman! <short pause> Good job!",
+      "displayText": "Here's the old woman! Good job!",
+      "style": "Bright, positive affirmation.",
+      "actingNotes": "00:57 — warm, encouraging feedback."
+    },
+    "L09_s44_tap8": {
+      "id": "L09_s44_tap8",
+      "role": "quiz_tap",
+      "slideIdx": 44,
+      "spoken": "That's the old woman.",
+      "displayText": "That's the old woman.",
+      "style": "Calm, steady identification.",
+      "actingNotes": "00:58 — gentle label."
+    },
+    "L09_s44_i8": {
+      "id": "L09_s44_i8",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "Old woman.",
+      "displayText": "Old woman.",
+      "style": "Clear, respectful two-word model.",
+      "actingNotes": "00:57 — smooth, unhurried pronunciation."
+    },
+    "L09_s45_intro": {
+      "id": "L09_s45_intro",
+      "role": "review_intro",
+      "slideIdx": 45,
+      "spoken": "Nine. <short pause> Milk. <short pause> Black coffee. <short pause> Shoes. <short pause> Socks. <short pause> Me too! <short pause> You, you're. <short pause> Need. <short pause> Do you have socks? <short pause> Do you need a new phone? <short pause> Bye!",
+      "displayText": "Nine. Milk. Black coffee. Shoes. Socks. Me too! You, you're. Need. Do you have socks? Do you need a new phone? Bye!",
+      "style": "Upbeat, celebratory review rhythm tapping cleanly through each key item, then finishing with friendly questions and a warm goodbye wave.",
+      "actingNotes": "20:13 — upbeat wrap-up energy ending with Maya's bright smile and farewell wave."
+    },
+    "L09_s45_i0": {
+      "id": "L09_s45_i0",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "Nine.",
+      "displayText": "Nine.",
+      "style": "Crisp, clear number model.",
+      "actingNotes": "00:02 — clean, bright pronunciation."
+    },
+    "L09_s45_q0": {
+      "id": "L09_s45_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's the nine?",
+      "displayText": "Where's the nine?",
+      "style": "Curious, inviting upward prompt.",
+      "actingNotes": "00:04 — upbeat review prompt."
+    },
+    "L09_s45_ok0": {
+      "id": "L09_s45_ok0",
       "role": "review_quiz_hit",
-      "slideIdx": 7,
-      "spoken": "Here! <short pause> black coffee! <short pause> Good job!",
-      "displayText": "Here! black coffee! Good job!",
-      "style": "Triumphant, cheerful affirmation.",
-      "actingNotes": "02:56 — beams with approval and nods."
+      "slideIdx": 45,
+      "spoken": "Here's the nine! <short pause> Good job!",
+      "displayText": "Here's the nine! Good job!",
+      "style": "Bright, encouraging praise.",
+      "actingNotes": "00:05 — cheerful confirmation."
     },
-    "L09_s7_tap5": {
-      "id": "L09_s7_tap5",
+    "L09_s45_tap0": {
+      "id": "L09_s45_tap0",
       "role": "review_quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That is black coffee.",
-      "displayText": "That's black coffee.",
-      "style": "Clear, definitive statement ending the review.",
-      "actingNotes": "02:59 — points smoothly to the coffee image."
+      "slideIdx": 45,
+      "spoken": "That's the nine.",
+      "displayText": "That's the nine.",
+      "style": "Clean, calm label.",
+      "actingNotes": "00:03 — steady confirmation."
+    },
+    "L09_s45_i1": {
+      "id": "L09_s45_i1",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "Milk.",
+      "displayText": "Milk.",
+      "style": "Crisp, clear single-word model.",
+      "actingNotes": "01:52 — bright pronunciation."
+    },
+    "L09_s45_q1": {
+      "id": "L09_s45_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's the milk?",
+      "displayText": "Where's the milk?",
+      "style": "Curious, friendly rising prompt.",
+      "actingNotes": "01:45 — warm searching question."
+    },
+    "L09_s45_ok1": {
+      "id": "L09_s45_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "Here's the milk! <short pause> Good job!",
+      "displayText": "Here's the milk! Good job!",
+      "style": "Warm, enthusiastic affirmation.",
+      "actingNotes": "01:55 — smiling confirmation."
+    },
+    "L09_s45_tap1": {
+      "id": "L09_s45_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's the milk.",
+      "displayText": "That's the milk.",
+      "style": "Calm, steady label.",
+      "actingNotes": "02:07 — clean naming."
+    },
+    "L09_s45_i2": {
+      "id": "L09_s45_i2",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "Black coffee.",
+      "displayText": "Black coffee.",
+      "style": "Clear, natural two-word model.",
+      "actingNotes": "02:54 — crisp pacing."
+    },
+    "L09_s45_q2": {
+      "id": "L09_s45_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's the black coffee?",
+      "displayText": "Where's the black coffee?",
+      "style": "Inquisitive, bright prompt.",
+      "actingNotes": "02:52 — curious rising inflection."
+    },
+    "L09_s45_ok2": {
+      "id": "L09_s45_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "Here's the black coffee! <short pause> Good job!",
+      "displayText": "Here's the black coffee! Good job!",
+      "style": "Upbeat, approving praise.",
+      "actingNotes": "02:55 — encouraging feedback."
+    },
+    "L09_s45_tap2": {
+      "id": "L09_s45_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's the black coffee.",
+      "displayText": "That's the black coffee.",
+      "style": "Steady, clear label.",
+      "actingNotes": "02:53 — neutral identification."
+    },
+    "L09_s45_i3": {
+      "id": "L09_s45_i3",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "Shoes.",
+      "displayText": "Shoes.",
+      "style": "Crisp, clear vocabulary model.",
+      "actingNotes": "03:59 — distinct rounded 'sh' sound."
+    },
+    "L09_s45_q3": {
+      "id": "L09_s45_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where are the shoes?",
+      "displayText": "Where are the shoes?",
+      "style": "Friendly, curious rising prompt.",
+      "actingNotes": "03:53 — inviting question."
+    },
+    "L09_s45_ok3": {
+      "id": "L09_s45_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "Here are the shoes! <short pause> Good job!",
+      "displayText": "Here are the shoes! Good job!",
+      "style": "Cheerful, warm reward.",
+      "actingNotes": "03:58 — bright affirmation."
+    },
+    "L09_s45_tap3": {
+      "id": "L09_s45_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "Those are the shoes.",
+      "displayText": "Those are the shoes.",
+      "style": "Clear, gentle identification.",
+      "actingNotes": "04:07 — calm label."
+    },
+    "L09_s45_i4": {
+      "id": "L09_s45_i4",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "Socks.",
+      "displayText": "Socks.",
+      "style": "Crisp, clear single-word model.",
+      "actingNotes": "06:03 — clean plural pronunciation."
+    },
+    "L09_s45_q4": {
+      "id": "L09_s45_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where are the socks?",
+      "displayText": "Where are the socks?",
+      "style": "Bright, curious searching prompt.",
+      "actingNotes": "05:56 — inquisitive review question."
+    },
+    "L09_s45_ok4": {
+      "id": "L09_s45_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "Here are the socks! <short pause> Good job!",
+      "displayText": "Here are the socks! Good job!",
+      "style": "Upbeat, supportive confirmation.",
+      "actingNotes": "06:02 — happy praise."
+    },
+    "L09_s45_tap4": {
+      "id": "L09_s45_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "Those are the socks.",
+      "displayText": "Those are the socks.",
+      "style": "Calm, crisp label.",
+      "actingNotes": "06:14 — steady naming."
+    },
+    "L09_s45_i5": {
+      "id": "L09_s45_i5",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "Me too.",
+      "displayText": "Me too.",
+      "style": "Warm, friendly agreement model.",
+      "actingNotes": "08:16 — cheerful two-word phrase."
+    },
+    "L09_s45_q5": {
+      "id": "L09_s45_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's me too?",
+      "displayText": "Where's me too?",
+      "style": "Curiously lifted question prompt.",
+      "actingNotes": "08:16 — playful review prompt."
+    },
+    "L09_s45_ok5": {
+      "id": "L09_s45_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "Here's me too! <short pause> Good job!",
+      "displayText": "Here's me too! Good job!",
+      "style": "Bright, approving confirmation.",
+      "actingNotes": "08:17 — warm, affirming praise."
+    },
+    "L09_s45_tap5": {
+      "id": "L09_s45_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's me too.",
+      "displayText": "That's me too.",
+      "style": "Steady, clear label.",
+      "actingNotes": "08:17 — neutral identification."
+    },
+    "L09_s45_i6": {
+      "id": "L09_s45_i6",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "You. <short pause> You're.",
+      "displayText": "You. You're.",
+      "style": "Clear two-beat contrast between the pronoun and contraction.",
+      "actingNotes": "12:25 — crisp pairing from Maya's contraction lesson."
+    },
+    "L09_s45_q6": {
+      "id": "L09_s45_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Tap: <short pause> you!",
+      "displayText": "Tap: you!",
+      "style": "Crisp, direct, friendly prompt.",
+      "actingNotes": "10:20 — upbeat, clear cue."
+    },
+    "L09_s45_ok6": {
+      "id": "L09_s45_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "Yes! <short pause> You! <short pause> Good job!",
+      "displayText": "Yes! You! Good job!",
+      "style": "Bright, excited confirmation and praise.",
+      "actingNotes": "10:21 — joyful, encouraging feedback."
+    },
+    "L09_s45_tap6": {
+      "id": "L09_s45_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "Not that one.",
+      "displayText": "Not that one.",
+      "style": "Gentle, encouraging redirection without harshness.",
+      "actingNotes": "12:28 — soft, patient cue to try again."
+    },
+    "L09_s45_i7": {
+      "id": "L09_s45_i7",
+      "role": "review_item",
+      "slideIdx": 45,
+      "spoken": "Need.",
+      "displayText": "Need.",
+      "style": "Clear, earnest single-word model.",
+      "actingNotes": "15:09 — steady, warm pronunciation."
+    },
+    "L09_s45_q7": {
+      "id": "L09_s45_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's need?",
+      "displayText": "Where's need?",
+      "style": "Curious, friendly rising question prompt.",
+      "actingNotes": "15:10 — upbeat review question."
+    },
+    "L09_s45_ok7": {
+      "id": "L09_s45_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 45,
+      "spoken": "Here's need! <short pause> Good job!",
+      "displayText": "Here's need! Good job!",
+      "style": "Bright, cheerful confirmation and praise.",
+      "actingNotes": "15:12 — warm, celebrating feedback."
+    },
+    "L09_s45_tap7": {
+      "id": "L09_s45_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's need.",
+      "displayText": "That's need.",
+      "style": "Calm, steady label.",
+      "actingNotes": "15:12 — clear, simple confirmation."
     }
   }
 }

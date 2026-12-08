@@ -1,606 +1,1989 @@
 {
   "lessonId": "L07",
   "youtubeId": "2xSecbDcf3M",
-  "model": "gemini-3.5-flash-lite",
-  "fps": 0.2,
-  "directedAt": "2026-12-07T16:12:51Z",
-  "lessonSummary": "Lesson 7 covers everyday nouns and categories including cup, coffee, cup of coffee, drink, animal, thing, movie, and mermaid, taught throughTPR gestures and interactive quizzes.",
+  "model": "gemini-4-hydrogen",
+  "fps": 1.0,
+  "directedAt": "2026-12-08T08:37:09Z",
+  "lessonSummary": "Lesson 7 introduces the number seven, coffee, drink, cup, glass, movie, people, animals, things, quantifiers (a few, many, lots of, how many), plural pronouns (we, we're), and a playful story contrast ending with mermaids and a mercat. Coach Maya and Sam model positive and negative preferences, concrete object comparisons, and interactive comprehension checks with warm, rhythmic pacing.",
   "usageMetadata": {
-    "initial_input_tokens": 40715,
     "input_tokens_by_modality": [
       {
         "modality": "text",
-        "tokens": 4850
+        "tokens": 20440
       },
       {
         "modality": "video",
-        "tokens": 35865
+        "tokens": 94751
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 21372
       }
     ],
     "total_cached_tokens": 0,
-    "total_input_tokens": 40715,
-    "total_output_tokens": 5191,
-    "total_thought_tokens": 0,
-    "total_tokens": 45906,
-    "total_tool_use_tokens": 0
+    "total_input_tokens": 115191,
+    "total_output_tokens": 21372,
+    "total_thought_tokens": 4303,
+    "total_tokens": 140866,
+    "total_tool_use_tokens": 0,
+    "initial_input_tokens": 115191
   },
-  "estimatedUsd": 0.02519,
+  "estimatedUsd": 0.36535,
   "clips": {
     "L07_s0_title": {
       "id": "L07_s0_title",
       "role": "title",
       "slideIdx": 0,
-      "spoken": "Hi! I am Maya. <short pause> Today: a cup of coffee, a drink, animals, things, a movie, and a mermaid!",
-      "displayText": "Hi! I am Maya. Today: a cup of coffee, a drink, animals, things, a movie, and a mermaid!",
-      "style": "Warm, bright introductory tone with an inviting smile and a gentle upward inflection.",
-      "actingNotes": "00:17 — Maya waves cheerfully to the camera while smiling brightly and introducing Lesson 7."
+      "spoken": "Lesson seven. <short pause> One, two, three, four, five, six, seven. <short pause> This is lesson seven.",
+      "displayText": "Lesson seven. One, two, three, four, five, six, seven. This is lesson seven.",
+      "style": "Warm, welcoming opening with a bright smile and steady rhythmic cadence as each number is counted aloud.",
+      "actingNotes": "00:00 — Maya holds up seven fingers, counting deliberately from one to seven before nodding cheerfully on the lesson title."
     },
-    "L07_s1_left": {
-      "id": "L07_s1_left",
-      "role": "compound_left",
+    "L07_s1_f0": {
+      "id": "L07_s1_f0",
+      "role": "form_step",
       "slideIdx": 1,
-      "spoken": "Look! This is a cup.",
-      "displayText": "Look! This is a cup.",
-      "style": "Enthusiastic teaching voice, raising pitch on 'Look!' and emphasizing 'cup'.",
-      "actingNotes": "03:30 — Maya holds up a small red cup, pointing directly at it with an inviting expression."
+      "spoken": "One, two, three, four, five, six, seven.",
+      "displayText": "One, two, three, four, five, six, seven.",
+      "style": "Clear, unhurried counting voice with a gentle rise on each finger and a settled downward tone on seven.",
+      "actingNotes": "00:04 — Maya raises one finger at a time, glancing between her hand and the camera with steady beginner pacing."
     },
-    "L07_s1_right": {
-      "id": "L07_s1_right",
-      "role": "compound_right",
+    "L07_s1_f1": {
+      "id": "L07_s1_f1",
+      "role": "form_step",
       "slideIdx": 1,
-      "spoken": "And this is a coffee.",
-      "displayText": "And this is a coffee.",
-      "style": "Smooth, warm transition tone, lingering warmly on 'coffee'.",
-      "actingNotes": "01:40 — Maya smiles as she gestures toward the French press filled with dark coffee."
+      "spoken": "Seven. <short pause> This is lesson seven.",
+      "displayText": "Seven. This is lesson seven.",
+      "style": "Affirming and bright, giving a crisp emphasis on the number before a warm declarative finish.",
+      "actingNotes": "00:11 — Maya holds up five fingers on her right hand and two on her left, smiling broadly as she confirms the number."
     },
-    "L07_s1_res": {
-      "id": "L07_s1_res",
-      "role": "compound_result",
-      "slideIdx": 1,
-      "spoken": "Yes! <chuckle> Put them together: a cup of coffee!",
-      "displayText": "Yes! Put them together: a cup of coffee!",
-      "style": "Upbeat, energetic combination prompt with a delighted chuckle.",
-      "actingNotes": "04:30 — Maya beams brightly, bringing her hands together to show the combination."
-    },
-    "L07_s2_i0": {
-      "id": "L07_s2_i0",
-      "role": "contrast_item",
+    "L07_s2_ln0": {
+      "id": "L07_s2_ln0",
+      "role": "story_line",
       "slideIdx": 2,
-      "spoken": "Coffee and water are drinks.",
-      "displayText": "Coffee and water are drinks.",
-      "style": "Clear, informative pace with a gentle nod.",
-      "actingNotes": "02:58 — Maya takes a sip from her mug, demonstrating the action of drinking."
+      "spoken": "Hello, I'm Maya.",
+      "displayText": "Hello, I'm Maya.",
+      "style": "Friendly, conversational greeting with an inviting upward lilt on hello and a relaxed self-introduction.",
+      "actingNotes": "00:17 — Maya sits beside Sam and waves warmly toward the viewer with a bright, open expression."
     },
-    "L07_s2_i1": {
-      "id": "L07_s2_i1",
-      "role": "contrast_item",
+    "L07_s2_ln1": {
+      "id": "L07_s2_ln1",
+      "role": "story_line",
       "slideIdx": 2,
-      "spoken": "Eggs and food.",
-      "displayText": "Eggs and food.",
-      "style": "Casual, explanatory tone contrasting drink with food.",
-      "actingNotes": "04:58 — Maya points toward the table showing food items."
+      "spoken": "And I'm Sam.",
+      "displayText": "And I'm Sam.",
+      "style": "Calm, genial male voice with a light friendly cadence matching Maya's welcoming tone.",
+      "actingNotes": "00:19 — Sam gives a casual wave and a relaxed smile from the chair beside Maya."
+    },
+    "L07_s2_ln2": {
+      "id": "L07_s2_ln2",
+      "role": "story_line",
+      "slideIdx": 2,
+      "spoken": "Many people have kids.",
+      "displayText": "Many people have kids.",
+      "style": "Matter-of-fact yet engaging storytelling tone with a slight lift on many and kids.",
+      "actingNotes": "00:21 — Maya leans in slightly, gesturing smoothly as she introduces the general idea."
+    },
+    "L07_s2_ln3": {
+      "id": "L07_s2_ln3",
+      "role": "story_line",
+      "slideIdx": 2,
+      "spoken": "We have a kid.",
+      "displayText": "We have a kid.",
+      "style": "Warm, proud conversational delivery with gentle stress on we.",
+      "actingNotes": "00:24 — Sam taps his chest with his hand and glances warmly toward Maya."
+    },
+    "L07_s2_ln4": {
+      "id": "L07_s2_ln4",
+      "role": "story_line",
+      "slideIdx": 2,
+      "spoken": "We do have a kid. Lily.",
+      "displayText": "We do have a kid. Lily.",
+      "style": "Affectionate emphasis on do, softening into a tender, proud smile on Lily.",
+      "actingNotes": "00:26 — Maya nods fondly as Lily pops onto the screen wearing a fluffy lamb hat."
+    },
+    "L07_s2_ln5": {
+      "id": "L07_s2_ln5",
+      "role": "story_line",
+      "slideIdx": 2,
+      "spoken": "Lots of people have kids, and lots of people don't have kids.",
+      "displayText": "Lots of people have kids, and lots of people don't have kids.",
+      "style": "Balanced two-part contrast with open, sweeping warmth on the first clause and a crisp negative dip on don't.",
+      "actingNotes": "00:30 — Maya opens both palms wide for lots of people, then wags a gentle finger on don't have kids."
     },
     "L07_s3_i0": {
       "id": "L07_s3_i0",
-      "role": "contrast_item",
+      "role": "intro_item",
       "slideIdx": 3,
-      "spoken": "A dog is an ANIMAL.",
-      "displayText": "A dog is an animal.",
-      "style": "Warm, declarative cadence with stress on 'animal'.",
-      "actingNotes": "07:08 — Maya opens her palm upward toward the illustration of animals."
+      "spoken": "Lots of people have dogs,",
+      "displayText": "Lots of people have dogs,",
+      "style": "Light, upbeat listing tone with a playful upward inflection anticipating more pets.",
+      "actingNotes": "00:37 — Maya tilts her head playfully as row of dogs slides across the bottom of the frame."
     },
     "L07_s3_i1": {
       "id": "L07_s3_i1",
-      "role": "contrast_item",
+      "role": "intro_item",
       "slideIdx": 3,
-      "spoken": "A phone is a THING.",
-      "displayText": "A phone is a thing.",
-      "style": "Crisp categorization tone with emphasis on 'thing'.",
-      "actingNotes": "07:50 — Maya points to the phone graphic on screen."
+      "spoken": "or cats,",
+      "displayText": "or cats,",
+      "style": "Smooth, rhythmic continuation keeping the upward list intonation.",
+      "actingNotes": "00:40 — Maya lifts two fingers calmly as cats replace the dogs on screen."
+    },
+    "L07_s3_i2": {
+      "id": "L07_s3_i2",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "or birds.",
+      "displayText": "or birds.",
+      "style": "Gentle downward cadence completing the three-item pet list cleanly.",
+      "actingNotes": "00:42 — Maya holds up three fingers as colorful parakeets appear in the foreground."
+    },
+    "L07_s3_i3": {
+      "id": "L07_s3_i3",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "A few people have turtles.",
+      "displayText": "A few people have turtles.",
+      "style": "Slightly amused, conversational male voice with soft emphasis on a few.",
+      "actingNotes": "00:44 — Sam leans slightly forward with eyebrows raised as three turtles pop up."
+    },
+    "L07_s3_i4": {
+      "id": "L07_s3_i4",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "Right.",
+      "displayText": "Right.",
+      "style": "Warm, agreeing nod in a soft, natural aside.",
+      "actingNotes": "00:47 — Maya glances over at Sam and nods with an appreciative smile."
     },
     "L07_s4_i0": {
       "id": "L07_s4_i0",
       "role": "intro_item",
       "slideIdx": 4,
-      "spoken": "movie",
-      "displayText": "movie",
-      "style": "Playful, cinematic pitch curve stretching the vowel slightly.",
-      "actingNotes": "05:40 — Maya gestures toward the image of a movie theater with popcorn."
+      "spoken": "We don't have a dog,",
+      "displayText": "We don't have a dog,",
+      "style": "Clear negative contrast with a firm yet friendly dip on don't.",
+      "actingNotes": "00:49 — Maya points over her shoulder toward Sam and shakes her head as a crossed-out dog appears."
     },
     "L07_s4_i1": {
       "id": "L07_s4_i1",
       "role": "intro_item",
       "slideIdx": 4,
-      "spoken": "mermaid",
-      "displayText": "mermaid",
-      "style": "Delighted, musical curiosity tone.",
-      "actingNotes": "14:36 — Maya smiles widely while introducing the mermaid concept."
+      "spoken": "or a cat,",
+      "displayText": "or a cat,",
+      "style": "Steady, rhythmic continuation with light head-shake cadence.",
+      "actingNotes": "00:50 — Maya keeps shaking her head gently while a crossed-out cat replaces the dog."
     },
-    "L07_s5_main": {
-      "id": "L07_s5_main",
-      "role": "scene",
+    "L07_s4_i2": {
+      "id": "L07_s4_i2",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "or a turtle.",
+      "displayText": "or a turtle.",
+      "style": "Grounded, conclusive downward inflection finishing the negative list.",
+      "actingNotes": "00:52 — Maya raises her eyebrows slightly and finishes the head shake as a crossed-out turtle fades."
+    },
+    "L07_s4_i3": {
+      "id": "L07_s4_i3",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "A few people have horses.",
+      "displayText": "A few people have horses.",
+      "style": "Storytelling curiosity with a subtle pinch in pitch on a few.",
+      "actingNotes": "00:54 — Maya pinches her thumb and forefinger together to show a small number before a horse appears."
+    },
+    "L07_s4_i4": {
+      "id": "L07_s4_i4",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "But we don't have a horse.",
+      "displayText": "But we don't have a horse.",
+      "style": "Playful, decisive male contrast stressing we and don't.",
+      "actingNotes": "00:57 — Sam taps his chest, then wags his index finger side to side beside a crossed-out horse."
+    },
+    "L07_s4_i5": {
+      "id": "L07_s4_i5",
+      "role": "intro_item",
+      "slideIdx": 4,
+      "spoken": "No. <short pause> No, we don't.",
+      "displayText": "No. No, we don't.",
+      "style": "Soft, wistful chuckle in the voice as Maya agrees lightly.",
+      "actingNotes": "01:00 — Maya sighs gently with a playful smile, nodding in agreement with Sam."
+    },
+    "L07_s5_i0": {
+      "id": "L07_s5_i0",
+      "role": "intro_item",
       "slideIdx": 5,
-      "spoken": "Wait, what is THAT?! <short pause> Is that a cat... or a fish? Haha! Not a mermaid, a mer-CAT! Cat plus fish! A silly animal!",
-      "displayText": "Wait, what is THAT?! Is that a cat... or a fish? Haha! Not a mermaid, a mer-CAT! Cat plus fish! A silly animal!",
-      "style": "Playful, humorous tone with exaggerated curiosity, a light laugh, and bouncy energy.",
-      "actingNotes": "15:15 — Maya widens her eyes in mock surprise and chuckles playfully at the silly combination."
+      "spoken": "Many people have cars. <short pause> We have a car.",
+      "displayText": "Many people have cars. We have a car.",
+      "style": "Upbeat and affirmative, shifting from broad statement to a cheerful thumbs-up confirmation.",
+      "actingNotes": "01:03 — Maya spreads her hands wide for many people, then gives a crisp thumbs-up as an SUV graphic appears."
     },
-    "L07_s6_q0": {
-      "id": "L07_s6_q0",
-      "role": "quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Where's the cup?",
-      "displayText": "Where's the cup?",
-      "style": "Interactive quiz prompt with a high rising inflection.",
-      "actingNotes": "03:31 — Maya holds up the red cup, tilting her head with engaging curiosity."
+    "L07_s5_i1": {
+      "id": "L07_s5_i1",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "Many people have bikes, <short pause> but we don't have bikes.",
+      "displayText": "Many people have bikes, but we don't have bikes.",
+      "style": "Measured male contrast pivoting from open gesture to a clear negative emphasis on don't.",
+      "actingNotes": "01:09 — Sam extends an open palm for bikes, then shakes his head as a crossed-out red bicycle appears."
     },
-    "L07_s6_ok0": {
-      "id": "L07_s6_ok0",
-      "role": "quiz_hit",
-      "slideIdx": 6,
-      "spoken": "HERE! cup! Good job!",
-      "displayText": "HERE! cup! Good job!",
-      "style": "Enthusiastic reinforcement tone with strong stress on 'HERE'.",
-      "actingNotes": "03:35 — Maya points directly at the cup with an encouraging smile."
+    "L07_s5_i2": {
+      "id": "L07_s5_i2",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "No, we don't.",
+      "displayText": "No, we don't.",
+      "style": "Calm, confirming echo with a gentle downward cadence.",
+      "actingNotes": "01:14 — Maya gives a slow, confirming head shake with a pleasant smile."
     },
-    "L07_s6_tap0": {
-      "id": "L07_s6_tap0",
-      "role": "quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That's cup.",
-      "displayText": "That's cup.",
-      "style": "Affirming, clear statement pace.",
-      "actingNotes": "03:36 — Maya nods approvingly at the camera."
+    "L07_s5_i3": {
+      "id": "L07_s5_i3",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "A few people have a boat. <short pause> We don't have a boat.",
+      "displayText": "A few people have a boat. We don't have a boat.",
+      "style": "Maya introduces a few brightly with a tight pinch, followed by Sam's crisp, dry denial.",
+      "actingNotes": "01:17 — Maya pinches two fingers closely for a few people, and Sam motions no toward his chest on boat."
+    },
+    "L07_s5_i4": {
+      "id": "L07_s5_i4",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "A few people have a plane, <short pause> but we do NOT have a plane.",
+      "displayText": "A few people have a plane, but we do not have a plane.",
+      "style": "Playfully exaggerated stretch on a few, landing with clear, humorous stress on not.",
+      "actingNotes": "01:24 — Maya squints and pinches her fingers tiny on a feeeew, then smiles broadly beside the crossed-out plane."
+    },
+    "L07_s5_i5": {
+      "id": "L07_s5_i5",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "No plane.",
+      "displayText": "No plane.",
+      "style": "Dry, good-natured deadpan tag from Sam.",
+      "actingNotes": "01:32 — Sam leans slightly toward Maya with a subtle smirk and tiny nod."
     },
     "L07_s6_i0": {
       "id": "L07_s6_i0",
       "role": "intro_item",
       "slideIdx": 6,
-      "spoken": "cup",
-      "displayText": "cup",
-      "style": "Clear, standalone vocabulary delivery.",
-      "actingNotes": "03:37 — Maya holds the cup steady in her palm."
-    },
-    "L07_s6_q1": {
-      "id": "L07_s6_q1",
-      "role": "quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Where's the cup of coffee?",
-      "displayText": "Where's the cup of coffee?",
-      "style": "Engaging quiz prompt with an upbeat, questioning pitch curve.",
-      "actingNotes": "04:32 — Maya points to the cup of coffee with a warm smile."
-    },
-    "L07_s6_ok1": {
-      "id": "L07_s6_ok1",
-      "role": "quiz_hit",
-      "slideIdx": 6,
-      "spoken": "HERE! cup of coffee! Good job!",
-      "displayText": "HERE! cup of coffee! Good job!",
-      "style": "Bright, celebratory tone praising the correct answer.",
-      "actingNotes": "04:35 — Maya beams and gives a thumbs-up gesture."
-    },
-    "L07_s6_tap1": {
-      "id": "L07_s6_tap1",
-      "role": "quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That's cup of coffee.",
-      "displayText": "That's cup of coffee.",
-      "style": "Satisfied, affirming tone.",
-      "actingNotes": "04:38 — Maya nods gently while holding her mug."
+      "spoken": "What's this? <long pause> This is coffee. <short pause> Coffee. <short pause> This is coffee.",
+      "displayText": "What's this? This is coffee. Coffee. This is coffee.",
+      "style": "Inquisitive, bright rising tone on the question, waiting patiently before a warm, clear reveal.",
+      "actingNotes": "01:34 — Maya points to the French press, slowly pushes the plunger down with suspense, and grins on coffee."
     },
     "L07_s6_i1": {
       "id": "L07_s6_i1",
       "role": "intro_item",
       "slideIdx": 6,
-      "spoken": "cup of coffee",
-      "displayText": "cup of coffee",
-      "style": "Warm, resonant vocabulary repetition.",
-      "actingNotes": "04:40 — Maya presents the cup of coffee clearly."
-    },
-    "L07_s6_q2": {
-      "id": "L07_s6_q2",
-      "role": "quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Where's the animal?",
-      "displayText": "Where's the animal?",
-      "style": "Inquiring quiz prompt with a bright rising tone.",
-      "actingNotes": "07:10 — Maya gestures toward the animal group collage."
-    },
-    "L07_s6_ok2": {
-      "id": "L07_s6_ok2",
-      "role": "quiz_hit",
-      "slideIdx": 6,
-      "spoken": "HERE! animal! Good job!",
-      "displayText": "HERE! animal! Good job!",
-      "style": "Upbeat, energetic praise.",
-      "actingNotes": "07:20 — Maya points to the animals with an approving nod."
-    },
-    "L07_s6_tap2": {
-      "id": "L07_s6_tap2",
-      "role": "quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That's animal.",
-      "displayText": "That's animal.",
-      "style": "Clear, affirming statement.",
-      "actingNotes": "07:22 — Maya smiles warmly."
+      "spoken": "Mmm. <short pause> Coffee. <short pause> This is coffee.",
+      "displayText": "Mmm. Coffee. This is coffee.",
+      "style": "Cozy, delighted sigh of appreciation after inhaling the aroma, followed by gentle, clear naming.",
+      "actingNotes": "01:51 — Maya pours coffee into a patterned mug, breathes in the steam with closed eyes, and takes a tiny sip."
     },
     "L07_s6_i2": {
       "id": "L07_s6_i2",
       "role": "intro_item",
       "slideIdx": 6,
-      "spoken": "animal",
-      "displayText": "animal",
-      "style": "Friendly vocabulary highlight.",
-      "actingNotes": "07:24 — Maya gestures broadly to the animal illustrations."
-    },
-    "L07_s6_q3": {
-      "id": "L07_s6_q3",
-      "role": "quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Find: thing!",
-      "displayText": "Find: thing!",
-      "style": "Playful challenge prompt with crisp emphasis.",
-      "actingNotes": "08:04 — Maya points to the array of everyday objects."
-    },
-    "L07_s6_ok3": {
-      "id": "L07_s6_ok3",
-      "role": "quiz_hit",
-      "slideIdx": 6,
-      "spoken": "HERE! thing! Good job!",
-      "displayText": "HERE! thing! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "08:06 — Maya nods energetically and smiles."
-    },
-    "L07_s6_tap3": {
-      "id": "L07_s6_tap3",
-      "role": "quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That's thing.",
-      "displayText": "That's thing.",
-      "style": "Calm, affirming tone.",
-      "actingNotes": "08:08 — Maya gestures to the screen."
+      "spoken": "Coffee. <short pause> Coffee.",
+      "displayText": "Coffee. Coffee.",
+      "style": "Clean, isolated vocabulary modeling with calm spacing between repetitions.",
+      "actingNotes": "02:04 — Off-camera voiceover over a steaming white coffee cup beside roasted beans and a close-up espresso pour."
     },
     "L07_s6_i3": {
       "id": "L07_s6_i3",
       "role": "intro_item",
       "slideIdx": 6,
-      "spoken": "thing",
-      "displayText": "thing",
-      "style": "Clear vocabulary delivery.",
-      "actingNotes": "08:10 — Maya holds an open palm out."
-    },
-    "L07_s6_q4": {
-      "id": "L07_s6_q4",
-      "role": "quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Where's the movie?",
-      "displayText": "Where's the movie?",
-      "style": "Curious quiz prompt with an inviting pitch.",
-      "actingNotes": "05:37 — Maya points toward the movie scene graphic."
-    },
-    "L07_s6_ok4": {
-      "id": "L07_s6_ok4",
-      "role": "quiz_hit",
-      "slideIdx": 6,
-      "spoken": "HERE! movie! Good job!",
-      "displayText": "HERE! movie! Good job!",
-      "style": "Bright, encouraging praise.",
-      "actingNotes": "05:40 — Maya smiles warmly and nods."
-    },
-    "L07_s6_tap4": {
-      "id": "L07_s6_tap4",
-      "role": "quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That's movie.",
-      "displayText": "That's movie.",
-      "style": "Affirming statement.",
-      "actingNotes": "05:42 — Maya gestures toward the screen."
-    },
-    "L07_s6_i4": {
-      "id": "L07_s6_i4",
-      "role": "intro_item",
-      "slideIdx": 6,
-      "spoken": "movie",
-      "displayText": "movie",
-      "style": "Playful vocabulary presentation.",
-      "actingNotes": "05:45 — Maya highlights the movie graphic."
-    },
-    "L07_s6_q5": {
-      "id": "L07_s6_q5",
-      "role": "quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Where's the mermaid?",
-      "displayText": "Where's the mermaid?",
-      "style": "Delighted quiz prompt with a rising melodic tone.",
-      "actingNotes": "14:18 — Maya points playfully toward the mermaid illustration."
-    },
-    "L07_s6_ok5": {
-      "id": "L07_s6_ok5",
-      "role": "quiz_hit",
-      "slideIdx": 6,
-      "spoken": "HERE! mermaid! Good job!",
-      "displayText": "HERE! mermaid! Good job!",
-      "style": "Enthusiastic, cheerful reinforcement.",
-      "actingNotes": "14:35 — Maya beams and claps lightly."
-    },
-    "L07_s6_tap5": {
-      "id": "L07_s6_tap5",
-      "role": "quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That's mermaid.",
-      "displayText": "That's mermaid.",
-      "style": "Affirming tone.",
-      "actingNotes": "14:44 — Maya nods approvingly."
-    },
-    "L07_s6_i5": {
-      "id": "L07_s6_i5",
-      "role": "intro_item",
-      "slideIdx": 6,
-      "spoken": "mermaid",
-      "displayText": "mermaid",
-      "style": "Warm vocabulary highlight.",
-      "actingNotes": "14:46 — Maya gestures gracefully."
-    },
-    "L07_s7_intro": {
-      "id": "L07_s7_intro",
-      "role": "review_intro",
-      "slideIdx": 7,
-      "spoken": "Cup, coffee, cup of coffee, drink, animal, thing, movie, mermaid. Bye!",
-      "displayText": "Cup, coffee, cup of coffee, drink, animal, thing, movie, mermaid. Bye!",
-      "style": "Rapid, upbeat review pace ending with a warm, cheerful farewell.",
-      "actingNotes": "15:25 — Maya waves goodbye with a bright, friendly smile as the lesson concludes."
+      "spoken": "Coffee. <short pause> Coffee.",
+      "displayText": "Coffee. Coffee.",
+      "style": "Steady, encouraging repetition over varied visual examples.",
+      "actingNotes": "02:15 — Maya repeats coffee clearly over a split screen of latte art, black coffee pouring, and iced coffee."
     },
     "L07_s7_i0": {
       "id": "L07_s7_i0",
-      "role": "review_item",
+      "role": "contrast_item",
       "slideIdx": 7,
-      "spoken": "cup",
-      "displayText": "cup",
-      "style": "Clear, crisp review word.",
-      "actingNotes": "03:34 — Maya holds up the cup."
-    },
-    "L07_s7_q0": {
-      "id": "L07_s7_q0",
-      "role": "review_quiz_prompt",
-      "slideIdx": 7,
-      "spoken": "Where's the cup?",
-      "displayText": "Where's the cup?",
-      "style": "Engaging review quiz prompt.",
-      "actingNotes": "03:31 — Maya gestures to the cup."
-    },
-    "L07_s7_ok0": {
-      "id": "L07_s7_ok0",
-      "role": "review_quiz_hit",
-      "slideIdx": 7,
-      "spoken": "HERE! cup! Good job!",
-      "displayText": "HERE! cup! Good job!",
-      "style": "Enthusiastic praise.",
-      "actingNotes": "03:35 — Maya smiles and nods."
-    },
-    "L07_s7_tap0": {
-      "id": "L07_s7_tap0",
-      "role": "review_quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That's cup.",
-      "displayText": "That's cup.",
-      "style": "Affirming statement.",
-      "actingNotes": "03:36 — Maya points to the cup."
+      "spoken": "A little coffee. <short pause> A little coffee.",
+      "displayText": "A little coffee. A little coffee.",
+      "style": "Soft, delicate pitch suggesting a small quantity with unhurried spacing.",
+      "actingNotes": "02:21 — Voiceover accompanies a small pour-over coffee cone resting on grass."
     },
     "L07_s7_i1": {
       "id": "L07_s7_i1",
-      "role": "review_item",
+      "role": "contrast_item",
       "slideIdx": 7,
-      "spoken": "coffee or cup of coffee",
-      "displayText": "coffee or cup of coffee",
-      "style": "Smooth, clear review presentation.",
-      "actingNotes": "04:30 — Maya holds her mug."
+      "spoken": "A lot of coffee. <short pause> Lots of coffee. <short pause> Lots of coffee.",
+      "displayText": "A lot of coffee. Lots of coffee. Lots of coffee.",
+      "style": "Expansive, full-voiced delivery conveying abundance on lot and lots.",
+      "actingNotes": "02:27 — Voiceover runs over huge spinning roasters overflowing with dark roasted coffee beans."
     },
-    "L07_s7_q1": {
-      "id": "L07_s7_q1",
-      "role": "review_quiz_prompt",
-      "slideIdx": 7,
-      "spoken": "Where's the coffee?",
-      "displayText": "Where's the coffee?",
-      "style": "Inquiring review prompt.",
-      "actingNotes": "04:32 — Maya points to the coffee."
+    "L07_s8_i0": {
+      "id": "L07_s8_i0",
+      "role": "intro_item",
+      "slideIdx": 8,
+      "spoken": "Drink. <short pause> Drink.",
+      "displayText": "Drink. Drink.",
+      "style": "Crisp, clear action verb modeling with a clean consonant finish on each word.",
+      "actingNotes": "02:38 — Voiceover pairs with a woman sipping berry water from a glass."
     },
-    "L07_s7_ok1": {
-      "id": "L07_s7_ok1",
-      "role": "review_quiz_hit",
-      "slideIdx": 7,
-      "spoken": "HERE! coffee! Good job!",
-      "displayText": "HERE! coffee! Good job!",
-      "style": "Bright reinforcement.",
-      "actingNotes": "04:35 — Maya smiles warmly."
+    "L07_s8_i1": {
+      "id": "L07_s8_i1",
+      "role": "intro_item",
+      "slideIdx": 8,
+      "spoken": "Drink. <short pause> Drink.",
+      "displayText": "Drink. Drink.",
+      "style": "Friendly, steady verb repetition matching the slow visual pace.",
+      "actingNotes": "02:42 — A young girl lifts a glass of juice and drinks carefully."
     },
-    "L07_s7_tap1": {
-      "id": "L07_s7_tap1",
-      "role": "review_quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That's coffee.",
-      "displayText": "That's coffee.",
-      "style": "Affirming tone.",
-      "actingNotes": "04:38 — Maya nods."
+    "L07_s8_i2": {
+      "id": "L07_s8_i2",
+      "role": "intro_item",
+      "slideIdx": 8,
+      "spoken": "Drink.",
+      "displayText": "Drink.",
+      "style": "Clear single-word reinforcement with natural downward intonation.",
+      "actingNotes": "02:47 — A young man tips back a clear water bottle in bright sunlight."
     },
-    "L07_s7_i2": {
-      "id": "L07_s7_i2",
-      "role": "review_item",
-      "slideIdx": 7,
-      "spoken": "drink",
-      "displayText": "drink",
-      "style": "Clear review word.",
-      "actingNotes": "02:40 — Maya mimes drinking."
+    "L07_s8_i3": {
+      "id": "L07_s8_i3",
+      "role": "intro_item",
+      "slideIdx": 8,
+      "spoken": "Drink.",
+      "displayText": "Drink.",
+      "style": "Calm, crisp closing repetition of the action word.",
+      "actingNotes": "02:51 — Close-up of a woman wearing glasses sipping cold water from a clear glass."
     },
-    "L07_s7_q2": {
-      "id": "L07_s7_q2",
-      "role": "review_quiz_prompt",
-      "slideIdx": 7,
-      "spoken": "Find: drink!",
-      "displayText": "Find: drink!",
-      "style": "Playful challenge prompt.",
-      "actingNotes": "02:41 — Maya points to the screen."
+    "L07_s9_ln0": {
+      "id": "L07_s9_ln0",
+      "role": "story_line",
+      "slideIdx": 9,
+      "spoken": "Many people drink coffee. Many people drink coffee.",
+      "displayText": "Many people drink coffee. Many people drink coffee.",
+      "style": "Engaging, conversational tone with clear pointing stress on many and coffee.",
+      "actingNotes": "02:56 — Maya gestures openly with one hand while holding her mug and pointing to it."
     },
-    "L07_s7_ok2": {
-      "id": "L07_s7_ok2",
-      "role": "review_quiz_hit",
-      "slideIdx": 7,
-      "spoken": "HERE! drink! Good job!",
-      "displayText": "HERE! drink! Good job!",
-      "style": "Enthusiastic praise.",
-      "actingNotes": "02:50 — Maya smiles and nods."
+    "L07_s9_ln1": {
+      "id": "L07_s9_ln1",
+      "role": "story_line",
+      "slideIdx": 9,
+      "spoken": "I drink coffee. I drink coffee.",
+      "displayText": "I drink coffee. I drink coffee.",
+      "style": "Warm, personal emphasis on I, followed by a happy sip and satisfied repetition.",
+      "actingNotes": "03:04 — Maya taps her thumb toward her chest, takes a real sip from her mug, and beams."
     },
-    "L07_s7_tap2": {
-      "id": "L07_s7_tap2",
-      "role": "review_quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That's drink.",
-      "displayText": "That's drink.",
-      "style": "Affirming statement.",
-      "actingNotes": "02:52 — Maya gestures to the drink."
+    "L07_s9_ln2": {
+      "id": "L07_s9_ln2",
+      "role": "story_line",
+      "slideIdx": 9,
+      "spoken": "Sam, coffee?",
+      "displayText": "Sam, coffee?",
+      "style": "Light, hospitable rising question offering the mug gently.",
+      "actingNotes": "03:14 — Maya turns toward Sam and holds her patterned coffee mug close to him with raised eyebrows."
     },
-    "L07_s7_i3": {
-      "id": "L07_s7_i3",
-      "role": "review_item",
-      "slideIdx": 7,
-      "spoken": "animal",
-      "displayText": "animal",
-      "style": "Warm review word.",
-      "actingNotes": "07:03 — Maya points to animals."
+    "L07_s9_ln3": {
+      "id": "L07_s9_ln3",
+      "role": "story_line",
+      "slideIdx": 9,
+      "spoken": "Mm, no thank you. I don't drink coffee.",
+      "displayText": "Mm, no thank you. I don't drink coffee.",
+      "style": "Polite, relaxed decline from Sam with clear stress on don't.",
+      "actingNotes": "03:17 — Sam tilts his head back slightly, raising a polite open hand to decline the mug."
     },
-    "L07_s7_q3": {
-      "id": "L07_s7_q3",
-      "role": "review_quiz_prompt",
-      "slideIdx": 7,
-      "spoken": "Where's the animal?",
-      "displayText": "Where's the animal?",
-      "style": "Curious review prompt.",
-      "actingNotes": "07:10 — Maya gestures to the animals."
+    "L07_s9_ln4": {
+      "id": "L07_s9_ln4",
+      "role": "story_line",
+      "slideIdx": 9,
+      "spoken": "Sam doesn't drink coffee. I drink coffee, but Sam doesn't.",
+      "displayText": "Sam doesn't drink coffee. I drink coffee, but Sam doesn't.",
+      "style": "Clear third-person contrast highlighting doesn't against Maya's warm affirmation.",
+      "actingNotes": "03:22 — Maya points her thumb toward Sam on doesn't, taps her chest for I, then nods toward Sam."
     },
-    "L07_s7_ok3": {
-      "id": "L07_s7_ok3",
-      "role": "review_quiz_hit",
-      "slideIdx": 7,
-      "spoken": "HERE! animal! Good job!",
-      "displayText": "HERE! animal! Good job!",
-      "style": "Bright reinforcement.",
-      "actingNotes": "07:20 — Maya smiles warmly."
+    "L07_s10_f0": {
+      "id": "L07_s10_f0",
+      "role": "form_step",
+      "slideIdx": 10,
+      "spoken": "I drink coffee.",
+      "displayText": "I drink coffee.",
+      "style": "Clear, steady pattern modeling with natural first-person emphasis.",
+      "actingNotes": "03:04 — Maya demonstrates the positive pattern clearly before contrasting it with Sam."
     },
-    "L07_s7_tap3": {
-      "id": "L07_s7_tap3",
-      "role": "review_quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That's animal.",
-      "displayText": "That's animal.",
-      "style": "Affirming tone.",
-      "actingNotes": "07:22 — Maya nods."
+    "L07_s10_f1": {
+      "id": "L07_s10_f1",
+      "role": "form_step",
+      "slideIdx": 10,
+      "spoken": "I drink coffee. <short pause> I don't drink coffee.",
+      "displayText": "I drink coffee. I don't drink coffee.",
+      "style": "Crisp positive-to-negative pair with distinct pitch drop on don't.",
+      "actingNotes": "03:18 — Contrast modeling Maya's nod for drink against Sam's polite refusal."
     },
-    "L07_s7_i4": {
-      "id": "L07_s7_i4",
-      "role": "review_item",
-      "slideIdx": 7,
-      "spoken": "thing",
-      "displayText": "thing",
-      "style": "Clear review word.",
-      "actingNotes": "08:05 — Maya gestures to objects."
+    "L07_s10_f2": {
+      "id": "L07_s10_f2",
+      "role": "form_step",
+      "slideIdx": 10,
+      "spoken": "Sam doesn't drink coffee. <short pause> I drink coffee, <short pause> but Sam doesn't.",
+      "displayText": "Sam doesn't drink coffee. I drink coffee, but Sam doesn't.",
+      "style": "Measured grammar highlight putting clean stress on doesn't and the contrast pivot but.",
+      "actingNotes": "03:22 — Maya gestures clearly between herself and Sam to anchor the third-person ending."
     },
-    "L07_s7_q4": {
-      "id": "L07_s7_q4",
-      "role": "review_quiz_prompt",
-      "slideIdx": 7,
-      "spoken": "Find: thing!",
-      "displayText": "Find: thing!",
-      "style": "Playful challenge prompt.",
-      "actingNotes": "08:06 — Maya points to the screen."
+    "L07_s10_f3": {
+      "id": "L07_s10_f3",
+      "role": "form_step",
+      "slideIdx": 10,
+      "spoken": "Many people drink coffee.",
+      "displayText": "Many people drink coffee.",
+      "style": "Broad, friendly summary tone wrapping up the pattern smoothly.",
+      "actingNotes": "02:58 — Open-handed gesture welcoming the broader idea of many people."
     },
-    "L07_s7_ok4": {
-      "id": "L07_s7_ok4",
-      "role": "review_quiz_hit",
-      "slideIdx": 7,
-      "spoken": "HERE! thing! Good job!",
-      "displayText": "HERE! thing! Good job!",
-      "style": "Enthusiastic praise.",
-      "actingNotes": "08:08 — Maya smiles and nods."
+    "L07_s11_i0": {
+      "id": "L07_s11_i0",
+      "role": "intro_item",
+      "slideIdx": 11,
+      "spoken": "What's this? <long pause> This is a cup. <short pause> Cup. <short pause> Cup.",
+      "displayText": "What's this? This is a cup. Cup. Cup.",
+      "style": "Bright, curious rising prompt followed by a clear pause and crisp, upbeat naming.",
+      "actingNotes": "03:31 — Maya holds up a bright red plastic cup and points to it repeatedly while smiling."
     },
-    "L07_s7_tap4": {
-      "id": "L07_s7_tap4",
-      "role": "review_quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That's thing.",
-      "displayText": "That's thing.",
-      "style": "Affirming statement.",
-      "actingNotes": "08:10 — Maya gestures to the object."
+    "L07_s11_i1": {
+      "id": "L07_s11_i1",
+      "role": "intro_item",
+      "slideIdx": 11,
+      "spoken": "Cup. <short pause> Cup.",
+      "displayText": "Cup. Cup.",
+      "style": "Clean, crisp word modeling with gentle, even pacing.",
+      "actingNotes": "03:42 — Voiceover matches a steaming white ceramic teacup sitting on a sunlit saucer."
     },
-    "L07_s7_i5": {
-      "id": "L07_s7_i5",
-      "role": "review_item",
-      "slideIdx": 7,
-      "spoken": "movie",
-      "displayText": "movie",
-      "style": "Playful review word.",
-      "actingNotes": "05:38 — Maya points to the movie graphic."
+    "L07_s11_i2": {
+      "id": "L07_s11_i2",
+      "role": "intro_item",
+      "slideIdx": 11,
+      "spoken": "Cup. <short pause> Cup.",
+      "displayText": "Cup. Cup.",
+      "style": "Clear, steady repetition highlighting a different cup shape.",
+      "actingNotes": "03:47 — Voiceover over a ribbed brown paper coffee cup with a white lid on a wooden bench."
     },
-    "L07_s7_q5": {
-      "id": "L07_s7_q5",
-      "role": "review_quiz_prompt",
-      "slideIdx": 7,
+    "L07_s11_i3": {
+      "id": "L07_s11_i3",
+      "role": "intro_item",
+      "slideIdx": 11,
+      "spoken": "Cup. <short pause> Cup.",
+      "displayText": "Cup. Cup.",
+      "style": "Calm, focused naming reinforcing the noun cleanly.",
+      "actingNotes": "03:53 — A woman takes a sip from a smooth light-blue ceramic mug."
+    },
+    "L07_s11_i4": {
+      "id": "L07_s11_i4",
+      "role": "intro_item",
+      "slideIdx": 11,
+      "spoken": "Lots of cups. <short pause> Lots of cups.",
+      "displayText": "Lots of cups. Lots of cups.",
+      "style": "Slightly heightened emphasis on lots and the plural s ending.",
+      "actingNotes": "03:58 — Tall neat stacks of brown paper cups fill the screen."
+    },
+    "L07_s12_i0": {
+      "id": "L07_s12_i0",
+      "role": "contrast_item",
+      "slideIdx": 12,
+      "spoken": "This is a cup, <short pause> and this is a cup.",
+      "displayText": "This is a cup, and this is a cup.",
+      "style": "Playful, rhythmic pairing with matching upward and downward curves on each cup.",
+      "actingNotes": "04:04 — Maya holds up the red cup, picks up a blue cup in her other hand, and taps them together lightly."
+    },
+    "L07_s12_i1": {
+      "id": "L07_s12_i1",
+      "role": "contrast_item",
+      "slideIdx": 12,
+      "spoken": "And this is a glass. <short pause> This is a glass.",
+      "displayText": "And this is a glass. This is a glass.",
+      "style": "Curious, contrasting reveal stressing glass clearly on the second phrase.",
+      "actingNotes": "04:11 — Maya sets down the plastic cups and holds up a clear glass filled with water, pointing directly at it."
+    },
+    "L07_s13_i0": {
+      "id": "L07_s13_i0",
+      "role": "contrast_item",
+      "slideIdx": 13,
+      "spoken": "This is a cup of water,",
+      "displayText": "This is a cup of water,",
+      "style": "Steady, instructional contrast tone lifting slightly at the comma.",
+      "actingNotes": "04:18 — Maya holds the red cup in her left hand and lifts it slightly as she names it."
+    },
+    "L07_s13_i1": {
+      "id": "L07_s13_i1",
+      "role": "contrast_item",
+      "slideIdx": 13,
+      "spoken": "and this is a glass of water. <short pause> A cup of water, <short pause> a glass of water.",
+      "displayText": "and this is a glass of water. A cup of water, a glass of water.",
+      "style": "Balanced side-by-side rhythm contrasting cup and glass cleanly.",
+      "actingNotes": "04:21 — Maya raises the clear glass in her right hand, then alternates lifting each vessel as she repeats the pair."
+    },
+    "L07_s14_i0": {
+      "id": "L07_s14_i0",
+      "role": "contrast_item",
+      "slideIdx": 14,
+      "spoken": "This is a cup of water,",
+      "displayText": "This is a cup of water,",
+      "style": "Crisp, clear comparison voice holding an expectant pause.",
+      "actingNotes": "04:29 — Maya holds up the red cup of water again to set up the next contrast."
+    },
+    "L07_s14_i1": {
+      "id": "L07_s14_i1",
+      "role": "contrast_item",
+      "slideIdx": 14,
+      "spoken": "and this is a cup of coffee. <short pause> A cup of water, <short pause> a cup of coffee.",
+      "displayText": "and this is a cup of coffee. A cup of water, a cup of coffee.",
+      "style": "Warm, smiling contrast emphasizing water versus coffee with rhythmic clarity.",
+      "actingNotes": "04:31 — Maya brings up her patterned coffee mug in her right hand and alternates raising both cups."
+    },
+    "L07_s15_f0": {
+      "id": "L07_s15_f0",
+      "role": "form_step",
+      "slideIdx": 15,
+      "spoken": "A cup of coffee. <short pause> A cup of coffee.",
+      "displayText": "A cup of coffee. A cup of coffee.",
+      "style": "Slow, deliberate phrasing giving learners time to hear the linking words cleanly.",
+      "actingNotes": "04:40 — Voiceover accompanies a green ceramic latte cup set gently on a saucer."
+    },
+    "L07_s15_f1": {
+      "id": "L07_s15_f1",
+      "role": "form_step",
+      "slideIdx": 15,
+      "spoken": "Two cups of coffee. <short pause> Two cups of coffee.",
+      "displayText": "Two cups of coffee. Two cups of coffee.",
+      "style": "Clear numerical stress on two and the plural cups.",
+      "actingNotes": "04:48 — Fresh hot coffee pours into two matching floral cups steaming side by side."
+    },
+    "L07_s15_f2": {
+      "id": "L07_s15_f2",
+      "role": "form_step",
+      "slideIdx": 15,
+      "spoken": "A glass of water, <short pause> a cup of coffee, <short pause> a photo of a baby.",
+      "displayText": "A glass of water, a cup of coffee, a photo of a baby.",
+      "style": "Smooth, rhythmic phrase chaining highlighting the shared of-structure clearly.",
+      "actingNotes": "04:25 — Reviewing the of-phrase pattern across water, coffee, and a familiar photo reference."
+    },
+    "L07_s16_i0": {
+      "id": "L07_s16_i0",
+      "role": "intro_item",
+      "slideIdx": 16,
+      "spoken": "A cup of coffee. <short pause> A cup of coffee.",
+      "displayText": "A cup of coffee. A cup of coffee.",
+      "style": "Gentle, steady phrasing guiding attention to the singular cup.",
+      "actingNotes": "04:41 — A man's hand reaches for a single teal cup of coffee with foam art."
+    },
+    "L07_s16_i1": {
+      "id": "L07_s16_i1",
+      "role": "intro_item",
+      "slideIdx": 16,
+      "spoken": "Two cups of coffee. <short pause> Two cups of coffee.",
+      "displayText": "Two cups of coffee. Two cups of coffee.",
+      "style": "Bright, clear plural repetition emphasizing two cups.",
+      "actingNotes": "04:49 — Steam rises from two porcelain cups as a moka pot pours into the left one."
+    },
+    "L07_s16_i2": {
+      "id": "L07_s16_i2",
+      "role": "intro_item",
+      "slideIdx": 16,
+      "spoken": "These women have cups of coffee <short pause> and food.",
+      "displayText": "These women have cups of coffee and food.",
+      "style": "Natural, friendly descriptive tone with a light pause before the added detail.",
+      "actingNotes": "04:56 — Three women chat warmly around a kitchen table holding colorful mugs beside plates of pastries and fruit."
+    },
+    "L07_s16_i3": {
+      "id": "L07_s16_i3",
+      "role": "intro_item",
+      "slideIdx": 16,
+      "spoken": "This woman has glasses <short pause> and a cup of coffee.",
+      "displayText": "This woman has glasses and a cup of coffee.",
+      "style": "Soft, observational voice matching the intimate close-up shot.",
+      "actingNotes": "05:03 — Close profile of a woman in tortoiseshell glasses lifting a speckled ceramic cup."
+    },
+    "L07_s16_i4": {
+      "id": "L07_s16_i4",
+      "role": "intro_item",
+      "slideIdx": 16,
+      "spoken": "This woman has a phone <short pause> and a cup of coffee.",
+      "displayText": "This woman has a phone and a cup of coffee.",
+      "style": "Crisp, upbeat pacing reflecting a brisk city walk.",
+      "actingNotes": "05:11 — A smiling businesswoman walks down a sunny sidewalk holding a smartphone and a takeaway coffee cup."
+    },
+    "L07_s17_i0": {
+      "id": "L07_s17_i0",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "A computer, <short pause> and a book, <short pause> and a cup of coffee.",
+      "displayText": "A computer, and a book, and a cup of coffee.",
+      "style": "Calm, rhythmic listing cadence giving each familiar object its own space.",
+      "actingNotes": "05:21 — Voiceover over a student writing in a notebook beside an open laptop and paper coffee cup."
+    },
+    "L07_s17_i1": {
+      "id": "L07_s17_i1",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "Lily has a lot of cups. <short pause> Lily has lots of cups.",
+      "displayText": "Lily has a lot of cups. Lily has lots of cups.",
+      "style": "Warm, amused tone enjoying the toddler's playful stacking game.",
+      "actingNotes": "05:28 — Toddler Lily sits on the floor in a pink bow handing red plastic cups to her grandpa to line up."
+    },
+    "L07_s18_i0": {
+      "id": "L07_s18_i0",
+      "role": "intro_item",
+      "slideIdx": 18,
+      "spoken": "What's this? <long pause> This is a movie. <short pause> Movie.",
+      "displayText": "What's this? This is a movie. Movie.",
+      "style": "Inquisitive rising question with a generous pause, followed by a smooth, clear reveal.",
+      "actingNotes": "05:36 — Maya gestures palm-up toward a theater screen graphic with a red arrow pointing to the movie."
+    },
+    "L07_s18_i1": {
+      "id": "L07_s18_i1",
+      "role": "intro_item",
+      "slideIdx": 18,
+      "spoken": "Movie. <short pause> Movie.",
+      "displayText": "Movie. Movie.",
+      "style": "Clear, rounded vowel modeling stretching the oo sound slightly.",
+      "actingNotes": "05:44 — Maya points toward a home projector screen while a family watches together."
+    },
+    "L07_s18_i2": {
+      "id": "L07_s18_i2",
+      "role": "intro_item",
+      "slideIdx": 18,
+      "spoken": "Movie. <short pause> Movie.",
+      "displayText": "Movie. Movie.",
+      "style": "Quiet, attentive tone fitting a cozy movie theater atmosphere.",
+      "actingNotes": "05:51 — Families in a dark theater eat popcorn and react to the bright movie screen."
+    },
+    "L07_s18_i3": {
+      "id": "L07_s18_i3",
+      "role": "intro_item",
+      "slideIdx": 18,
+      "spoken": "Movie. <short pause> Movie. <short pause> Movie.",
+      "displayText": "Movie. Movie. Movie.",
+      "style": "Warm, conversational repetition across cozy home viewing scenes.",
+      "actingNotes": "05:59 — Transitions from a couple eating popcorn on a couch to three friends laughing over a laptop movie."
+    },
+    "L07_s19_i0": {
+      "id": "L07_s19_i0",
+      "role": "contrast_item",
+      "slideIdx": 19,
+      "spoken": "A book,",
+      "displayText": "A book,",
+      "style": "Crisp, expectant upward inflection introducing the contrast pair.",
+      "actingNotes": "06:16 — Maya holds her hand out palm-up as the Narnia book cover pops above her hand."
+    },
+    "L07_s19_i1": {
+      "id": "L07_s19_i1",
+      "role": "contrast_item",
+      "slideIdx": 19,
+      "spoken": "a movie. <short pause> Book, movie. <short pause> Book, movie.",
+      "displayText": "a movie. Book, movie. Book, movie.",
+      "style": "Bouncy, rhythmic back-and-forth delivery highlighting the pairing clearly.",
+      "actingNotes": "06:19 — Maya glances cheerfully between Narnia, Lord of the Rings, and Little Women book covers and movie posters."
+    },
+    "L07_s20_i0": {
+      "id": "L07_s20_i0",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "Coffee.",
+      "displayText": "Coffee.",
+      "style": "Snappy, confident single-word review prompt.",
+      "actingNotes": "06:31 — Overhead shot of a latte with Coffee written in chocolate syrup."
+    },
+    "L07_s20_i1": {
+      "id": "L07_s20_i1",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "Cup.",
+      "displayText": "Cup.",
+      "style": "Clean, crisp review word with a gentle upward lift.",
+      "actingNotes": "06:35 — A woman stirs a small white cup and picks it up by the handle."
+    },
+    "L07_s20_i2": {
+      "id": "L07_s20_i2",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "Drink.",
+      "displayText": "Drink.",
+      "style": "Focused, clear action review matching the sip.",
+      "actingNotes": "06:42 — Close-up as the woman brings the white cup to her lips to drink."
+    },
+    "L07_s20_i3": {
+      "id": "L07_s20_i3",
+      "role": "intro_item",
+      "slideIdx": 20,
+      "spoken": "Movie. <short pause> Movie.",
+      "displayText": "Movie. Movie.",
+      "style": "Upbeat, playful finish on the final review word.",
+      "actingNotes": "06:46 — Animated vintage projector camera clicking with floating film strips on a red background."
+    },
+    "L07_s21_i0": {
+      "id": "L07_s21_i0",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "A girl, a man, a boy, a woman, a baby. <short pause> These are people. <short pause> People.",
+      "displayText": "A girl, a man, a boy, a woman, a baby. These are people. People.",
+      "style": "Steady, additive rhythm naming each person cleanly before a warm, inclusive reveal on people.",
+      "actingNotes": "06:52 — Maya holds out her palm as cutouts of a girl, man, boy, woman, and baby appear one by one."
+    },
+    "L07_s21_i1": {
+      "id": "L07_s21_i1",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "A horse, a cat, a dog, a fish, a turtle, a bird, a zebra. <short pause> These are animals. <short pause> Animals.",
+      "displayText": "A horse, a cat, a dog, a fish, a turtle, a bird, a zebra. These are animals. Animals.",
+      "style": "Lively, playful enumeration building smoothly into clear, enthusiastic stress on animals.",
+      "actingNotes": "07:06 — Maya smiles and looks up at each animal cutout popping above her outstretched hand."
+    },
+    "L07_s21_i2": {
+      "id": "L07_s21_i2",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "Animals. <short pause> Animals. <short pause> Animals. <short pause> Animals.",
+      "displayText": "Animals. Animals. Animals. Animals.",
+      "style": "Steady, rhythmic reinforcement over rapid wildlife collages.",
+      "actingNotes": "07:31 — Four multi-panel wildlife montages cycle across the screen showing chimpanzees, tortoises, owls, and lions."
+    },
+    "L07_s22_i0": {
+      "id": "L07_s22_i0",
+      "role": "intro_item",
+      "slideIdx": 22,
+      "spoken": "A boat, a house, a car, a phone, a computer, a cup,",
+      "displayText": "A boat, a house, a car, a phone, a computer, a cup,",
+      "style": "Brisk, bouncy listing cadence keeping each everyday noun distinct and bright.",
+      "actingNotes": "07:45 — Maya opens her palm as miniature objects pop into the air beside her."
+    },
+    "L07_s22_i1": {
+      "id": "L07_s22_i1",
+      "role": "intro_item",
+      "slideIdx": 22,
+      "spoken": "glasses, a bicycle, a plane, a bed, a rock, a photo. <short pause> These are things. <short pause> Things.",
+      "displayText": "glasses, a bicycle, a plane, a bed, a rock, a photo. These are things. Things.",
+      "style": "Upbeat continuation landing firmly and warmly on the category word things.",
+      "actingNotes": "07:54 — Maya glances up happily at the full cluster of objects and nods on the word things."
+    },
+    "L07_s22_i2": {
+      "id": "L07_s22_i2",
+      "role": "intro_item",
+      "slideIdx": 22,
+      "spoken": "Things. <short pause> Things.",
+      "displayText": "Things. Things.",
+      "style": "Clean, crisp wrap-up repetition as the suitcase shuts.",
+      "actingNotes": "08:12 — Overhead shot of travel items packed neatly inside a bright blue suitcase that snaps closed."
+    },
+    "L07_s23_i0": {
+      "id": "L07_s23_i0",
+      "role": "contrast_item",
+      "slideIdx": 23,
+      "spoken": "Animals.",
+      "displayText": "Animals.",
+      "style": "Bright, clear category cue with an inviting upward lilt.",
+      "actingNotes": "08:16 — Maya holds her hand out as illustrated wildlife animals pop up together."
+    },
+    "L07_s23_i1": {
+      "id": "L07_s23_i1",
+      "role": "contrast_item",
+      "slideIdx": 23,
+      "spoken": "Things.",
+      "displayText": "Things.",
+      "style": "Crisp contrasting cue answering the animals category cleanly.",
+      "actingNotes": "08:21 — Maya gestures toward illustrated school and desk supplies before the rapid photo contrast."
+    },
+    "L07_s24_i0": {
+      "id": "L07_s24_i0",
+      "role": "intro_item",
+      "slideIdx": 24,
+      "spoken": "Lily has lots of animals. <short pause> Lily has many animals.",
+      "displayText": "Lily has lots of animals. Lily has many animals.",
+      "style": "Warm, affectionate storytelling voice with a light smile at the pile of plush toys.",
+      "actingNotes": "08:47 — Lily sits surrounded by a mountain of stuffed bears, lambs, and plush birds, hugging them happily."
+    },
+    "L07_s25_f0": {
+      "id": "L07_s25_f0",
+      "role": "form_step",
+      "slideIdx": 25,
+      "spoken": "A cup is a thing. <short pause> A cup is a thing.",
+      "displayText": "A cup is a thing. A cup is a thing.",
+      "style": "Clear, steady teaching tone establishing the core definition calmly.",
+      "actingNotes": "09:01 — Maya holds up the blue plastic cup and taps it lightly to emphasize thing."
+    },
+    "L07_s25_f1": {
+      "id": "L07_s25_f1",
+      "role": "form_step",
+      "slideIdx": 25,
+      "spoken": "It's not a person, <short pause> it's not an animal.",
+      "displayText": "It's not a person, it's not an animal.",
+      "style": "Playful, crisp negation stressing not on each exclusion.",
+      "actingNotes": "09:07 — Maya wags her index finger firmly as red X marks flash over person and animal."
+    },
+    "L07_s25_f2": {
+      "id": "L07_s25_f2",
+      "role": "form_step",
+      "slideIdx": 25,
+      "spoken": "It's a thing. <short pause> A thing.",
+      "displayText": "It's a thing. A thing.",
+      "style": "Bright, relieved confirmation with a cheerful upward nod.",
+      "actingNotes": "09:12 — Maya smiles broadly as a green checkmark lands right on the word thing."
+    },
+    "L07_s25_f3": {
+      "id": "L07_s25_f3",
+      "role": "form_step",
+      "slideIdx": 25,
+      "spoken": "A turtle is an animal.",
+      "displayText": "A turtle is an animal.",
+      "style": "Clear, inviting contrast statement switching smoothly from cup to turtle.",
+      "actingNotes": "09:17 — Maya holds her palm under a floating turtle graphic and looks toward it."
+    },
+    "L07_s25_f4": {
+      "id": "L07_s25_f4",
+      "role": "form_step",
+      "slideIdx": 25,
+      "spoken": "It's not a thing, <short pause> it's not a person, <short pause> it's an animal. <short pause> A turtle is an animal.",
+      "displayText": "It's not a thing, it's not a person, it's an animal. A turtle is an animal.",
+      "style": "Crisp negative beats followed by a warm, satisfied affirmation on animal.",
+      "actingNotes": "09:20 — Maya wags her finger for each red X, then beams as a green checkmark lands on animal."
+    },
+    "L07_s26_i0": {
+      "id": "L07_s26_i0",
+      "role": "intro_item",
+      "slideIdx": 26,
+      "spoken": "Things. <short pause> Things.",
+      "displayText": "Things. Things.",
+      "style": "Clear, brisk framing word introducing the cluttered tabletop.",
+      "actingNotes": "09:32 — Overhead shot of dozens of everyday items spread across a white desk."
+    },
+    "L07_s26_i1": {
+      "id": "L07_s26_i1",
+      "role": "intro_item",
+      "slideIdx": 26,
+      "spoken": "A phone,",
+      "displayText": "A phone,",
+      "style": "Crisp pointing beat highlighting one specific object.",
+      "actingNotes": "09:38 — A red arrow drops onto a gray flip phone on the left side of the desk."
+    },
+    "L07_s26_i2": {
+      "id": "L07_s26_i2",
+      "role": "intro_item",
+      "slideIdx": 26,
+      "spoken": "two balls,",
+      "displayText": "two balls,",
+      "style": "Light upward listing cadence noting the pair clearly.",
+      "actingNotes": "09:40 — Two red arrows point simultaneously to a white golf ball and a blue ball."
+    },
+    "L07_s26_i3": {
+      "id": "L07_s26_i3",
+      "role": "intro_item",
+      "slideIdx": 26,
+      "spoken": "money,",
+      "displayText": "money,",
+      "style": "Bright, clear single-word focus in the middle of the list.",
+      "actingNotes": "09:42 — A red arrow highlights fanned paper dollar bills near the upper left."
+    },
+    "L07_s26_i4": {
+      "id": "L07_s26_i4",
+      "role": "intro_item",
+      "slideIdx": 26,
+      "spoken": "glasses,",
+      "displayText": "glasses,",
+      "style": "Clean, crisp continuation keeping steady beginner pace.",
+      "actingNotes": "09:44 — A red arrow points to dark sunglasses at the top of the table."
+    },
+    "L07_s26_i5": {
+      "id": "L07_s26_i5",
+      "role": "intro_item",
+      "slideIdx": 26,
+      "spoken": "coffee.",
+      "displayText": "coffee.",
+      "style": "Settled, warm downward cadence closing the desk tour.",
+      "actingNotes": "09:47 — A red arrow points to a white mug filled with coffee beans on the right."
+    },
+    "L07_s27_i0": {
+      "id": "L07_s27_i0",
+      "role": "intro_item",
+      "slideIdx": 27,
+      "spoken": "Things. <short pause> Things.",
+      "displayText": "Things. Things.",
+      "style": "Clean, calm repetition over a tidy workspace.",
+      "actingNotes": "09:50 — Overhead shot of neatly arranged desk accessories around a central laptop."
+    },
+    "L07_s27_i1": {
+      "id": "L07_s27_i1",
+      "role": "intro_item",
+      "slideIdx": 27,
+      "spoken": "People and things.",
+      "displayText": "People and things.",
+      "style": "Smooth, natural pairing connecting shoppers and glassware.",
+      "actingNotes": "09:55 — Market scene showing colorful glass vases in the foreground and shoppers in the background."
+    },
+    "L07_s27_i2": {
+      "id": "L07_s27_i2",
+      "role": "intro_item",
+      "slideIdx": 27,
+      "spoken": "A few people and lots of things. <short pause> A few people and lots of things.",
+      "displayText": "A few people and lots of things. A few people and lots of things.",
+      "style": "Playful contrast stressing few against the expansive stretch on lots.",
+      "actingNotes": "10:02 — Two shoppers browse a crowded antique stall packed with lamps, frames, and dishes."
+    },
+    "L07_s27_i3": {
+      "id": "L07_s27_i3",
+      "role": "intro_item",
+      "slideIdx": 27,
+      "spoken": "Things for women. <short pause> Things for women.",
+      "displayText": "Things for women. Things for women.",
+      "style": "Warm, light phrasing grouping the flat-lay items naturally.",
+      "actingNotes": "10:12 — Overhead flat-lay of perfume bottles, bracelets, pink sunglasses, and earrings."
+    },
+    "L07_s28_i0": {
+      "id": "L07_s28_i0",
+      "role": "intro_item",
+      "slideIdx": 28,
+      "spoken": "Cup of coffee.",
+      "displayText": "Cup of coffee.",
+      "style": "Brisk, clear review beat with crisp consonants.",
+      "actingNotes": "10:20 — A hand holds a white cup of black coffee over a sunny green garden."
+    },
+    "L07_s28_i1": {
+      "id": "L07_s28_i1",
+      "role": "intro_item",
+      "slideIdx": 28,
+      "spoken": "Drink.",
+      "displayText": "Drink.",
+      "style": "Short, clean verb recall matching the sip.",
+      "actingNotes": "10:25 — Close-up of a young woman sipping tea through a straw from a glass mug."
+    },
+    "L07_s28_i2": {
+      "id": "L07_s28_i2",
+      "role": "intro_item",
+      "slideIdx": 28,
+      "spoken": "Animals.",
+      "displayText": "Animals.",
+      "style": "Warm, expansive review word for the wildlife group.",
+      "actingNotes": "10:29 — An ostrich, zebras, and an elephant gather together at a watering hole."
+    },
+    "L07_s28_i3": {
+      "id": "L07_s28_i3",
+      "role": "intro_item",
+      "slideIdx": 28,
+      "spoken": "Things.",
+      "displayText": "Things.",
+      "style": "Light, crisp category recall over colorful personal items.",
+      "actingNotes": "10:34 — Flat-lay of makeup, earbuds, notebook, glasses, and a smartwatch on coral paper."
+    },
+    "L07_s28_i4": {
+      "id": "L07_s28_i4",
+      "role": "intro_item",
+      "slideIdx": 28,
+      "spoken": "Movies. <short pause> Movies.",
+      "displayText": "Movies. Movies.",
+      "style": "Clear plural emphasis highlighting the s at the end.",
+      "actingNotes": "10:39 — Three movie posters pop forward over a blurred cinema audience."
+    },
+    "L07_s28_i5": {
+      "id": "L07_s28_i5",
+      "role": "intro_item",
+      "slideIdx": 28,
+      "spoken": "Lots of glasses. <short pause> Lots of glasses.",
+      "displayText": "Lots of glasses. Lots of glasses.",
+      "style": "Cheerful, bright review highlighting both lots and glasses.",
+      "actingNotes": "10:47 — Colorful eyewear frames cover a bright yellow-and-white striped surface."
+    },
+    "L07_s29_i0": {
+      "id": "L07_s29_i0",
+      "role": "intro_item",
+      "slideIdx": 29,
+      "spoken": "A few birds. <short pause> How many birds? <long pause> One, two, three, four, five. <short pause> Five birds.",
+      "displayText": "A few birds. How many birds? One, two, three, four, five. Five birds.",
+      "style": "Curious rising question, patient pause for learners to count along, then lively rhythmic counting.",
+      "actingNotes": "10:55 — Five hummingbirds perch on branches as numbers one through five pop over each bird."
+    },
+    "L07_s29_i1": {
+      "id": "L07_s29_i1",
+      "role": "intro_item",
+      "slideIdx": 29,
+      "spoken": "Many birds. <short pause> Lots of birds. <short pause> A lot of birds.",
+      "displayText": "Many birds. Lots of birds. A lot of birds.",
+      "style": "Awe-inspired, sweeping tone conveying the huge flock smoothly.",
+      "actingNotes": "11:11 — A wide flock of dark birds glides across a golden sunset sky."
+    },
+    "L07_s29_i2": {
+      "id": "L07_s29_i2",
+      "role": "intro_item",
+      "slideIdx": 29,
+      "spoken": "A few horses. <short pause> How many horses? <long pause> One, two, three, four. <short pause> Four horses. <short pause> A few horses.",
+      "displayText": "A few horses. How many horses? One, two, three, four. Four horses. A few horses.",
+      "style": "Warm, inquisitive prompt followed by clear counting and a gentle confirmation of the small group.",
+      "actingNotes": "11:23 — Four horses stand shoulder to shoulder as numbers one to four appear over their heads."
+    },
+    "L07_s29_i3": {
+      "id": "L07_s29_i3",
+      "role": "intro_item",
+      "slideIdx": 29,
+      "spoken": "Lots of horses. <short pause> Many horses.",
+      "displayText": "Lots of horses. Many horses.",
+      "style": "Energetic, full-voiced delivery matching the galloping herd.",
+      "actingNotes": "11:43 — A large herd of brown horses runs across a sunlit green meadow."
+    },
+    "L07_s30_i0": {
+      "id": "L07_s30_i0",
+      "role": "intro_item",
+      "slideIdx": 30,
+      "spoken": "I drink coffee. <short pause> I drink coffee.",
+      "displayText": "I drink coffee. I drink coffee.",
+      "style": "Calm, reflective first-person voice speaking as the man in the kitchen.",
+      "actingNotes": "11:48 — An older man in a blue shirt sips from a white cup as a speech bubble reads I drink coffee."
+    },
+    "L07_s30_i1": {
+      "id": "L07_s30_i1",
+      "role": "intro_item",
+      "slideIdx": 30,
+      "spoken": "We drink coffee. <short pause> We drink coffee.",
+      "displayText": "We drink coffee. We drink coffee.",
+      "style": "Warm, shared joyful tone stressing we as the couple clink cups.",
+      "actingNotes": "11:58 — An older couple smile warmly at each other, touching their white coffee cups together."
+    },
+    "L07_s31_i0": {
+      "id": "L07_s31_i0",
+      "role": "intro_item",
+      "slideIdx": 31,
+      "spoken": "We are animals! <short pause> We are animals!",
+      "displayText": "We are animals! We are animals!",
+      "style": "Bright, playful cartoon-like enthusiasm announcing the woodland group.",
+      "actingNotes": "12:06 — Animated deer, fox, and squirrel gather under autumn trees with a bold speech bubble."
+    },
+    "L07_s31_i1": {
+      "id": "L07_s31_i1",
+      "role": "intro_item",
+      "slideIdx": 31,
+      "spoken": "We're animals! <short pause> We're animals!",
+      "displayText": "We're animals! We're animals!",
+      "style": "Snappy, cheerful contraction modeling we're clearly with bright energy.",
+      "actingNotes": "12:17 — Animated fox, toucan, and smiling crocodile appear together in a meadow."
+    },
+    "L07_s31_i2": {
+      "id": "L07_s31_i2",
+      "role": "intro_item",
+      "slideIdx": 31,
+      "spoken": "I'm a dog, <short pause> and I'm a cat. <short pause> We're animals!",
+      "displayText": "I'm a dog, and I'm a cat. We're animals!",
+      "style": "Playful voice shift between the dog and cat, uniting happily on we're animals.",
+      "actingNotes": "12:28 — Fluffy brown dog and spotted cat sit side by side as alternating speech bubbles pop up."
+    },
+    "L07_s31_i3": {
+      "id": "L07_s31_i3",
+      "role": "intro_item",
+      "slideIdx": 31,
+      "spoken": "We're dogs and we're animals! <short pause> We're dogs and we're animals!",
+      "displayText": "We're dogs and we're animals! We're dogs and we're animals!",
+      "style": "Lively, bouncy plural chant with joyful upward energy.",
+      "actingNotes": "12:40 — Three animated dogs bark playfully on grass beneath a shared speech bubble."
+    },
+    "L07_s31_i4": {
+      "id": "L07_s31_i4",
+      "role": "intro_item",
+      "slideIdx": 31,
+      "spoken": "We're cats and we're animals! <short pause> We're cats and we're animals!",
+      "displayText": "We're cats and we're animals! We're cats and we're animals!",
+      "style": "Bright, slightly lighter playful cadence matching the meowing cats.",
+      "actingNotes": "12:52 — Three sitting cats meow together on the lawn under the plural speech bubble."
+    },
+    "L07_s32_i0": {
+      "id": "L07_s32_i0",
+      "role": "intro_item",
+      "slideIdx": 32,
+      "spoken": "I'm a baby turtle, <short pause> and I have an egg. <short pause> I'm a baby turtle, <short pause> and I have an egg.",
+      "displayText": "I'm a baby turtle, and I have an egg. I'm a baby turtle, and I have an egg.",
+      "style": "Gentle, cute, high-warmth tone suited to a tiny hatchling.",
+      "actingNotes": "13:02 — Cute green baby turtle peeks cheerfully out of a speckled cracked eggshell."
+    },
+    "L07_s32_i1": {
+      "id": "L07_s32_i1",
+      "role": "intro_item",
+      "slideIdx": 32,
+      "spoken": "I'm a cat and I have a bed. <short pause> I'm a cat and I have a bed.",
+      "displayText": "I'm a cat and I have a bed. I'm a cat and I have a bed.",
+      "style": "Cozy, relaxed tone with a soft meow-like warmth.",
+      "actingNotes": "13:14 — Calico cat curls up contentedly on a round coral cushion bed."
+    },
+    "L07_s32_i2": {
+      "id": "L07_s32_i2",
+      "role": "intro_item",
+      "slideIdx": 32,
+      "spoken": "I'm a turtle, <short pause> and I'm an animal. <short pause> I'm a turtle, <short pause> and I'm an animal.",
+      "displayText": "I'm a turtle, and I'm an animal. I'm a turtle, and I'm an animal.",
+      "style": "Friendly, steady character voice with clear spacing on each clause.",
+      "actingNotes": "13:25 — Cartoon turtle stands upright and smiles warmly next to its speech bubble."
+    },
+    "L07_s33_i0": {
+      "id": "L07_s33_i0",
+      "role": "intro_item",
+      "slideIdx": 33,
+      "spoken": "We have two animals! <short pause> We have two animals!",
+      "displayText": "We have two animals! We have two animals!",
+      "style": "Happy, affectionate tone celebrating the pets together.",
+      "actingNotes": "13:35 — A couple smile in a park while holding a dog and a gray cat."
+    },
+    "L07_s33_i1": {
+      "id": "L07_s33_i1",
+      "role": "intro_item",
+      "slideIdx": 33,
+      "spoken": "We're animals and we have a boat! <short pause> We're animals and we have a boat!",
+      "displayText": "We're animals and we have a boat! We're animals and we have a boat!",
+      "style": "Cheerful, adventurous cartoon energy gliding along with the bunnies.",
+      "actingNotes": "13:46 — Two cute white rabbits paddle a wooden boat with a red lantern on calm water."
+    },
+    "L07_s33_i2": {
+      "id": "L07_s33_i2",
+      "role": "intro_item",
+      "slideIdx": 33,
+      "spoken": "We're animals and we have clothes and food! <short pause> We're animals and we have clothes and food!",
+      "displayText": "We're animals and we have clothes and food! We're animals and we have clothes and food!",
+      "style": "Cozy, festive winter storytelling voice with bright lifts on clothes and food.",
+      "actingNotes": "13:58 — A rabbit, bear, and raccoon wearing sweaters, hats, and scarves hold a carrot and pudding in the snow."
+    },
+    "L07_s33_i3": {
+      "id": "L07_s33_i3",
+      "role": "intro_item",
+      "slideIdx": 33,
+      "spoken": "I have a book and a cup of coffee. <short pause> I have a book and a cup of coffee.",
+      "displayText": "I have a book and a cup of coffee. I have a book and a cup of coffee.",
+      "style": "Calm, focused study vibe with clean articulation on both nouns.",
+      "actingNotes": "14:09 — Illustrated woman holds a blue mug while writing in an open book."
+    },
+    "L07_s34_ln0": {
+      "id": "L07_s34_ln0",
+      "role": "story_line",
+      "slideIdx": 34,
+      "spoken": "What am I?",
+      "displayText": "What am I?",
+      "style": "Playful, mysterious rising question inviting the learner to guess.",
+      "actingNotes": "14:17 — An animated red-haired mermaid floats over a ripple of water as bubbles sound gently."
+    },
+    "L07_s34_ln1": {
+      "id": "L07_s34_ln1",
+      "role": "story_line",
+      "slideIdx": 34,
+      "spoken": "Am I a woman?",
+      "displayText": "Am I a woman?",
+      "style": "Inquisitive, upward-tilting guess with a gentle pause for thought.",
+      "actingNotes": "14:21 — The mermaid points toward her upper half as the question bubble pops up."
+    },
+    "L07_s34_ln2": {
+      "id": "L07_s34_ln2",
+      "role": "story_line",
+      "slideIdx": 34,
+      "spoken": "Or am I a fish?",
+      "displayText": "Or am I a fish?",
+      "style": "Curious second option with an intrigued rising inflection on fish.",
+      "actingNotes": "14:24 — She swishes her golden fish tail while the second question lingers."
+    },
+    "L07_s34_ln3": {
+      "id": "L07_s34_ln3",
+      "role": "story_line",
+      "slideIdx": 34,
+      "spoken": "I'm not a woman,",
+      "displayText": "I'm not a woman,",
+      "style": "Playful, decisive denial with clear stress on not.",
+      "actingNotes": "14:29 — The mermaid shakes her head gently as the orange bubble appears."
+    },
+    "L07_s34_ln4": {
+      "id": "L07_s34_ln4",
+      "role": "story_line",
+      "slideIdx": 34,
+      "spoken": "and I'm not a fish!",
+      "displayText": "and I'm not a fish!",
+      "style": "Building playful suspense right before the big reveal.",
+      "actingNotes": "14:32 — She smiles mischievously as the second negative bubble pops up."
+    },
+    "L07_s34_ln5": {
+      "id": "L07_s34_ln5",
+      "role": "story_line",
+      "slideIdx": 34,
+      "spoken": "I'm a mermaid!",
+      "displayText": "I'm a mermaid!",
+      "style": "Bright, triumphant reveal with warm delight on mermaid.",
+      "actingNotes": "14:35 — Maya beams in the mermaid's voice as the final reveal bubble lands."
+    },
+    "L07_s35_f0": {
+      "id": "L07_s35_f0",
+      "role": "form_step",
+      "slideIdx": 35,
+      "spoken": "I am a woman. <short pause> Am I a woman?",
+      "displayText": "I am a woman. Am I a woman?",
+      "style": "Clear structural contrast shifting smoothly from flat statement to rising question.",
+      "actingNotes": "14:21 — Highlights the word-order swap between I am and Am I clearly."
+    },
+    "L07_s35_f1": {
+      "id": "L07_s35_f1",
+      "role": "form_step",
+      "slideIdx": 35,
+      "spoken": "Am I a woman? <short pause> Or am I a fish?",
+      "displayText": "Am I a woman? Or am I a fish?",
+      "style": "Balanced two-choice question cadence with crisp rising ends on both options.",
+      "actingNotes": "14:24 — Contrasts the two question possibilities clearly for beginners."
+    },
+    "L07_s35_f2": {
+      "id": "L07_s35_f2",
+      "role": "form_step",
+      "slideIdx": 35,
+      "spoken": "I'm not a woman, <short pause> and I'm not a fish. <short pause> I'm a mermaid!",
+      "displayText": "I'm not a woman, and I'm not a fish. I'm a mermaid!",
+      "style": "Rhythmic negative pair building straight into a bright, joyful reveal.",
+      "actingNotes": "14:30 — Wraps up the question-and-negative pattern with full mermaid enthusiasm."
+    },
+    "L07_s36_i0": {
+      "id": "L07_s36_i0",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "What am I? <long pause> I'm a mermaid! <short pause> I'm a mermaid!",
+      "displayText": "What am I? I'm a mermaid! I'm a mermaid!",
+      "style": "Playful prompt followed by a pause for recall, then a cheerful double confirmation.",
+      "actingNotes": "14:39 — A second blonde mermaid with a green tail poses against a blue backdrop."
+    },
+    "L07_s36_i1": {
+      "id": "L07_s36_i1",
+      "role": "intro_item",
+      "slideIdx": 36,
+      "spoken": "We're mermaids! <short pause> We're mermaids!",
+      "displayText": "We're mermaids! We're mermaids!",
+      "style": "Joyful chorus energy highlighting the plural we're and mermaids.",
+      "actingNotes": "14:50 — All three mermaids swim together beneath gentle blue waves."
+    },
+    "L07_s37_i0": {
+      "id": "L07_s37_i0",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "Is this a baby girl <short pause> or a mermaid?",
+      "displayText": "Is this a baby girl or a mermaid?",
+      "style": "Tender, delighted voice softening slightly for the sleeping newborn.",
+      "actingNotes": "15:01 — A sleeping newborn baby wears a knitted pink top and turquoise mermaid tail."
+    },
+    "L07_s37_i1": {
+      "id": "L07_s37_i1",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "Is this a baby girl <short pause> or a mermaid?",
+      "displayText": "Is this a baby girl or a mermaid?",
+      "style": "Bright, charmed smile in the voice enjoying the giggling baby.",
+      "actingNotes": "15:07 — A blue-eyed baby smiles up at the camera in a knit mermaid tail costume."
+    },
+    "L07_s38_ln0": {
+      "id": "L07_s38_ln0",
+      "role": "story_line",
+      "slideIdx": 38,
+      "spoken": "What's that?",
+      "displayText": "What's that?",
+      "style": "Curious, playful whisper-adjacent lift spotting something silly swimming in.",
+      "actingNotes": "15:13 — An orange cat head peeks in from the right edge of an underwater scene."
+    },
+    "L07_s38_ln1": {
+      "id": "L07_s38_ln1",
+      "role": "story_line",
+      "slideIdx": 38,
+      "spoken": "Is that a cat? Or a fish?",
+      "displayText": "Is that a cat? Or a fish?",
+      "style": "Amused two-part question rising brightly on cat and fish.",
+      "actingNotes": "15:16 — The half-cat, half-fish creature floats across the sunlit ocean floor."
+    },
+    "L07_s38_ln2": {
+      "id": "L07_s38_ln2",
+      "role": "story_line",
+      "slideIdx": 38,
+      "spoken": "It's a mercat!",
+      "displayText": "It's a mercat!",
+      "style": "Delighted comedic reveal bursting into a warm, genuine laugh.",
+      "actingNotes": "15:21 — A laughing emoji pops up beside the smiling orange mercat as Maya laughs warmly."
+    },
+    "L07_s39_q0": {
+      "id": "L07_s39_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 39,
+      "spoken": "Where's the cup of coffee?",
+      "displayText": "Where's the cup of coffee?",
+      "style": "Curious, inviting search tone with a gentle rising inflection.",
+      "actingNotes": "15:25 — Maya asks brightly, pausing to let learners scan the grid for the coffee mug."
+    },
+    "L07_s39_ok0": {
+      "id": "L07_s39_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 39,
+      "spoken": "Here's the cup of coffee! <short pause> Good job!",
+      "displayText": "Here's the cup of coffee! Good job!",
+      "style": "Warm, encouraging celebration with bright stress on here's.",
+      "actingNotes": "15:25 — Cheerful affirmation rewarding the correct tap."
+    },
+    "L07_s39_tap0": {
+      "id": "L07_s39_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 39,
+      "spoken": "That's the cup of coffee.",
+      "displayText": "That's the cup of coffee.",
+      "style": "Gentle, patient naming cue guiding the learner calmly.",
+      "actingNotes": "15:25 — Friendly clarification without discouragement."
+    },
+    "L07_s39_i0": {
+      "id": "L07_s39_i0",
+      "role": "intro_item",
+      "slideIdx": 39,
+      "spoken": "Cup of coffee.",
+      "displayText": "Cup of coffee.",
+      "style": "Clean, crisp noun phrase recall.",
+      "actingNotes": "15:25 — Direct tile label pronunciation."
+    },
+    "L07_s39_q1": {
+      "id": "L07_s39_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 39,
+      "spoken": "Where's the cup?",
+      "displayText": "Where's the cup?",
+      "style": "Light, inquisitive prompt rising cleanly on cup.",
+      "actingNotes": "15:25 — Inviting search prompt for the empty cup."
+    },
+    "L07_s39_ok1": {
+      "id": "L07_s39_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 39,
+      "spoken": "Here's the cup! <short pause> Good job!",
+      "displayText": "Here's the cup! Good job!",
+      "style": "Upbeat, warm praise with crisp articulation.",
+      "actingNotes": "15:25 — Bright confirming response."
+    },
+    "L07_s39_tap1": {
+      "id": "L07_s39_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 39,
+      "spoken": "That's the cup.",
+      "displayText": "That's the cup.",
+      "style": "Calm, helpful identification in a steady voice.",
+      "actingNotes": "15:25 — Gentle corrective tap feedback."
+    },
+    "L07_s39_i1": {
+      "id": "L07_s39_i1",
+      "role": "intro_item",
+      "slideIdx": 39,
+      "spoken": "Cup.",
+      "displayText": "Cup.",
+      "style": "Crisp, clear single-word model.",
+      "actingNotes": "15:25 — Clean tile pronunciation."
+    },
+    "L07_s39_q2": {
+      "id": "L07_s39_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 39,
+      "spoken": "Where's the glass?",
+      "displayText": "Where's the glass?",
+      "style": "Curious, friendly question lifting gently on glass.",
+      "actingNotes": "15:25 — Prompting learners to distinguish the glass from the cup."
+    },
+    "L07_s39_ok2": {
+      "id": "L07_s39_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 39,
+      "spoken": "Here's the glass! <short pause> Good job!",
+      "displayText": "Here's the glass! Good job!",
+      "style": "Bright, encouraging confirmation with joyful energy.",
+      "actingNotes": "15:25 — Enthusiastic praise on locating the glass."
+    },
+    "L07_s39_tap2": {
+      "id": "L07_s39_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 39,
+      "spoken": "That's the glass.",
+      "displayText": "That's the glass.",
+      "style": "Soft, patient naming response.",
+      "actingNotes": "15:25 — Helpful identification of the tapped tile."
+    },
+    "L07_s39_i2": {
+      "id": "L07_s39_i2",
+      "role": "intro_item",
+      "slideIdx": 39,
+      "spoken": "Glass.",
+      "displayText": "Glass.",
+      "style": "Clear, steady single-word model.",
+      "actingNotes": "15:25 — Direct tile label."
+    },
+    "L07_s39_q3": {
+      "id": "L07_s39_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 39,
       "spoken": "Where's the movie?",
       "displayText": "Where's the movie?",
-      "style": "Engaging review prompt.",
-      "actingNotes": "05:37 — Maya gestures to the screen."
+      "style": "Engaging, curious search prompt with rounded oo vowel.",
+      "actingNotes": "15:25 — Prompting identification of the movie tile."
     },
-    "L07_s7_ok5": {
-      "id": "L07_s7_ok5",
-      "role": "review_quiz_hit",
-      "slideIdx": 7,
-      "spoken": "HERE! movie! Good job!",
-      "displayText": "HERE! movie! Good job!",
-      "style": "Bright reinforcement.",
-      "actingNotes": "05:40 — Maya smiles warmly."
+    "L07_s39_ok3": {
+      "id": "L07_s39_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 39,
+      "spoken": "Here's the movie! <short pause> Good job!",
+      "displayText": "Here's the movie! Good job!",
+      "style": "Warm, cheerful reinforcement celebrating the match.",
+      "actingNotes": "15:25 — Bright affirmative response."
     },
-    "L07_s7_tap5": {
-      "id": "L07_s7_tap5",
-      "role": "review_quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That's movie.",
-      "displayText": "That's movie.",
-      "style": "Affirming tone.",
-      "actingNotes": "05:42 — Maya nods."
+    "L07_s39_tap3": {
+      "id": "L07_s39_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 39,
+      "spoken": "That's the movie.",
+      "displayText": "That's the movie.",
+      "style": "Calm, supportive identification.",
+      "actingNotes": "15:25 — Gentle tile naming."
     },
-    "L07_s7_i6": {
-      "id": "L07_s7_i6",
-      "role": "review_item",
-      "slideIdx": 7,
-      "spoken": "mermaid",
-      "displayText": "mermaid",
-      "style": "Delighted review word.",
-      "actingNotes": "14:36 — Maya gestures to the mermaid."
+    "L07_s39_i3": {
+      "id": "L07_s39_i3",
+      "role": "intro_item",
+      "slideIdx": 39,
+      "spoken": "Movie.",
+      "displayText": "Movie.",
+      "style": "Smooth, clear single-word model.",
+      "actingNotes": "15:25 — Direct tile label."
     },
-    "L07_s7_q6": {
-      "id": "L07_s7_q6",
-      "role": "review_quiz_prompt",
-      "slideIdx": 7,
+    "L07_s39_q4": {
+      "id": "L07_s39_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 39,
+      "spoken": "Where's the turtle?",
+      "displayText": "Where's the turtle?",
+      "style": "Playful, inquisitive prompt inviting learners to spot the animal.",
+      "actingNotes": "15:25 — Search prompt for the turtle tile."
+    },
+    "L07_s39_ok4": {
+      "id": "L07_s39_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 39,
+      "spoken": "Here's the turtle! <short pause> Good job!",
+      "displayText": "Here's the turtle! Good job!",
+      "style": "Happy, encouraging praise with warm smiling energy.",
+      "actingNotes": "15:25 — Bright confirmation."
+    },
+    "L07_s39_tap4": {
+      "id": "L07_s39_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 39,
+      "spoken": "That's the turtle.",
+      "displayText": "That's the turtle.",
+      "style": "Steady, friendly correction.",
+      "actingNotes": "15:25 — Calm tile identification."
+    },
+    "L07_s39_i4": {
+      "id": "L07_s39_i4",
+      "role": "intro_item",
+      "slideIdx": 39,
+      "spoken": "Turtle.",
+      "displayText": "Turtle.",
+      "style": "Crisp, clear single-word pronunciation.",
+      "actingNotes": "15:25 — Direct tile label."
+    },
+    "L07_s39_q5": {
+      "id": "L07_s39_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 39,
       "spoken": "Where's the mermaid?",
       "displayText": "Where's the mermaid?",
-      "style": "Curious review prompt.",
-      "actingNotes": "14:18 — Maya points to the screen."
+      "style": "Light, whimsical search question rising warmly.",
+      "actingNotes": "15:25 — Prompting recall of the new story word mermaid."
     },
-    "L07_s7_ok6": {
-      "id": "L07_s7_ok6",
+    "L07_s39_ok5": {
+      "id": "L07_s39_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 39,
+      "spoken": "Here's the mermaid! <short pause> Good job!",
+      "displayText": "Here's the mermaid! Good job!",
+      "style": "Bright, delighted confirmation.",
+      "actingNotes": "15:25 — Warm praise on finding the mermaid."
+    },
+    "L07_s39_tap5": {
+      "id": "L07_s39_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 39,
+      "spoken": "That's the mermaid.",
+      "displayText": "That's the mermaid.",
+      "style": "Gentle, clear identification.",
+      "actingNotes": "15:25 — Supportive naming cue."
+    },
+    "L07_s39_i5": {
+      "id": "L07_s39_i5",
+      "role": "intro_item",
+      "slideIdx": 39,
+      "spoken": "Mermaid.",
+      "displayText": "Mermaid.",
+      "style": "Smooth, clear single-word model.",
+      "actingNotes": "15:25 — Direct tile label."
+    },
+    "L07_s39_q6": {
+      "id": "L07_s39_q6",
+      "role": "quiz_prompt",
+      "slideIdx": 39,
+      "spoken": "Where's the mercat?",
+      "displayText": "Where's the mercat?",
+      "style": "Playful, smiling search prompt with a hint of humor.",
+      "actingNotes": "15:25 — Prompting recall of the silly mercat character."
+    },
+    "L07_s39_ok6": {
+      "id": "L07_s39_ok6",
+      "role": "quiz_hit",
+      "slideIdx": 39,
+      "spoken": "Here's the mercat! <short pause> Good job!",
+      "displayText": "Here's the mercat! Good job!",
+      "style": "Cheerful, amused celebration.",
+      "actingNotes": "15:25 — Bright, smiling reward feedback."
+    },
+    "L07_s39_tap6": {
+      "id": "L07_s39_tap6",
+      "role": "quiz_tap",
+      "slideIdx": 39,
+      "spoken": "That's the mercat.",
+      "displayText": "That's the mercat.",
+      "style": "Light, friendly naming cue.",
+      "actingNotes": "15:25 — Calm tile identification."
+    },
+    "L07_s39_i6": {
+      "id": "L07_s39_i6",
+      "role": "intro_item",
+      "slideIdx": 39,
+      "spoken": "Mercat.",
+      "displayText": "Mercat.",
+      "style": "Crisp, playful single-word pronunciation.",
+      "actingNotes": "15:25 — Direct tile label."
+    },
+    "L07_s39_q7": {
+      "id": "L07_s39_q7",
+      "role": "quiz_prompt",
+      "slideIdx": 39,
+      "spoken": "Where's the horse?",
+      "displayText": "Where's the horse?",
+      "style": "Clear, inviting question with crisp final s.",
+      "actingNotes": "15:25 — Prompting identification of the horse tile."
+    },
+    "L07_s39_ok7": {
+      "id": "L07_s39_ok7",
+      "role": "quiz_hit",
+      "slideIdx": 39,
+      "spoken": "Here's the horse! <short pause> Good job!",
+      "displayText": "Here's the horse! Good job!",
+      "style": "Upbeat, warm affirmation.",
+      "actingNotes": "15:25 — Enthusiastic praise."
+    },
+    "L07_s39_tap7": {
+      "id": "L07_s39_tap7",
+      "role": "quiz_tap",
+      "slideIdx": 39,
+      "spoken": "That's the horse.",
+      "displayText": "That's the horse.",
+      "style": "Patient, clear identification.",
+      "actingNotes": "15:25 — Supportive tap cue."
+    },
+    "L07_s39_i7": {
+      "id": "L07_s39_i7",
+      "role": "intro_item",
+      "slideIdx": 39,
+      "spoken": "Horse.",
+      "displayText": "Horse.",
+      "style": "Clean, crisp single-word model.",
+      "actingNotes": "15:25 — Direct tile label."
+    },
+    "L07_s39_q8": {
+      "id": "L07_s39_q8",
+      "role": "quiz_prompt",
+      "slideIdx": 39,
+      "spoken": "Where's the phone?",
+      "displayText": "Where's the phone?",
+      "style": "Friendly, brisk question lifting clearly on phone.",
+      "actingNotes": "15:25 — Final object prompt on the grid."
+    },
+    "L07_s39_ok8": {
+      "id": "L07_s39_ok8",
+      "role": "quiz_hit",
+      "slideIdx": 39,
+      "spoken": "Here's the phone! <short pause> Good job!",
+      "displayText": "Here's the phone! Good job!",
+      "style": "Bright, encouraging celebration wrapping up the grid.",
+      "actingNotes": "15:25 — Warm completion praise."
+    },
+    "L07_s39_tap8": {
+      "id": "L07_s39_tap8",
+      "role": "quiz_tap",
+      "slideIdx": 39,
+      "spoken": "That's the phone.",
+      "displayText": "That's the phone.",
+      "style": "Calm, steady identification.",
+      "actingNotes": "15:25 — Helpful tile naming."
+    },
+    "L07_s39_i8": {
+      "id": "L07_s39_i8",
+      "role": "intro_item",
+      "slideIdx": 39,
+      "spoken": "Phone.",
+      "displayText": "Phone.",
+      "style": "Clear, crisp single-word pronunciation.",
+      "actingNotes": "15:25 — Direct tile label."
+    },
+    "L07_s40_intro": {
+      "id": "L07_s40_intro",
+      "role": "review_intro",
+      "slideIdx": 40,
+      "spoken": "Seven. <short pause> Coffee. <short pause> Drink. <short pause> Cup. <short pause> A cup of coffee. <short pause> Movie. <short pause> People, animals, things. <short pause> Mermaid. <short pause> I drink coffee. <short pause> Do you drink coffee? <short pause> Bye!",
+      "displayText": "Seven. Coffee. Drink. Cup. A cup of coffee. Movie. People, animals, things. Mermaid. I drink coffee. Do you drink coffee? Bye!",
+      "style": "Upbeat, proud review recap moving rhythmically through each word before a warm personal question and cheerful farewell wave.",
+      "actingNotes": "15:25 — Maya smiles warmly and waves goodbye smoothly to close Lesson 7."
+    },
+    "L07_s40_i0": {
+      "id": "L07_s40_i0",
+      "role": "review_item",
+      "slideIdx": 40,
+      "spoken": "Seven.",
+      "displayText": "Seven.",
+      "style": "Clear, confident review word.",
+      "actingNotes": "15:25 — Review tile tap for seven."
+    },
+    "L07_s40_q0": {
+      "id": "L07_s40_q0",
+      "role": "review_quiz_prompt",
+      "slideIdx": 40,
+      "spoken": "Where's the seven?",
+      "displayText": "Where's the seven?",
+      "style": "Light, curious review prompt.",
+      "actingNotes": "15:25 — Asking learner to locate seven on the review board."
+    },
+    "L07_s40_ok0": {
+      "id": "L07_s40_ok0",
       "role": "review_quiz_hit",
-      "slideIdx": 7,
-      "spoken": "HERE! mermaid! Good job!",
-      "displayText": "HERE! mermaid! Good job!",
-      "style": "Enthusiastic praise.",
-      "actingNotes": "14:35 — Maya beams and nods."
+      "slideIdx": 40,
+      "spoken": "Here's the seven! <short pause> Good job!",
+      "displayText": "Here's the seven! Good job!",
+      "style": "Warm, upbeat praise.",
+      "actingNotes": "15:25 — Happy confirmation on seven."
     },
-    "L07_s7_tap6": {
-      "id": "L07_s7_tap6",
+    "L07_s40_tap0": {
+      "id": "L07_s40_tap0",
       "role": "review_quiz_tap",
-      "slideIdx": 7,
-      "spoken": "That's mermaid.",
-      "displayText": "That's mermaid.",
-      "style": "Affirming statement.",
-      "actingNotes": "14:44 — Maya smiles warmly."
+      "slideIdx": 40,
+      "spoken": "That's the seven.",
+      "displayText": "That's the seven.",
+      "style": "Calm, supportive identification.",
+      "actingNotes": "15:25 — Gentle tile naming."
+    },
+    "L07_s40_i1": {
+      "id": "L07_s40_i1",
+      "role": "review_item",
+      "slideIdx": 40,
+      "spoken": "Coffee.",
+      "displayText": "Coffee.",
+      "style": "Warm, clear review pronunciation.",
+      "actingNotes": "15:25 — Review tile tap for coffee."
+    },
+    "L07_s40_q1": {
+      "id": "L07_s40_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 40,
+      "spoken": "Where's the coffee?",
+      "displayText": "Where's the coffee?",
+      "style": "Curious, friendly search question.",
+      "actingNotes": "15:25 — Prompting coffee on the review board."
+    },
+    "L07_s40_ok1": {
+      "id": "L07_s40_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 40,
+      "spoken": "Here's the coffee! <short pause> Good job!",
+      "displayText": "Here's the coffee! Good job!",
+      "style": "Bright, encouraging praise.",
+      "actingNotes": "15:25 — Rewarding correct coffee selection."
+    },
+    "L07_s40_tap1": {
+      "id": "L07_s40_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 40,
+      "spoken": "That's the coffee.",
+      "displayText": "That's the coffee.",
+      "style": "Gentle, steady naming cue.",
+      "actingNotes": "15:25 — Calm tile identification."
+    },
+    "L07_s40_i2": {
+      "id": "L07_s40_i2",
+      "role": "review_item",
+      "slideIdx": 40,
+      "spoken": "Drink.",
+      "displayText": "Drink.",
+      "style": "Crisp, clear verb pronunciation.",
+      "actingNotes": "15:25 — Review tile tap for drink."
+    },
+    "L07_s40_q2": {
+      "id": "L07_s40_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 40,
+      "spoken": "Find drink!",
+      "displayText": "Find drink!",
+      "style": "Playful, energetic action prompt.",
+      "actingNotes": "15:25 — Direct action prompt for the drink tile."
+    },
+    "L07_s40_ok2": {
+      "id": "L07_s40_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 40,
+      "spoken": "Yes! <short pause> Drink! <short pause> Good job!",
+      "displayText": "Yes! Drink! Good job!",
+      "style": "Enthusiastic, bright celebration.",
+      "actingNotes": "15:25 — Lively praise confirming the action verb."
+    },
+    "L07_s40_tap2": {
+      "id": "L07_s40_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 40,
+      "spoken": "Not that one.",
+      "displayText": "Not that one.",
+      "style": "Soft, kind encouragement prompting another try.",
+      "actingNotes": "15:25 — Warm, non-judgmental redirect."
+    },
+    "L07_s40_i3": {
+      "id": "L07_s40_i3",
+      "role": "review_item",
+      "slideIdx": 40,
+      "spoken": "Cup.",
+      "displayText": "Cup.",
+      "style": "Clean, crisp single-word review.",
+      "actingNotes": "15:25 — Review tile tap for cup."
+    },
+    "L07_s40_q3": {
+      "id": "L07_s40_q3",
+      "role": "review_quiz_prompt",
+      "slideIdx": 40,
+      "spoken": "Where's the cup?",
+      "displayText": "Where's the cup?",
+      "style": "Light, inquisitive search prompt.",
+      "actingNotes": "15:25 — Asking learner to find the cup."
+    },
+    "L07_s40_ok3": {
+      "id": "L07_s40_ok3",
+      "role": "review_quiz_hit",
+      "slideIdx": 40,
+      "spoken": "Here's the cup! <short pause> Good job!",
+      "displayText": "Here's the cup! Good job!",
+      "style": "Warm, upbeat reward.",
+      "actingNotes": "15:25 — Bright confirmation."
+    },
+    "L07_s40_tap3": {
+      "id": "L07_s40_tap3",
+      "role": "review_quiz_tap",
+      "slideIdx": 40,
+      "spoken": "That's the cup.",
+      "displayText": "That's the cup.",
+      "style": "Calm, steady identification.",
+      "actingNotes": "15:25 — Helpful tile label."
+    },
+    "L07_s40_i4": {
+      "id": "L07_s40_i4",
+      "role": "review_item",
+      "slideIdx": 40,
+      "spoken": "A cup of coffee.",
+      "displayText": "A cup of coffee.",
+      "style": "Smooth, clear phrase review.",
+      "actingNotes": "15:25 — Review tile tap for a cup of coffee."
+    },
+    "L07_s40_q4": {
+      "id": "L07_s40_q4",
+      "role": "review_quiz_prompt",
+      "slideIdx": 40,
+      "spoken": "Where's a cup of coffee?",
+      "displayText": "Where's a cup of coffee?",
+      "style": "Friendly, natural search question.",
+      "actingNotes": "15:25 — Prompting the full phrase on the review board."
+    },
+    "L07_s40_ok4": {
+      "id": "L07_s40_ok4",
+      "role": "review_quiz_hit",
+      "slideIdx": 40,
+      "spoken": "Here's a cup of coffee! <short pause> Good job!",
+      "displayText": "Here's a cup of coffee! Good job!",
+      "style": "Warm, cheerful celebration.",
+      "actingNotes": "15:25 — Bright praise for finding the cup of coffee."
+    },
+    "L07_s40_tap4": {
+      "id": "L07_s40_tap4",
+      "role": "review_quiz_tap",
+      "slideIdx": 40,
+      "spoken": "That's a cup of coffee.",
+      "displayText": "That's a cup of coffee.",
+      "style": "Gentle, natural identification.",
+      "actingNotes": "15:25 — Calm naming cue."
+    },
+    "L07_s40_i5": {
+      "id": "L07_s40_i5",
+      "role": "review_item",
+      "slideIdx": 40,
+      "spoken": "Movie.",
+      "displayText": "Movie.",
+      "style": "Rounded, clear review pronunciation.",
+      "actingNotes": "15:25 — Review tile tap for movie."
+    },
+    "L07_s40_q5": {
+      "id": "L07_s40_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 40,
+      "spoken": "Where's the movie?",
+      "displayText": "Where's the movie?",
+      "style": "Inquisitive, bright search prompt.",
+      "actingNotes": "15:25 — Prompting movie on the review board."
+    },
+    "L07_s40_ok5": {
+      "id": "L07_s40_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 40,
+      "spoken": "Here's the movie! <short pause> Good job!",
+      "displayText": "Here's the movie! Good job!",
+      "style": "Upbeat, warm confirmation.",
+      "actingNotes": "15:25 — Rewarding correct selection."
+    },
+    "L07_s40_tap5": {
+      "id": "L07_s40_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 40,
+      "spoken": "That's the movie.",
+      "displayText": "That's the movie.",
+      "style": "Steady, friendly identification.",
+      "actingNotes": "15:25 — Calm naming cue."
+    },
+    "L07_s40_i6": {
+      "id": "L07_s40_i6",
+      "role": "review_item",
+      "slideIdx": 40,
+      "spoken": "People.",
+      "displayText": "People.",
+      "style": "Warm, clear plural noun pronunciation.",
+      "actingNotes": "15:25 — Review tile tap for people."
+    },
+    "L07_s40_q6": {
+      "id": "L07_s40_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 40,
+      "spoken": "Where are the people?",
+      "displayText": "Where are the people?",
+      "style": "Curious plural search question lifting on people.",
+      "actingNotes": "15:25 — Prompting the plural group people."
+    },
+    "L07_s40_ok6": {
+      "id": "L07_s40_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 40,
+      "spoken": "Here are the people! <short pause> Good job!",
+      "displayText": "Here are the people! Good job!",
+      "style": "Bright, encouraging plural confirmation.",
+      "actingNotes": "15:25 — Warm praise on finding people."
+    },
+    "L07_s40_tap6": {
+      "id": "L07_s40_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 40,
+      "spoken": "Those are the people.",
+      "displayText": "Those are the people.",
+      "style": "Calm, supportive plural naming.",
+      "actingNotes": "15:25 — Gentle tile identification."
+    },
+    "L07_s40_i7": {
+      "id": "L07_s40_i7",
+      "role": "review_item",
+      "slideIdx": 40,
+      "spoken": "Animals.",
+      "displayText": "Animals.",
+      "style": "Lively, clear plural pronunciation.",
+      "actingNotes": "15:25 — Review tile tap for animals."
+    },
+    "L07_s40_q7": {
+      "id": "L07_s40_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 40,
+      "spoken": "Where are the animals?",
+      "displayText": "Where are the animals?",
+      "style": "Playful, inquisitive plural prompt.",
+      "actingNotes": "15:25 — Prompting animals on the review board."
+    },
+    "L07_s40_ok7": {
+      "id": "L07_s40_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 40,
+      "spoken": "Here are the animals! <short pause> Good job!",
+      "displayText": "Here are the animals! Good job!",
+      "style": "Cheerful, warm celebration.",
+      "actingNotes": "15:25 — Enthusiastic praise."
+    },
+    "L07_s40_tap7": {
+      "id": "L07_s40_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 40,
+      "spoken": "Those are the animals.",
+      "displayText": "Those are the animals.",
+      "style": "Friendly, steady plural identification.",
+      "actingNotes": "15:25 — Calm naming cue."
+    },
+    "L07_s40_i8": {
+      "id": "L07_s40_i8",
+      "role": "review_item",
+      "slideIdx": 40,
+      "spoken": "Things.",
+      "displayText": "Things.",
+      "style": "Crisp, clear plural noun pronunciation.",
+      "actingNotes": "15:25 — Review tile tap for things."
+    },
+    "L07_s40_q8": {
+      "id": "L07_s40_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 40,
+      "spoken": "Where are the things?",
+      "displayText": "Where are the things?",
+      "style": "Clear, inviting plural question.",
+      "actingNotes": "15:25 — Prompting things on the review board."
+    },
+    "L07_s40_ok8": {
+      "id": "L07_s40_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 40,
+      "spoken": "Here are the things! <short pause> Good job!",
+      "displayText": "Here are the things! Good job!",
+      "style": "Upbeat, encouraging confirmation.",
+      "actingNotes": "15:25 — Bright reward feedback."
+    },
+    "L07_s40_tap8": {
+      "id": "L07_s40_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 40,
+      "spoken": "Those are the things.",
+      "displayText": "Those are the things.",
+      "style": "Gentle, patient plural naming.",
+      "actingNotes": "15:25 — Supportive tile label."
+    },
+    "L07_s40_i9": {
+      "id": "L07_s40_i9",
+      "role": "review_item",
+      "slideIdx": 40,
+      "spoken": "Mermaid.",
+      "displayText": "Mermaid.",
+      "style": "Warm, playful final vocabulary review.",
+      "actingNotes": "15:25 — Review tile tap for mermaid."
+    },
+    "L07_s40_q9": {
+      "id": "L07_s40_q9",
+      "role": "review_quiz_prompt",
+      "slideIdx": 40,
+      "spoken": "Where's the mermaid?",
+      "displayText": "Where's the mermaid?",
+      "style": "Light, smiling final search question.",
+      "actingNotes": "15:25 — Prompting mermaid to finish the review."
+    },
+    "L07_s40_ok9": {
+      "id": "L07_s40_ok9",
+      "role": "review_quiz_hit",
+      "slideIdx": 40,
+      "spoken": "Here's the mermaid! <short pause> Good job!",
+      "displayText": "Here's the mermaid! Good job!",
+      "style": "Joyful, proud celebration completing the lesson review.",
+      "actingNotes": "15:25 — Final upbeat praise with a warm smile."
+    },
+    "L07_s40_tap9": {
+      "id": "L07_s40_tap9",
+      "role": "review_quiz_tap",
+      "slideIdx": 40,
+      "spoken": "That's the mermaid.",
+      "displayText": "That's the mermaid.",
+      "style": "Calm, friendly identification.",
+      "actingNotes": "15:25 — Final gentle naming cue."
     }
   }
 }

@@ -1,0 +1,1395 @@
+{
+  "lessonId": "L08",
+  "youtubeId": "s-BxgWlLnUo",
+  "model": "gemini-4-hydrogen",
+  "fps": 1.0,
+  "analyzedAt": "2026-12-08T05:57:44Z",
+  "usage": {
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 8143
+      },
+      {
+        "modality": "video",
+        "tokens": 158789
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 16916
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 166932,
+    "total_output_tokens": 16916,
+    "total_thought_tokens": 6761,
+    "total_tokens": 190609,
+    "total_tool_use_tokens": 0,
+    "initial_input_tokens": 166932
+  },
+  "title": "Lesson 8: Adjectives (Size, Age, Color) and Articles (a/an)",
+  "durationSeconds": 1572,
+  "oneParagraphSummary": "In Lesson 8, Beth introduces and extensively drills three core adjective categories—size (big/large, small/little), age (old, new), and color (red, blue, black)—teaching both attributive position (before nouns, including multi-adjective stacking like 'a little old red airplane') and predicative position ('This turtle is red', 'I'm blue'). She explicitly teaches the indefinite article rule ('a' before a consonant vs. 'an' before a vowel) through error correction and visual highlighting, reviews numbers 1–8, plural nouns, 'has/have', 'is called', and contractions ('I'm', 'I'm not', 'We're'), and briefly demonstrates third-person/plural present simple negation ('doesn't', 'don't') with her toddler Naomi before concluding with a guided reading of Dr. Seuss's 'One Fish Two Fish Red Fish Blue Fish'.",
+  "segments": [
+    {
+      "start": "00:00",
+      "end": "00:20",
+      "name": "Greeting and Counting 1 to 8",
+      "purpose": "Open Lesson 8, review numbers 1–7, introduce number 8, and greet learners.",
+      "language": [
+        "Lesson 8",
+        "eight",
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six",
+        "seven",
+        "Hi, I'm Beth."
+      ],
+      "exactUtterances": [
+        "Lesson eight.",
+        "Eight.",
+        "One, two, three, four, five, six, seven, eight.",
+        "Eight.",
+        "Hi, I'm Beth."
+      ],
+      "visuals": "Beth in blue embroidered top against white background; on-screen text 'Lesson 8', then 'one 1' through 'eight 8' while Beth counts on her fingers; Beth waves.",
+      "teachingMoves": [
+        "Hold up fingers to match spoken and written numerals.",
+        "Repeat the new lesson number ('eight') for emphasis.",
+        "Open with a warm personal greeting using contracted 'I'm'."
+      ]
+    },
+    {
+      "start": "00:20",
+      "end": "00:57",
+      "name": "Introducing Size Adjectives (big/large, small/little)",
+      "purpose": "Introduce synonym pairs for size using extreme visual contrast and gestures.",
+      "language": [
+        "big",
+        "large",
+        "small",
+        "little",
+        "or"
+      ],
+      "exactUtterances": [
+        "Big.",
+        "Large.",
+        "Small.",
+        "Little.",
+        "Big, or large.",
+        "Big, large.",
+        "Small, or little.",
+        "Small, little.",
+        "Big, large, small, little."
+      ],
+      "visuals": "Illustration of an elephant next to 'big' and 'large', and a tiny mouse next to 'small' and 'little' (00:20–00:29). Beth gesturing toward a large tree graphic ('big', 'large') and a bonsai tree graphic ('small', 'little') while pinching her thumb and forefinger together for small/little and spreading arms/hands for big/large.",
+      "teachingMoves": [
+        "Use high-contrast visual pairs (elephant vs. mouse; full tree vs. bonsai).",
+        "Pair synonym adjectives immediately with 'or' ('big or large', 'small or little').",
+        "Reinforce meaning with consistent TPR gestures (wide hands vs. pinched fingers)."
+      ]
+    },
+    {
+      "start": "00:58",
+      "end": "02:20",
+      "name": "Size Adjectives with Studio Props and Paired Graphics",
+      "purpose": "Contextualize size adjectives inside noun phrases ('a [adj] [noun]') and demonstrative sentences ('This is a...').",
+      "language": [
+        "This is a big book, or a large book.",
+        "And this is a small book, or a little book.",
+        "a big book",
+        "a large book",
+        "a small book",
+        "a little book",
+        "This is a big rock.",
+        "And this is a small rock.",
+        "This is a small cup.",
+        "a big glass",
+        "a large glass",
+        "a small glass",
+        "a little glass",
+        "a big glass of water",
+        "a small glass of water",
+        "a big ball",
+        "a small ball",
+        "a large cup of coffee",
+        "a small cup of coffee",
+        "a big horse",
+        "a large horse",
+        "a small horse",
+        "a little horse",
+        "This is a big bird, and this is a small bird."
+      ],
+      "exactUtterances": [
+        "This is a big book, or a large book.",
+        "And this is a small book, or a little book.",
+        "A big book, a large book. A small book, a little book.",
+        "This is a big rock, and this is a small rock.",
+        "This is a small cup. A small cup.",
+        "A big glass, or a large glass. A small glass, or a little glass. A big glass of water. A small glass of water.",
+        "A big ball, and a small ball.",
+        "A large cup of coffee, a small cup of coffee.",
+        "A big horse, or a large horse. A small horse, or a little horse.",
+        "This is a big bird, and this is a small bird."
+      ],
+      "visuals": "Real props held by Beth (large blue book vs. small black book, tiny purple cup, tall vs. short water glass, large vs. small plush blue jays) alternating with superimposed cutouts (boulder vs. pebble, beach ball vs. small blue ball, large paper coffee cup vs. espresso cup, Clydesdale vs. pony). Adjectives turn blue in on-screen text during drills.",
+      "teachingMoves": [
+        "Highlight the target adjective in blue text when repeating minimal pairs.",
+        "Alternate physical realia with cutout images.",
+        "Embed previously learned nouns (book, cup, glass, water, ball, coffee, horse, bird)."
+      ]
+    },
+    {
+      "start": "02:21",
+      "end": "04:12",
+      "name": "Size Adjectives in Real-World Video Clips and Counting",
+      "purpose": "Transfer size vocabulary to natural video/photo contexts, introduce 'rock(s)', 'kids', plural nouns without articles, and practice counting.",
+      "language": [
+        "a large ball",
+        "a small ball",
+        "a large boat",
+        "a small boat",
+        "water and big rocks",
+        "water and small rocks",
+        "This is a small rock.",
+        "And this is a big rock.",
+        "a small cup of coffee",
+        "a big cup of coffee",
+        "a big bird",
+        "a small bird",
+        "one big turtle and one little turtle",
+        "This boy has a large egg.",
+        "These are big cats.",
+        "big cats",
+        "a baby boy and a small dog",
+        "a man and seven large birds",
+        "These are little kids.",
+        "little kids",
+        "How many little kids?",
+        "six little kids"
+      ],
+      "exactUtterances": [
+        "A large ball. A small ball.",
+        "A large boat. A small boat.",
+        "Water and big rocks. Water and small rocks.",
+        "This is a small rock. This is a small rock. And this is a big rock. This is a big rock. Small rock, big rock.",
+        "A small cup of coffee, a big cup of coffee.",
+        "A big bird, a small bird.",
+        "One big turtle and one little turtle.",
+        "This boy has a large egg. This boy has a large egg.",
+        "These are big cats. Big cats. Big cats.",
+        "A baby boy and a small dog.",
+        "A man and seven large birds.",
+        "These are little kids. Little kids.",
+        "How many little kids? One, two, three, four, five, six. Six little kids. Six little kids."
+      ],
+      "visuals": "Split-screen video clips (exercise ball vs. golf ball, cargo ship vs. small boat, boulders in river vs. pebbles, espresso pouring vs. man holding giant mug, ostrich vs. hummingbird), full-screen clips (Beth standing on a boulder by a river holding a pebble; baby turtle on adult turtle's back; boy holding ostrich egg; 4-panel grid of tiger, lynx, clouded leopard, lion with cubs; baby and pug; man feeding 7 ostriches numbered 1–7 on screen; 4-panel grid of toddlers; 6 kids at a birthday party numbered 1–6).",
+      "teachingMoves": [
+        "Use Beth's outdoor location clip to demonstrate relative size ('small rock' in hand vs. 'big rock' under feet).",
+        "Integrate counting checks ('1, 2, 3, 4, 5, 6') with 'How many...?' prompts.",
+        "Contrast singular 'This is a...' with plural 'These are...'."
+      ]
+    },
+    {
+      "start": "04:13",
+      "end": "04:47",
+      "name": "Mini-Contrast with Naomi: 'drink' vs. 'doesn't/don't drink'",
+      "purpose": "Reinforce 'little kid(s)' in an authentic family interaction while contrasting affirmative and negative present simple verbs.",
+      "language": [
+        "I drink coffee.",
+        "Naomi doesn't.",
+        "Naomi doesn't drink coffee.",
+        "Naomi is a little kid.",
+        "And little kids don't drink coffee.",
+        "Naomi drinks water."
+      ],
+      "exactUtterances": [
+        "I drink coffee. Naomi doesn't. Naomi doesn't drink coffee. Naomi is a little kid. And little kids don't drink coffee.",
+        "Naomi drinks water."
+      ],
+      "visuals": "Beth sitting beside toddler Naomi in a chair; Beth holds a floral coffee mug, points to Naomi, then hands Naomi a plastic water bottle to drink from. No on-screen text.",
+      "teachingMoves": [
+        "Model third-person singular negative ('doesn't') and plural negative ('don't') naturally without explicit grammar metalanguage.",
+        "Contrast coffee (adults) vs. water (little kids) to make meaning transparent."
+      ]
+    },
+    {
+      "start": "04:48",
+      "end": "06:28",
+      "name": "More Size Examples, 'Big Bird', and Naomi Clips",
+      "purpose": "Reinforce size adjectives across varied real-life scenes and introduce 'is called' via Sesame Street's Big Bird.",
+      "language": [
+        "a big kid and a little bike",
+        "This woman has big glasses.",
+        "This woman has three small dogs.",
+        "two large birds",
+        "four small birds",
+        "a small plane",
+        "Who is this?",
+        "This is Big Bird.",
+        "This bird is called Big Bird.",
+        "Naomi and a little house for kids.",
+        "Naomi and a small dog.",
+        "Naomi and two big dogs.",
+        "Naomi has a little cup."
+      ],
+      "exactUtterances": [
+        "A big kid and a little bike.",
+        "This woman has big glasses.",
+        "This woman has three small dogs.",
+        "Two large birds.",
+        "Four small birds.",
+        "A small plane.",
+        "Who is this? This is Big Bird. Big Bird. This bird is called Big Bird. This bird is called Big Bird. This is Big Bird.",
+        "Naomi and a little house for kids. Naomi and a little house for kids.",
+        "Naomi and a small dog. Naomi and a small dog.",
+        "Naomi and two big dogs. Naomi and two big dogs.",
+        "Naomi has a little cup. Naomi has a little cup."
+      ],
+      "visuals": "B-roll clips (BMX rider, woman in oversized glasses, woman walking 3 chihuahuas, 2 ostriches, 4 hummingbirds, small plane near mountains); Beth holding two Sesame Street books featuring Big Bird with on-screen Q&A text; home videos of Naomi in a playhouse, petting a small white dog, sitting by two large dogs, and holding a small metal measuring cup in a field.",
+      "teachingMoves": [
+        "Use a pop-culture character ('Big Bird') to bridge 'big' + 'bird' and introduce 'is called'.",
+        "Recycle 'has' with plural and singular noun phrases ('has big glasses', 'has three small dogs', 'has a little cup')."
+      ]
+    },
+    {
+      "start": "06:29",
+      "end": "08:18",
+      "name": "Introducing Age Adjectives (old, new)",
+      "purpose": "Introduce the adjective pair 'old' and 'new' using paired graphics, props, and video clips.",
+      "language": [
+        "old and new",
+        "old",
+        "new",
+        "This is an old book.",
+        "an old book",
+        "This is a new book.",
+        "a new book",
+        "an old bicycle",
+        "a new bicycle",
+        "an old car",
+        "a new car",
+        "an old boat",
+        "a new boat",
+        "old phone",
+        "new phone",
+        "old photo",
+        "new photo",
+        "an old house",
+        "a new house",
+        "a new baby",
+        "old clothes",
+        "new clothes",
+        "an old computer"
+      ],
+      "exactUtterances": [
+        "Old and new. Old and new.",
+        "Old, new.",
+        "Old, new.",
+        "This is an old book. An old book. This is an old book. This is a new book. A new book. An old book, a new book.",
+        "An old bicycle, a new bicycle.",
+        "An old car, a new car.",
+        "An old boat, a new boat.",
+        "Old phone, new phone.",
+        "Old photo, new photo.",
+        "An old house. An old house.",
+        "A new house. A new house.",
+        "A new baby.",
+        "Old clothes.",
+        "New clothes.",
+        "An old computer.",
+        "An old car.",
+        "A new car."
+      ],
+      "visuals": "Split-screen weathered house vs. modern house ('old', 'new'); Beth gesturing toward antique keys vs. modern keys, muddy worn boots vs. new sneakers; Beth holding a worn red book ('an old book') vs. a newer paperback ('a new book') with 'old' and 'new' highlighted in red; paired cutouts (bicycle, car, boat, rotary phone vs. smartphone, sepia photo vs. color photo); real-world clips (old rustic interior, couple moving into new house, swaddled newborn, torn sweater vs. folded store shirts, vintage CRT computer, red Lada vs. silver Ferrari).",
+      "teachingMoves": [
+        "Highlight 'old' and 'new' in red text to draw visual attention to the adjective slot.",
+        "Naturally model 'an' before 'old' prior to explicit grammar explanation.",
+        "Demonstrate plural uncountable/pluralia tantum 'clothes' without 'a/an'."
+      ]
+    },
+    {
+      "start": "08:19",
+      "end": "09:28",
+      "name": "Grammar Focus: Indefinite Articles 'a' vs. 'an'",
+      "purpose": "Explicitly teach and contrast 'a' before consonant-initial words and 'an' before vowel-initial words.",
+      "language": [
+        "a cup",
+        "a bed",
+        "a plane",
+        "a dollar",
+        "an egg",
+        "an animal",
+        "an airplane",
+        "an old photo",
+        "a before a consonant",
+        "an before a vowel"
+      ],
+      "exactUtterances": [
+        "A cup, a bed, a plane, a dollar.",
+        "A egg? No, an egg. An egg. An egg.",
+        "A animal? No, an animal. An egg, an animal.",
+        "A airplane? No, an airplane.",
+        "A old photo? No, an old photo. An old photo.",
+        "An egg, an animal, an airplane, an old photo.",
+        "A before a consonant. An before a vowel."
+      ],
+      "visuals": "Column 1 shows 'a cup', 'a bed', 'a plane', 'a dollar' with initial consonants in red and small icons; Column 2 intentionally displays wrong forms ('a egg', 'a animal', 'a airplane', 'a old photo') with initial vowels in purple, then animates a purple 'n' sliding into place to form 'an'. Ends with red arrow + 'consonant' label and blue arrow + 'vowel' label.",
+      "teachingMoves": [
+        "Use deliberate error-modeling ('A egg? No, an egg!') to trigger noticing.",
+        "Color-code initial consonants (red) vs. initial vowels and the 'n' in 'an' (purple).",
+        "State the explicit rule concisely after showing four examples of each."
+      ]
+    },
+    {
+      "start": "09:29",
+      "end": "10:36",
+      "name": "Applying 'a/an' and Stacking Size + Age Adjectives",
+      "purpose": "Practice 'old/new' with 'a/an' and plural nouns, then combine size + age adjectives before 'house'.",
+      "language": [
+        "an old bed",
+        "a new bed",
+        "an old phone",
+        "an old telephone",
+        "These are old things.",
+        "old things",
+        "old photos",
+        "old books",
+        "an old movie",
+        "a big new house",
+        "a big old house",
+        "a little old house"
+      ],
+      "exactUtterances": [
+        "An old bed.",
+        "A new bed.",
+        "An old phone. An old telephone.",
+        "These are old things. Old things.",
+        "Old photos. Old photos.",
+        "Old books.",
+        "An old movie. An old movie.",
+        "A big new house. A big new house.",
+        "A big old house. A big old house.",
+        "A little old house. A little old house."
+      ],
+      "visuals": "Video/photo clips with centered white text overlays: tattered mattress, man jumping onto new bed, rotary phone being dialed, antique tools ('old things'), vintage portraits ('old photos'), stacked leather books ('old books'), film projector ('an old movie'), mansion ('a big new house'), large stone farmhouse ('a big old house'), tiny shack in mountains ('a little old house').",
+      "teachingMoves": [
+        "Reinforce 'an' before 'old' across 5 singular items before contrasting with plural 'old things/photos/books' (no article).",
+        "Introduce natural English adjective order (size before age: 'big new', 'big old', 'little old')."
+      ]
+    },
+    {
+      "start": "10:37",
+      "end": "13:31",
+      "name": "Introducing Color Adjectives (red, blue, black) with Studio Props",
+      "purpose": "Introduce basic color words and practice them in predicate and attributive positions, combined with size and age adjectives.",
+      "language": [
+        "red",
+        "blue",
+        "black",
+        "This turtle is red, and this turtle is blue.",
+        "a red turtle",
+        "a blue turtle",
+        "This turtle is small and red.",
+        "This car is blue.",
+        "These cars are blue.",
+        "These are small and blue.",
+        "These are little blue cars.",
+        "little blue cars",
+        "This book is red, and this book is blue, and this book is black.",
+        "a blue bird, and a red bird",
+        "a small blue bird, and a big blue bird",
+        "a little blue book, and a large blue book",
+        "a little blue book, or a small blue book",
+        "and a large blue book, or a big blue book",
+        "This is a blue glass.",
+        "a blue glass",
+        "These are blue cups, and these are red cups.",
+        "blue cups, and red cups",
+        "This is a small blue cup.",
+        "a little blue cup",
+        "This is an old blue book.",
+        "an old blue book",
+        "This is a big red book.",
+        "a big red book"
+      ],
+      "exactUtterances": [
+        "Red, blue, black.",
+        "Red, blue, black. Red, blue, black.",
+        "This turtle is red, and this turtle is blue. A red turtle, a blue turtle.",
+        "This turtle is small and red. This turtle is small and red.",
+        "This car is blue. This car is blue. These cars are blue. These cars are blue. These are small and blue. These are little blue cars. Little blue cars.",
+        "This book is red, and this book is blue, and this book is black. Red, blue, black.",
+        "A blue bird, and a red bird. A blue bird, and a red bird.",
+        "A small blue bird, and a big blue bird. A small blue bird, and a big blue bird.",
+        "A little blue book, and a large blue book. A little blue book, or a small blue book. And a large blue book, or a big blue book.",
+        "This is a blue glass. A blue glass. A blue glass.",
+        "These are blue cups, and these are red cups. Blue cups, and red cups.",
+        "This is a small blue cup. A little blue cup.",
+        "This is an old blue book. An old blue book.",
+        "This is a big red book. A big red book."
+      ],
+      "visuals": "Three wavy silk fabric bands (red, blue, black); Beth pointing to red, blue, and black circles; Beth holding wind-up toy turtles, miniature red turtle, two small blue toy cars, three colored books, plush blue jay and red cardinal, small/big blue jays, small/large blue books, blue drinking glass (tapped with ring/finger), pairs of blue/red cups, tiny blue cup, antique blue book, large red World Atlas. On-screen text color-codes 'red', 'blue', and 'black' (bold).",
+      "teachingMoves": [
+        "Contrast predicative adjectives ('This turtle is red') with attributive noun phrases ('a red turtle').",
+        "Contrast singular 'This car is...' with plural 'These cars are...'.",
+        "Use 'and' when joining two predicate adjectives ('small and red', 'small and blue') vs. no 'and' when stacking before a noun ('little blue cars', 'old blue book', 'big red book')."
+      ]
+    },
+    {
+      "start": "13:32",
+      "end": "16:54",
+      "name": "Colors, Multi-Adjective Stacking, and Counting in Real-World Clips",
+      "purpose": "Reinforce colors and multi-adjective noun phrases in varied real-world contexts and check counting + 'Are fish eggs food?'.",
+      "language": [
+        "black things",
+        "black clothes",
+        "blue clothes",
+        "red clothes",
+        "red things",
+        "a black computer",
+        "a red bird",
+        "a blue houseboat",
+        "a red boathouse, and blue water",
+        "This girl has a black horse.",
+        "a big black dog",
+        "an old red car",
+        "a little red birdhouse",
+        "a black cat",
+        "a new blue bike",
+        "a black book",
+        "This boy has lots of blue balls.",
+        "This boy has lots of little blue balls.",
+        "a little old red airplane",
+        "This boy has a blue plane.",
+        "This girl has a red plane.",
+        "a new black car",
+        "a red starfish",
+        "This kid has big blue glasses.",
+        "a big kid and a little red bike",
+        "These eggs are red, and these eggs are blue.",
+        "one red egg",
+        "These are blue eggs.",
+        "How many blue eggs?",
+        "six blue eggs",
+        "This bird has four blue eggs.",
+        "four blue eggs",
+        "These are fish eggs.",
+        "These are red fish eggs.",
+        "And these are black fish eggs.",
+        "Are fish eggs food?",
+        "Yes! Fish eggs are food!"
+      ],
+      "exactUtterances": [
+        "Black things. Black things.",
+        "Black clothes.",
+        "Blue clothes.",
+        "Red clothes.",
+        "Red things.",
+        "A black computer.",
+        "A red bird.",
+        "A blue houseboat.",
+        "A red boathouse, and blue water.",
+        "This girl has a black horse. This girl has a black horse.",
+        "A big black dog. A big black dog.",
+        "An old red car.",
+        "A little red birdhouse.",
+        "A black cat.",
+        "A new blue bike.",
+        "A black book.",
+        "This boy has lots of blue balls. This boy has lots of little blue balls.",
+        "A little old red airplane. A little old red airplane.",
+        "This boy has a blue plane.",
+        "This girl has a red plane.",
+        "A new black car.",
+        "A red starfish.",
+        "This kid has big blue glasses.",
+        "A big kid and a little red bike.",
+        "These eggs are red, and these eggs are blue.",
+        "One red egg.",
+        "These are blue eggs. How many blue eggs? One, two, three, four, five, six. Six blue eggs.",
+        "This bird has four blue eggs. Four blue eggs.",
+        "These are fish eggs. Fish eggs. These are red fish eggs. And these are black fish eggs. Are fish eggs food? Yes! Fish eggs are food!"
+      ],
+      "visuals": "Collages and B-roll clips with no on-screen text except on black things (13:32), fish eggs (16:33–16:53), and egg counting (16:15–16:21): accessories, black/blue/red clothing grids, red desk items, matte black laptop, cardinal, blue houseboat, red boathouse, girl riding black horse, black dog, old red hatchback, red birdhouse, black cat, blue kids' bike, black hardcover, boy in blue/white/yellow ball pit, red biplane, boy and girl with toy planes, black BMW, red starfish, clown kid with giant blue glasses, BMX rider on red bike, dyed eggs with red arrows, single red egg in straw, robin's nest with 6 blue eggs (numbered 1–6), robin with 4 blue eggs, red caviar on fork, black caviar in jar.",
+      "teachingMoves": [
+        "Model full 3-adjective stacking ('a little old red airplane') naturally without breaking the flow.",
+        "Contrast compound nouns ('houseboat' vs. 'boathouse') visually.",
+        "Ask a comprehension/world-knowledge question ('Are fish eggs food?') and immediately answer it emphatically ('Yes! Fish eggs are food!')."
+      ]
+    },
+    {
+      "start": "16:55",
+      "end": "18:18",
+      "name": "Category Review: Animals, Things, and Food by Size, Age, and Color",
+      "purpose": "Consolidate all lesson adjectives with the general nouns 'animals', 'things', and 'food'.",
+      "language": [
+        "These are big animals.",
+        "large animals",
+        "small animals",
+        "little animals",
+        "old things",
+        "new things",
+        "red animals",
+        "blue animals",
+        "black animals",
+        "red things",
+        "blue things",
+        "black things",
+        "large things",
+        "small things",
+        "black food",
+        "blue food",
+        "red food"
+      ],
+      "exactUtterances": [
+        "These are big animals. Big animals, or large animals.",
+        "And these are small animals. Small animals, or little animals.",
+        "These are old things.",
+        "And these are new things.",
+        "These are red animals.",
+        "And these are blue animals.",
+        "And these are black animals.",
+        "These are red things.",
+        "And these are blue things.",
+        "And these are black things.",
+        "These are large things.",
+        "And these are small things.",
+        "Black food.",
+        "Blue food.",
+        "Red food."
+      ],
+      "visuals": "Beth gesturing to white-background collage groupings with matching text labels (bison/elephant/bear/hippo/rhino; mouse/kitten/beetle/ferret/squirrel/caterpillar/frog/hamster; compass/gramophone/horn/sandals/books/lantern/camera; AirPods/laptop/drone/watch/guitar/sneakers/gift; poison frog/ladybug/parrot/caterpillar/ibis/cardinal; morpho butterfly/starfish/blue tang/blue jay/lobster/blue frog; crow/horse/bear/rabbit/panther/dog/cat; red notebook/converse/lipstick/purse/peppers/boxing gloves/tomatoes; blue ribbon/cups/backpack/bottle/gloves/card/star/loafer; black bag/kettlebell/book/fork/bow/pen/plate/shoes; jumbo jet/dump truck/cruise ship/mansion; thumbtack/paperclip/beans/earrings/coffee bean/ring/SD card/M&Ms). Followed by white-background food collages: blackberries/black beans/olives/raisins/sesame/Oreos ('black food'); blueberries/blue slushie/plums/blue cake/star cookies/cupcake ('blue food'); red velvet cookies/cherries/red potatoes/bell pepper/chilies/red onions/grapes/raspberries/popsicle ('red food').",
+      "teachingMoves": [
+        "Group known and new items under broad umbrella nouns ('animals', 'things', 'food') to systematically review every adjective taught so far."
+      ]
+    },
+    {
+      "start": "18:19",
+      "end": "20:10",
+      "name": "Sentence Contexts, First-Person Speech Bubbles, and Family Clips",
+      "purpose": "Practice full sentences with 'has', 'have', 'is', 'we're', and pronoun 'this one'.",
+      "language": [
+        "This woman has red clothes.",
+        "This girl has red and black clothes.",
+        "I have a blue boat!",
+        "I have an old blue car!",
+        "a red cup of coffee",
+        "two small red fish",
+        "We're small and red.",
+        "one blue star",
+        "These people have black clothes.",
+        "I have red glasses!",
+        "Naomi has two cups. One is small, and one is big and blue.",
+        "Naomi has lots of big red cups.",
+        "Two planes. This one is red, and this one is blue."
+      ],
+      "exactUtterances": [
+        "This woman has red clothes. This woman has red clothes.",
+        "This girl has red and black clothes.",
+        "I have a blue boat! I have a blue boat!",
+        "I have an old blue car! I have an old blue car.",
+        "A red cup of coffee.",
+        "Two small red fish. We're small and red.",
+        "One blue star.",
+        "These people have black clothes.",
+        "I have red glasses! I have red glasses!",
+        "Naomi has two cups. One is small, and one is big and blue.",
+        "Naomi has lots of big red cups. Naomi has lots of big red cups.",
+        "Two planes. This one is red, and this one is blue."
+      ],
+      "visuals": "Folk-dressed woman in red; office woman in red blazer and black dress; feet on blue boat with speech bubble 'I have a blue boat!'; man looking under hood of broken-down blue car with speech bubble 'I have an old blue car!'; top-down red coffee cup; two goldfish with speech bubbles 'We're small' / 'and red.'; animated blue star across black screen; mourners in black at funeral; little boy in red glasses with speech bubble 'I have red glasses!' (speaking live on camera); Naomi in field with metal cup and blue sippy cup; Naomi knocking over red Solo cups; two planes flying with red arrows pointing to each.",
+      "teachingMoves": [
+        "Introduce first-person speech bubbles ('I have...', 'We're...') alongside third-person narration.",
+        "Contrast 'one... and one...' and 'this one... and this one...' for referring back to plural items."
+      ]
+    },
+    {
+      "start": "20:11",
+      "end": "21:25",
+      "name": "Animated Characters & Contraction Drill ('I'm' and 'I'm not')",
+      "purpose": "Review 'I'm' with adjectives and 'a + adjective + noun', and contrast affirmative 'I'm old' vs. negative 'I'm not old'.",
+      "language": [
+        "I'm a black cat.",
+        "I'm a blue fish.",
+        "Hi! I'm a blue fish.",
+        "Hi! I'm a red fish.",
+        "Hello! I'm a red bird!",
+        "Hi! I'm a little black cat.",
+        "I'm blue!",
+        "I'm red!",
+        "I'm a blue, red and black bird.",
+        "I'm old!",
+        "I'm not old!"
+      ],
+      "exactUtterances": [
+        "I'm a black cat.",
+        "I'm a blue fish.",
+        "Hi! I'm a blue fish.",
+        "Hi! I'm a red fish.",
+        "Hello! I'm a red bird!",
+        "Hi! I'm a little black cat.",
+        "I'm blue!",
+        "I'm red!",
+        "I'm a blue, red and black bird.",
+        "I'm old! I'm old.",
+        "I'm not old! I'm not old!"
+      ],
+      "visuals": "Cartoons with speech bubbles: black cat, two blue fish, red fish, cardinal, little black cat, blue monster, red monster, blue/red/black turkey; then live video of older woman looking in mirror ('I'm old!') contrasted with baby looking in mirror ('I'm not old!').",
+      "teachingMoves": [
+        "Use playful character voices and speech bubbles to drill 'I'm a [adj] [noun]' vs. 'I'm [adj]'.",
+        "Use visual humor (older woman vs. smiling baby in mirrors) to contrast 'I'm old' and 'I'm not old'."
+      ]
+    },
+    {
+      "start": "21:26",
+      "end": "24:30",
+      "name": "Famous Books and Movies Using Target Adjectives",
+      "purpose": "Expose learners to authentic book and movie titles containing lesson adjectives, reinforce 'is called', 'old/new', and 'for kids'.",
+      "language": [
+        "This book is called Little Women by Louisa May Alcott.",
+        "This book is called Little Men by Louisa May Alcott.",
+        "This is the old movie Little Women, and this is the new movie Little Women.",
+        "This is the old movie King Kong, and this is the new movie King Kong.",
+        "This movie is called The Little Mermaid.",
+        "This is the old movie The Little Mermaid, and this is the new movie The Little Mermaid.",
+        "This book is called Animal Babies.",
+        "This book is for little kids.",
+        "And this book is called Baby Animals.",
+        "Fish. These are baby fish. These are fish eggs, and these are baby fish. And these are big fish. Big fish, baby fish.",
+        "This book is called Big Dog... Little Dog.",
+        "This book is called Red Cat Blue Cat.",
+        "This book is called Clifford the Big Red Dog.",
+        "This is a book for kids.",
+        "This book is called Hello, New House.",
+        "This book is called One Fish Two Fish Red Fish Blue Fish by Dr. Seuss.",
+        "Let's read it!"
+      ],
+      "exactUtterances": [
+        "This book is called Little Women by Louisa May Alcott. This book is called Little Women.",
+        "This book is called Little Men by Louisa May Alcott. Little Men. This book is called Little Men.",
+        "This is the old movie Little Women, and this is the new movie Little Women.",
+        "This is the old movie King Kong, and this is the new movie King Kong.",
+        "This movie is called The Little Mermaid. This movie is called The Little Mermaid. This is the old movie The Little Mermaid, and this is the new movie The Little Mermaid. This is the old movie The Little Mermaid, and this is the new movie The Little Mermaid.",
+        "This book is called Animal Babies. This book is for little kids. Animal Babies. This book is for little kids.",
+        "And this book is called Baby Animals. Baby Animals.",
+        "Fish. These are baby fish. These are fish eggs, and these are baby fish. And these are big fish. Big fish, baby fish.",
+        "This book is called Big Dog... Little Dog. Big Dog... Little Dog.",
+        "This book is called Red Cat Blue Cat. Red Cat Blue Cat.",
+        "This book is called Clifford the Big Red Dog. This is a book for kids.",
+        "This book is called Hello, New House. Hello, New House.",
+        "This book is called One Fish Two Fish Red Fish Blue Fish by Dr. Seuss. Let's read it!"
+      ],
+      "visuals": "Book covers and movie posters with release years (Little Women 1994 vs. 2019; King Kong 1933 vs. 2005; The Little Mermaid 1989 vs. 2023); Beth holding physical interactive children's books ('Animal Babies' sound button pressed; 'Baby Animals' pull-tab revealing adult koi vs. baby fish); book cover graphics ('Big Dog... Little Dog', 'Red Cat Blue Cat', 'Clifford the Big Red Dog', 'Hello, New House'); Beth holding 'One Fish Two Fish Red Fish Blue Fish'.",
+      "teachingMoves": [
+        "Demonstrate 'old' vs. 'new' meaningfully with original vs. remake movie release years.",
+        "Use a pull-tab book to review 'fish eggs', 'baby fish', and 'big fish' together."
+      ]
+    },
+    {
+      "start": "24:30",
+      "end": "25:50",
+      "name": "Reading 'One Fish Two Fish Red Fish Blue Fish' (Solo and with Naomi)",
+      "purpose": "Synthesize numbers, size, age, and color adjectives in a real English picture book, first slowly with finger-tracking and then in live interaction with Naomi.",
+      "language": [
+        "One fish, two fish, red fish, blue fish.",
+        "By Dr. Seuss.",
+        "Black fish, blue fish, old fish, new fish.",
+        "This one has a little star.",
+        "This one has a little car.",
+        "Say! What a lot of fish there are!",
+        "There are a lot of fish."
+      ],
+      "exactUtterances": [
+        "One fish, two fish, red fish, blue fish. By Dr. Seuss.",
+        "One fish, two fish, red fish, blue fish.",
+        "Black fish, blue fish, old fish, new fish.",
+        "This one has a little star. This one has a little car. Say! What a lot of fish there are! There are a lot of fish.",
+        "One fish, two fish, red fish, blue fish. Black fish, blue fish, old fish, new fish. This one has a little star. This one has a little car. Say! What a lot of fish there are! There are a lot of fish."
+      ],
+      "visuals": "24:30–25:19: Overhead close-up of Beth's finger pointing word-by-word to the cover, title page, and first four spreads of the book. 25:20–25:49: Beth sits with Naomi and reads the same pages aloud while a picture-in-picture inset shows the book pages; Naomi drinks water and smiles.",
+      "teachingMoves": [
+        "Track every word visually with a finger to connect spoken rhythm to print.",
+        "Paraphrase the literary exclamation ('What a lot of fish there are!') into plain conversational English ('There are a lot of fish.').",
+        "Repeat the reading in a natural caregiver-child setting for second-pass listening."
+      ]
+    },
+    {
+      "start": "25:50",
+      "end": "26:12",
+      "name": "Sign-Off and Outro",
+      "purpose": "Close the lesson and direct viewers to the next lesson and playlist.",
+      "language": [
+        "Bye-bye!"
+      ],
+      "exactUtterances": [
+        "Bye-bye!"
+      ],
+      "visuals": "Beth waves and smiles ('Bye-bye!'), followed by red/blue smoke end card with 'Next lesson! Coming soon!', 'Subscribe', and 'Playlist of lessons' plus upbeat outro music.",
+      "teachingMoves": [
+        "End with a friendly wave and simple farewell."
+      ]
+    }
+  ],
+  "grammarPoints": [
+    {
+      "point": "Attributive vs. Predicative Adjectives & Adjective Stacking Order (Size → Age → Color + Noun)",
+      "emphasis": "central",
+      "approxSecondsSpent": 1200,
+      "timestamps": [
+        "00:58",
+        "06:48",
+        "10:13",
+        "11:02",
+        "11:36",
+        "13:07",
+        "14:48",
+        "18:33",
+        "20:11",
+        "24:30"
+      ],
+      "howTaught": "Introduced first as standalone pairs with extreme visual contrast, then immediately placed before nouns ('a big book') and after 'is/are' ('This turtle is red'). Later, adjectives are stacked in natural order without explicit rule statements: size + age ('a big new house', 'a little old house'), size + color ('a small blue bird', 'big blue glasses'), age + color ('an old blue book', 'an old red car'), and size + age + color ('a little old red airplane'). Predicate pairs use 'and' ('small and red', 'big and blue'), whereas pre-nominal stacks omit 'and'.",
+      "formsContrasted": [
+        "This turtle is red. → a red turtle",
+        "This car is blue. → These cars are blue. → little blue cars",
+        "This turtle is small and red. vs. little blue cars / a big red book"
+      ],
+      "onScreenText": [
+        "a big book / a large book",
+        "a small book / a little book",
+        "an old book / a new book",
+        "a big new house / a big old house / a little old house",
+        "This turtle is red / and this turtle is blue.",
+        "This turtle is small and red.",
+        "These are small and blue.",
+        "These are little blue cars.",
+        "This is a big red book."
+      ],
+      "allExamples": [
+        "This is a big book, or a large book.",
+        "And this is a small book, or a little book.",
+        "This is a big rock, and this is a small rock.",
+        "This is a small cup.",
+        "a big glass of water",
+        "a small glass of water",
+        "a large cup of coffee",
+        "a big horse, or a large horse",
+        "This is a big bird, and this is a small bird.",
+        "one big turtle and one little turtle",
+        "This boy has a large egg.",
+        "These are big cats.",
+        "a man and seven large birds",
+        "This is an old book.",
+        "This is a new book.",
+        "a big new house",
+        "a big old house",
+        "a little old house",
+        "This turtle is red, and this turtle is blue.",
+        "This turtle is small and red.",
+        "This car is blue.",
+        "These cars are blue.",
+        "These are small and blue.",
+        "These are little blue cars.",
+        "a small blue bird, and a big blue bird",
+        "This is a small blue cup.",
+        "This is an old blue book.",
+        "This is a big red book.",
+        "a little old red airplane",
+        "This kid has big blue glasses.",
+        "a big kid and a little red bike",
+        "I have an old blue car!",
+        "We're small and red.",
+        "One is small, and one is big and blue.",
+        "Naomi has lots of big red cups.",
+        "I'm a little black cat.",
+        "I'm a blue, red and black bird."
+      ],
+      "exampleCount": 37
+    },
+    {
+      "point": "Indefinite Articles: 'a' vs. 'an' (Consonant vs. Vowel Sound)",
+      "emphasis": "major",
+      "approxSecondsSpent": 120,
+      "timestamps": [
+        "06:48",
+        "08:19",
+        "09:17",
+        "09:29",
+        "13:15",
+        "14:33",
+        "18:42"
+      ],
+      "howTaught": "First modeled implicitly with 'an old book', 'an old bicycle', 'an old car', 'an old boat', 'an old house', 'an old computer'. At 08:19, Beth explicitly teaches the rule: she presents 4 'a + consonant' examples with red initial letters, then presents 4 intentional errors ('a egg', 'a animal', 'a airplane', 'a old photo') with purple vowels, shakes her head saying 'No', animates a purple 'n' to make 'an', and states the explicit rule ('a before a consonant, an before a vowel') with arrows. Immediately followed by drill clips ('an old bed', 'a new bed', 'an old phone', 'an old movie').",
+      "formsContrasted": [
+        "a cup / a bed / a plane / a dollar (consonant) vs. an egg / an animal / an airplane / an old photo (vowel)",
+        "a egg? → No, an egg.",
+        "a animal? → No, an animal.",
+        "a airplane? → No, an airplane.",
+        "a old photo? → No, an old photo.",
+        "an old bed vs. a new bed"
+      ],
+      "onScreenText": [
+        "a cup / a bed / a plane / a dollar (consonant)",
+        "a egg → an egg",
+        "a animal → an animal",
+        "a airplane → an airplane",
+        "a old photo → an old photo (vowel)"
+      ],
+      "allExamples": [
+        "a cup",
+        "a bed",
+        "a plane",
+        "a dollar",
+        "an egg",
+        "an animal",
+        "an airplane",
+        "an old photo",
+        "an old bed",
+        "a new bed",
+        "an old phone",
+        "an old telephone",
+        "an old movie",
+        "an old blue book",
+        "an old red car",
+        "I have an old blue car!"
+      ],
+      "exampleCount": 16
+    },
+    {
+      "point": "Singular vs. Plural Nouns, Demonstratives ('This is' / 'These are'), and Zero Article with Plurals",
+      "emphasis": "major",
+      "approxSecondsSpent": 240,
+      "timestamps": [
+        "02:33",
+        "03:30",
+        "03:46",
+        "04:01",
+        "07:56",
+        "09:45",
+        "11:26",
+        "12:57",
+        "13:32",
+        "15:55",
+        "16:55"
+      ],
+      "howTaught": "Contrasted visually side by side ('This car is blue' vs. 'These cars are blue'; 'This is a blue glass' vs. 'These are blue cups'), and reinforced with plural category sets ('old things', 'old photos', 'old books', 'big animals', 'black clothes', 'red fish eggs') where 'a/an' is dropped and '-s' is added.",
+      "formsContrasted": [
+        "This car is blue. → These cars are blue.",
+        "This is a blue glass. → These are blue cups.",
+        "one red egg → six blue eggs",
+        "an old photo → old photos",
+        "an old book → old books"
+      ],
+      "onScreenText": [
+        "water and big rocks / water and small rocks",
+        "big cats",
+        "little kids",
+        "old clothes / new clothes",
+        "old things / old photos / old books",
+        "This car is blue. → These cars are blue.",
+        "big animals / small animals",
+        "fish eggs / red fish eggs / black fish eggs"
+      ],
+      "allExamples": [
+        "water and big rocks",
+        "water and small rocks",
+        "These are big cats.",
+        "a man and seven large birds",
+        "These are little kids.",
+        "six little kids",
+        "This woman has three small dogs.",
+        "two large birds",
+        "four small birds",
+        "old clothes",
+        "new clothes",
+        "These are old things.",
+        "old photos",
+        "old books",
+        "This car is blue.",
+        "These cars are blue.",
+        "These are little blue cars.",
+        "These are blue cups, and these are red cups.",
+        "These eggs are red, and these eggs are blue.",
+        "six blue eggs",
+        "These are fish eggs.",
+        "These are big animals.",
+        "These people have black clothes."
+      ],
+      "exampleCount": 23
+    },
+    {
+      "point": "First-Person Contractions & Negation with 'be' ('I'm', 'I'm not', 'We're')",
+      "emphasis": "major",
+      "approxSecondsSpent": 95,
+      "timestamps": [
+        "00:18",
+        "18:59",
+        "20:11",
+        "21:12",
+        "21:19"
+      ],
+      "howTaught": "Reviewed via greeting ('I'm Beth'), two fish ('We're small and red'), and a dedicated sequence of 9 animated characters introducing themselves with speech bubbles ('I'm a black cat', 'I'm blue!'), culminating in a direct affirmative/negative contrast between an older woman ('I'm old!') and a baby ('I'm not old!') looking in mirrors.",
+      "formsContrasted": [
+        "I'm + [adjective] (I'm blue!) vs. I'm a + [adj] + [noun] (I'm a black cat.)",
+        "I'm old! vs. I'm not old!"
+      ],
+      "onScreenText": [
+        "We're small / and red.",
+        "I'm a black cat.",
+        "I'm a blue fish.",
+        "Hi! I'm a blue fish.",
+        "Hi! I'm a red fish.",
+        "Hello! I'm a red bird!",
+        "Hi! I'm a little black cat.",
+        "I'm blue!",
+        "I'm red!",
+        "I'm a blue, red and black bird.",
+        "I'm old!",
+        "I'm not old!"
+      ],
+      "allExamples": [
+        "Hi, I'm Beth.",
+        "We're small and red.",
+        "I'm a black cat.",
+        "I'm a blue fish.",
+        "Hi! I'm a blue fish.",
+        "Hi! I'm a red fish.",
+        "Hello! I'm a red bird!",
+        "Hi! I'm a little black cat.",
+        "I'm blue!",
+        "I'm red!",
+        "I'm a blue, red and black bird.",
+        "I'm old!",
+        "I'm not old!"
+      ],
+      "exampleCount": 13
+    },
+    {
+      "point": "Present Simple 'have' vs. 'has'",
+      "emphasis": "minor",
+      "approxSecondsSpent": 130,
+      "timestamps": [
+        "03:22",
+        "04:55",
+        "05:01",
+        "06:16",
+        "14:18",
+        "14:58",
+        "15:17",
+        "15:23",
+        "15:40",
+        "16:23",
+        "18:19",
+        "19:13",
+        "25:03"
+      ],
+      "howTaught": "Used consistently in sentence-level examples without explicit explanation, contrasting third-person singular subjects ('This boy has', 'This woman has', 'Naomi has', 'This one has') with first-person and plural subjects ('I have', 'These people have').",
+      "formsContrasted": [
+        "This boy/girl/woman/Naomi has... vs. I/These people have..."
+      ],
+      "onScreenText": [
+        "This boy has a large egg.",
+        "I have a blue boat!",
+        "I have an old blue car!",
+        "I have red glasses!",
+        "This one has a little star.",
+        "This one has a little car."
+      ],
+      "allExamples": [
+        "This boy has a large egg.",
+        "This woman has big glasses.",
+        "This woman has three small dogs.",
+        "Naomi has a little cup.",
+        "This girl has a black horse.",
+        "This boy has lots of little blue balls.",
+        "This boy has a blue plane.",
+        "This girl has a red plane.",
+        "This kid has big blue glasses.",
+        "This bird has four blue eggs.",
+        "This woman has red clothes.",
+        "This girl has red and black clothes.",
+        "I have a blue boat!",
+        "I have an old blue car!",
+        "These people have black clothes.",
+        "I have red glasses!",
+        "Naomi has two cups.",
+        "Naomi has lots of big red cups.",
+        "This one has a little star.",
+        "This one has a little car."
+      ],
+      "exampleCount": 20
+    },
+    {
+      "point": "Passive Naming Formula ('is called')",
+      "emphasis": "minor",
+      "approxSecondsSpent": 95,
+      "timestamps": [
+        "05:31",
+        "21:26",
+        "22:18",
+        "22:48"
+      ],
+      "howTaught": "Used to introduce the name of a character ('This bird is called Big Bird') and the titles of 9 books and movies ('This book/movie is called...').",
+      "formsContrasted": [
+        "This is Big Bird. → This bird is called Big Bird."
+      ],
+      "onScreenText": [
+        "This bird is called Big Bird.",
+        "This book is called Little Women by Louisa May Alcott.",
+        "This book is called Little Men by Louisa May Alcott.",
+        "This book is called Animal Babies.",
+        "And this book is called Baby Animals."
+      ],
+      "allExamples": [
+        "This bird is called Big Bird.",
+        "This book is called Little Women by Louisa May Alcott.",
+        "This book is called Little Men by Louisa May Alcott.",
+        "This movie is called The Little Mermaid.",
+        "This book is called Animal Babies.",
+        "And this book is called Baby Animals.",
+        "This book is called Big Dog... Little Dog.",
+        "This book is called Red Cat Blue Cat.",
+        "This book is called Clifford the Big Red Dog.",
+        "This book is called Hello, New House.",
+        "This book is called One Fish Two Fish Red Fish Blue Fish by Dr. Seuss."
+      ],
+      "exampleCount": 11
+    },
+    {
+      "point": "Present Simple Affirmative vs. Negative ('drink/drinks' vs. 'don't/doesn't drink')",
+      "emphasis": "minor",
+      "approxSecondsSpent": 34,
+      "timestamps": [
+        "04:13"
+      ],
+      "howTaught": "Demonstrated naturally in a single skit with Beth and Naomi without on-screen text: Beth drinks coffee, Naomi refuses/doesn't, then Naomi drinks water.",
+      "formsContrasted": [
+        "I drink coffee. vs. Naomi doesn't drink coffee. vs. little kids don't drink coffee.",
+        "Naomi doesn't drink coffee. vs. Naomi drinks water."
+      ],
+      "onScreenText": [],
+      "allExamples": [
+        "I drink coffee.",
+        "Naomi doesn't.",
+        "Naomi doesn't drink coffee.",
+        "And little kids don't drink coffee.",
+        "Naomi drinks water."
+      ],
+      "exampleCount": 5
+    },
+    {
+      "point": "Pronoun Substitution ('one', 'this one')",
+      "emphasis": "incidental",
+      "approxSecondsSpent": 30,
+      "timestamps": [
+        "19:34",
+        "20:05",
+        "25:03"
+      ],
+      "howTaught": "Modeled naturally when contrasting two items already named ('Naomi has two cups. One is small, and one is big and blue'; 'Two planes. This one is red, and this one is blue'; Dr. Seuss 'This one has...').",
+      "formsContrasted": [],
+      "onScreenText": [
+        "This one has a little star.",
+        "This one has a little car."
+      ],
+      "allExamples": [
+        "One is small, and one is big and blue.",
+        "This one is red, and this one is blue.",
+        "This one has a little star.",
+        "This one has a little car."
+      ],
+      "exampleCount": 4
+    },
+    {
+      "point": "Quantifiers ('lots of', 'a lot of') and 'There are'",
+      "emphasis": "incidental",
+      "approxSecondsSpent": 25,
+      "timestamps": [
+        "14:59",
+        "19:50",
+        "25:12"
+      ],
+      "howTaught": "Modeled in context for large quantities of small items (ball pit balls, red Solo cups, and cartoon fish in Dr. Seuss).",
+      "formsContrasted": [
+        "What a lot of fish there are! → There are a lot of fish."
+      ],
+      "onScreenText": [
+        "Say! What a lot of fish there are!"
+      ],
+      "allExamples": [
+        "This boy has lots of blue balls.",
+        "This boy has lots of little blue balls.",
+        "Naomi has lots of big red cups.",
+        "Say! What a lot of fish there are!",
+        "There are a lot of fish."
+      ],
+      "exampleCount": 5
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "eight (8)",
+      "firstAt": "00:01",
+      "howShown": "Beth holds up 8 fingers; numeral and word on screen",
+      "timesSaid": 4,
+      "newOrReview": "new"
+    },
+    {
+      "word": "big",
+      "firstAt": "00:21",
+      "howShown": "Elephant illustration, trees, props, wide arm gestures",
+      "timesSaid": 42,
+      "newOrReview": "new"
+    },
+    {
+      "word": "large",
+      "firstAt": "00:23",
+      "howShown": "Elephant illustration, trees, glasses, horses, boats, animals/things collages",
+      "timesSaid": 19,
+      "newOrReview": "new"
+    },
+    {
+      "word": "small",
+      "firstAt": "00:26",
+      "howShown": "Mouse illustration, bonsai tree, tiny cup, finger-pinch gesture",
+      "timesSaid": 37,
+      "newOrReview": "new"
+    },
+    {
+      "word": "little",
+      "firstAt": "00:28",
+      "howShown": "Mouse illustration, bonsai, tiny cup, toy cars, houses, kids, books",
+      "timesSaid": 45,
+      "newOrReview": "new"
+    },
+    {
+      "word": "rock / rocks",
+      "firstAt": "01:21",
+      "howShown": "Cutout boulder/pebble, river video clips, Beth holding pebble on boulder",
+      "timesSaid": 10,
+      "newOrReview": "new"
+    },
+    {
+      "word": "kid / kids",
+      "firstAt": "03:55",
+      "howShown": "Toddlers grid, birthday party, Naomi, BMX riders, clown boy, books",
+      "timesSaid": 13,
+      "newOrReview": "new"
+    },
+    {
+      "word": "old",
+      "firstAt": "06:31",
+      "howShown": "Weathered house, antique keys/boots/book/phone/car/computer, remade movies",
+      "timesSaid": 36,
+      "newOrReview": "new"
+    },
+    {
+      "word": "new",
+      "firstAt": "06:32",
+      "howShown": "Modern house, new keys/shoes/book/car/bike/baby/clothes, remade movies",
+      "timesSaid": 23,
+      "newOrReview": "new"
+    },
+    {
+      "word": "clothes",
+      "firstAt": "07:56",
+      "howShown": "Torn sweater vs. folded shirts, color clothing collages, woman, funeral",
+      "timesSaid": 9,
+      "newOrReview": "new"
+    },
+    {
+      "word": "consonant",
+      "firstAt": "09:20",
+      "howShown": "Red arrow pointing to initial letters c, b, p, d",
+      "timesSaid": 1,
+      "newOrReview": "new"
+    },
+    {
+      "word": "vowel",
+      "firstAt": "09:26",
+      "howShown": "Blue arrow pointing to initial letters e, a, o",
+      "timesSaid": 1,
+      "newOrReview": "new"
+    },
+    {
+      "word": "things",
+      "firstAt": "09:46",
+      "howShown": "Antique workshop tools, color/size/age object collages",
+      "timesSaid": 10,
+      "newOrReview": "new"
+    },
+    {
+      "word": "red",
+      "firstAt": "10:37",
+      "howShown": "Red ribbon, red circle, toy turtle, books, plush cardinal, objects, food, Dr. Seuss",
+      "timesSaid": 45,
+      "newOrReview": "new"
+    },
+    {
+      "word": "blue",
+      "firstAt": "10:39",
+      "howShown": "Blue ribbon, blue circle, turtle, toy cars, books, glass, cups, houseboat, fish, Dr. Seuss",
+      "timesSaid": 53,
+      "newOrReview": "new"
+    },
+    {
+      "word": "black",
+      "firstAt": "10:40",
+      "howShown": "Black ribbon, black circle, book, clothes, laptop, horse, dog, cat, food, Dr. Seuss",
+      "timesSaid": 23,
+      "newOrReview": "new"
+    },
+    {
+      "word": "starfish",
+      "firstAt": "15:36",
+      "howShown": "Video of orange-red starfish on sandy beach",
+      "timesSaid": 1,
+      "newOrReview": "new"
+    },
+    {
+      "word": "star",
+      "firstAt": "19:08",
+      "howShown": "Animated blue star and Dr. Seuss book illustration",
+      "timesSaid": 3,
+      "newOrReview": "new"
+    },
+    {
+      "word": "book, cup, glass, water, ball, coffee, horse, bird, boat, turtle, boy, egg, cat, dog, man, baby, woman, glasses, plane/airplane, house, bike/bicycle, car, phone/telephone, photo, computer, bed, dollar, animal, movie, fish, food, girl, people, one–seven",
+      "firstAt": "00:05",
+      "howShown": "Reused in props, graphics, B-roll clips, and collages to teach adjectives",
+      "timesSaid": 180,
+      "newOrReview": "review"
+    }
+  ],
+  "questionAnswerPatterns": [
+    {
+      "question": "How many little kids?",
+      "answers": [
+        "One, two, three, four, five, six. Six little kids."
+      ],
+      "timestamps": [
+        "04:01"
+      ]
+    },
+    {
+      "question": "Who is this?",
+      "answers": [
+        "This is Big Bird.",
+        "This bird is called Big Bird."
+      ],
+      "timestamps": [
+        "05:23"
+      ]
+    },
+    {
+      "question": "A egg? / A animal? / A airplane? / A old photo?",
+      "answers": [
+        "No, an egg.",
+        "No, an animal.",
+        "No, an airplane.",
+        "No, an old photo."
+      ],
+      "timestamps": [
+        "08:31",
+        "08:42",
+        "08:53",
+        "09:00"
+      ]
+    },
+    {
+      "question": "How many blue eggs?",
+      "answers": [
+        "One, two, three, four, five, six. Six blue eggs."
+      ],
+      "timestamps": [
+        "16:12"
+      ]
+    },
+    {
+      "question": "Are fish eggs food?",
+      "answers": [
+        "Yes! Fish eggs are food!"
+      ],
+      "timestamps": [
+        "16:47"
+      ]
+    }
+  ],
+  "practiceAndChecks": [
+    {
+      "at": "04:01",
+      "prompt": "How many little kids?",
+      "expectedAnswer": "Six little kids (counted 1–6 on screen)",
+      "type": "Counting check"
+    },
+    {
+      "at": "05:23",
+      "prompt": "Who is this?",
+      "expectedAnswer": "This is Big Bird.",
+      "type": "Picture identification check"
+    },
+    {
+      "at": "08:31",
+      "prompt": "A egg?",
+      "expectedAnswer": "No, an egg.",
+      "type": "Error-correction discrimination drill"
+    },
+    {
+      "at": "08:42",
+      "prompt": "A animal?",
+      "expectedAnswer": "No, an animal.",
+      "type": "Error-correction discrimination drill"
+    },
+    {
+      "at": "08:53",
+      "prompt": "A airplane?",
+      "expectedAnswer": "No, an airplane.",
+      "type": "Error-correction discrimination drill"
+    },
+    {
+      "at": "09:00",
+      "prompt": "A old photo?",
+      "expectedAnswer": "No, an old photo.",
+      "type": "Error-correction discrimination drill"
+    },
+    {
+      "at": "16:12",
+      "prompt": "How many blue eggs?",
+      "expectedAnswer": "Six blue eggs (counted 1–6 on screen)",
+      "type": "Counting check"
+    },
+    {
+      "at": "16:47",
+      "prompt": "Are fish eggs food?",
+      "expectedAnswer": "Yes! Fish eggs are food!",
+      "type": "Yes/No comprehension check"
+    }
+  ],
+  "reviewOfEarlierLessons": [
+    "Counting 1–7 (00:05–00:12) and greetings 'Hi, I'm Beth' / 'Hi!' / 'Hello!'",
+    "Basic concrete nouns from Lessons 1–7: book, cup, glass, water, ball, coffee, horse, bird, boat, turtle, boy, egg, cat, dog, man, baby, woman, glasses, plane/airplane, house, bike/bicycle, car, phone/telephone, photo, computer, bed, dollar, animal, movie, fish, food, girl, people",
+    "Sentence frames: 'This is a...', 'These are...', 'This [person/animal] has...', 'I have...', 'I'm...', 'I'm not...', 'We're...', 'Who is this?'",
+    "Present simple 'drink/drinks' and 'don't/doesn't' with Beth and Naomi (04:13)"
+  ],
+  "humorAndStory": [
+    "03:00–03:06: Contrast between a tiny espresso and a sleepy man in a bathrobe holding a comically oversized coffee mug and sighing.",
+    "04:13–04:47: Toddler Naomi looks skeptical at Beth's coffee mug ('little kids don't drink coffee'), then happily drinks from a huge water bottle and babbles.",
+    "09:33–09:37: A man enthusiastically leaps belly-first onto 'a new bed' after seeing a dilapidated mattress for 'an old bed'.",
+    "15:40–15:45: A smiling kid wearing a rainbow clown wig and giant blue glasses.",
+    "18:42–18:49: Man staring helplessly under the open hood of his broken-down sedan ('Hmm... I have an old blue car!').",
+    "19:20–19:28: A little boy giggling into the camera saying 'I have red glasses!' and adding 'I have red glasses, Mom!' at the end.",
+    "20:53–21:11: Cartoon monsters declaring 'I'm blue!' / 'I'm red!' and a gobbling turkey announcing 'I'm a blue, red and black bird.'",
+    "21:12–21:25: Older woman sighing in a mirror ('I'm old!') contrasted with a giggling baby in a mirror ('I'm not old!').",
+    "25:20–25:49: Naomi making funny faces and drinking from her bottle while Beth reads Dr. Seuss to her."
+  ],
+  "uncertain": [
+    "04:29–04:35: Off-camera father's chatter to Naomi ('Can you look at Daddy? ...') and Naomi's toddler vocalizations ('Mmmm', 'Mama') are incidental background audio rather than lesson content.",
+    "22:34: The release year graphic for the new Little Mermaid movie briefly flashes '2022' in small print before displaying '2023'.",
+    "23:01: The sound-button book plays a pre-recorded voice saying 'Elephant calf' followed by an elephant trumpet sound effect."
+  ]
+}

@@ -404,7 +404,26 @@
 
     const grid = document.createElement('div');
     grid.className = 'efz-mashup-grid';
-    grid.style.gridTemplateColumns = `repeat(${Math.max(1, itemsPhotos.length)}, minmax(0, 1fr))`;
+    // Whole 4:3 photos tiled in the grid that makes them biggest for the frame (2 × 2 for four,
+    // 3 × 2 for six on a wide frame, one column on a tall phone frame), never thin cropped strips.
+    const n = Math.max(1, itemsPhotos.length);
+    const firstCols = n <= 3 ? n : n === 4 ? 2 : n <= 9 ? 3 : 4;
+    grid.style.gridTemplateColumns = `repeat(${firstCols}, minmax(0, 1fr))`;
+    const fitTiles = () => {
+      const W = grid.clientWidth, H = grid.clientHeight;
+      if (!W || !H) return;
+      const gap = parseFloat(getComputedStyle(grid).columnGap) || 0;
+      let best = { w: 0, cols: firstCols };
+      for (let cols = 1; cols <= n; cols++) {
+        const rows = Math.ceil(n / cols);
+        const w = Math.min((W - gap * (cols - 1)) / cols, ((H - gap * (rows - 1)) / rows) * 4 / 3);
+        if (w > best.w + 0.5) best = { w, cols };
+      }
+      grid.style.gridTemplateColumns = `repeat(${best.cols}, ${Math.floor(best.w)}px)`;
+    };
+    if (n > 1 && typeof ResizeObserver !== 'undefined') {
+      new ResizeObserver(fitTiles).observe(grid);
+    }
 
     itemsPhotos.forEach(itemPhoto => {
       const tile = document.createElement('div');
@@ -486,7 +505,7 @@
           const nth = seenKeys[k] = (seenKeys[k] || 0) + 1;
           if (nth === 1) return photoList(it);
           const many = photoList(Object.assign({}, typeof it === 'string' ? { key: it } : it, { count: nth }));
-          return many ? [many[nth - 1]] : photoList(it);
+          return many && many[nth - 1] ? [many[nth - 1]] : photoList(it);
         });
         if (lists.length && lists.every(Boolean)) {
           return renderPhotoMashup(s, [].concat(...lists), o);

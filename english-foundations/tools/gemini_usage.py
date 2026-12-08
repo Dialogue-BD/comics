@@ -33,6 +33,9 @@ PRICES = {
     "gemini-3.8-flash":          {"in": 0.75, "in_audio": 1.00, "out": 3.75},
     "gemini-4-hydrogen":         {"in": 1.50, "in_audio": 3.00, "out": 7.50},
     "gemini-nano-banana-2.1":    {"in": 0.50, "in_audio": 0.50, "out": 60.00},
+    # Nano Banana 2 Lite: Google says ~$0.034 per 1K image; token rates assumed, not yet verified
+    "gemini-3.1-flash-lite-image": {"in": 0.25, "in_audio": 0.25, "out": 30.00},
+    "gemini-3-1-flash-lite-image": {"in": 0.25, "in_audio": 0.25, "out": 30.00},
 }
 FALLBACK = {"in": 2.00, "in_audio": 3.00, "out": 60.00}  # unknown model: assume a high price, never a low one
 

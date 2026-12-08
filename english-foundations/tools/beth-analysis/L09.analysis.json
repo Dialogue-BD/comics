@@ -1,0 +1,1513 @@
+{
+  "lessonId": "L09",
+  "youtubeId": "QjB-2MyWMmA",
+  "model": "gemini-4-hydrogen",
+  "fps": 1.0,
+  "analyzedAt": "2026-12-08T08:16:07Z",
+  "usage": {
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 6757
+      },
+      {
+        "modality": "video",
+        "tokens": 123822
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 17826
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 130579,
+    "total_output_tokens": 17826,
+    "total_thought_tokens": 9534,
+    "total_tokens": 157939,
+    "total_tool_use_tokens": 0,
+    "initial_input_tokens": 130579
+  },
+  "title": "Lesson 9",
+  "durationSeconds": 1225,
+  "oneParagraphSummary": "In Lesson 9 of Easy English, Beth introduces new everyday nouns and concepts (milk, a glass/cup of milk, black coffee, shoes, socks), the /s/ versus /ʃ/ pronunciation contrast, the adverb 'too' (including 'Me too' and the homophone distinction between 'two' and 'too'), the pronoun 'you' (singular and plural), full versus contracted forms of 'to be' (I'm, we're, you're), auxiliary 'do/don't' and 'does/doesn't' in questions, negatives, and short answers, and the verb 'need/needs', all supported by rapid photo/video examples, animated text tables, real-life clips with Naomi, and humorous skits with Andrew and animals.",
+  "segments": [
+    {
+      "start": "00:00",
+      "end": "00:09",
+      "name": "Lesson Introduction and Greeting",
+      "purpose": "Open the lesson, show the lesson number visually and verbally, and greet learners.",
+      "language": [
+        "Lesson 9",
+        "Hi, I'm Beth."
+      ],
+      "exactUtterances": [
+        "Lesson nine.",
+        "Lesson nine.",
+        "Hi, I'm Beth."
+      ],
+      "visuals": "Beth on a white background with on-screen text 'Lesson 9'. She holds up 9 fingers, then waves.",
+      "teachingMoves": [
+        "Hold up fingers to reinforce the number 9",
+        "Repeat the title twice clearly",
+        "Wave and greet with contracted self-introduction"
+      ]
+    },
+    {
+      "start": "00:10",
+      "end": "01:43",
+      "name": "Warm-up Review of Earlier Vocabulary and Structures",
+      "purpose": "Recycle numbers 1-7, colors, eggs, old/new, man/woman/people, computers, coffee, drink, little, glass, cup, cat, and introduce a humorous 'does' teaser.",
+      "language": [
+        "These are blue eggs.",
+        "How many blue eggs?",
+        "1, 2, 3, 4, 5, 6, 7",
+        "Naomi has two eggs.",
+        "One egg is blue and one egg is red.",
+        "This is an old man.",
+        "old woman",
+        "old people and new computers",
+        "I drink lots of coffee!",
+        "Naomi has a little glass.",
+        "This cat has a cup of coffee.",
+        "What? Cats don't drink coffee.",
+        "This cat does!"
+      ],
+      "exactUtterances": [
+        "These are blue eggs.",
+        "How many blue eggs?",
+        "One, two, three, four, five, six, seven.",
+        "Seven blue eggs.",
+        "Naomi has two eggs.",
+        "One egg is blue, and one egg is red.",
+        "Naomi has one blue egg and one red egg.",
+        "This is an old man.",
+        "Old man.",
+        "Old man.",
+        "Old woman.",
+        "Old woman.",
+        "Old people and new computers.",
+        "Old people and new computers.",
+        "I drink lots of coffee!",
+        "I drink lots of coffee!",
+        "Naomi has a little glass.",
+        "Naomi has a little glass.",
+        "This cat has a cup of coffee.",
+        "What? Cats don't drink coffee.",
+        "This cat does!"
+      ],
+      "visuals": "Bowl of painted blue eggs with counting numbers 1-7 appearing over each egg; toddler Naomi holding blue and red eggs outdoors; close-up of elderly man; elderly woman with cane; five elderly people with laptops; cartoon man pouring coffee with speech bubble 'I drink lots of coffee!'; Naomi drinking from a small glass at a table; black cat in blue shirt and tie holding a coffee mug, followed by surprised man ('What? Cats don't drink coffee.') and smiling woman ('This cat does!').",
+      "teachingMoves": [
+        "Ask a counting question and pause briefly before counting aloud with on-screen numbers",
+        "Repeat key phrases twice for comprehension",
+        "Contrast singular (old man, old woman) with plural (old people)",
+        "Use absurd humor (cat drinking coffee) to preview 'don't' and 'does'"
+      ]
+    },
+    {
+      "start": "01:44",
+      "end": "02:50",
+      "name": "New Vocabulary: Milk, Containers, and Who Drinks Milk",
+      "purpose": "Introduce 'milk', 'a glass of milk', 'a cup of milk', and practice subject-verb agreement with 'drink/drinks'.",
+      "language": [
+        "What's this?",
+        "This is milk.",
+        "milk",
+        "I have a glass of milk.",
+        "I drink milk.",
+        "a glass of milk",
+        "a cup of milk",
+        "Who drinks milk?",
+        "Babies drink milk.",
+        "Baby animals drink milk.",
+        "Kids drink milk.",
+        "Lots of people drink milk."
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is milk.",
+        "Milk.",
+        "Milk.",
+        "This is milk.",
+        "Milk.",
+        "I have a glass of milk.",
+        "I drink milk.",
+        "Milk.",
+        "Milk.",
+        "A glass of milk.",
+        "A glass of milk.",
+        "A cup of milk.",
+        "A cup of milk.",
+        "Who drinks milk?",
+        "Babies drink milk.",
+        "Baby animals drink milk.",
+        "Kids drink milk.",
+        "Lots of people drink milk."
+      ],
+      "visuals": "Milk poured from a bucket with cow in background, red arrow pointing to milk stream, on-screen text 'milk'; Beth holding a glass of milk and mimicking drinking; milk poured into a tall glass ('milk', red arrow + 'a glass of milk'); milk poured into a plastic cup ('a cup of milk'); Beth shrugging with text 'Who drinks milk?'; picture-in-picture Beth with baby nursing, baby animals (piglets, lamb, puppies, kittens) nursing, boy with milk mustache, and older woman drinking milk.",
+      "teachingMoves": [
+        "Elicit with 'What's this?' and red pointer arrow",
+        "Show word on screen alongside multiple visual contexts",
+        "Contrast container phrases 'a glass of milk' and 'a cup of milk'",
+        "Ask 'Who drinks milk?' and give four plural-subject examples"
+      ]
+    },
+    {
+      "start": "02:51",
+      "end": "03:52",
+      "name": "New Phrase: Black Coffee and Adjective Order Contrast",
+      "purpose": "Teach 'black coffee' by defining what it lacks (no milk, no sugar), show what happens when milk is added, and contrast 'a black cup of coffee' with 'a cup of black coffee'.",
+      "language": [
+        "This is black coffee.",
+        "black coffee",
+        "no milk",
+        "no sugar",
+        "This coffee is black.",
+        "Now it's not black.",
+        "This is not black coffee.",
+        "I drink coffee, but I don't drink black coffee.",
+        "I drink coffee with milk, not black coffee.",
+        "This is a black cup of coffee.",
+        "And this is a cup of black coffee."
+      ],
+      "exactUtterances": [
+        "This is black coffee.",
+        "Black coffee.",
+        "Black coffee has no milk and no sugar.",
+        "Black coffee.",
+        "No milk and no sugar.",
+        "Black coffee.",
+        "This coffee is black.",
+        "Oh, now it's not black.",
+        "Now it's not black coffee.",
+        "This is not black coffee.",
+        "I drink coffee, but I don't drink black coffee.",
+        "I drink coffee with milk, not black coffee.",
+        "This is a black cup of coffee.",
+        "And this is a cup of black coffee."
+      ],
+      "visuals": "Top-down shot of spoon stirring black coffee with text 'black coffee', then milk jug and sugar cubes with red X marks ('no milk', 'no sugar'); milk poured into black coffee turning it brown, then pink X over 'black coffee'; Beth holding patterned mug shaking her head; coffee poured from French press into a black mug; white mug of black coffee being stirred.",
+      "teachingMoves": [
+        "Define 'black coffee' visually using crossed-out milk and sugar",
+        "Demonstrate meaning boundary by pouring milk in and negating ('not black coffee')",
+        "Personalize with Beth's preference",
+        "Explicitly contrast adjective placement ('a black cup of coffee' vs 'a cup of black coffee')"
+      ]
+    },
+    {
+      "start": "03:53",
+      "end": "04:09",
+      "name": "New Vocabulary: Shoe and Shoes",
+      "purpose": "Introduce 'shoes' and contrast singular 'one shoe' with plural 'two shoes'.",
+      "language": [
+        "What are these?",
+        "These are shoes.",
+        "shoes",
+        "one shoe",
+        "two shoes"
+      ],
+      "exactUtterances": [
+        "What are these?",
+        "These are shoes.",
+        "Shoes.",
+        "One shoe, two shoes.",
+        "Shoes, these are shoes."
+      ],
+      "visuals": "Beth holding a pair of brown loafers on white background with text 'shoes', then separating them left and right with text 'one shoe' and 'two shoes'.",
+      "teachingMoves": [
+        "Ask 'What are these?' while displaying prop",
+        "Separate pair into single items to show singular vs plural morphology"
+      ]
+    },
+    {
+      "start": "04:10",
+      "end": "04:40",
+      "name": "Pronunciation Drill: /s/ vs /ʃ/ (s vs sh) and /uː/",
+      "purpose": "Contrast the voiceless alveolar fricative /s/ and postalveolar fricative /ʃ/ ('sh'), and model the vowel /uː/ in 'shoe' and final /ʃ/ in 'fish'.",
+      "language": [
+        "s [s]",
+        "sh [ʃ]",
+        "shoe [u]",
+        "fish"
+      ],
+      "exactUtterances": [
+        "Sss. Sss.",
+        "Shhh. Shhh.",
+        "Sss. Shhh.",
+        "Shoe. Shoe. Shoe.",
+        "Fish.",
+        "Shoe. Fish."
+      ],
+      "visuals": "Extreme close-up of Beth's mouth and teeth articulating the sounds with IPA symbols and orthography on screen: 's [s]', 'sh [ʃ]', 'shoe [u]', 'fish' (with 'sh' highlighted in red).",
+      "teachingMoves": [
+        "Zoom in on mouth/lip rounding for clear articulatory modeling",
+        "Contrast minimal sound pair /s/ and /ʃ/ repeatedly",
+        "Show 'sh' in initial position ('shoe') and final position ('fish', review word)"
+      ]
+    },
+    {
+      "start": "04:41",
+      "end": "05:55",
+      "name": "Shoes Examples, Adjectives, and Dog Humor",
+      "purpose": "Reinforce 'shoes' with varied styles, colors, and sizes, and add a humorous clip of a dog wearing shoes.",
+      "language": [
+        "shoes",
+        "lots of new shoes",
+        "These are red shoes.",
+        "new black shoes",
+        "blue shoes",
+        "big shoes",
+        "small shoes",
+        "These are baby shoes.",
+        "shoes for babies",
+        "This little dog has clothes and four little shoes.",
+        "What? Shoes for a dog?",
+        "Poor little dog."
+      ],
+      "exactUtterances": [
+        "Shoes.",
+        "Shoes.",
+        "Shoes.",
+        "Shoes.",
+        "Shoes.",
+        "Lots of new shoes.",
+        "Lots of new shoes.",
+        "These are red shoes.",
+        "Red shoes.",
+        "New black shoes.",
+        "New black shoes.",
+        "Blue shoes.",
+        "Blue shoes.",
+        "Big shoes, small shoes.",
+        "These are baby shoes.",
+        "Shoes for babies.",
+        "This little dog has clothes and four little shoes.",
+        "What? Shoes for a dog?",
+        "Poor little dog."
+      ],
+      "visuals": "Gray sneakers, black lace-up sneakers, pink heeled sandals with text 'shoes'; shoe store wall; person tying red sneakers; black sneaker close-up; blue high heels; Beth holding brown men's shoes vs tiny pink baby shoes; pregnant belly with tiny sneakers; small white Pomeranian dog walking on cobblestones in a teddy fleece and four yellow boots.",
+      "teachingMoves": [
+        "Show multiple real-world exemplars of 'shoes'",
+        "Combine 'shoes' with reviewed modifiers (new, red, black, blue, big, small, baby)",
+        "Use an amusing/unexpected animal clip to sustain attention"
+      ]
+    },
+    {
+      "start": "05:56",
+      "end": "07:57",
+      "name": "New Vocabulary: Sock, Socks, and Shoes/Socks Review",
+      "purpose": "Introduce 'sock/socks', contrast singular/plural, combine with adjectives and 'no socks', and review 'milk' and 'shoes and socks'.",
+      "language": [
+        "What are these?",
+        "These are socks.",
+        "one sock",
+        "two socks",
+        "small socks",
+        "baby socks",
+        "three blue socks for babies",
+        "lots of socks",
+        "lots of new socks",
+        "This is a big black sock and this is a small blue sock.",
+        "shoes and socks",
+        "old shoes, new shoes",
+        "old socks, new socks",
+        "red socks, blue socks, black socks",
+        "This person has black shoes and no socks.",
+        "This dog has socks.",
+        "This little girl has little socks.",
+        "We have socks!",
+        "milk",
+        "shoes and socks"
+      ],
+      "exactUtterances": [
+        "What are these?",
+        "These are socks.",
+        "Socks. Socks.",
+        "One sock, two socks.",
+        "Socks.",
+        "These are socks.",
+        "Socks.",
+        "Small socks.",
+        "Baby socks.",
+        "Three blue socks for babies.",
+        "Lots of socks.",
+        "Lots of new socks.",
+        "This is a big black sock and this is a small blue sock.",
+        "A big black sock and a small blue sock.",
+        "Shoes and socks.",
+        "Old shoes, new shoes.",
+        "Old socks, new socks.",
+        "Red socks, blue socks, black socks.",
+        "This person has black shoes and no socks.",
+        "This dog has socks.",
+        "This little girl has little socks.",
+        "We have socks!",
+        "Milk.",
+        "Shoes and socks."
+      ],
+      "visuals": "Beth holding blue ankle socks ('socks', 'one sock', 'two socks'); striped pink/blue socks; toddler feet in white socks ('small socks'); three blue baby socks on clothesline; pile of colorful socks; shopper looking at racks of socks; Beth holding a big black sock and small blue sock; Beth holding brown shoes and blue socks, then pointing to floating cutouts of old/new shoes, old/new socks, and red/blue/black socks; person walking in dress shoes without socks; golden retriever wearing pink socks; toddler walking in white socks; circle of feet in patterned socks with speech bubble 'We have socks!'; glass of milk; child swinging legs in sneakers and striped socks.",
+      "teachingMoves": [
+        "Mirror the 'shoes' presentation structure (question -> plural -> singular/plural split)",
+        "Stack adjectives (size + color + noun: 'a big black sock', 'a small blue sock')",
+        "Contrast 'old/new' across both shoes and socks",
+        "Quickly flash earlier lesson item ('milk') alongside 'shoes and socks' for spaced recall"
+      ]
+    },
+    {
+      "start": "07:58",
+      "end": "10:06",
+      "name": "New Word: Too, Me Too, and Homophone Contrast (two vs too)",
+      "purpose": "Teach 'too' meaning 'also', the short reply 'Me too', and explicitly contrast the spelling of '2 / two' with 'too' despite identical pronunciation.",
+      "language": [
+        "too",
+        "I'm a baby turtle! I'm a baby turtle too!",
+        "I'm a small bird.",
+        "Me too! I'm a small bird too!",
+        "We're small birds. Yes, we are!",
+        "2 two / too",
+        "They sound the same.",
+        "They're not written the same.",
+        "I have eggs! We have eggs too.",
+        "I have one little kid. I have one little kid too.",
+        "I have a little red plane! Me too!",
+        "I drink coffee. Me too. I drink coffee too.",
+        "I have a cup of black coffee. Me too!",
+        "I have socks and shoes. Me too! I have socks and shoes too!",
+        "I drink milk. I drink milk too!",
+        "I have a small dog. Me too, I have a small dog too.",
+        "Babies drink milk. Cats drink milk too."
+      ],
+      "exactUtterances": [
+        "Too. Too.",
+        "I'm a baby turtle!",
+        "I'm a baby turtle too!",
+        "I'm a small bird.",
+        "Me too! I'm a small bird too!",
+        "We're small birds.",
+        "Yes, we are!",
+        "Two and too.",
+        "They sound the same: two, two.",
+        "But they're not written the same.",
+        "Two: t-w-o.",
+        "Too: t-o-o.",
+        "I have eggs!",
+        "We have eggs too!",
+        "I have one little kid.",
+        "I have one little kid too.",
+        "I have a little red plane!",
+        "Me too!",
+        "I drink coffee.",
+        "Me too. I drink coffee too.",
+        "I have a cup of black coffee.",
+        "Me too!",
+        "I have socks and shoes.",
+        "Me too! I have socks and shoes too!",
+        "I drink milk.",
+        "I drink milk too!",
+        "I have a small dog.",
+        "Me too, I have a small dog too.",
+        "Babies drink milk.",
+        "Cats drink milk too."
+      ],
+      "visuals": "Word 'too' spinning onto white screen; animated green turtles hatching with speech bubbles; two bee-eater birds on a branch with speech bubbles; Beth comparing '2 / two' on left hand and 'too' on right hand with ear icons ('=' between ears) and writing-hand icons ('≠' between hands), then spelling out letters in blue ('t-w-o' and 't-o-o'); 9 photo/video scenarios with dialogue speech bubbles and bottom captions.",
+      "teachingMoves": [
+        "Introduce 'too' in context via two matching characters before explaining",
+        "Explicitly address homophony vs spelling with ear (=) and pencil (≠) icons",
+        "Spell both words aloud letter by letter",
+        "Drill both full-sentence '... too' and short conversational 'Me too!' across 9 varied scenes"
+      ]
+    },
+    {
+      "start": "10:07",
+      "end": "12:08",
+      "name": "Pronoun 'You' (Singular and Plural) and 'Do you...?' Questions",
+      "purpose": "Teach that 'you' applies to one person or multiple people regardless of gender or age, and practice 'Do you have/drink...?' questions, short answers, and imperatives.",
+      "language": [
+        "I",
+        "we",
+        "you",
+        "Beth, do you have blue shoes? Yes, I do!",
+        "Do you have black shoes? Yes, I do!",
+        "Do you have red shoes? No, I don't have any red shoes.",
+        "You have red socks!",
+        "Naomi, what do you have? Glasses? You have glasses!",
+        "Hi, do you have coffee? Yes, we do. Ok, one small coffee please.",
+        "Do you drink coffee? Yes, I drink a lot of coffee.",
+        "Ok, don't drink coffee and don't drink milk. Drink a lot of water!"
+      ],
+      "exactUtterances": [
+        "I.",
+        "I.",
+        "We.",
+        "We.",
+        "You.",
+        "You.",
+        "You.",
+        "You.",
+        "To a man, you.",
+        "To a woman, you.",
+        "To a man and a woman, you.",
+        "To men, you.",
+        "To women, you.",
+        "To a kid, you.",
+        "To an old person, you.",
+        "Beth, do you have blue shoes?",
+        "Yes, I do!",
+        "Do you have black shoes?",
+        "Yes, I do!",
+        "Do you have red shoes?",
+        "No, I don't have any red shoes.",
+        "You have red socks!",
+        "Naomi, what do you have?",
+        "What do you have?",
+        "Glasses?",
+        "Naomi, what do you have?",
+        "You have glasses!",
+        "Hi, do you have coffee?",
+        "Yes we do.",
+        "Ok, one small coffee please.",
+        "Do you drink coffee?",
+        "Yes, I drink a lot of coffee.",
+        "Ok, don't drink coffee and don't drink milk.",
+        "Drink a lot of water!"
+      ],
+      "visuals": "Beth and Andrew pointing to themselves ('I'), circling both ('we'), pointing to each other ('you'), and pointing to the camera/viewers ('you'); diagram of a man pointing with speech bubble 'You' at 7 different recipients (man, woman, couple, 3 men, 2 women, boy, elderly man); Andrew questioning Beth who pulls out blue shoes, black heels, and has no red shoes; toddler pulling on red socks; Naomi in striped sunglasses; coffee shop order; doctor advising patient.",
+      "teachingMoves": [
+        "Use physical pointing gestures with a partner to distinguish I, we, singular you, plural you",
+        "Demonstrate visually that 'you' never changes for gender, age, or number",
+        "Model 'Do you have...?' with affirmative short answers ('Yes, I do' / 'Yes we do') and full negative ('No, I don't have any...')",
+        "Embed target forms in natural mini-dialogues (cafe, doctor's office, parent-child)"
+      ]
+    },
+    {
+      "start": "12:09",
+      "end": "14:08",
+      "name": "Verb 'To Be' Paradigm and Contractions (I'm, We're, You're)",
+      "purpose": "Present the full present-tense paradigm of 'to be', demonstrate contractions with animated dropping letters, model both careful and reduced pronunciations, and practice negative/affirmative 'to be' in dialogues.",
+      "language": [
+        "I am / I'm",
+        "we are / we're",
+        "you are / you're",
+        "a person is",
+        "people are",
+        "I'm a blue cat and you're a red cat.",
+        "Naomi, you're a big girl! You're not a little baby.",
+        "Are you a little baby? No! You're a big girl!",
+        "You have socks! Mama has socks too! I have socks too!",
+        "I'm old! No, you're not. You're not old.",
+        "Yes, I am! No, you're not!",
+        "If you're old, then I'm old too.",
+        "Yes, we're old. No, we're not! I'm not old!"
+      ],
+      "exactUtterances": [
+        "I am, we are, you are, a person is, people are.",
+        "You are, you're, or yer.",
+        "You're, or yer.",
+        "I am, I'm.",
+        "We are, we're, or were.",
+        "You are, you're, or yer.",
+        "I'm a blue cat and you're a red cat.",
+        "Naomi, you're a big girl!",
+        "You're not a little baby. You're a big girl!",
+        "Are you a little baby?",
+        "No! You're a big girl! You're a big girl.",
+        "You have socks!",
+        "Mama has socks too!",
+        "I have socks too!",
+        "I'm old!",
+        "No, you're not. You're not old.",
+        "Yes, I am!",
+        "No, you're not!",
+        "Yes, I am.",
+        "No, you're not!",
+        "If you're old, then I'm old too.",
+        "Yes, we're old.",
+        "No, we're not!",
+        "I'm not old! I'm not old!"
+      ],
+      "visuals": "Full conjugation table on textured white screen; Beth gesturing toward animated text where 'a' falls out and an apostrophe appears ('You are -> You're', 'I am -> I'm', 'We are -> We're'); blue and red illustrated cats; Naomi and mom on couch; Andrew looking in a hand mirror discovering gray hair and arguing with Beth.",
+      "teachingMoves": [
+        "Display complete subject-verb agreement chart",
+        "Animate letter deletion ('a' dropping out) to make contraction formation concrete",
+        "Explicitly model two natural pronunciations for 'you're' (/jʊər/ vs /jər/) and 'we're' (/wɪər/ vs /wɜːr/)",
+        "Practice affirmative and negative contractions ('I'm', 'you're not', 'we're not', 'Yes, I am') in a playful mirror skit"
+      ]
+    },
+    {
+      "start": "14:09",
+      "end": "15:06",
+      "name": "Grammar Focus: Do / Don't and Does / Doesn't",
+      "purpose": "Display the present-simple auxiliary paradigm (do/don't vs does/doesn't) and reinforce it through a humorous coffee-drinking skit.",
+      "language": [
+        "I do / don't",
+        "we do / don't",
+        "you do / don't",
+        "a person does / doesn't",
+        "people do / don't",
+        "I drink coffee!",
+        "I drink coffee too!",
+        "No, you don't!",
+        "Yes, I do!",
+        "Ok, drink the coffee now!",
+        "Ha! See? You don't drink coffee!",
+        "Andrew doesn't drink coffee!"
+      ],
+      "exactUtterances": [
+        "I do, I don't.",
+        "We do, we don't.",
+        "You do, you don't.",
+        "A person does, a person doesn't.",
+        "People do, people don't.",
+        "I drink coffee!",
+        "I drink coffee too!",
+        "No, you don't!",
+        "Yes, I do!",
+        "No, you don't!",
+        "Yes, I do!",
+        "Ok, drink the coffee now!",
+        "Ha! See? You don't drink coffee!",
+        "Andrew doesn't drink coffee!"
+      ],
+      "visuals": "Table with green checkmark above 'do' column and red X above 'don't' column, with pink '-s' highlighted on 'does'; Beth and Andrew holding mugs where Andrew grimaces after sipping coffee.",
+      "teachingMoves": [
+        "Contrast positive and negative auxiliary columns using green checkmark and red X",
+        "Highlight third-person singular '-s' in pink on 'does'",
+        "Drill short replies ('No, you don't' / 'Yes, I do') and conclude with third-person singular 'Andrew doesn't drink coffee!'"
+      ]
+    },
+    {
+      "start": "15:07",
+      "end": "20:12",
+      "name": "New Verb: Need / Needs (Forms, Negatives, and Contextual Stories)",
+      "purpose": "Teach the verb 'need', its third-person singular '-s' form 'needs', negative 'don't need', and drill it across 20+ real-life and humorous scenarios including an interactive Q&A check.",
+      "language": [
+        "need",
+        "I need money.",
+        "I need a car.",
+        "I need a computer.",
+        "This man needs a house and money.",
+        "I need / we need / you need / a person needs / people need",
+        "This animal needs food.",
+        "I need a new car.",
+        "I need a new phone.",
+        "I need coffee! Here is a cup of coffee for you.",
+        "This old woman needs money.",
+        "Here, have some coffee.",
+        "I need food!",
+        "This man needs food and water.",
+        "I need food now! This woman needs food.",
+        "What do people need? People need food, and water, and clothes, and money, and people! (and houses!)",
+        "What do animals need? Animals need food and water.",
+        "Do animals need clothes? No, animals don't need clothes.",
+        "Do animals need money? No, animals don't need money.",
+        "Five dollars? No, I need lots of money.",
+        "I need milk! Sorry, baby, I don't have any milk! I'm a man!",
+        "Please, please, I need money! Thank you! Now I have money!",
+        "I need new socks.",
+        "I need new shoes.",
+        "I need those shoes! No, baby, you have lots of shoes! You don't need new shoes now! I don't have red shoes! Those shoes are red! You don't need red shoes.",
+        "I need water!",
+        "I don't have any water! I need water.",
+        "I need water too.",
+        "I need a new phone. I need a new phone too.",
+        "I need a boat. Me too, I need a boat too. We need a boat.",
+        "I need coffee. Meow. I need coffee too. No, you don't! You're a cat! Cats don't drink coffee! Yes, we do."
+      ],
+      "exactUtterances": [
+        "Need. Need.",
+        "I need money.",
+        "I need a car.",
+        "I need a computer.",
+        "This man needs a house and money.",
+        "I need, we need, you need, a person needs, people need.",
+        "This man needs a house and money.",
+        "This animal needs food.",
+        "I need a new car.",
+        "I need a new phone.",
+        "I need coffee!",
+        "Here is a cup of coffee for you.",
+        "This old woman needs money.",
+        "This old woman needs money.",
+        "I need coffee!",
+        "Here, have some coffee.",
+        "I need food! I need food! I need food!",
+        "This man needs food and water.",
+        "This man needs food and water.",
+        "I need food now!",
+        "This woman needs food.",
+        "What do people need?",
+        "People need food, and water, and clothes, and money, and people! (and houses!)",
+        "What do animals need?",
+        "Animals need food and water.",
+        "Do animals need clothes?",
+        "No, animals don't need clothes.",
+        "Do animals need money?",
+        "No, animals don't need money.",
+        "I need money.",
+        "Five dollars?",
+        "No, I need lots of money.",
+        "I need milk!",
+        "Sorry, baby, I don't have any milk! I'm a man!",
+        "Please, please, I need money! Please!",
+        "Thank you! Now I have money! Thank you!",
+        "I need new socks.",
+        "I need new shoes.",
+        "I need those shoes!",
+        "No, baby, you have lots of shoes!",
+        "You don't need new shoes now!",
+        "I don't have red shoes!",
+        "Those shoes are red!",
+        "You don't need red shoes.",
+        "I need water!",
+        "I don't have any water! I need water.",
+        "I need water too.",
+        "I need a new phone.",
+        "I need a new phone too.",
+        "I need a boat.",
+        "Me too, I need a boat too.",
+        "We need a boat.",
+        "I need coffee.",
+        "Meow. I need coffee too.",
+        "No, you don't! You're a cat! Cats don't drink coffee!",
+        "Yes, we do."
+      ],
+      "visuals": "Open cupped hands gesture with text 'need'; man asking on bench; woman hailing cab; student with laptop; homeless man with shopping cart; conjugation table with pink '-s' on 'needs'; thin lion; crashed car; shattered phone; hand reaching out from blanket for coffee; elderly woman begging on street; sleepy woman in bed reaching for coffee; girl banging knife and fork; man lying on desert floor; pregnant woman opening fridge at night; Beth listing items with people/animal clipart and red X on 'clothes' and 'money' for animals; girl asking mom for money; dad holding crying baby; woman praying as dollar bills rain down; holes in socks; worn-out shoes; girl and mom at shoe shop window with red shoes inset; man crawling to puddle; hiker with empty bottle; wilted plant; two men with broken phones; two fishermen on rocks; tired woman with mug, orange cat reaching for coffee on table, man in yellow glasses scolding cat, and closing shot of black cat in tie ('Yes, we do.').",
+      "teachingMoves": [
+        "Convey meaning of 'need' first through open-hands gesture and urgent situations",
+        "Highlight third-person singular '-s' in pink across the table and examples",
+        "Check comprehension by contrasting what people need vs what animals need/don't need",
+        "Recycle earlier lesson vocabulary (milk, socks, shoes, coffee, cat, too, don't have any) inside rich 'need' mini-stories",
+        "Close with a callback joke to the coffee-drinking cat from the opening"
+      ]
+    },
+    {
+      "start": "20:13",
+      "end": "20:25",
+      "name": "Lesson Closing and End Screen",
+      "purpose": "Say goodbye and direct learners to the next lesson and playlist.",
+      "language": [
+        "Bye!"
+      ],
+      "exactUtterances": [
+        "Bye!"
+      ],
+      "visuals": "Beth waving goodbye, followed by milk-splash end card with text 'Next lesson! Coming soon! Playlist of lessons Subscribe'.",
+      "teachingMoves": [
+        "Wave and give a simple farewell"
+      ]
+    }
+  ],
+  "grammarPoints": [
+    {
+      "point": "Verb 'need' / 'needs' (present simple affirmative & negative with 3rd-person singular -s)",
+      "emphasis": "central",
+      "approxSecondsSpent": 306,
+      "timestamps": [
+        "15:07",
+        "20:12"
+      ],
+      "howTaught": "1) Introduces core meaning with an open-hands gesture and 'I need...' examples (money, car, computer). 2) Introduces 3rd-person 'needs' ('This man needs a house and money'). 3) Displays full subject-verb conjugation table with pink '-s' on 'a person needs'. 4) Drills 'needs' with pink '-s' on screen for man, animal, woman. 5) Checks understanding by contrasting 'What do people need?' vs 'What do animals need?' and 'Do animals need clothes/money? No, animals don't need...'. 6) Reinforces across 12+ mini-stories including negatives ('You don't need new shoes/red shoes').",
+      "formsContrasted": [
+        "I/we/you/people need vs a person needs",
+        "need vs don't need"
+      ],
+      "onScreenText": [
+        "need",
+        "I need / we need / you need / a person needs / people need",
+        "This man needs a house and money.",
+        "This animal needs food.",
+        "This old woman needs money.",
+        "This man needs food and water.",
+        "This woman needs food.",
+        "What do people need? food / water / clothes / money / people! / (and houses!)",
+        "What do animals need? food / water / clothes? (red X) / money? (red X)"
+      ],
+      "allExamples": [
+        "I need money.",
+        "I need a car.",
+        "I need a computer.",
+        "This man needs a house and money.",
+        "This animal needs food.",
+        "I need a new car.",
+        "I need a new phone.",
+        "I need coffee!",
+        "This old woman needs money.",
+        "I need food!",
+        "This man needs food and water.",
+        "I need food now!",
+        "This woman needs food.",
+        "What do people need?",
+        "People need food, and water, and clothes, and money, and people! (and houses!)",
+        "What do animals need?",
+        "Animals need food and water.",
+        "Do animals need clothes?",
+        "No, animals don't need clothes.",
+        "Do animals need money?",
+        "No, animals don't need money.",
+        "No, I need lots of money.",
+        "I need milk!",
+        "Please, please, I need money!",
+        "I need new socks.",
+        "I need new shoes.",
+        "I need those shoes!",
+        "You don't need new shoes now!",
+        "You don't need red shoes.",
+        "I need water!",
+        "I need water.",
+        "I need water too.",
+        "I need a new phone.",
+        "I need a new phone too.",
+        "I need a boat.",
+        "I need a boat too.",
+        "We need a boat.",
+        "I need coffee.",
+        "I need coffee too."
+      ],
+      "exampleCount": 39
+    },
+    {
+      "point": "Auxiliary 'do / don't' and 'does / doesn't' (questions, short answers, and negatives)",
+      "emphasis": "major",
+      "approxSecondsSpent": 180,
+      "timestamps": [
+        "01:34",
+        "03:31",
+        "10:49",
+        "12:03",
+        "14:09",
+        "15:06",
+        "17:34",
+        "20:12"
+      ],
+      "howTaught": "1) Previewed in opening cat joke ('Cats don't drink coffee' / 'This cat does!'). 2) Modeled in Beth's coffee preference ('I don't drink black coffee'). 3) Practiced in 'Do you have/drink...?' dialogues with short answers ('Yes, I do', 'Yes we do') and full negatives ('No, I don't have any red shoes'). 4) Explicitly presented in a two-column chart (green check 'do' vs red X 'don't', highlighting pink '-s' on 'does'). 5) Drilled in a rapid argument skit with Andrew ('No, you don't! / Yes, I do!') ending with 'Andrew doesn't drink coffee!'. 6) Checked in 'Do animals need...?' and final cat callback.",
+      "formsContrasted": [
+        "I/we/you/people do vs a person does",
+        "do vs don't",
+        "does vs doesn't",
+        "Statement 'You have/drink...' vs Question 'Do you have/drink...?'"
+      ],
+      "onScreenText": [
+        "I do / don't",
+        "we do / don't",
+        "you do / don't",
+        "a person does / doesn't",
+        "people do / don't",
+        "Beth, do you have blue shoes? Yes, I do!",
+        "Do you have black shoes? Yes, I do!",
+        "Do you have red shoes? No, I don't have any red shoes.",
+        "Hi, do you have coffee? Yes we do.",
+        "Do you drink coffee?",
+        "No, you don't! / Yes, I do!",
+        "You don't drink coffee!",
+        "Andrew doesn't drink coffee!"
+      ],
+      "allExamples": [
+        "Cats don't drink coffee.",
+        "This cat does!",
+        "I drink coffee, but I don't drink black coffee.",
+        "Beth, do you have blue shoes? Yes, I do!",
+        "Do you have black shoes? Yes, I do!",
+        "Do you have red shoes? No, I don't have any red shoes.",
+        "Naomi, what do you have?",
+        "Hi, do you have coffee? Yes we do.",
+        "Do you drink coffee?",
+        "No, you don't!",
+        "Yes, I do!",
+        "You don't drink coffee!",
+        "Andrew doesn't drink coffee!",
+        "What do people need?",
+        "What do animals need?",
+        "Do animals need clothes? No, animals don't need clothes.",
+        "Do animals need money? No, animals don't need money.",
+        "Sorry, baby, I don't have any milk!",
+        "You don't need new shoes now!",
+        "I don't have red shoes!",
+        "You don't need red shoes.",
+        "I don't have any water!",
+        "No, you don't! Cats don't drink coffee! Yes, we do."
+      ],
+      "exampleCount": 23
+    },
+    {
+      "point": "Verb 'to be' present forms, contractions (I'm, we're, you're), and negatives",
+      "emphasis": "major",
+      "approxSecondsSpent": 120,
+      "timestamps": [
+        "08:04",
+        "08:23",
+        "12:09",
+        "14:08"
+      ],
+      "howTaught": "1) Used naturally in turtle/bird dialogues ('I'm', 'We're', 'Yes, we are!'). 2) Explicitly displayed in full paradigm ('I am, we are, you are, a person is, people are'). 3) Beth animates contractions on screen, showing the 'a' drop out and apostrophe appear, and models alternative natural pronunciations ('you're or yer', 'we're or were'). 4) Practiced in cat cartoon, mom-and-Naomi dialogue (including question 'Are you a little baby?'), and Andrew/Beth mirror skit contrasting affirmative, negative ('you're not', 'we're not', 'I'm not'), and short reply ('Yes, I am!').",
+      "formsContrasted": [
+        "I am -> I'm",
+        "We are -> We're",
+        "You are -> You're",
+        "I am / we are / you are / people are vs a person is",
+        "You're a big girl. vs Are you a little baby?",
+        "I'm / You're / We're vs I'm not / You're not / We're not"
+      ],
+      "onScreenText": [
+        "I am / we are / you are / a person is / people are",
+        "You are -> You're",
+        "I am -> I'm",
+        "We are -> We're",
+        "I'm a blue cat / and you're a red cat.",
+        "Naomi, you're a big girl! You're not a little baby.",
+        "Are you a little baby? No! You're a big girl!",
+        "I'm old! / No, you're not. You're not old. / Yes, I am! / If you're old, then I'm old too. / Yes, we're old. / No, we're not! / I'm not old!"
+      ],
+      "allExamples": [
+        "I'm Beth.",
+        "I'm a baby turtle!",
+        "I'm a baby turtle too!",
+        "I'm a small bird.",
+        "I'm a small bird too!",
+        "We're small birds. Yes, we are!",
+        "I'm a blue cat and you're a red cat.",
+        "Naomi, you're a big girl!",
+        "You're not a little baby.",
+        "Are you a little baby?",
+        "No! You're a big girl!",
+        "I'm old!",
+        "No, you're not. You're not old.",
+        "Yes, I am!",
+        "If you're old, then I'm old too.",
+        "Yes, we're old.",
+        "No, we're not!",
+        "I'm not old!",
+        "I'm a man!",
+        "You're a cat!"
+      ],
+      "exampleCount": 20
+    },
+    {
+      "point": "Adverb 'too' / 'Me too' and homophone/spelling contrast ('two' vs 'too')",
+      "emphasis": "major",
+      "approxSecondsSpent": 129,
+      "timestamps": [
+        "07:58",
+        "10:06",
+        "13:30",
+        "13:56",
+        "14:36",
+        "19:25",
+        "19:35",
+        "19:45",
+        "19:56"
+      ],
+      "howTaught": "1) Displays 'too' on screen and models it in matching-character dialogues (turtles, birds) introducing both '... too' and 'Me too!'. 2) Explicitly contrasts '2 two' and 'too' using ear icons (=) to show identical sound and writing icons (≠) to show different spelling, spelling out t-w-o and t-o-o letter by letter. 3) Drills across 9 photo/video pairs and reuses throughout later segments (socks, old, coffee, water, phone, boat).",
+      "formsContrasted": [
+        "two (t-w-o) vs too (t-o-o)",
+        "Full sentence '... too' vs short reply 'Me too!'"
+      ],
+      "onScreenText": [
+        "too",
+        "2 two = (ears) too",
+        "2 two ≠ (writing hands) too",
+        "two (t-w-o in blue) vs too (t-o-o in blue)",
+        "I'm a baby turtle too!",
+        "Me too! / I'm a small bird too!"
+      ],
+      "allExamples": [
+        "I'm a baby turtle too!",
+        "Me too! I'm a small bird too!",
+        "We have eggs too!",
+        "I have one little kid too.",
+        "Me too!",
+        "Me too. I drink coffee too.",
+        "Me too! I have socks and shoes too!",
+        "I drink milk too!",
+        "Me too, I have a small dog too.",
+        "Cats drink milk too.",
+        "Mama has socks too!",
+        "I have socks too!",
+        "If you're old, then I'm old too.",
+        "I drink coffee too!",
+        "I need water too.",
+        "I need a new phone too.",
+        "Me too, I need a boat too.",
+        "I need coffee too."
+      ],
+      "exampleCount": 18
+    },
+    {
+      "point": "Pronoun 'you' (singular and plural, invariant across gender and age)",
+      "emphasis": "major",
+      "approxSecondsSpent": 75,
+      "timestamps": [
+        "10:07",
+        "11:37"
+      ],
+      "howTaught": "1) Beth and Andrew contrast 'I', 'we', and 'you' (pointing to one person and pointing to multiple people/viewers). 2) Displays a schematic speaker pointing with a speech bubble 'You' while the listener swaps through a man, a woman, a man and woman, 3 men, 2 women, a boy, and an old man, showing the word never changes. 3) Follows up with direct second-person questions and statements.",
+      "formsContrasted": [
+        "I / we vs you (singular) / you (plural)",
+        "you (male/female/mixed/young/old/singular/plural)"
+      ],
+      "onScreenText": [
+        "I",
+        "we",
+        "you",
+        "You (in speech bubble to 7 different individuals/groups)",
+        "You have red socks!",
+        "Naomi, what do you have?",
+        "You have glasses!"
+      ],
+      "allExamples": [
+        "To a man, you.",
+        "To a woman, you.",
+        "To a man and a woman, you.",
+        "To men, you.",
+        "To women, you.",
+        "To a kid, you.",
+        "To an old person, you.",
+        "Beth, do you have blue shoes?",
+        "Do you have black shoes?",
+        "Do you have red shoes?",
+        "You have red socks!",
+        "Naomi, what do you have?",
+        "You have glasses!"
+      ],
+      "exampleCount": 13
+    },
+    {
+      "point": "Singular vs plural nouns, mass nouns ('milk', 'coffee'), and 'no / any' quantifiers",
+      "emphasis": "minor",
+      "approxSecondsSpent": 55,
+      "timestamps": [
+        "00:11",
+        "01:48",
+        "03:00",
+        "03:56",
+        "05:59",
+        "07:27",
+        "11:11",
+        "18:08",
+        "19:17"
+      ],
+      "howTaught": "1) Demonstrates count singular vs plural physically by holding up 'one shoe' vs 'two shoes' and 'one sock' vs 'two socks' with on-screen labels. 2) Models uncountable 'milk' without an article ('This is milk') and pairs it with container phrases ('a glass of milk', 'a cup of milk'). 3) Uses 'no' + noun ('no milk', 'no sugar', 'no socks') and 'don't have any' + plural/mass noun ('don't have any red shoes', 'don't have any milk', 'don't have any water').",
+      "formsContrasted": [
+        "one shoe vs two shoes",
+        "one sock vs two socks",
+        "milk vs a glass of milk / a cup of milk",
+        "no milk/sugar/socks vs don't have any red shoes/milk/water"
+      ],
+      "onScreenText": [
+        "shoes / one shoe / two shoes",
+        "socks / one sock / two socks",
+        "milk / a glass of milk / a cup of milk",
+        "no milk / no sugar",
+        "No, I don't have any red shoes.",
+        "Sorry, baby, I don't have any milk!",
+        "I don't have any water!"
+      ],
+      "allExamples": [
+        "One shoe, two shoes.",
+        "One sock, two socks.",
+        "This is milk.",
+        "A glass of milk.",
+        "A cup of milk.",
+        "Black coffee has no milk and no sugar.",
+        "This person has black shoes and no socks.",
+        "No, I don't have any red shoes.",
+        "Sorry, baby, I don't have any milk!",
+        "I don't have any water!"
+      ],
+      "exampleCount": 10
+    },
+    {
+      "point": "Adjective placement and stacking (size + color + noun; 'a black cup of coffee' vs 'a cup of black coffee')",
+      "emphasis": "minor",
+      "approxSecondsSpent": 25,
+      "timestamps": [
+        "03:41",
+        "03:52",
+        "05:11",
+        "06:40",
+        "06:52",
+        "09:12"
+      ],
+      "howTaught": "1) Explicitly contrasts 'a black cup of coffee' (showing a black mug) with 'a cup of black coffee' (showing a white mug of black coffee). 2) Models age/size + color + noun order ('new black shoes', 'a big black sock', 'a small blue sock', 'a little red plane').",
+      "formsContrasted": [
+        "a black cup of coffee vs a cup of black coffee",
+        "big black sock / small blue sock / new black shoes / little red plane"
+      ],
+      "onScreenText": [
+        "I have a little red plane!",
+        "I have a cup of black coffee."
+      ],
+      "allExamples": [
+        "This is a black cup of coffee.",
+        "And this is a cup of black coffee.",
+        "New black shoes.",
+        "This is a big black sock and this is a small blue sock.",
+        "I have a little red plane!"
+      ],
+      "exampleCount": 5
+    },
+    {
+      "point": "Imperatives (affirmative and negative)",
+      "emphasis": "incidental",
+      "approxSecondsSpent": 18,
+      "timestamps": [
+        "11:57",
+        "12:07",
+        "14:46",
+        "16:33"
+      ],
+      "howTaught": "Used naturally in doctor-patient dialogue, Beth prompting Andrew, and offering coffee in bed without explicit meta-explanation.",
+      "formsContrasted": [
+        "Drink... vs Don't drink..."
+      ],
+      "onScreenText": [
+        "Ok, don't drink coffee and don't drink milk. Drink a lot of water!",
+        "Ok, drink the coffee now!",
+        "Here, have some coffee."
+      ],
+      "allExamples": [
+        "Ok, don't drink coffee and don't drink milk.",
+        "Drink a lot of water!",
+        "Ok, drink the coffee now!",
+        "Here, have some coffee."
+      ],
+      "exampleCount": 4
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "milk",
+      "firstAt": "01:48",
+      "howShown": "Milk poured from bucket with cow in background, glass of milk held by Beth, milk poured into glass and cup, red arrow, on-screen text 'milk'",
+      "timesSaid": 29,
+      "newOrReview": "new"
+    },
+    {
+      "word": "a glass of milk",
+      "firstAt": "02:01",
+      "howShown": "Beth holding glass of milk; pouring milk into tall glass with red arrow and text 'a glass of milk'",
+      "timesSaid": 3,
+      "newOrReview": "new"
+    },
+    {
+      "word": "a cup of milk",
+      "firstAt": "02:21",
+      "howShown": "Milk poured into clear plastic cup with text 'a cup of milk'",
+      "timesSaid": 2,
+      "newOrReview": "new"
+    },
+    {
+      "word": "black coffee",
+      "firstAt": "02:51",
+      "howShown": "Top-down mug of coffee without milk/sugar (red X over milk and sugar), contrasted with coffee after milk is poured in",
+      "timesSaid": 11,
+      "newOrReview": "new"
+    },
+    {
+      "word": "sugar",
+      "firstAt": "03:02",
+      "howShown": "Bag and cubes of 'Pure Cane Sugar' with red X and text 'no sugar'",
+      "timesSaid": 2,
+      "newOrReview": "new"
+    },
+    {
+      "word": "shoe / shoes",
+      "firstAt": "03:56",
+      "howShown": "Beth holding brown loafers, sneakers, heels, baby shoes, dog boots; on-screen text 'shoes', 'one shoe', 'two shoes'",
+      "timesSaid": 47,
+      "newOrReview": "new"
+    },
+    {
+      "word": "fish",
+      "firstAt": "04:33",
+      "howShown": "On-screen text 'fish' with 'sh' in red during /s/ vs /ʃ/ pronunciation drill",
+      "timesSaid": 2,
+      "newOrReview": "review"
+    },
+    {
+      "word": "sock / socks",
+      "firstAt": "05:59",
+      "howShown": "Beth holding blue ankle socks, striped socks, baby socks, big black vs small blue sock, dog in pink socks, torn socks; on-screen text 'socks', 'one sock', 'two socks'",
+      "timesSaid": 36,
+      "newOrReview": "new"
+    },
+    {
+      "word": "too",
+      "firstAt": "07:59",
+      "howShown": "On-screen word 'too', turtle/bird speech bubbles, spelled contrast with 'two', 9 picture dialogues",
+      "timesSaid": 29,
+      "newOrReview": "new"
+    },
+    {
+      "word": "you",
+      "firstAt": "10:16",
+      "howShown": "Beth and Andrew pointing at each other and camera; speaker pointing with 'You' bubble at 7 different recipients",
+      "timesSaid": 26,
+      "newOrReview": "new"
+    },
+    {
+      "word": "need / needs",
+      "firstAt": "15:09",
+      "howShown": "Cupped hands gesture, text 'need', conjugation table with pink '-s' on 'needs', 20+ photo/video scenarios",
+      "timesSaid": 53,
+      "newOrReview": "new"
+    },
+    {
+      "word": "egg / eggs",
+      "firstAt": "00:11",
+      "howShown": "Bowl of blue eggs, Naomi holding two eggs, basket of Easter eggs",
+      "timesSaid": 8,
+      "newOrReview": "review"
+    },
+    {
+      "word": "blue",
+      "firstAt": "00:11",
+      "howShown": "Blue eggs, blue shoes, blue socks, blue cat",
+      "timesSaid": 14,
+      "newOrReview": "review"
+    },
+    {
+      "word": "red",
+      "firstAt": "00:33",
+      "howShown": "Red egg, red shoes, red socks, red plane, red cat",
+      "timesSaid": 13,
+      "newOrReview": "review"
+    },
+    {
+      "word": "old",
+      "firstAt": "00:44",
+      "howShown": "Elderly man, elderly woman, elderly group, old shoes, old socks, Andrew looking in mirror",
+      "timesSaid": 20,
+      "newOrReview": "review"
+    },
+    {
+      "word": "new",
+      "firstAt": "01:03",
+      "howShown": "New computers, new shoes, new socks, new car, new phone",
+      "timesSaid": 17,
+      "newOrReview": "review"
+    },
+    {
+      "word": "coffee",
+      "firstAt": "01:12",
+      "howShown": "Cartoon coffee pot, cat with mug, black coffee, Beth with mug, cafe, doctor's office, bed coffee",
+      "timesSaid": 41,
+      "newOrReview": "review"
+    },
+    {
+      "word": "drink",
+      "firstAt": "01:12",
+      "howShown": "Cartoon man, Naomi, babies/kids/woman drinking milk, Beth/Andrew coffee skits, doctor's advice",
+      "timesSaid": 33,
+      "newOrReview": "review"
+    },
+    {
+      "word": "cat / cats",
+      "firstAt": "01:30",
+      "howShown": "Black cat in tie, illustrated blue/red cats, ginger cat drinking milk, cat reaching for coffee",
+      "timesSaid": 10,
+      "newOrReview": "review"
+    },
+    {
+      "word": "baby / babies",
+      "firstAt": "02:30",
+      "howShown": "Nursing baby, baby animals, baby shoes/socks, turtles, Naomi, crying baby",
+      "timesSaid": 13,
+      "newOrReview": "review"
+    },
+    {
+      "word": "animal / animals",
+      "firstAt": "02:35",
+      "howShown": "Piglets, lamb, puppies, kittens, lion, animal collage clipart",
+      "timesSaid": 7,
+      "newOrReview": "review"
+    },
+    {
+      "word": "big / small / little",
+      "firstAt": "01:21",
+      "howShown": "Little glass, big/small shoes, small/big socks, little dog, small birds, big girl",
+      "timesSaid": 27,
+      "newOrReview": "review"
+    },
+    {
+      "word": "clothes",
+      "firstAt": "05:40",
+      "howShown": "Dog wearing fleece sweater, text 'clothes' in people/animal need list",
+      "timesSaid": 4,
+      "newOrReview": "review"
+    },
+    {
+      "word": "glasses",
+      "firstAt": "11:28",
+      "howShown": "Naomi wearing striped sunglasses with captions",
+      "timesSaid": 2,
+      "newOrReview": "review"
+    },
+    {
+      "word": "money",
+      "firstAt": "15:15",
+      "howShown": "Man asking on bench, homeless man, elderly woman begging, girl asking mom, raining dollar bills",
+      "timesSaid": 11,
+      "newOrReview": "review"
+    },
+    {
+      "word": "water",
+      "firstAt": "12:04",
+      "howShown": "Doctor's advice, man on desert floor, hiker with empty bottle, wilted plant, puddle",
+      "timesSaid": 9,
+      "newOrReview": "review"
+    },
+    {
+      "word": "food",
+      "firstAt": "15:54",
+      "howShown": "Thin lion, girl with knife/fork, man on desert floor, woman at fridge, people/animals need list",
+      "timesSaid": 11,
+      "newOrReview": "review"
+    },
+    {
+      "word": "car / computer / house / phone / boat",
+      "firstAt": "15:22",
+      "howShown": "Woman hailing cab, student with laptop, homeless man, crashed car, cracked phones, fishermen on rocks",
+      "timesSaid": 12,
+      "newOrReview": "review"
+    }
+  ],
+  "questionAnswerPatterns": [
+    {
+      "question": "How many blue eggs?",
+      "answers": [
+        "1, 2, 3, 4, 5, 6, 7. Seven blue eggs."
+      ],
+      "timestamps": [
+        "00:14"
+      ]
+    },
+    {
+      "question": "What's this?",
+      "answers": [
+        "This is milk."
+      ],
+      "timestamps": [
+        "01:45"
+      ]
+    },
+    {
+      "question": "Who drinks milk?",
+      "answers": [
+        "Babies drink milk.",
+        "Baby animals drink milk.",
+        "Kids drink milk.",
+        "Lots of people drink milk."
+      ],
+      "timestamps": [
+        "02:27"
+      ]
+    },
+    {
+      "question": "What are these?",
+      "answers": [
+        "These are shoes.",
+        "These are socks."
+      ],
+      "timestamps": [
+        "03:53",
+        "05:56"
+      ]
+    },
+    {
+      "question": "Do you have [blue/black/red] shoes?",
+      "answers": [
+        "Yes, I do!",
+        "No, I don't have any red shoes."
+      ],
+      "timestamps": [
+        "10:50",
+        "11:00",
+        "11:07"
+      ]
+    },
+    {
+      "question": "What do you have?",
+      "answers": [
+        "Glasses? You have glasses!"
+      ],
+      "timestamps": [
+        "11:21",
+        "11:33"
+      ]
+    },
+    {
+      "question": "Do you have coffee?",
+      "answers": [
+        "Yes we do."
+      ],
+      "timestamps": [
+        "11:39"
+      ]
+    },
+    {
+      "question": "Do you drink coffee?",
+      "answers": [
+        "Yes, I drink a lot of coffee."
+      ],
+      "timestamps": [
+        "11:51"
+      ]
+    },
+    {
+      "question": "Are you a little baby?",
+      "answers": [
+        "No! You're a big girl!"
+      ],
+      "timestamps": [
+        "13:13"
+      ]
+    },
+    {
+      "question": "What do people need?",
+      "answers": [
+        "People need food, and water, and clothes, and money, and people! (and houses!)"
+      ],
+      "timestamps": [
+        "17:11"
+      ]
+    },
+    {
+      "question": "What do animals need?",
+      "answers": [
+        "Animals need food and water."
+      ],
+      "timestamps": [
+        "17:25"
+      ]
+    },
+    {
+      "question": "Do animals need clothes?",
+      "answers": [
+        "No, animals don't need clothes."
+      ],
+      "timestamps": [
+        "17:34"
+      ]
+    },
+    {
+      "question": "Do animals need money?",
+      "answers": [
+        "No, animals don't need money."
+      ],
+      "timestamps": [
+        "17:41"
+      ]
+    }
+  ],
+  "practiceAndChecks": [
+    {
+      "at": "00:14",
+      "prompt": "How many blue eggs?",
+      "expectedAnswer": "Seven (blue eggs).",
+      "type": "open-question-with-pause"
+    },
+    {
+      "at": "01:45",
+      "prompt": "What's this? (red arrow pointing at milk stream)",
+      "expectedAnswer": "This is milk.",
+      "type": "elicitation-question"
+    },
+    {
+      "at": "02:27",
+      "prompt": "Who drinks milk?",
+      "expectedAnswer": "Babies, baby animals, kids, lots of people.",
+      "type": "elicitation-question"
+    },
+    {
+      "at": "03:20",
+      "prompt": "Milk poured into black coffee (visual change check)",
+      "expectedAnswer": "Now it's not black coffee. This is not black coffee.",
+      "type": "concept-check"
+    },
+    {
+      "at": "03:53",
+      "prompt": "What are these? (holding brown shoes)",
+      "expectedAnswer": "These are shoes.",
+      "type": "elicitation-question"
+    },
+    {
+      "at": "04:10",
+      "prompt": "Articulatory model and drill: s [s], sh [ʃ], shoe [u], fish",
+      "expectedAnswer": "Repeat /s/, /ʃ/, shoe, fish.",
+      "type": "pronunciation-drill"
+    },
+    {
+      "at": "05:56",
+      "prompt": "What are these? (holding blue socks)",
+      "expectedAnswer": "These are socks.",
+      "type": "elicitation-question"
+    },
+    {
+      "at": "08:30",
+      "prompt": "Compare 2 / two vs too (ears = vs writing hands ≠)",
+      "expectedAnswer": "They sound the same, but are spelled t-w-o vs t-o-o.",
+      "type": "discrimination-check"
+    },
+    {
+      "at": "11:21",
+      "prompt": "Naomi, what do you have?",
+      "expectedAnswer": "Glasses! / You have glasses!",
+      "type": "real-life-elicitation"
+    },
+    {
+      "at": "13:13",
+      "prompt": "Are you a little baby?",
+      "expectedAnswer": "No! You're a big girl!",
+      "type": "yes-no-comprehension-check"
+    },
+    {
+      "at": "17:11",
+      "prompt": "What do people need?",
+      "expectedAnswer": "Food, water, clothes, money, people, houses.",
+      "type": "categorization-check"
+    },
+    {
+      "at": "17:25",
+      "prompt": "What do animals need?",
+      "expectedAnswer": "Food and water.",
+      "type": "categorization-check"
+    },
+    {
+      "at": "17:34",
+      "prompt": "Do animals need clothes?",
+      "expectedAnswer": "No, animals don't need clothes.",
+      "type": "yes-no-comprehension-check"
+    },
+    {
+      "at": "17:41",
+      "prompt": "Do animals need money?",
+      "expectedAnswer": "No, animals don't need money.",
+      "type": "yes-no-comprehension-check"
+    }
+  ],
+  "reviewOfEarlierLessons": [
+    "Numbers 1-7 and 'How many...?' (00:14-00:24)",
+    "Colors: blue, red, black (00:11, 00:33, 02:51, 05:06-05:21, 07:12-07:18)",
+    "Adjectives: old/new, big/small/little, lots of / a lot of (00:44-01:29, 05:23-05:27, 06:59-07:10)",
+    "People & family: man, woman, people, baby/babies, kid/kids, girl, person (00:45-01:09, 02:30-02:47, 07:23-07:40)",
+    "Animals: cat, dog, fish, animal/animals, bird, turtle (01:30, 02:35, 04:33, 05:39, 08:04, 08:13)",
+    "Everyday nouns: eggs, computers, coffee, glass, cup, clothes, plane, glasses, water, money, car, house, food, phone, boat (00:11-01:33, 09:13, 11:28, 12:04, 15:15-19:48)",
+    "Verbs: have/has, drink/drinks (00:27, 01:12-01:41, 02:01-02:48)"
+  ],
+  "humorAndStory": [
+    "01:30-01:43: Black cat in a shirt and tie holding a coffee mug ('What? Cats don't drink coffee.' / 'This cat does!').",
+    "05:37-05:55: Tiny white dog wearing a teddy-bear fleece and four yellow boots ('What? Shoes for a dog? Poor little dog.').",
+    "13:36-14:08: Andrew inspects his gray hair in a mirror ('I'm old!'), argues with Beth ('Yes, I am! / No, you're not!'), then pulls Beth in ('If you're old, then I'm old too. Yes, we're old.') while Beth panics ('No, we're not! I'm not old!').",
+    "14:32-15:06: Andrew claims 'I drink coffee too!', Beth dares him to sip ('Ok, drink the coffee now!'), and Andrew gags in disgust, proving 'Andrew doesn't drink coffee!'.",
+    "18:01-18:13: Crying baby demands 'I need milk!' and dad replies helplessly 'Sorry, baby, I don't have any milk! I'm a man!'.",
+    "18:14-18:32: Woman prays 'Please, please, I need money!' and dollar bills rain down from the sky.",
+    "19:24-19:28: A drooping houseplant speaks up after a thirsty hiker: 'I need water too.'.",
+    "19:50-20:12: Callback to the opening joke: after a tired woman says 'I need coffee', an orange cat reaches for a mug ('Meow. I need coffee too.'), a man scolds 'Cats don't drink coffee!', and the suited black cat returns to say 'Yes, we do.'."
+  ],
+  "uncertain": [
+    "Exact previous lesson numbers in which each review word was originally introduced cannot be confirmed from Lesson 9 alone.",
+    "At 01:21, the faint background speaker in the home video of Naomi says something partially inaudible behind Beth's narration ('...nice?').",
+    "At 17:24, Beth adds '(and houses!)' verbally/parenthetically on screen at the very bottom of the 'What do people need?' list; the word 'houses' is shown in parentheses."
+  ]
+}

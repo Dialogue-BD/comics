@@ -1,0 +1,1209 @@
+{
+  "lessonId": "L06",
+  "youtubeId": "ZCY2J-la0pQ",
+  "model": "gemini-4-hydrogen",
+  "fps": 1.0,
+  "analyzedAt": "2026-12-08T05:57:24Z",
+  "usage": {
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 6717
+      },
+      {
+        "modality": "video",
+        "tokens": 122816
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 13852
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 129533,
+    "total_output_tokens": 13852,
+    "total_thought_tokens": 3073,
+    "total_tokens": 146458,
+    "total_tool_use_tokens": 0,
+    "initial_input_tokens": 129533
+  },
+  "title": "Easy English Lesson 6",
+  "durationSeconds": 1215,
+  "oneParagraphSummary": "In Lesson 6 of Easy English, Beth introduces three core nouns (airplane/plane, bed, turtle), expands counting up to six with plural forms, and teaches quantifiers for countable nouns (a few, a lot of, lots of, many) versus uncountable nouns (a little, a lot of, lots of) using visual contrasts, real-world video clips, and an explicit error-correction moment ('a few money?' -> 'No, a little money'). She also introduces the question 'How many...?' alongside previously taught wh-questions (what, where, who), reinforces 'I'm / We are / We're', and extensively models the verb 'have/has' in affirmative, negative ('don't', 'doesn't', 'don't have any'), and question ('Do we have...?') forms through mini-stories, humorous skits, and captioned video clips.",
+  "segments": [
+    {
+      "start": "00:00",
+      "end": "00:19",
+      "name": "Greeting, Lesson Introduction, and Counting 1-6",
+      "purpose": "Welcome learners, introduce the lesson number, and teach/review counting from one to six with pronunciation focus on 'six'.",
+      "language": [
+        "Lesson 6",
+        "Hi there",
+        "I'm Beth",
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six"
+      ],
+      "exactUtterances": [
+        "Lesson six.",
+        "Hi there.",
+        "I'm Beth, and this is lesson six.",
+        "One, two, three, four, five, six."
+      ],
+      "visuals": "Beth on white background holding up fingers for 6, then counting 1-6 on fingers; on-screen text: 'Lesson 6', 'one', 'two', 'three', 'four', 'five', 'six' with 'x' in red and phonetic '[ks]' below.",
+      "teachingMoves": [
+        "Direct greeting and self-introduction using contracted 'I'm'",
+        "Finger-counting paired with synchronized word display",
+        "Phonetic highlighting of final consonant cluster '[ks]' in 'six'"
+      ]
+    },
+    {
+      "start": "00:19",
+      "end": "02:06",
+      "name": "Vocabulary: Airplane / Plane & Counting Planes (1-6)",
+      "purpose": "Introduce 'airplane' and its short form 'plane', drill plural '-s' with numbers 1-6, and connect to personal family clips.",
+      "language": [
+        "What's this?",
+        "This is an airplane",
+        "airplane",
+        "plane",
+        "This is a plane",
+        "one plane",
+        "two planes",
+        "three planes",
+        "four planes",
+        "five planes",
+        "six planes",
+        "a plane for kids",
+        "pilot",
+        "You're a pilot"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is an airplane.",
+        "Airplane, or plane.",
+        "Airplane, or plane.",
+        "This is a plane.",
+        "Airplane, or plane.",
+        "Plane. Plane. Plane. Plane.",
+        "Airplane, or plane.",
+        "One plane. Two planes. Three planes. Four planes. Five planes.",
+        "One, two, three, four, five, six planes.",
+        "Six planes.",
+        "Naomi, this is an airplane. This is an airplane.",
+        "Airplane. Plane.",
+        "Naomi, and a plane for kids.",
+        "This is a plane for kids.",
+        "Naomi is a pilot.",
+        "Naomi, and a plane for kids.",
+        "You're a pilot, Naomi."
+      ],
+      "visuals": "Cutout airplane flying above Beth's hand; 'airplane' fades 'air-' to gray then disappears leaving 'plane'; real-world clips of small and commercial planes with text 'plane'/'airplane'; rainbow slide adding 6 planes one by one with 'six planes'; Beth holding baby Naomi by a small Cessna plane; Naomi sitting in a playground airplane.",
+      "teachingMoves": [
+        "Elicitation question 'What's this?' followed by pause before answering",
+        "Visual fading of 'air-' prefix to show synonymy of 'airplane' and 'plane'",
+        "Explicit article switch ('an airplane' vs. 'a plane')",
+        "Incremental counting from 1 to 6 demonstrating singular 'plane' vs. plural 'planes'",
+        "Contextualization through personal/family video clips"
+      ]
+    },
+    {
+      "start": "02:06",
+      "end": "03:17",
+      "name": "Vocabulary: Bed & 'a bed for...' Phrases",
+      "purpose": "Introduce 'bed', show varied real-world examples, introduce 'a bed for [noun]' phrases, and review 'plane' and 'bed' together.",
+      "language": [
+        "What's this?",
+        "This is a bed",
+        "bed",
+        "a girl and a bed",
+        "This is a bed for dogs",
+        "a bed for dogs",
+        "This is a bed for a kid",
+        "a bed for a kid",
+        "This is a bed for a baby",
+        "a bed for a baby",
+        "airplane",
+        "plane"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is a bed.",
+        "Bed. Bed.",
+        "Bed. Bed. Bed. Ahh, bed. Bed. Bed.",
+        "A girl, and a bed.",
+        "A girl and a bed.",
+        "This is a bed for dogs.",
+        "A bed for dogs. A bed for dogs.",
+        "This is a bed for a kid.",
+        "A bed for a kid.",
+        "This is a bed for a baby.",
+        "A bed for a baby.",
+        "Airplane, or plane, bed."
+      ],
+      "visuals": "Cutout wooden bed above Beth's hand with text 'bed'; video clips of bedroom, man jumping onto bed, making a bed, girl jumping on bed; red arrows pointing to dog beds; child's rainbow bed; baby in crib; final recap slide showing plane and bed above Beth's hand.",
+      "teachingMoves": [
+        "Elicitation question 'What's this?' with pause",
+        "Multiple visual exemplars (bedrooms, action of jumping/making bed)",
+        "Prepositional phrase expansion using 'for' ('for dogs', 'for a kid', 'for a baby') with red pointer arrows",
+        "Cumulative two-item vocabulary recap"
+      ]
+    },
+    {
+      "start": "03:17",
+      "end": "07:43",
+      "name": "Countable Quantifiers: A Few vs. A Lot (of) / Lots (of) / Many",
+      "purpose": "Contrast small countable quantities ('a few') against large countable quantities ('a lot of', 'lots of', 'many') across 16 noun categories.",
+      "language": [
+        "a few",
+        "a lot",
+        "lots",
+        "many",
+        "a few people",
+        "a lot of people",
+        "lots of people",
+        "many people",
+        "men",
+        "women",
+        "rocks",
+        "zebras",
+        "eggs",
+        "fish",
+        "houses",
+        "stars",
+        "bikes",
+        "boats",
+        "beds",
+        "cars",
+        "planes",
+        "clothes",
+        "books"
+      ],
+      "exactUtterances": [
+        "A few. A lot.",
+        "A few. A lot. A few. A lot.",
+        "A few people. A lot of people. A lot of people.",
+        "Or, lots of people. Or, many people.",
+        "A few people, a lot of people, lots of people, many people.",
+        "A few, a lot.",
+        "A few, a lot, or lots, or many.",
+        "A few people, a lot of people. A lot of people. Lots of people. Many people.",
+        "A few men. A lot of men, lots of men, many men.",
+        "A few women. A lot of women, lots of women, many women.",
+        "A few rocks. A lot of rocks, lots of rocks, many rocks.",
+        "A few zebras. A lot of zebras. A lot of zebras.",
+        "A few eggs. A lot of eggs.",
+        "A lot of fish.",
+        "A few people. A lot of people, or lots of people, or many people, many many people.",
+        "A few houses. A lot of houses.",
+        "A few stars. A lot of stars.",
+        "A few bikes. A lot of bikes, or lots of bikes.",
+        "A few boats. Lots of boats. Wow, a lot of boats, many boats.",
+        "Lots of beds.",
+        "A few cars. Lots of cars, a lot of cars, many cars.",
+        "A few planes. A lot of planes, lots of planes, many planes.",
+        "A few clothes. A lot of clothes.",
+        "A lot of books. A lot of books. A few books."
+      ],
+      "visuals": "Side-by-side icons of small line vs. large crowd of people; Beth holding hands out left ('a few' + small dot cluster) and right ('a lot' + large dot cluster), then people icons; blue slide highlighting 'few', 'lot', 'lots', 'many' in magenta/green; 16 paired photo/video contrasts with bold serif white text overlays.",
+      "teachingMoves": [
+        "Spatial/gestural anchoring (left hand = 'a few', right hand = 'a lot')",
+        "Abstract-to-concrete progression (dots -> people -> 16 everyday plural nouns)",
+        "Interchangeable synonym substitution ('a lot of' / 'lots of' / 'many')",
+        "Color-coding key quantifier words in pink and green on summary slide"
+      ]
+    },
+    {
+      "start": "07:43",
+      "end": "08:56",
+      "name": "Question Word 'How many?' and Counting Checks",
+      "purpose": "Introduce the question 'How many?' alongside previously learned question words (what, where, who) and practice counting small groups.",
+      "language": [
+        "how many books?",
+        "four books",
+        "what?",
+        "where?",
+        "who?",
+        "how many?",
+        "a few dogs",
+        "how many dogs?",
+        "five dogs",
+        "a lot of dogs",
+        "a few cats",
+        "how many cats?",
+        "three cats",
+        "lots of cats"
+      ],
+      "exactUtterances": [
+        "How many books?",
+        "One, two, three, four. Four books.",
+        "What? Where? Who? How many? How many? How many?",
+        "A few dogs. How many dogs?",
+        "One, two, three, four, five. Five dogs. Five dogs. A few dogs.",
+        "A lot of dogs. A lot of dogs.",
+        "A few cats. How many cats?",
+        "One, two, three. Three cats. A few cats.",
+        "Lots of cats."
+      ],
+      "visuals": "4 stacked illustrated books counted 1-4; gradient slide displaying icons for 'what?' (box), 'where?' (map), 'who?' (person), 'how many?' (1-2-3-4); photo of 5 dogs on grass numbered 1-5 then video of many dogs; photo of 3 cats by blue door numbered 1-3 then video of many cats.",
+      "teachingMoves": [
+        "Connecting new question word 'How many?' to known wh-words ('what?', 'where?', 'who?') using icons",
+        "Guided counting checks (books, dogs, cats) linking 'a few' to exact small numbers (3, 4, 5)",
+        "Contrasting exact countable number ('five dogs') with large uncounted group ('a lot of dogs')"
+      ]
+    },
+    {
+      "start": "08:56",
+      "end": "09:20",
+      "name": "Mini-Dialogue: 'I have a few kids' / 'How many?'",
+      "purpose": "Demonstrate 'a few', 'How many?', 'six', and 'a lot of' in a humorous conversational exchange.",
+      "language": [
+        "I have a few kids",
+        "Oh? How many?",
+        "How many kids?",
+        "Six!",
+        "I have six kids",
+        "Six???",
+        "That's a lot!",
+        "That's a lot of kids!"
+      ],
+      "exactUtterances": [
+        "I have a few kids.",
+        "Oh? How many? How many kids?",
+        "Six! I have six kids!",
+        "Six???",
+        "That's a lot! That's a lot of kids!"
+      ],
+      "visuals": "Photo of young man and woman talking over coffee at a cafe with animated white speech bubbles.",
+      "teachingMoves": [
+        "Contextualizing 'a few', 'How many?', 'I have', and 'a lot of' in a relatable joke about having 6 kids",
+        "Contrastive repetition ('How many?' -> 'How many kids?'; 'That's a lot!' -> 'That's a lot of kids!')"
+      ]
+    },
+    {
+      "start": "09:20",
+      "end": "11:07",
+      "name": "Extended Quantifier & 'Have/Has' Sentence Practice",
+      "purpose": "Reinforce 'a few', 'a lot of', 'lots of', 'many', and numbers in natural descriptive sentences using 'has' and 'and'.",
+      "language": [
+        "a few clothes",
+        "a lot of clothes",
+        "a lot of people",
+        "a woman and a girl and a lot of balls",
+        "This girl has a lot of books",
+        "one person and a lot of starfish",
+        "This girl has a lot of cats",
+        "This boy has lots of balls",
+        "This boy has many balls",
+        "a bed and lots of clothes",
+        "one bed and lots of clothes",
+        "This man has glasses and lots of books",
+        "one man and two boys and a bed",
+        "five kids and lots of balls",
+        "a baby and many fish"
+      ],
+      "exactUtterances": [
+        "A few clothes.",
+        "A lot of clothes. A lot of clothes and a lot of people.",
+        "A woman, and a girl, and a lot of balls.",
+        "This girl has a lot of books. This girl has a lot of books.",
+        "One person, and a lot of starfish. One person, and a lot of starfish.",
+        "This girl has a lot of cats. This girl has a lot of cats.",
+        "This boy has lots of balls. This boy has many balls.",
+        "A bed, and lots of clothes. One bed, and lots of clothes.",
+        "This man has glasses and lots of books. This man has glasses and lots of books.",
+        "One man, and two boys, and a bed. One man, and two boys, and a bed.",
+        "Five kids, and lots of balls. Five kids, and lots of balls.",
+        "A baby, and many fish. A baby, and many fish."
+      ],
+      "visuals": "No on-screen text; full-screen photos and video clips (woman in nearly empty closet, crowded clothing sale, mother and daughter in ball pit, girl carrying tall stack of books, snorkeler over starfish, woman surrounded by cats, boy in ball pit, messy bed covered in clothes, man with glasses holding books, father pillow-fighting two boys on bed, 5 kids in ball pit, toddler at aquarium).",
+      "teachingMoves": [
+        "Listening comprehension without text support (removing reading crutch)",
+        "Blending new quantifiers with previously learned vocabulary ('glasses', 'balls', 'books', 'fish', 'cats', 'bed')",
+        "Implicitly introducing third-person singular 'has' before explicit 'have' focus"
+      ]
+    },
+    {
+      "start": "11:07",
+      "end": "13:19",
+      "name": "Vocabulary: Turtle & Pronoun/Be Contractions ('I'm', 'We are / We're')",
+      "purpose": "Introduce 'turtle' via surprise discovery, teach 'turtle' with real and animated clips, and review 'I'm', 'We are', 'We're', and 'I have'.",
+      "language": [
+        "lots of rocks",
+        "What's that?",
+        "That's a turtle",
+        "a baby turtle",
+        "turtle",
+        "This is a turtle",
+        "a turtle and water",
+        "a turtle and rocks and water",
+        "baby turtle",
+        "lots of baby turtles",
+        "I'm a turtle!",
+        "We are turtles",
+        "We're turtles!",
+        "I'm a turtle and I have glasses",
+        "I'm a turtle and I have clothes",
+        "I'm a turtle and I have books",
+        "a few turtles and water",
+        "This woman has lots of turtles and lots of fish",
+        "three birds and many turtles"
+      ],
+      "exactUtterances": [
+        "Lots of rocks, and... oh! What's that? That's a turtle. A baby turtle.",
+        "A turtle. This is a turtle. Turtle.",
+        "This is a turtle. Turtle. A turtle, and water.",
+        "A turtle, and rocks, and water.",
+        "Aww, a baby turtle.",
+        "Lots of baby turtles. Lots of baby turtles.",
+        "I'm a turtle! I'm a turtle!",
+        "We are turtles.",
+        "We're turtles! We're turtles!",
+        "I'm a turtle and I have glasses.",
+        "I'm a turtle and I have clothes.",
+        "I'm a turtle and I have books.",
+        "A few turtles. A few turtles, and water.",
+        "This woman has lots of turtles, and lots of fish.",
+        "Three birds, and many turtles. Three birds, and many turtles."
+      ],
+      "visuals": "Baby sea turtle emerging from pebbles; box turtle and sea turtle clips with text 'turtle', 'a turtle and rocks and water', 'baby turtle', 'lots of baby turtles'; cartoon turtles with speech bubbles ('I'm a turtle!', 'We are turtles.', 'We're turtles!', 'I'm a turtle and I have glasses/clothes/books.'); real turtles on log, at market, and on floating wooden raft with birds.",
+      "teachingMoves": [
+        "Surprise reveal ('oh! What's that?') to spark curiosity before naming 'turtle'",
+        "Explicitly contrasting full vs. contracted plural 'We are turtles.' -> 'We're turtles!'",
+        "Combining 'I'm a turtle' with 'and I have [noun]' using whimsical cartoon visuals"
+      ]
+    },
+    {
+      "start": "13:19",
+      "end": "15:14",
+      "name": "Uncountable Quantifiers: A Little vs. A Lot (of) / Lots (of)",
+      "purpose": "Introduce 'a little' for uncountable nouns, contrast it explicitly with 'a few' (error correction on 'money'), and drill with 'money', 'food', and 'water'.",
+      "language": [
+        "a little",
+        "a lot",
+        "a few money? (incorrect)",
+        "a little money",
+        "a lot of money",
+        "lots of money",
+        "a little food",
+        "a lot of food",
+        "a little water",
+        "a lot of water",
+        "I have a little money",
+        "I have a lot of money",
+        "This is a lot of money"
+      ],
+      "exactUtterances": [
+        "A little. A lot.",
+        "A little. A lot. A little. A lot. Little. Little. A little, a lot.",
+        "A few money? No. A little money. A little money.",
+        "A lot of money, or lots of money.",
+        "A little money. A lot of money. Lots of money.",
+        "A little food. A lot of food. A little food. A lot of food.",
+        "A little water. A lot of water. A little water. A lot of water.",
+        "I have a little money. I have a little money.",
+        "I have a lot of money! Woo! I have a lot of money!",
+        "A little food. A little food.",
+        "A lot of food. A lot of food.",
+        "A lot of money. This is a lot of money."
+      ],
+      "visuals": "Pink slide comparing water drops ('a little') and waterfall ('a lot'); Beth gesturing left/right with small spill vs. tipped paint bucket; pronunciation prompt 'little [d]' in red; money graphic with '?' then red 'X' crossing out 'few' ('a few money?' -> 'a little money'); food and water icons; Beth holding a few dollar bills then money raining down on her; real video clips of salad, banquet table, and suitcase full of cash.",
+      "teachingMoves": [
+        "Highlighting American English flap pronunciation '[d]' in 'little'",
+        "Explicit negative evidence / error correction: displaying 'a few money?' with question mark and crossing out 'few' with a red 'X' before modeling 'a little money'",
+        "Comedic visual skit (cash rain) to reinforce 'I have a little money' vs. 'I have a lot of money'"
+      ]
+    },
+    {
+      "start": "15:15",
+      "end": "19:57",
+      "name": "Verb 'Have/Has' (Affirmative, Negative, Question) & Mixed Quantifier Review",
+      "purpose": "Teach and contrast 'have/has', 'don't/doesn't', 'don't have any', and 'do we have...?' alongside countable and uncountable quantifiers.",
+      "language": [
+        "Andrew, do we have an airplane?",
+        "No, we don't have an airplane",
+        "We have a little money, but we don't have money for a plane",
+        "That's a lot of money",
+        "Naomi and a little water",
+        "I have a bed",
+        "These boys have planes",
+        "We have planes!",
+        "This baby boy has a little water",
+        "This woman has a lot of water",
+        "This kid has a little food",
+        "These girls have a lot of food",
+        "Naomi has a bed, and I don't",
+        "We have a bed, and Andrew doesn't",
+        "These people have phones and a kid and a bed",
+        "I have a lot of clothes",
+        "This man has a plane",
+        "I have an airplane / I have a plane",
+        "We have a lot of money and we have a plane",
+        "This man has lots of money and an airplane",
+        "I have lots of money",
+        "I don't have any money",
+        "I don't have any food!",
+        "This man has a few fish",
+        "These people have many fish / a lot of fish"
+      ],
+      "exactUtterances": [
+        "Andrew, do we have an airplane?",
+        "No, we don't have an airplane. We have a little money, but we don't have money for a plane.",
+        "That's a lot of money.",
+        "Naomi, and a little water. Naomi, and a little water.",
+        "I have a bed. I have a bed.",
+        "These boys have planes. These boys have planes. We have planes! We have planes!",
+        "This baby boy has a little water. This baby boy has a little water.",
+        "This woman has a lot of water. This woman has a lot of water.",
+        "This kid has a little food. This kid has a little food.",
+        "These girls have a lot of food. These girls have a lot of food.",
+        "A few people, and a lot of fish, and a lot of water. A few people, and a lot of fish, and a lot of water.",
+        "A photo of Beth and Naomi, and a lot of water. A photo of Beth and Naomi, and a lot of water.",
+        "Naomi has a bed, and I don't.",
+        "Naomi has a bed, and I don't.",
+        "We have a bed, and Andrew doesn't. We have a bed, and Andrew doesn't.",
+        "These kids have planes. These two kids have planes.",
+        "Ahh, I have a bed.",
+        "These people have phones, and a kid, and a bed. These people have phones, and a kid, and a bed.",
+        "I have a lot of clothes. I have a lot of clothes.",
+        "This man has a plane. This man has a plane.",
+        "I have an airplane. I have a plane. I have a plane.",
+        "We have a lot of money, and we have a plane.",
+        "Yes, we have a plane.",
+        "This man has a lot of money, and a plane. This man has lots of money, and an airplane.",
+        "I have lots of money. I have lots of money.",
+        "Huh, I don't have any money. I don't have any money.",
+        "Ugh, I don't have any food!",
+        "This man has a few fish.",
+        "These people have many fish. These people have a lot of fish."
+      ],
+      "visuals": "Beth and Andrew seated side by side; Naomi spraying hose; animated boy in bed ('I have a bed.'); boys holding toy planes out of car window ('We have planes!'); baby with water bottle; woman drinking huge jug; girl eating small salad; two girls making large salad; divers with fish; framed photo of Beth and Naomi by lake; Beth lying on floor beside Naomi's crib; photo of Beth and Naomi on bed with Andrew lying on floor; Beth opening closet full of clothes; rich travelers on private jets with speech bubbles; woman fanning cash; man shaking empty wallet ('I don't have any money.'); man peering into empty fridge ('I don't have any food!'); man holding 3 fish vs. crowd pulling large fishing net.",
+      "teachingMoves": [
+        "Dialogue modeling Q&A with 'Do we have...?' / 'No, we don't have...'",
+        "Visual humor contrasting possession vs. lack of possession (Beth on floor vs. Naomi in crib; Andrew on floor vs. Beth and Naomi on bed) to teach elliptical 'I don't' and 'Andrew doesn't'",
+        "First-person vs. third-person switching ('This man has a plane' -> 'I have an airplane / I have a plane')",
+        "Contrastive pairing of positive 'lots of money' with negative 'don't have any money' and 'don't have any food'"
+      ]
+    },
+    {
+      "start": "19:58",
+      "end": "20:15",
+      "name": "Lesson Closing & End Screen",
+      "purpose": "Say goodbye and direct learners to upcoming lessons and playlists.",
+      "language": [
+        "Bye!"
+      ],
+      "exactUtterances": [
+        "Bye!"
+      ],
+      "visuals": "Beth waving goodbye on white background; sunset silhouette of airplane taking off with handwritten text 'Next lesson! Coming soon', 'Playlist of lessons', and 'Subscribe' over instrumental music.",
+      "teachingMoves": [
+        "Warm visual farewell matching Lesson 6's airplane theme"
+      ]
+    }
+  ],
+  "grammarPoints": [
+    {
+      "point": "Quantifiers for countable plural nouns: a few vs. a lot of / lots of / many",
+      "emphasis": "central",
+      "approxSecondsSpent": 325,
+      "timestamps": [
+        "03:17",
+        "04:13",
+        "07:43",
+        "08:10",
+        "08:37",
+        "08:57",
+        "09:20",
+        "11:08",
+        "12:53",
+        "13:08",
+        "16:55",
+        "19:44"
+      ],
+      "howTaught": "Introduced visually via people icons ('a few' vs 'a lot'), anchored spatially on Beth's left and right hands with dot clusters and people, expanded with synonyms ('a lot of', 'lots of', 'many') color-coded on screen, and systematically drilled across 16 noun categories in paired small-vs-large photos/clips before transitioning to text-free listening clips and dialogue.",
+      "formsContrasted": [
+        "a few ↔ a lot / lots / many",
+        "a few people ↔ a lot of people / lots of people / many people",
+        "a few [plural noun] ↔ a lot of / lots of / many [plural noun]"
+      ],
+      "onScreenText": [
+        "a few / a lot / lots / many",
+        "a few people / a lot of people / lots of people / many people",
+        "a few men / a lot of men / lots of men / many men",
+        "a few women / a lot of women / lots of women / many women",
+        "a few rocks / a lot of rocks / lots of rocks / many rocks",
+        "a few zebras / a lot of zebras",
+        "a few eggs / a lot of eggs",
+        "a lot of fish",
+        "a few houses / a lot of houses",
+        "a few stars / a lot of stars",
+        "a few bikes / a lot of bikes / lots of bikes",
+        "a few boats / lots of boats / a lot of boats / many boats",
+        "lots of beds",
+        "a few cars / lots of cars / a lot of cars / many cars",
+        "a few planes / a lot of planes / lots of planes / many planes",
+        "a few clothes / a lot of clothes",
+        "a lot of books / a few books",
+        "a few dogs / a lot of dogs",
+        "a few cats / lots of cats",
+        "I have a few kids. / That's a lot of kids!",
+        "lots of baby turtles"
+      ],
+      "allExamples": [
+        "a few people",
+        "a lot of people",
+        "lots of people",
+        "many people",
+        "a few men",
+        "a lot of men",
+        "lots of men",
+        "many men",
+        "a few women",
+        "a lot of women",
+        "lots of women",
+        "many women",
+        "a few rocks",
+        "a lot of rocks",
+        "lots of rocks",
+        "many rocks",
+        "a few zebras",
+        "a lot of zebras",
+        "a few eggs",
+        "a lot of eggs",
+        "a lot of fish",
+        "many many people",
+        "a few houses",
+        "a lot of houses",
+        "a few stars",
+        "a lot of stars",
+        "a few bikes",
+        "a lot of bikes",
+        "lots of bikes",
+        "a few boats",
+        "lots of boats",
+        "a lot of boats",
+        "many boats",
+        "lots of beds",
+        "a few cars",
+        "lots of cars",
+        "a lot of cars",
+        "many cars",
+        "a few planes",
+        "a lot of planes",
+        "lots of planes",
+        "many planes",
+        "a few clothes",
+        "a lot of clothes",
+        "a lot of books",
+        "a few books",
+        "a few dogs",
+        "a lot of dogs",
+        "a few cats",
+        "lots of cats",
+        "I have a few kids.",
+        "That's a lot of kids!",
+        "a woman, and a girl, and a lot of balls",
+        "This girl has a lot of books.",
+        "one person, and a lot of starfish",
+        "This girl has a lot of cats.",
+        "This boy has lots of balls.",
+        "This boy has many balls.",
+        "a bed, and lots of clothes",
+        "This man has glasses and lots of books.",
+        "five kids, and lots of balls",
+        "a baby, and many fish",
+        "lots of baby turtles",
+        "a few turtles",
+        "This woman has lots of turtles, and lots of fish.",
+        "three birds, and many turtles",
+        "a few people, and a lot of fish, and a lot of water",
+        "I have a lot of clothes.",
+        "This man has a few fish.",
+        "These people have many fish.",
+        "These people have a lot of fish."
+      ],
+      "exampleCount": 71
+    },
+    {
+      "point": "Verb 'have / has' (affirmative, negative don't/doesn't, negative with 'any', and question 'do we have...?')",
+      "emphasis": "major",
+      "approxSecondsSpent": 240,
+      "timestamps": [
+        "08:58",
+        "09:40",
+        "10:00",
+        "10:08",
+        "10:26",
+        "12:28",
+        "12:39",
+        "12:47",
+        "13:01",
+        "14:38",
+        "15:15",
+        "15:50",
+        "17:24",
+        "17:50",
+        "18:20",
+        "18:32",
+        "18:53",
+        "19:05",
+        "19:18",
+        "19:25",
+        "19:34",
+        "19:44"
+      ],
+      "howTaught": "First modeled implicitly with 'I have' in speech bubbles (08:58, 12:28-12:50) and 'has' in third-person descriptions (09:40-10:35, 13:01), then highlighted through Beth's cash skit, a Q&A dialogue with Andrew ('do we have...?' / 'we don't have...'), humorous elliptical negative contrasts ('Naomi has a bed, and I don't', 'We have a bed, and Andrew doesn't'), and a closing montage contrasting 'has/have lots of' with 'don't have any'.",
+      "formsContrasted": [
+        "I have ↔ This man/woman/girl/boy has",
+        "Do we have an airplane? ↔ No, we don't have an airplane.",
+        "Naomi has a bed ↔ I don't.",
+        "We have a bed ↔ Andrew doesn't.",
+        "I have lots of money ↔ I don't have any money.",
+        "I have a plane ↔ This man has a plane."
+      ],
+      "onScreenText": [
+        "I have a few kids.",
+        "I have six kids!",
+        "I'm a turtle and I have glasses.",
+        "I'm a turtle and I have clothes.",
+        "I'm a turtle and I have books.",
+        "I have a bed.",
+        "We have planes!",
+        "I have an airplane.",
+        "I have a plane.",
+        "We have a lot of money and we have a plane.",
+        "Yes, we have a plane.",
+        "I have lots of money.",
+        "I don't have any money.",
+        "I don't have any food!"
+      ],
+      "allExamples": [
+        "I have a few kids.",
+        "I have six kids!",
+        "This girl has a lot of books.",
+        "This girl has a lot of cats.",
+        "This boy has lots of balls.",
+        "This boy has many balls.",
+        "This man has glasses and lots of books.",
+        "I'm a turtle and I have glasses.",
+        "I'm a turtle and I have clothes.",
+        "I'm a turtle and I have books.",
+        "This woman has lots of turtles, and lots of fish.",
+        "I have a little money.",
+        "I have a lot of money!",
+        "Andrew, do we have an airplane?",
+        "No, we don't have an airplane.",
+        "We have a little money, but we don't have money for a plane.",
+        "I have a bed.",
+        "These boys have planes.",
+        "We have planes!",
+        "This baby boy has a little water.",
+        "This woman has a lot of water.",
+        "This kid has a little food.",
+        "These girls have a lot of food.",
+        "Naomi has a bed, and I don't.",
+        "We have a bed, and Andrew doesn't.",
+        "These kids have planes.",
+        "These two kids have planes.",
+        "These people have phones, and a kid, and a bed.",
+        "I have a lot of clothes.",
+        "This man has a plane.",
+        "I have an airplane.",
+        "I have a plane.",
+        "We have a lot of money, and we have a plane.",
+        "Yes, we have a plane.",
+        "This man has a lot of money, and a plane.",
+        "This man has lots of money, and an airplane.",
+        "I have lots of money.",
+        "I don't have any money.",
+        "I don't have any food!",
+        "This man has a few fish.",
+        "These people have many fish.",
+        "These people have a lot of fish."
+      ],
+      "exampleCount": 42
+    },
+    {
+      "point": "Quantifiers for uncountable nouns: a little vs. a lot of / lots of (contrasted with 'a few')",
+      "emphasis": "major",
+      "approxSecondsSpent": 135,
+      "timestamps": [
+        "13:19",
+        "13:48",
+        "14:12",
+        "14:38",
+        "14:56",
+        "15:24",
+        "15:34",
+        "16:15",
+        "16:22",
+        "16:32",
+        "16:42",
+        "16:55",
+        "17:08"
+      ],
+      "howTaught": "Introduced with droplet vs. waterfall icons, modeled on Beth's left/right hands with spill/paint graphics, explicitly contrasted with 'a few' via an error-correction frame ('a few money?' crossed out with red X -> 'No. A little money'), practiced with 'food' and 'water', reinforced via Beth's cash-rain skit, and integrated into 'have/has' sentences.",
+      "formsContrasted": [
+        "a little ↔ a lot",
+        "a few money? (crossed out) → a little money",
+        "a little money ↔ a lot of money / lots of money",
+        "a little food ↔ a lot of food",
+        "a little water ↔ a lot of water"
+      ],
+      "onScreenText": [
+        "a little / a lot",
+        "a few money ? (with red X over 'few')",
+        "a little money / a lot of money / lots of money",
+        "a little food / a lot of food",
+        "a little water / a lot of water"
+      ],
+      "allExamples": [
+        "a little money",
+        "a lot of money",
+        "lots of money",
+        "a little food",
+        "a lot of food",
+        "a little water",
+        "a lot of water",
+        "I have a little money.",
+        "I have a lot of money!",
+        "This is a lot of money.",
+        "We have a little money, but we don't have money for a plane.",
+        "That's a lot of money.",
+        "Naomi, and a little water.",
+        "This baby boy has a little water.",
+        "This woman has a lot of water.",
+        "This kid has a little food.",
+        "These girls have a lot of food.",
+        "a few people, and a lot of fish, and a lot of water",
+        "a photo of Beth and Naomi, and a lot of water",
+        "We have a lot of money, and we have a plane.",
+        "This man has a lot of money, and a plane.",
+        "This man has lots of money, and an airplane.",
+        "I have lots of money."
+      ],
+      "exampleCount": 23
+    },
+    {
+      "point": "Question word 'How many?' and counting 1-6 with plural '-s'",
+      "emphasis": "minor",
+      "approxSecondsSpent": 85,
+      "timestamps": [
+        "00:11",
+        "01:04",
+        "07:43",
+        "07:53",
+        "08:10",
+        "08:37",
+        "09:01"
+      ],
+      "howTaught": "Numbers 1-6 are counted on fingers at the start, then applied to 'plane / planes'. Later, 'How many [noun]?' is introduced with books, placed alongside earlier question words (what, where, who), practiced by counting dogs (5) and cats (3) on screen, and used in a cafe dialogue.",
+      "formsContrasted": [
+        "one plane ↔ two/three/four/five/six planes",
+        "what? / where? / who? / how many?",
+        "How many? ↔ How many kids? / How many books? / How many dogs? / How many cats?"
+      ],
+      "onScreenText": [
+        "one / two / three / four / five / six [ks]",
+        "one plane / two planes / three planes / four planes / five planes / six planes",
+        "how many books? / 1 2 3 4 / 4 four books",
+        "what? / where? / who? / how many?",
+        "how many dogs? / 1 2 3 4 5 / five dogs",
+        "how many cats? / 1 2 3 / three cats",
+        "Oh? How many?",
+        "How many kids?"
+      ],
+      "allExamples": [
+        "one, two, three, four, five, six",
+        "one plane",
+        "two planes",
+        "three planes",
+        "four planes",
+        "five planes",
+        "six planes",
+        "How many books? 1, 2, 3, 4. Four books.",
+        "How many dogs? 1, 2, 3, 4, 5. Five dogs.",
+        "How many cats? 1, 2, 3. Three cats.",
+        "Oh? How many? How many kids?"
+      ],
+      "exampleCount": 11
+    },
+    {
+      "point": "Pronoun + 'be' contractions ('I'm', 'We are / We're', 'You're', 'That's') and articles ('a' vs. 'an')",
+      "emphasis": "minor",
+      "approxSecondsSpent": 55,
+      "timestamps": [
+        "00:06",
+        "00:24",
+        "00:37",
+        "02:04",
+        "09:14",
+        "11:15",
+        "12:04",
+        "12:12",
+        "12:19",
+        "18:41"
+      ],
+      "howTaught": "Mostly recycled and reinforced implicitly, with an explicit contrast between full 'We are turtles.' and contracted 'We're turtles!' in cartoon speech bubbles, and implicit contrast between 'an airplane' and 'a plane'.",
+      "formsContrasted": [
+        "This is an airplane ↔ This is a plane",
+        "We are turtles. → We're turtles!"
+      ],
+      "onScreenText": [
+        "I'm a turtle!",
+        "We are turtles.",
+        "We're turtles!",
+        "I'm a turtle and I have glasses.",
+        "I'm a turtle and I have clothes.",
+        "I'm a turtle and I have books.",
+        "That's a lot!",
+        "That's a lot of kids!",
+        "I have an airplane.",
+        "I have a plane."
+      ],
+      "allExamples": [
+        "I'm Beth, and this is lesson six.",
+        "This is an airplane.",
+        "This is a plane.",
+        "You're a pilot, Naomi.",
+        "That's a lot!",
+        "That's a lot of kids!",
+        "That's a turtle.",
+        "I'm a turtle!",
+        "We are turtles.",
+        "We're turtles!",
+        "I'm a turtle and I have glasses.",
+        "I'm a turtle and I have clothes.",
+        "I'm a turtle and I have books.",
+        "That's a lot of money.",
+        "I have an airplane.",
+        "I have a plane.",
+        "This man has lots of money, and an airplane."
+      ],
+      "exampleCount": 17
+    },
+    {
+      "point": "Prepositional phrases with 'for' ('a [noun] for [noun]')",
+      "emphasis": "incidental",
+      "approxSecondsSpent": 30,
+      "timestamps": [
+        "01:50",
+        "02:45",
+        "02:55",
+        "03:01",
+        "15:27"
+      ],
+      "howTaught": "Modeled naturally across toy/bed descriptions with red pointer arrows indicating the object intended for a specific user (kids, dogs, kid, baby) and once in Andrew's dialogue ('money for a plane').",
+      "formsContrasted": [],
+      "onScreenText": [],
+      "allExamples": [
+        "Naomi, and a plane for kids.",
+        "This is a plane for kids.",
+        "This is a bed for dogs.",
+        "a bed for dogs",
+        "This is a bed for a kid.",
+        "a bed for a kid",
+        "This is a bed for a baby.",
+        "a bed for a baby",
+        "we don't have money for a plane"
+      ],
+      "exampleCount": 9
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "six",
+      "firstAt": "00:01",
+      "howShown": "Beth holds up 6 fingers, counts 1-6, and displays 'six [ks]' with red 'x'",
+      "timesSaid": 8,
+      "newOrReview": "new"
+    },
+    {
+      "word": "airplane",
+      "firstAt": "00:24",
+      "howShown": "Cutout jet over Beth's hand, real biplane clip, Beth & Naomi by Cessna, businessman in jet",
+      "timesSaid": 13,
+      "newOrReview": "new"
+    },
+    {
+      "word": "plane / planes",
+      "firstAt": "00:30",
+      "howShown": "'air-' fades off 'airplane' leaving 'plane'; real jets, counting 1-6 planes, toy planes",
+      "timesSaid": 37,
+      "newOrReview": "new"
+    },
+    {
+      "word": "pilot",
+      "firstAt": "01:58",
+      "howShown": "Baby Naomi sitting at controls of a toy playground airplane",
+      "timesSaid": 2,
+      "newOrReview": "new"
+    },
+    {
+      "word": "bed / beds",
+      "firstAt": "02:11",
+      "howShown": "Cutout bed over Beth's hand, bedrooms, dog beds, crib, hotel/hospital beds",
+      "timesSaid": 30,
+      "newOrReview": "new"
+    },
+    {
+      "word": "a few",
+      "firstAt": "03:17",
+      "howShown": "Small crowd graphic, small dot cluster, Beth's hand gesture, 16+ paired photo/video comparisons",
+      "timesSaid": 31,
+      "newOrReview": "new"
+    },
+    {
+      "word": "a lot (of)",
+      "firstAt": "03:19",
+      "howShown": "Large crowd graphic, large dot cluster, waterfall, tipped paint bucket, video clips, cash rain",
+      "timesSaid": 58,
+      "newOrReview": "new"
+    },
+    {
+      "word": "lots (of)",
+      "firstAt": "03:46",
+      "howShown": "Text substitution for 'a lot (of)' over dots, crowds, rocks, bikes, boats, cars, planes, turtles, money",
+      "timesSaid": 24,
+      "newOrReview": "new"
+    },
+    {
+      "word": "many",
+      "firstAt": "03:50",
+      "howShown": "Text substitution for 'a lot of / lots of' over large groups of people, men, women, rocks, boats, cars, planes, fish, turtles",
+      "timesSaid": 17,
+      "newOrReview": "new"
+    },
+    {
+      "word": "how many",
+      "firstAt": "07:44",
+      "howShown": "Text over 4 books, '1234?' icon alongside what/where/who, counting dogs and cats, cafe speech bubble",
+      "timesSaid": 9,
+      "newOrReview": "new"
+    },
+    {
+      "word": "turtle / turtles",
+      "firstAt": "11:15",
+      "howShown": "Baby sea turtle emerging from pebbles, box turtle, sea turtle, cartoon turtles, turtles on log/raft",
+      "timesSaid": 24,
+      "newOrReview": "new"
+    },
+    {
+      "word": "a little",
+      "firstAt": "13:19",
+      "howShown": "Water droplets, small black spill, pronunciation note '[d]', small amounts of money, food, and water",
+      "timesSaid": 23,
+      "newOrReview": "new"
+    },
+    {
+      "word": "have / has / don't / doesn't",
+      "firstAt": "08:58",
+      "howShown": "Speech bubbles, cartoon turtles, Beth's cash skit, Beth & Andrew dialogue, crib/bed floor skit, jet & empty wallet/fridge clips",
+      "timesSaid": 47,
+      "newOrReview": "new"
+    },
+    {
+      "word": "any (in 'don't have any')",
+      "firstAt": "19:27",
+      "howShown": "Man shaking empty wallet ('I don't have any money.') and man opening empty fridge ('I don't have any food!')",
+      "timesSaid": 3,
+      "newOrReview": "new"
+    },
+    {
+      "word": "what / where / who",
+      "firstAt": "00:20",
+      "howShown": "Box, map, and person icons on wh-question review slide; 'What's this?' / 'What's that?'",
+      "timesSaid": 6,
+      "newOrReview": "review"
+    },
+    {
+      "word": "one / two / three / four / five",
+      "firstAt": "00:11",
+      "howShown": "Finger counting, numbered planes, books, dogs, cats, boys, kids",
+      "timesSaid": 33,
+      "newOrReview": "review"
+    },
+    {
+      "word": "people / men / women / girl / boy / kid / kids / baby",
+      "firstAt": "01:52",
+      "howShown": "Icons and real photos/videos throughout quantifier and 'have' sections",
+      "timesSaid": 55,
+      "newOrReview": "review"
+    },
+    {
+      "word": "dog / dogs / cat / cats / fish / birds / zebras / starfish",
+      "firstAt": "02:45",
+      "howShown": "Photos and video clips (dog beds, counting dogs/cats, aquarium, ocean)",
+      "timesSaid": 22,
+      "newOrReview": "review"
+    },
+    {
+      "word": "money / food / water",
+      "firstAt": "11:37",
+      "howShown": "Cartoon icons, cash, salad/buffet, water bottles, ocean/lake, hose",
+      "timesSaid": 45,
+      "newOrReview": "review"
+    },
+    {
+      "word": "rocks / houses / stars / bikes / boats / cars / clothes / books / glasses / phones / balls",
+      "firstAt": "05:07",
+      "howShown": "Photos and video clips illustrating quantifiers and 'have/has'",
+      "timesSaid": 47,
+      "newOrReview": "review"
+    }
+  ],
+  "questionAnswerPatterns": [
+    {
+      "question": "What's this?",
+      "answers": [
+        "This is an airplane.",
+        "This is a bed."
+      ],
+      "timestamps": [
+        "00:20",
+        "02:08"
+      ]
+    },
+    {
+      "question": "How many books?",
+      "answers": [
+        "1, 2, 3, 4. Four books."
+      ],
+      "timestamps": [
+        "07:44"
+      ]
+    },
+    {
+      "question": "How many dogs?",
+      "answers": [
+        "1, 2, 3, 4, 5. Five dogs."
+      ],
+      "timestamps": [
+        "08:13"
+      ]
+    },
+    {
+      "question": "How many cats?",
+      "answers": [
+        "1, 2, 3. Three cats."
+      ],
+      "timestamps": [
+        "08:40"
+      ]
+    },
+    {
+      "question": "Oh? How many? How many kids?",
+      "answers": [
+        "Six! I have six kids!"
+      ],
+      "timestamps": [
+        "09:01"
+      ]
+    },
+    {
+      "question": "What's that?",
+      "answers": [
+        "That's a turtle. A baby turtle."
+      ],
+      "timestamps": [
+        "11:12"
+      ]
+    },
+    {
+      "question": "A few money?",
+      "answers": [
+        "No. A little money."
+      ],
+      "timestamps": [
+        "13:48"
+      ]
+    },
+    {
+      "question": "Andrew, do we have an airplane?",
+      "answers": [
+        "No, we don't have an airplane. We have a little money, but we don't have money for a plane."
+      ],
+      "timestamps": [
+        "15:17"
+      ]
+    }
+  ],
+  "practiceAndChecks": [
+    {
+      "at": "00:20",
+      "prompt": "What's this?",
+      "expectedAnswer": "This is an airplane / a plane.",
+      "type": "identification elicitation with pause"
+    },
+    {
+      "at": "02:08",
+      "prompt": "What's this?",
+      "expectedAnswer": "This is a bed.",
+      "type": "identification elicitation with pause"
+    },
+    {
+      "at": "07:44",
+      "prompt": "How many books?",
+      "expectedAnswer": "Four books (counted 1, 2, 3, 4).",
+      "type": "counting check"
+    },
+    {
+      "at": "08:13",
+      "prompt": "How many dogs?",
+      "expectedAnswer": "Five dogs (counted 1, 2, 3, 4, 5).",
+      "type": "counting check"
+    },
+    {
+      "at": "08:40",
+      "prompt": "How many cats?",
+      "expectedAnswer": "Three cats (counted 1, 2, 3).",
+      "type": "counting check"
+    },
+    {
+      "at": "11:12",
+      "prompt": "What's that?",
+      "expectedAnswer": "That's a turtle / a baby turtle.",
+      "type": "discovery/identification prompt"
+    },
+    {
+      "at": "13:48",
+      "prompt": "A few money?",
+      "expectedAnswer": "No. A little money.",
+      "type": "explicit error-check / countable vs. uncountable discrimination"
+    },
+    {
+      "at": "15:17",
+      "prompt": "Andrew, do we have an airplane?",
+      "expectedAnswer": "No, we don't have an airplane.",
+      "type": "yes/no comprehension dialogue"
+    }
+  ],
+  "reviewOfEarlierLessons": [
+    "Self-introduction with 'I'm Beth' and demonstratives 'What's this? This is a...' / 'What's that? That's a...'",
+    "Numbers 1-5 reviewed while building up to 6",
+    "Earlier wh-question words 'what?', 'where?', and 'who?' displayed with icons at 07:53 before introducing 'how many?'",
+    "Pronoun + 'be' forms 'I'm', 'We are', 'We're', 'You're'",
+    "Previously taught nouns recycled in quantifier drills: people, men, women, girl, boy, kid/kids, baby, dogs, cats, fish, birds, rocks, houses, stars, bikes, boats, cars, clothes, books, glasses, phones, balls, money, food, water"
+  ],
+  "humorAndStory": [
+    "01:50-02:06: Toddler Naomi sitting in a playground airplane while Beth calls her 'pilot Naomi'.",
+    "02:25-02:29: A man face-plants dramatically onto a fluffy white bed while Beth sighs 'Ahh, bed.'",
+    "08:57-09:19: Cafe mini-story where a young man casually says 'I have a few kids', then shocks the woman by revealing he has 6 kids.",
+    "11:08-11:18: Surprise 'Where's Waldo' moment where a tiny baby turtle suddenly moves among lots of beach pebbles.",
+    "12:26-12:52: Whimsical cartoon turtles wearing glasses, wearing a winter sweater and hat, and holding a tall stack of books.",
+    "14:38-14:55: Beth holds a few bills ('I have a little money'), then looks up joyfully as a downpour of dollar bills rains over her ('I have a lot of money! Woo!').",
+    "15:15-15:33: Beth asks Andrew if they own an airplane; Andrew deadpans that they only have 'a little money' and cannot afford a plane.",
+    "16:33-16:40: Girl reluctantly nibbles a tiny piece of lettuce with a disgusted face ('This kid has a little food').",
+    "17:24-17:49: Visual comedy comparing beds: Beth lies on the floor next to Naomi in her crib ('Naomi has a bed, and I don't'), then Beth and Naomi lie comfortably on a bed while Andrew lies flat on the floor beside it ('We have a bed, and Andrew doesn't').",
+    "19:25-19:42: Dramatic poverty contrast following rich jet-owners: a man shakes his empty wallet ('I don't have any money') and another peers despairingly into a bare refrigerator ('I don't have any food!')."
+  ],
+  "uncertain": [
+    "Exact source/lesson numbers for every recycled noun (e.g., clothes, glasses, zebras, starfish) cannot be verified solely from Lesson 6, though they are treated as known/review items without formal word-card introductions."
+  ]
+}

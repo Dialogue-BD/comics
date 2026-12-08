@@ -179,12 +179,18 @@ def main():
         if not api_key:
             from gemini_key import HOW_TO_FIX; sys.exit(HOW_TO_FIX)
         from google import genai
-        client = genai.Client(api_key=api_key)
+        client = genai.Client(api_key=api_key, http_options={"timeout": 180000})
     credits = json.loads(CREDITS.read_text()) if CREDITS.exists() else {}
     credits.setdefault("photos", {})
 
     def one(k):
-        alt, src, q, _pos = SPECS[k]
+        alt, src, q, _pos, *rest = SPECS[k]
+        if src == "stock":  # free photo from Wikimedia Commons first; Gemini only if none fits
+            try:
+                return k, commons(k, rest[0] if rest else alt)
+            except Exception as e:
+                print(f"  · {k}: no free photo ({e}); generating it")
+                return k, gemini(k, q, client)
         info = commons(k, q) if src == "commons" else gemini(k, q, client)
         return k, info
 
