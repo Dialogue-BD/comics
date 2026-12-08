@@ -138,7 +138,7 @@ PLAIN = {
   'photos_group': ('Photos', G, 'several printed family photographs spread out on a wooden table', '50% 50%'),
   'kids_bikes': ('Bikes for kids', G, "three small colourful children's bicycles parked in a row on a sidewalk", '50% 50%'),
   'four_kids_bikes': ('Four kids and four bikes', G, 'exactly four smiling children standing in a park, each holding a small bicycle, four bikes', '50% 45%'),
-  'lots_starfish': ('A lot of starfish', 'stock', 'many orange starfish on wet sand at low tide, clearly a lot of starfish', '50% 50%', 'many starfish beach'),
+  'lots_starfish': ('A lot of starfish', G, 'dozens of orange and red starfish covering wet sand at low tide, clearly a lot of starfish', '50% 50%'),
   'six_little_kids': ('Six little kids', G, 'exactly six happy little children sitting in a row on a bench in a park, clearly six kids', '50% 45%'),
   'two_coffees': ('Two cups of coffee', G, 'two cups of coffee side by side on a cafe table, seen from a little above', '50% 50%'),
   'two_black_coffees': ('Two cups of black coffee', G, 'two clear glass mugs of black coffee side by side on a wooden table, no milk', '50% 50%'),
@@ -184,13 +184,13 @@ PLAIN = {
   'red_socks': ('Red socks', G, "a child's feet wearing bright red socks on a wooden floor", '50% 50%'),
   'old_socks': ('Old socks', G, 'a pair of old worn-out grey socks with holes on a wooden floor', '50% 50%'),
   # Dec 8 (Tim): L10 colour words must match the photo
-  'white_hen': ('A white hen', 'stock', 'a white hen with a red comb standing on green grass', '50% 50%', 'white leghorn hen'),
+  'white_hen': ('A white hen', G, 'a white hen with a red comb standing on green grass, whole bird with head visible, side view', '50% 50%'),
   'white_duck': ('A white duck', 'stock', 'a white duck with an orange beak standing by a pond', '50% 50%', 'Pekin duck white'),
   'white_egg': ('A white egg', G, 'a single plain white hen egg on a light wooden table', '50% 50%'),
   'white_shoes': ('White shoes', G, 'a pair of plain all-white sneakers with white laces on a light floor, no logos', '50% 50%'),
   'bw_shoes': ('Black-and-white shoes', G, 'a pair of black-and-white saddle shoes on a light floor, black and white only, no logos', '50% 50%'),
   'white_house_plain': ('A white house', G, 'a simple white two-storey house with a white fence and green lawn, clearly painted all white, blue sky', '50% 50%'),
-  'black_horse': ('A black horse', 'stock', 'a big black horse standing in a green field, all black coat', '50% 50%', 'Friesian horse black'),
+  'black_horse': ('A black horse', G, 'a big all-black horse standing alone in a green field, no rider, full body', '50% 50%'),
   'red_house_yellow_trees': ('A little red house and yellow trees', G, 'a little red wooden house in the countryside surrounded by trees with bright yellow autumn leaves', '50% 50%'),
   'lots_yellow_chairs': ('Lots of yellow chairs', G, 'many identical bright yellow chairs in neat rows in an empty hall, clearly a lot of yellow chairs', '50% 50%'),
   'lots_white_chairs': ('Lots of white chairs', G, 'many white folding chairs in neat rows on a lawn set up for an outdoor event, clearly a lot of white chairs', '50% 50%'),
@@ -198,8 +198,8 @@ PLAIN = {
   'white_coffee_table': ('A white coffee table', G, 'a low white coffee table in front of a grey sofa in a bright living room, the white coffee table is the focus', '50% 60%'),
   'red_chair': ('A red chair', G, 'a single plain bright red chair against a plain light wall', '50% 50%'),
   'white_cup': ('A white cup', G, 'a plain white cup on a matching white saucer on a light table, no pattern', '50% 50%'),
-  'old_bw_movie': ('An old black-and-white movie', 'stock', 'an old black-and-white silent movie scene projected on a cinema screen, a man in a hat and a woman in a long dress, grainy black-and-white film, dark theater', '50% 50%', 'silent film still public domain'),
-  'yellow_bananas': ('Yellow bananas', 'stock', 'a bunch of ripe yellow bananas on a plain light table', '50% 50%', 'bunch of yellow bananas'),
+  'old_bw_movie': ('An old black-and-white movie', G, 'an old black-and-white silent movie scene projected on a cinema screen in a dark theater, a man in a hat and a woman in a long dress on screen, grainy black-and-white film, the backs of a few audience heads', '50% 50%'),
+  'yellow_bananas': ('Yellow bananas', G, 'one bunch of ripe yellow bananas on a plain light table', '50% 50%'),
   'old_dress': ('An old dress', 'stock', 'an old faded vintage cotton dress with a worn hem on a hanger against an old wooden wall', '50% 50%', 'old worn cotton dress'),  # Dec 8: Commons' first 'blue dress' hit was a worn green dress; it is this photo now
 }
 
