@@ -32,7 +32,7 @@ G = 'gemini'
 PLAIN = {
   # numbers on hands, like hand_1 … hand_6
   'hand_7': ('Two hands showing seven fingers', G, 'two hands held up against a plain light background, one hand showing five fingers and the other hand showing two fingers, seven fingers in total, clearly countable', '50% 50%'),
-  'hand_8': ('Two hands showing eight fingers', G, 'two hands held up against a plain light background, one hand showing five fingers and the other hand showing three fingers, eight fingers in total, clearly countable', '50% 50%'),
+  'hand_8': ('Two hands showing eight fingers', G, 'two hands held up against a plain light background, the left hand open with all five fingers up, the right hand with exactly three fingers up (index, middle and ring finger) and the thumb holding down the little finger, eight fingers in total, clearly countable', '50% 50%'),
   'hand_9': ('Two hands showing nine fingers', G, 'two hands held up against a plain light background, one hand showing five fingers and the other hand showing four fingers, nine fingers in total, clearly countable', '50% 50%'),
   'hand_10': ('Two hands showing ten fingers', G, 'two open hands held up side by side against a plain light background, all ten fingers spread, clearly countable', '50% 50%'),
   # L06 a few / a lot of / a little
@@ -188,7 +188,7 @@ CAST = {
 }
 
 
-LITE_EST_USD = 0.04  # Google lists Nano Banana 2 Lite at about $0.034 per 1K image; --test-lite measures it
+LITE_EST_USD = 0.05  # measured Dec 8: 93 photos for $4.25, about $0.046 each
 
 
 def find_lite_model():
@@ -198,7 +198,7 @@ def find_lite_model():
         return os.environ["LITE_IMAGE_MODEL"]
     from google import genai
     from gemini_key import load_key
-    client = genai.Client(api_key=load_key())  # keep a reference: a temporary client is closed before the pager runs
+    client = genai.Client(api_key=load_key(), http_options={"timeout": 180000})  # keep a reference: a temporary client is closed before the pager runs
     names = [m.name.split("/")[-1] for m in client.models.list()]
     hits = sorted(n for n in names if "image" in n and "lite" in n)
     if not hits:
@@ -211,6 +211,9 @@ def use_lite():
     import gemini_usage
     plain_mod.IMAGE_MODEL = find_lite_model()
     plain_mod.EST_USD_PER_IMAGE = LITE_EST_USD
+    # Lite sometimes draws the photo as a card on a backdrop; ask for a plain full-frame photo
+    plain_mod.STYLE += ("Full-bleed photograph that fills the whole frame edge to edge: no border, no frame, "
+                        "no card, no mat, no rounded corners, no backdrop around the picture. ")
     # Not verified against a Google price table yet; 1K image ~1,120 tokens at $30/M = $0.034.
     gemini_usage.PRICES.setdefault(plain_mod.IMAGE_MODEL, {"in": 0.25, "in_audio": 0.25, "out": 30.00})
     print("   Plain photos use", plain_mod.IMAGE_MODEL)

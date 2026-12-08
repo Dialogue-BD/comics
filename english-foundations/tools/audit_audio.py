@@ -35,7 +35,31 @@ spec = importlib.util.spec_from_file_location("gen", TOOLS / "generate_coach_aud
 gen = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(gen)
 
-NUMBERS = {"1": "one", "2": "two", "3": "three", "4": "four", "5": "five"}
+_ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+_TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def number_words(n: int) -> str:
+    """7 -> 'seven', 50 -> 'fifty', 21 -> 'twenty one' (the listener writes digits; the lesson shows words)."""
+    if n < 20:
+        return _ONES[n]
+    if n < 100:
+        return _TENS[n // 10] + ("" if n % 10 == 0 else " " + _ONES[n % 10])
+    if n < 1000 and n % 100 == 0:
+        return _ONES[n // 100] + " hundred"
+    return str(n)
+
+
+NUMBERS = {str(i): number_words(i) for i in range(0, 100)}
+NUMBERS.update({f"0{i}": number_words(i) for i in range(10)})  # "00:00:07" heard for "Seven."
+NUMBERS.update({str(h): number_words(h) for h in range(100, 1000, 100)})
+
+
+def join_spelled(t: str) -> str:
+    """Letters spelled out ("T, w, o" or "T-h") count as the word they spell: "two", "th"."""
+    t = re.sub(r"\b[A-Za-z](?:-[A-Za-z]\b)+", lambda m: m.group(0).replace("-", ""), t)
+    return re.sub(r"\b[A-Za-z](?:, ?[A-Za-z]\b){2,}",  # 3+ letters, so "I, a, the" stays words
+lambda m: re.sub(r"[, ]", "", m.group(0)), t)
 PROMPT = (
     "Transcribe exactly the English words spoken in this audio clip. Write every word you hear, "
     "including repeats, in order. Ignore sound effects, laughs and breaths. Output only the words."
@@ -46,6 +70,7 @@ CONTRACTIONS = {
     "i'm": "i am", "what's": "what is", "where's": "where is", "that's": "that is", "it's": "it is",
     "here's": "here is", "there's": "here is", "we're": "we are", "who's": "who is", "don't": "do not",
     "doesn't": "does not", "they're": "they are", "you're": "you are", "isn't": "is not", "aren't": "are not",
+    "your": "you are",  # "you're" said fast is written "your"; same sound
 }
 # Words a listener writes differently for the same sound; none of them change the lesson.
 SAME_SOUND = {"there": "here", "in": "and", "n": "and", "close": "clothes", "aww": "aw", "ooh": "oh",
@@ -53,8 +78,11 @@ SAME_SOUND = {"there": "here", "in": "and", "n": "and", "close": "clothes", "aww
 
 
 def words(text: str) -> list[str]:
-    t = re.sub(r"<[^>]+>|\[[^\]]+\]|\b\d\d:\d\d\b", " ", text or "")
+    t = re.sub(r"<[^>]+>|\[[^\]]+\]", " ", text or "")
+    # a heard timestamp ("00:00:07" for "Seven.") keeps only its last number; plain "07:30" goes
+    t = re.sub(r"\b\d\d:\d\d(?::(\d\d))?\b", lambda m: f" {m.group(1) or ''} ", t)
     t = gen.SPEAKER_PREFIX_RE.sub("", t)
+    t = join_spelled(t)
     t = t.lower().replace("’", "'").replace("-", " ")
     t = re.sub(r"\$(\d)\b", lambda m: f"{m.group(1)} dollar" + ("" if m.group(1) == "1" else "s"), t)
     t = re.sub(r"(\w)\1{2,}", r"\1", t)  # stretched words: "wheeere" -> "where"
@@ -69,19 +97,22 @@ def words(text: str) -> list[str]:
 
 
 def join_compounds(want: list[str], got: list[str]) -> list[str]:
-    """'dog house' heard for 'doghouse' is the same word."""
+    """'dog house' heard for 'doghouse' is the same word, and 'blackfish' heard for 'black fish'."""
     whole = set(want)
+    pairs = {want[j] + want[j + 1]: [want[j], want[j + 1]] for j in range(len(want) - 1)}
     out, i = [], 0
     while i < len(got):
         if i + 1 < len(got) and got[i] + got[i + 1] in whole:
             out.append(got[i] + got[i + 1]); i += 2
+        elif got[i] not in whole and got[i] in pairs:
+            out.extend(pairs[got[i]]); i += 1
         else:
             out.append(got[i]); i += 1
     return out
 
 
 # Pure sounds in pronunciation drills ("Th, th", "Fff") that a transcript can't spell.
-SOUND_ONLY = {"th", "f", "ff", "fff", "s", "ss", "sss", "mm", "uh", "oh", "aw", "ah", "hm"}
+SOUND_ONLY = {"th", "sh", "ch", "ph", "f", "ff", "fff", "s", "ss", "sss", "mm", "uh", "oh", "aw", "ah", "hm"}
 
 
 def _sounds_alike(a: str, b: str) -> bool:
@@ -162,7 +193,7 @@ def main() -> None:
     key = load_key()
     if not key:
         sys.exit(HOW_TO_FIX)
-    client = genai.Client(api_key=key)
+    client = genai.Client(api_key=key, http_options={"timeout": 120000})
 
     base = json.loads(gen.BASE_CLIPS_PATH.read_text(encoding="utf-8"))["clips"]
     clips = gen.load_directed_clips([c for c in base if c.get("unit") == args.unit])

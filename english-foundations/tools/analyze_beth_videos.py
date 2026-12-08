@@ -362,7 +362,7 @@ def main() -> None:
     if not key:
         from gemini_key import HOW_TO_FIX; sys.exit(HOW_TO_FIX)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    client = genai.Client(api_key=key)
+    client = genai.Client(api_key=key, http_options={"timeout": 600000})
 
     log(f"Analyzing {', '.join(ids)} with {args.model} at {args.fps} fps → {OUT_DIR}")
     failed = []

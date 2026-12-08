@@ -391,6 +391,7 @@
     if ((m = /^Where's the (.+)\?$/.exec(prompt))) return `Here's the ${m[1]}! Good job!`;
     if ((m = /^Where are the (.+)\?$/.exec(prompt))) return `Here are the ${m[1]}! Good job!`;
     if ((m = /^Where is (.+)\?$/.exec(prompt))) return `Here's ${m[1]}! Good job!`;
+    if ((m = /^Show me (.+)!$/.exec(prompt))) return `Yes! That's ${m[1]}! Good job!`;
     return `Yes! ${target}! Good job!`;
   }
   function quizTapLine(tappedPrompt, tapped) {
@@ -399,6 +400,7 @@
     if ((m = /^Where's the (.+)\?$/.exec(tappedPrompt))) return `That's the ${m[1]}.`;
     if ((m = /^Where are the (.+)\?$/.exec(tappedPrompt))) return `Those are the ${m[1]}.`;
     if ((m = /^Where is (.+)\?$/.exec(tappedPrompt))) return `That's ${m[1]}.`;
+    if ((m = /^Show me (.+)!$/.exec(tappedPrompt))) return `That's ${m[1]}.`;
     return 'Not that one.';
   }
 
@@ -409,7 +411,7 @@
     if (PROPER_NAMES.has(lower)) {
       return `Where is ${word}?`;
     }
-    if (/^(no|not|yes)\b/i.test(lower) || FUNCTION_WORDS.has(lower)) {
+    if (/^(no|not|yes)\b/i.test(lower) || /^(me|you|we|they|us|them|him|her)\b/i.test(lower) || FUNCTION_WORDS.has(lower)) {
       return `Tap: ${word}!`;
     }
     if (
@@ -420,6 +422,8 @@
     ) {
       return `Find: ${word}!`;
     }
+    // Quantities are not things to point at: "Show me a few eggs!" (not "Where are the a few eggs?").
+    if (/^(a few|a lot of|lots of|a little|many|some)\s/i.test(lower)) return `Show me ${word}!`;
     const hasContraction = lower.includes("'") || lower.includes('’');
     if (IRREGULAR_PLURALS.has(lower) || (!hasContraction && lower.endsWith('s') && !lower.endsWith('ss') && !SINGULAR_S.has(lower))) {
       return `Where are the ${word}?`;

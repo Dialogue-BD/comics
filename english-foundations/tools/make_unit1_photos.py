@@ -179,7 +179,7 @@ def main():
         if not api_key:
             from gemini_key import HOW_TO_FIX; sys.exit(HOW_TO_FIX)
         from google import genai
-        client = genai.Client(api_key=api_key)
+        client = genai.Client(api_key=api_key, http_options={"timeout": 180000})
     credits = json.loads(CREDITS.read_text()) if CREDITS.exists() else {}
     credits.setdefault("photos", {})
 
