@@ -3,6 +3,6 @@
   "displayName": "Leda (prebuilt fallback for lily)",
   "prompt": "A cheerful, confident eight-year-old girl with a natural North American English voice: bright, high and clear, proud and playful, speaking slowly and clearly for absolute beginners. A real child's voice, not an adult imitating one.",
   "fallback": true,
-  "fallbackReason": "Error code: 401 - {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED'",
-  "createdAt": "2026-12-08T03:48:34Z"
+  "fallbackReason": "Error code: 400 - {'error': {'code': 400, 'message': 'Voice prompt was blocked by safety policies.', 'status': 'INVALID_ARGUMENT'}}",
+  "createdAt": "2026-12-08T03:59:00Z"
 }

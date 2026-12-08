@@ -1,5 +1,5 @@
 {
-  "v": "1796700238",
+  "v": "1796702346",
   "voice": "voice_5g1u7g744vkm",
   "model": "gemini-3.8-flash-tts",
   "clips": {
@@ -21794,8 +21794,8 @@
     "L02_s10_i2": {
       "path": "media/coach/L02/L02_s10_i2.mp3",
       "text": "I'm a girl. I'm a girl.",
-      "dur": 3.41,
-      "hash": "6a66f2335426160e",
+      "dur": 2.95,
+      "hash": "86766e57bcb2bce1",
       "spk": "lily"
     },
     "L02_s12_i0": {
@@ -25910,8 +25910,8 @@
     "L05_s14_i3": {
       "path": "media/coach/L05/L05_s14_i3.mp3",
       "text": "I have a bike! I have a bike.",
-      "dur": 3.15,
-      "hash": "cb664a2d8e39cfdb",
+      "dur": 2.82,
+      "hash": "cf8088c423447e98",
       "spk": "lily"
     },
     "L05_s14_i4": {

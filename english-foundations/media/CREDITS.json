@@ -2673,6 +2673,62 @@
       "license": "generated",
       "source": "gemini",
       "url": ""
+    },
+    "gesture_no_headshake": {
+      "title": "a friendly man in his thirties shaking his head to say no, slight motion blur on his head, eyebrows raised, plain light background, head and shoulders",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "gesture_no_finger": {
+      "title": "a smiling woman wagging her raised index finger side to side to say no-no, playful expression, plain light background, waist-up",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "gesture_no_crossed_arms": {
+      "title": "a young man holding both forearms crossed in a big X shape in front of his chest to say no, serious but friendly face, plain light background, waist-up",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "gesture_no_thumbs_down": {
+      "title": "a woman giving a clear thumbs down with one hand toward the camera, mildly disappointed face, plain light background, waist-up",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "gesture_yes_nod": {
+      "title": "a smiling woman nodding her head yes, chin moving down, slight motion blur, plain light background, head and shoulders",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "gesture_yes_thumbs_up": {
+      "title": "a happy young man giving a big thumbs up toward the camera, plain light background, waist-up",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "gesture_yes_ok": {
+      "title": "a smiling woman making an OK hand sign (thumb and index finger in a circle) toward the camera, plain light background, waist-up",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "gesture_yes_fist": {
+      "title": "an excited teenage girl doing a happy fist pump to say yes, big smile, plain light background, waist-up",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
     }
   },
   "sounds": {
