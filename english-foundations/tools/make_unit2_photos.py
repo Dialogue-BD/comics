@@ -131,9 +131,9 @@ PLAIN = {
   'people_on_roof': ('People on the house', G, 'two people standing on the snowy roof of a red house, shovelling snow', '50% 45%'),
   'monkey': ('A monkey', G, 'a small monkey sitting on a tree branch', '50% 50%'),
   # Dec 8 follow-up: the last Unit 2 drawings, free stock photo first (5th item = Commons search)
-  'drink': ('A girl drinking a glass of water', 'stock', 'a girl drinking a glass of water, tilting the glass to her lips, plain light background', '50% 40%', 'girl drinking glass of water'),
-  'dress': ('A blue dress', 'stock', 'a simple blue summer dress on a wooden hanger against a plain light wall', '50% 50%', 'blue dress on hanger'),
-  'old_dress': ('An old dress', 'stock', 'an old faded vintage cotton dress with a worn hem on a hanger against an old wooden wall', '50% 50%', 'vintage dress 1950s museum'),
+  'drink': ('A girl drinking a glass of water', G, 'a girl drinking water from a plain clear tumbler glass (not a wine glass), tilting the glass to her lips, plain light background', '50% 40%', 'girl drinking glass of water'),
+  'dress': ('A blue dress', G, 'a simple blue summer dress on a wooden hanger against a plain light wall', '50% 50%', 'blue dress on hanger'),
+  'old_dress': ('An old dress', 'stock', 'an old faded vintage cotton dress with a worn hem on a hanger against an old wooden wall', '50% 50%', 'old worn cotton dress'),  # Dec 8: Commons' first 'blue dress' hit was a worn green dress; it is this photo now
 }
 
 LILY = ("lily.webp", "Lily: Maya and Sam's little daughter, a small girl with dark hair, wearing a yellow top")
