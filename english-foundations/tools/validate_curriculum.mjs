@@ -167,13 +167,13 @@ for (const lesson of EFZ.LESSONS) {
     lessonTextCorpus += ' ' + JSON.stringify(slide);
 
     // Render slide in mock DOM to ensure no runtime exceptions and visuals present
-    const rendered = EFZ.RENDER.renderSlide(slide, lesson, {
+    let rendered; try { rendered = EFZ.RENDER.renderSlide(slide, lesson, {
       profile: { name: 'Nadia', gender: 'woman' },
       captions: false,
       revealed: slide.type === 'compound',
       highlighted: [0],
       activeLine: 0
-    }, {});
+    }, {}); } catch (e) { throw new Error(`${lesson.id} slide ${idx + 1} (${slide.type} "${slide.beat}") failed to render: ${e.message}`); }
     if ((slide.type !== 'matrix' && slide.type !== 'form') || (slide.type === 'form' && slide.art) || (slide.rows && slide.rows.some(r => r.some(c => c && c.art)))) {
       assert.ok(countVisuals(rendered) >= 1, `${lesson.id} slide ${idx + 1} (${slide.type}) rendered 0 visuals`);
     }

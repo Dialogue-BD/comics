@@ -520,7 +520,12 @@ for (const L of EFZ.LESSONS) {
         // The name label stays on screen but is not read aloud.
         const m = line.match(/^(Sam|Maya|Lily):\s*(.+)$/);
         if (m) addClip(`ln${i}`, 'story_line', m[2], line, m[1] === 'Maya' ? undefined : m[1].toLowerCase());
-        else addClip(`ln${i}`, 'story_line', line, line);
+        else {
+          // A one-off character ("Mermaid: …") is Maya acting the part; the label is not read aloud.
+          const o = line.match(/^([A-Z][a-z]+):\s*(.+)$/);
+          if (o) addClip(`ln${i}`, 'story_line', o[2], line, undefined, `a ${o[1].toLowerCase()}`);
+          else addClip(`ln${i}`, 'story_line', line, line);
+        }
       });
       return;
     }

@@ -486,7 +486,7 @@
           const nth = seenKeys[k] = (seenKeys[k] || 0) + 1;
           if (nth === 1) return photoList(it);
           const many = photoList(Object.assign({}, typeof it === 'string' ? { key: it } : it, { count: nth }));
-          return many ? [many[nth - 1]] : photoList(it);
+          return many && many[nth - 1] ? [many[nth - 1]] : photoList(it);
         });
         if (lists.length && lists.every(Boolean)) {
           return renderPhotoMashup(s, [].concat(...lists), o);
