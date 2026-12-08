@@ -287,7 +287,13 @@ function defaultStyleForRole(role, slideType, beat) {
   }
 }
 
-const SAM_DEFAULT_STYLE = 'Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.';
+// Recurring cast with their own designed voices (see SPEAKERS in generate_coach_audio.py).
+const SPEAKER_DEFAULT_STYLES = {
+  sam: 'Sam: a friendly, relaxed man in his early 30s talking naturally with Maya across a table. Clear, unhurried beginner pace, warm and easygoing, a little playful.',
+  lily: 'Lily: a cheerful, confident eight-year-old girl, bright and proud, speaking clearly and a little slowly for beginners.'
+};
+// One-off characters: Coach Maya does the voice, like a teacher acting it out.
+const playAsStyle = who => `Coach Maya playfully pretending to be ${who}: put on a fun character voice for ${who}, still clear and slow for absolute beginners.`;
 
 const clips = [];
 
@@ -369,7 +375,7 @@ for (const L of EFZ.LESSONS) {
     const tpr = interp(slide.tpr || '');
 
     // speaker: undefined = Coach Maya; 'sam' = Sam's own designed voice (tools/sam_voice.json).
-    const addClip = (suffix, role, defaultText, displayText, speaker) => {
+    const addClip = (suffix, role, defaultText, displayText, speaker, actingAs) => {
       const cleanDefault = String(defaultText || '').replace(/\s+/g, ' ').trim();
       if (!cleanDefault) return;
       clips.push({
@@ -385,8 +391,9 @@ for (const L of EFZ.LESSONS) {
         displayText: (displayText || cleanDefault).replace(/\s+/g, ' ').trim(),
         teacherScript: script,
         tprNote: tpr,
-        defaultStyle: speaker === 'sam' ? SAM_DEFAULT_STYLE : defaultStyleForRole(role, type, beat),
-        ...(speaker ? { speaker } : {})
+        defaultStyle: (speaker && SPEAKER_DEFAULT_STYLES[speaker]) || (actingAs ? playAsStyle(actingAs) : defaultStyleForRole(role, type, beat)),
+        ...(speaker ? { speaker } : {}),
+        ...(actingAs ? { actingAs } : {})
       });
     };
 
@@ -412,7 +419,7 @@ for (const L of EFZ.LESSONS) {
           }
         }
         if (!spoken) spoken = `Example ${i + 1}.`;
-        addClip(`i${i}`, `${type}_item`, spoken, spoken, entry.voice);
+        addClip(`i${i}`, `${type}_item`, spoken, spoken, entry.voice, entry.as);
       });
       return;
     }
@@ -494,8 +501,8 @@ for (const L of EFZ.LESSONS) {
         if (!line) return;
         // "Sam: …" lines are spoken by Sam in his own voice; "Maya: …" lines by Coach Maya.
         // The name label stays on screen but is not read aloud.
-        const m = line.match(/^(Sam|Maya):\s*(.+)$/);
-        if (m) addClip(`ln${i}`, 'story_line', m[2], line, m[1] === 'Sam' ? 'sam' : undefined);
+        const m = line.match(/^(Sam|Maya|Lily):\s*(.+)$/);
+        if (m) addClip(`ln${i}`, 'story_line', m[2], line, m[1] === 'Maya' ? undefined : m[1].toLowerCase());
         else addClip(`ln${i}`, 'story_line', line, line);
       });
       return;

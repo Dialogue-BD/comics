@@ -343,6 +343,7 @@ function buildInlineManifestJson() {
         t: meta.text || '',
         d: meta.dur || 0
       };
+      if (meta.spk && meta.spk !== 'maya') compactClips[cid].s = meta.spk;
     }
     if (!Object.keys(compactClips).length) return null;
     return JSON.stringify({

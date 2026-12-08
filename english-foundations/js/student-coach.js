@@ -195,12 +195,14 @@
     const manifestMap = (manifestRoot && manifestRoot.clips) || null;
     const meta = manifestMap && manifestMap[clipId] ? manifestMap[clipId] : null;
     const textVal = meta ? (meta.text || meta.t || null) : null;
+    const spkVal = (meta && (meta.spk || meta.s)) || 'maya';
     const durVal = meta ? Number(meta.dur || meta.d || 0) : 0;
     if (inlineMap && inlineMap[clipId]) {
       return {
         url: inlineMap[clipId],
         text: textVal,
-        dur: durVal
+        dur: durVal,
+        spk: spkVal
       };
     }
     const rawPath = meta ? (meta.path || (meta.p ? (meta.p.startsWith('media/') ? meta.p : `media/coach/${meta.p}`) : '')) : '';
@@ -211,7 +213,8 @@
       return {
         url: resolveCoachRelativeUrl(rawPath) + ver,
         text: textVal,
-        dur: durVal
+        dur: durVal,
+        spk: spkVal
       };
     }
     return null;
@@ -410,6 +413,7 @@
 
   // ── Coach Session State & Timer Management ────────────────────────────────
   const coachState = {
+    speaker: 'maya',
     active: false,
     paused: false,
     speaking: false,
@@ -500,6 +504,7 @@
 
     if (!o.preserveCaption) coachState.speechText = clean;
     coachState.audioSource = 'speech';
+    coachState.speaker = 'maya';
     coachState.fallbackReason = typeof o.reason === 'string' ? o.reason : '';
     coachState.speaking = EFZ.isSoundOn ? EFZ.isSoundOn() : true;
     emitState();
@@ -662,6 +667,8 @@
     }
 
     if (!o.preserveCaption) coachState.speechText = caption;
+    // Who is talking (Maya, Sam, Lily…) so the avatar beside the caption can match the voice.
+    coachState.speaker = resolved.spk || 'maya';
     coachState.audioSource = 'studio';
     coachState.fallbackReason = '';
     coachState.speaking = true;
@@ -1368,6 +1375,7 @@
 
   function stop() {
     runCounter += 1;
+    coachState.speaker = 'maya';
     cancelSpeechOnly();
     coachState.active = false;
     coachState.speaking = false;

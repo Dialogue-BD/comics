@@ -63,9 +63,20 @@ SPEAKERS = {
         "prompt": DEFAULT_SAM_VOICE_PROMPT,
         "fallback": "Charon",
     },
+    "lily": {
+        "config": TOOLS_DIR / "lily_voice.json",
+        "displayName": "Lily (Dialogue English Foundations)",
+        "gender": "female",
+        "prompt": (
+            "A cheerful, confident eight-year-old girl with a natural North American English voice: "
+            "bright, high and clear, proud and playful, speaking slowly and clearly for absolute beginners. "
+            "A real child's voice, not an adult imitating one."
+        ),
+        "fallback": "Leda",
+    },
 }
 
-SPEAKER_PREFIX_RE = re.compile(r"^\s*(Sam|Maya)\s*:\s*")
+SPEAKER_PREFIX_RE = re.compile(r"^\s*(Sam|Maya|Lily)\s*:\s*")
 
 COST_PER_1M_AUDIO_TOKENS = {
     "gemini-3.8-flash-tts": 9.0,       # through Dec 31, 2026 (25 tokens/sec)
@@ -521,13 +532,18 @@ def main() -> None:
 
     unique_jobs = {}  # h -> {primary: ..., aliases: [(cid, displayText), ...]}
     reused_existing = 0
+    spk_updates = False
     for c in selected:
         cid = c["id"]
         h = clip_hash(c["voice"], args.model, c["spoken"], c["style"])
         rel_path = f"media/coach/{c['lessonId'].replace('.', '_')}/{cid}.mp3"
         abs_path = APP_ROOT / rel_path
         existing = manifest_clips.get(cid)
+        spk = c.get("speaker") or "maya"
         if not args.force and existing and existing.get("hash") == h and (APP_ROOT / existing.get("path", "")).exists():
+            if existing.get("spk") != spk:
+                existing["spk"] = spk
+                spk_updates = True
             continue
         if not args.force and h in hash_index:
             reused_meta = hash_index[h]
@@ -536,6 +552,7 @@ def main() -> None:
                 "text": c["displayText"],
                 "dur": reused_meta["dur"],
                 "hash": h,
+                "spk": spk,
             }
             reused_existing += 1
             continue
@@ -582,7 +599,7 @@ def main() -> None:
         )
         return
 
-    if reused_existing:
+    if reused_existing or spk_updates:
         manifest["voice"] = voice
         manifest["model"] = args.model
         save_manifest(manifest)
@@ -654,7 +671,8 @@ def main() -> None:
                     rel_path = job["relPath"]
                     with _manifest_lock:
                         for alias_cid, alias_text in job["aliases"]:
-                            meta = {"path": rel_path, "text": alias_text, "dur": dur, "hash": h}
+                            meta = {"path": rel_path, "text": alias_text, "dur": dur, "hash": h,
+                                    "spk": job["clip"].get("speaker") or "maya"}
                             manifest_clips[alias_cid] = meta
                         hash_index[h] = manifest_clips[job["aliases"][0][0]]
                         manifest["voice"] = voice

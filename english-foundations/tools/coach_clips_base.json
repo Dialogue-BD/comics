@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:21:57.617Z",
+  "generatedAt": "2026-12-08T03:27:32.983Z",
   "lessonCount": 43,
   "clipCount": 3614,
   "totalWords": 14529,
@@ -3161,7 +3161,8 @@
       "displayText": "I'm a girl. I'm a girl.",
       "teacherScript": "Point: \"This is a girl. Girl. This is a girl. Girl.\" Then: \"Girl. Girl.\" For the last picture use a child's voice: \"I'm a girl. I'm a girl.\"",
       "tprNote": "Hand at child height for girl.",
-      "defaultStyle": "Clear, friendly ESL teacher pointing to a visual example; emphasize the target word warmly without sounding robotic."
+      "defaultStyle": "Lily: a cheerful, confident eight-year-old girl, bright and proud, speaking clearly and a little slowly for beginners.",
+      "speaker": "lily"
     },
     {
       "id": "L02_s11_i0",
@@ -3191,7 +3192,8 @@
       "displayText": "I'm a boy! I'm a boy!",
       "teacherScript": "Shrug: \"What is this?\" Pause. \"This is a boy. This is a boy. Boy. Boy. Boy.\" Then a child's voice: \"I'm a boy! I'm a boy!\"",
       "tprNote": "Hand at child height for boy.",
-      "defaultStyle": "Clear, friendly ESL teacher pointing to a visual example; emphasize the target word warmly without sounding robotic."
+      "defaultStyle": "Coach Maya playfully pretending to be a proud little boy: put on a fun character voice for a proud little boy, still clear and slow for absolute beginners.",
+      "actingAs": "a proud little boy"
     },
     {
       "id": "L02_s12_i0",
@@ -7224,7 +7226,8 @@
       "displayText": "I'm Superman! I'm Superman!",
       "teacherScript": "Point far: \"Who are those people? Who are those people? That's Sam and Lily. Sam and Lily.\" Then a child's voice for the boy in the cape: \"I'm Superman! I'm Superman!\"",
       "tprNote": "Point far; then fly!",
-      "defaultStyle": "Clear, friendly ESL teacher pointing to a visual example; emphasize the target word warmly without sounding robotic."
+      "defaultStyle": "Coach Maya playfully pretending to be a little boy playing superhero: put on a fun character voice for a little boy playing superhero, still clear and slow for absolute beginners.",
+      "actingAs": "a little boy playing superhero"
     },
     {
       "id": "L03_s33_i0",
@@ -10344,7 +10347,8 @@
       "displayText": "I'm a starfish! I'm a starfish!",
       "teacherScript": "Spread your arms and legs, squeaky voice: \"I'm a starfish! I'm a starfish!\" Then point: \"Three starfish and water.\" Like fish: no s.",
       "tprNote": "Make a starfish shape with your body.",
-      "defaultStyle": "Clear, friendly ESL teacher pointing to a visual example; emphasize the target word warmly without sounding robotic."
+      "defaultStyle": "Coach Maya playfully pretending to be a squeaky cartoon starfish: put on a fun character voice for a squeaky cartoon starfish, still clear and slow for absolute beginners.",
+      "actingAs": "a squeaky cartoon starfish"
     },
     {
       "id": "L04_s39_i1",
@@ -12459,7 +12463,8 @@
       "displayText": "Ruff! I'm a dog.",
       "teacherScript": "Point: \"Two people and one bicycle.\" Then bark: \"Ruff! I'm a dog.\" Then pose for cameras: \"I'm a star. I'm a star.\"",
       "tprNote": "Pose like a movie star.",
-      "defaultStyle": "Clear, friendly ESL teacher pointing to a visual example; emphasize the target word warmly without sounding robotic."
+      "defaultStyle": "Coach Maya playfully pretending to be a friendly cartoon dog: put on a fun character voice for a friendly cartoon dog, still clear and slow for absolute beginners.",
+      "actingAs": "a friendly cartoon dog"
     },
     {
       "id": "L05_s10_i2",
@@ -12474,7 +12479,8 @@
       "displayText": "I'm a star. I'm a star.",
       "teacherScript": "Point: \"Two people and one bicycle.\" Then bark: \"Ruff! I'm a dog.\" Then pose for cameras: \"I'm a star. I'm a star.\"",
       "tprNote": "Pose like a movie star.",
-      "defaultStyle": "Clear, friendly ESL teacher pointing to a visual example; emphasize the target word warmly without sounding robotic."
+      "defaultStyle": "Coach Maya playfully pretending to be a glamorous movie star: put on a fun character voice for a glamorous movie star, still clear and slow for absolute beginners.",
+      "actingAs": "a glamorous movie star"
     },
     {
       "id": "L05_s11_i0",
@@ -12639,7 +12645,8 @@
       "displayText": "I have a fish! I have a fish.",
       "teacherScript": "Speak for each person, happy and proud: \"I have a fish! I have two dogs. I have a boat! I have a bike! I have two girls.\"",
       "tprNote": "Hug the thing you have.",
-      "defaultStyle": "Clear, friendly ESL teacher pointing to a visual example; emphasize the target word warmly without sounding robotic."
+      "defaultStyle": "Coach Maya playfully pretending to be an excited little boy: put on a fun character voice for an excited little boy, still clear and slow for absolute beginners.",
+      "actingAs": "an excited little boy"
     },
     {
       "id": "L05_s14_i1",
@@ -12685,7 +12692,8 @@
       "displayText": "I have a bike! I have a bike.",
       "teacherScript": "Speak for each person, happy and proud: \"I have a fish! I have two dogs. I have a boat! I have a bike! I have two girls.\"",
       "tprNote": "Hug the thing you have.",
-      "defaultStyle": "Clear, friendly ESL teacher pointing to a visual example; emphasize the target word warmly without sounding robotic."
+      "defaultStyle": "Lily: a cheerful, confident eight-year-old girl, bright and proud, speaking clearly and a little slowly for beginners.",
+      "speaker": "lily"
     },
     {
       "id": "L05_s14_i4",

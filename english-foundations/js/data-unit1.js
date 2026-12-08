@@ -605,7 +605,7 @@
       items: [
         { art: 'lily', label: 'This is a girl. Girl.' },
         { art: { key: 'lily', outfit: 'dress' }, label: 'Girl. Girl.' },
-        { art: { key: 'lily', outfit: 'coat' }, label: "I'm a girl. I'm a girl." }
+        { art: { key: 'lily', outfit: 'coat' }, label: "I'm a girl. I'm a girl.", voice: 'lily' }
       ],
       script: 'Point: "This is a girl. Girl. This is a girl. Girl." Then: "Girl. Girl." For the last picture use a child\'s voice: "I\'m a girl. I\'m a girl."',
       tpr: 'Hand at child height for girl.',
@@ -616,7 +616,7 @@
       beat: 'What’s this? A boy',
       items: [
         { art: 'boy', label: "What is this? This is a boy. Boy. Boy." },
-        { art: 'grandson', label: "I'm a boy! I'm a boy!" }
+        { art: 'grandson', label: "I'm a boy! I'm a boy!", as: 'a proud little boy' }
       ],
       script: 'Shrug: "What is this?" Pause. "This is a boy. This is a boy. Boy. Boy. Boy." Then a child\'s voice: "I\'m a boy! I\'m a boy!"',
       tpr: 'Hand at child height for boy.',
@@ -1471,7 +1471,7 @@
       beat: 'Who are those people?',
       items: [
         { art: { key: 'mashup', items: ['sam', 'lily'] }, label: "Who are those people? That's Sam and Lily. Sam and Lily." },
-        { art: 'superhero_kid', label: "I'm Superman! I'm Superman!" }
+        { art: 'superhero_kid', label: "I'm Superman! I'm Superman!", as: 'a little boy playing superhero' }
       ],
       script: 'Point far: "Who are those people? Who are those people? That\'s Sam and Lily. Sam and Lily." Then a child\'s voice for the boy in the cape: "I\'m Superman! I\'m Superman!"',
       tpr: 'Point far; then fly!',
@@ -2044,7 +2044,7 @@
       type: 'intro',
       beat: 'I’m a starfish!',
       items: [
-        { art: 'starfish', label: "I'm a starfish! I'm a starfish!" },
+        { art: 'starfish', label: "I'm a starfish! I'm a starfish!", as: 'a squeaky cartoon starfish' },
         { art: { key: 'starfish', count: 3 }, label: 'Three starfish and water. Three starfish and water.' }
       ],
       script: 'Spread your arms and legs, squeaky voice: "I\'m a starfish! I\'m a starfish!" Then point: "Three starfish and water." Like fish: no s.',
@@ -2330,8 +2330,8 @@
       beat: 'I’m a dog. I’m a star.',
       items: [
         { art: { key: 'mashup', items: ['couple', 'bike'] }, label: 'Two people and one bicycle.' },
-        { art: { key: 'mashup', items: ['dog'], bubble: "I'm a dog." }, label: "Ruff! I'm a dog." },
-        { art: 'star_celebrity', label: "I'm a star. I'm a star." }
+        { art: { key: 'mashup', items: ['dog'], bubble: "I'm a dog." }, label: "Ruff! I'm a dog.", as: 'a friendly cartoon dog' },
+        { art: 'star_celebrity', label: "I'm a star. I'm a star.", as: 'a glamorous movie star' }
       ],
       script: 'Point: "Two people and one bicycle." Then bark: "Ruff! I\'m a dog." Then pose for cameras: "I\'m a star. I\'m a star."',
       tpr: 'Pose like a movie star.',
@@ -2379,10 +2379,10 @@
       type: 'intro',
       beat: 'I have a fish!',
       items: [
-        { art: { key: 'mashup', items: ['boy', 'fish'] }, label: 'I have a fish! I have a fish.' },
+        { art: { key: 'mashup', items: ['boy', 'fish'] }, label: 'I have a fish! I have a fish.', as: 'an excited little boy' },
         { art: { key: 'mashup', items: ['woman', 'dogs_2'] }, label: 'I have two dogs. I have two dogs.' },
         { art: { key: 'mashup', items: ['sam', 'boat'] }, label: 'I have a boat! I have a boat.', voice: 'sam' },
-        { art: { key: 'mashup', items: ['lily', 'bike'] }, label: 'I have a bike! I have a bike.' },
+        { art: { key: 'mashup', items: ['lily', 'bike'] }, label: 'I have a bike! I have a bike.', voice: 'lily' },
         { art: { key: 'mashup', items: ['maya', 'girl', 'lily'] }, label: 'I have two girls. I have two girls.' }
       ],
       script: 'Speak for each person, happy and proud: "I have a fish! I have two dogs. I have a boat! I have a bike! I have two girls."',

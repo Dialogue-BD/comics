@@ -1347,8 +1347,12 @@
     const slide = slides[state.slideIdx];
     const totalSlides = Math.max(1, slides.length);
 
-    if (els.coachAvatarSlot && !els.coachAvatarSlot.hasChildNodes()) {
-      els.coachAvatarSlot.appendChild(EFZ.ART.render('maya', { noSoundBtn: true, noZoomBtn: true, staticOnly: true, noReelBtn: true }));
+    // The avatar beside the caption shows whoever is speaking: Coach Maya, or Sam / Lily in their own voices.
+    const speakerKey = (st && st.speaker && ['maya', 'sam', 'lily'].includes(st.speaker)) ? st.speaker : 'maya';
+    if (els.coachAvatarSlot && els.coachAvatarSlot.dataset.speaker !== speakerKey) {
+      els.coachAvatarSlot.innerHTML = '';
+      els.coachAvatarSlot.dataset.speaker = speakerKey;
+      els.coachAvatarSlot.appendChild(EFZ.ART.render(speakerKey, { noSoundBtn: true, noZoomBtn: true, staticOnly: true, noReelBtn: true }));
     }
 
     if (els.studentLessonProgress) {
@@ -1375,7 +1379,10 @@
       els.coachAvatarWrap.classList.toggle('is-speaking', Boolean(st.speaking));
     }
     if (els.coachStatusTag) {
-      els.coachStatusTag.textContent = state.completedSplash ? 'Lesson Complete!' : (st.statusTag || 'Coach Maya');
+      const speakerName = { sam: 'Sam', lily: 'Lily' }[speakerKey];
+      els.coachStatusTag.textContent = state.completedSplash
+        ? 'Lesson Complete!'
+        : (speakerName && st.speaking ? speakerName : (st.statusTag || 'Coach Maya'));
     }
     if (els.coachVoicePill) {
       if (state.completedSplash) {
