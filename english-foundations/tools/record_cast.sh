@@ -11,12 +11,23 @@ echo "── Setting up Python"
 [ -x "$V/bin/python" ] || python3 -m venv "$V" || exit 1
 "$V/bin/pip" install -q -U google-genai pillow || exit 1
 
+# A Gemini API key from https://aistudio.google.com/apikey (starts with "AIza").
 KEY="${GEMINI_API_KEY:-${GOOGLE_API_KEY:-}}"
-while [ -z "$KEY" ]; do
+check_key() {
+  "$V/bin/python" -c 'import os,sys
+from google import genai
+try:
+    next(iter(genai.Client(api_key=os.environ["K"]).models.list()))
+except Exception as e:
+    sys.exit(str(e)[:160])' 2>/dev/null
+}
+until [ -n "$KEY" ] && K="$KEY" check_key; do
+  [ -n "$KEY" ] && echo "   Google didn't accept that key. It should start with AIza."
   read -rsp "Paste your Gemini API key and press Enter: " KEY < /dev/tty; echo
+  KEY="$(printf %s "$KEY" | tr -d '[:space:]')"
 done
 export GEMINI_API_KEY="$KEY" GOOGLE_API_KEY="$KEY"
-echo "   key loaded"
+echo "   key works"
 
 echo "── 1/4 Gesture photos"
 "$V/bin/python" tools/make_unit1_photos.py --only gesture_no_headshake,gesture_no_finger,gesture_no_crossed_arms,gesture_no_thumbs_down,gesture_yes_nod,gesture_yes_thumbs_up,gesture_yes_ok,gesture_yes_fist \
@@ -29,8 +40,9 @@ echo "── 3/4 Rebuild"
 node tools/build_standalone.mjs || echo "   rebuild failed: the preview still works"
 
 echo "── 4/4 Commit and push"
-git add media/photos media/coach media/CREDITS.json index.html js/media-manifest.js
-[ -f tools/lily_voice.json ] && git add tools/lily_voice.json
+for f in media/photos media/coach media/CREDITS.json index.html js/media-manifest.js tools/lily_voice.json; do
+  [ -e "$f" ] && git add "$f"
+done
 git commit -qm "Add gesture photos and Lily's voice" || echo "   nothing new to commit"
 git push org easy-english-unit1 || echo "   push failed; your commit is saved locally"
 

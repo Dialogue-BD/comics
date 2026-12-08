@@ -277,7 +277,7 @@ def resolve_speaker_voice(speaker: str, api_key: str, dry_run: bool) -> str:
     if sp["config"].exists():
         try:
             data = json.loads(sp["config"].read_text(encoding="utf-8"))
-            if data.get("id"):
+            if data.get("id") and not (data.get("fallback") and not dry_run):
                 return str(data["id"])
         except Exception:
             pass
