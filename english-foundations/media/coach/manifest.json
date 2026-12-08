@@ -1,5 +1,5 @@
 {
-  "v": "1796703924",
+  "v": "1796704113",
   "voice": "voice_5g1u7g744vkm",
   "model": "gemini-3.8-flash-tts",
   "clips": {
@@ -20563,7 +20563,7 @@
     "L01_s4_f1": {
       "path": "media/coach/L01/L01_s4_f1.mp3",
       "text": "Th, th, this. This.",
-      "dur": 5.88,
+      "dur": 5.27,
       "hash": "0d0c3716defe9e8c",
       "spk": "maya"
     },
@@ -21228,7 +21228,7 @@
     "L01_s23_ok7": {
       "path": "media/coach/L01/L01_s23_ok7.mp3",
       "text": "Here's the man! Good job!",
-      "dur": 2.8,
+      "dur": 4.1,
       "hash": "60c21da80531dcf7",
       "spk": "maya"
     },
@@ -21423,7 +21423,7 @@
     "L01_s34_ok0": {
       "path": "media/coach/L01/L01_s23_ok7.mp3",
       "text": "Here's the man! Good job!",
-      "dur": 2.8,
+      "dur": 4.1,
       "hash": "60c21da80531dcf7",
       "spk": "maya"
     },
@@ -26820,7 +26820,7 @@
     "L05_s44_q4": {
       "path": "media/coach/L05/L05_s44_q4.mp3",
       "text": "Where's the houseboat?",
-      "dur": 1.51,
+      "dur": 2.17,
       "hash": "e1fd09067598a63c",
       "spk": "maya"
     },
