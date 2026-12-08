@@ -306,8 +306,8 @@
         { art: 'red_flower', label: 'A red flower,' },
         { art: 'white_flower', label: 'a white flower,' },
         { art: 'flower_yellow', label: 'a yellow flower.' },
-        { art: { key: 'red_flower', count: 3 }, label: 'Red flowers,' },
-        { art: { key: 'white_flower', count: 3 }, label: 'white flowers,' },
+        { art: 'red_flowers', label: 'Red flowers,' },
+        { art: 'white_flowers', label: 'white flowers,' },
         { art: 'sunflower', label: 'lots and lots of yellow flowers.' }
       ],
       script: '"A red flower, a white flower, a yellow flower. Red flowers, white flowers, lots and lots of yellow flowers."',
@@ -475,9 +475,9 @@
       items: [
         { art: 'table', label: "What's this? This is a table. Table. Table." },
         { art: { key: 'mashup', items: ['table', 'chair'] }, label: 'A table and a chair. A table and a chair.' },
-        { art: { key: 'mashup', items: ['table', { key: 'chair', count: 3 }] }, label: 'Tables and chairs. Tables and chairs.' },
-        { art: { key: 'mashup', items: ['table', { key: 'white_chair', count: 6 }] }, label: 'A table and seven white chairs.' },
-        { art: { key: 'mashup', items: ['table', { key: 'yellow_chair', count: 2 }] }, label: 'A table and two yellow chairs.' }
+        { art: 'tables_chairs', label: 'Tables and chairs. Tables and chairs.' },
+        { art: 'table_white_chairs', label: 'A table and seven white chairs.' },
+        { art: 'table_yellow_chairs', label: 'A table and two yellow chairs.' }
       ],
       script: 'Tap a table: "What\'s this?" Wait. "This is a table. A table and a chair. Tables and chairs. A table and seven white chairs. A table and two yellow chairs."',
       tpr: 'Tap the table; sit on the chair.',
@@ -647,7 +647,7 @@
       items: [
         { art: { key: 'mashup', items: ['coffee_table', { key: 'white_cup', count: 2 }, 'flower_yellow'] }, label: "What's on the coffee table? Two white cups and yellow flowers. Two white cups and yellow flowers are on the table." },
         { art: { key: 'mashup', items: ['coffee_table', { key: 'cup_of_coffee', count: 2 }, 'food', { key: 'flower', count: 4 }] }, label: 'What are on these coffee tables? Two cups of coffee, and food, and flowers.' },
-        { art: { key: 'mashup', items: ['guy', 'boat'] }, label: 'This guy is in a small red boat on the water. This guy is in a small red boat on the water.' },
+        { art: { key: 'mashup', items: ['guy', 'red_boat'] }, label: 'This guy is in a small red boat on the water. This guy is in a small red boat on the water.' },
         { art: { key: 'mashup', items: ['girl', 'phone', 'yellow_chair'] }, label: 'This girl is on the phone, in a yellow chair.' }
       ],
       script: 'Ask: "What\'s on the coffee table?" Wait. "Two white cups and yellow flowers." Then: "This guy is in a small red boat on the water. This girl is on the phone, in a yellow chair."',

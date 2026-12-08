@@ -271,7 +271,7 @@
         { art: { key: 'mashup', items: ['people', 'lots_clothes'] }, label: 'A lot of clothes. A lot of clothes, and a lot of people.' },
         { art: { key: 'mashup', items: ['woman', 'girl', 'ball_pit'] }, label: 'A woman and a girl, and a lot of balls.' },
         { art: { key: 'mashup', items: ['girl', 'lots_books'] }, label: 'This girl has a lot of books. This girl has a lot of books.' },
-        { art: { key: 'mashup', items: ['person', { key: 'starfish', count: 6 }] }, label: 'One person, and a lot of starfish. One person and a lot of starfish.' }
+        { art: { key: 'mashup', items: ['person', 'lots_starfish'] }, label: 'One person, and a lot of starfish. One person and a lot of starfish.' }
       ],
       script: 'Point to each picture and say it twice: "A few clothes. A lot of clothes, and a lot of people. A woman and a girl, and a lot of balls. This girl has a lot of books. One person, and a lot of starfish."',
       tpr: 'Wide arms for every "a lot".',
@@ -333,7 +333,7 @@
       items: [
         { art: 'turtle', label: "I'm a turtle! I'm a turtle!", as: 'a happy cartoon turtle' },
         { art: { key: 'turtle', count: 2 }, label: 'We are turtles.', as: 'two happy cartoon turtles' },
-        { art: { key: 'turtle', count: 3 }, label: "We're turtles! We're turtles!", as: 'three happy cartoon turtles' }
+        { art: 'lots_baby_turtles', label: "We're turtles! We're turtles!", as: 'three happy cartoon turtles' }
       ],
       script: 'Speak for the turtles, in a funny voice: "I\'m a turtle! I\'m a turtle!" Then for two: "We are turtles." Then: "We\'re turtles! We\'re turtles!"',
       tpr: 'Thumb to chest for I; circle for we.',

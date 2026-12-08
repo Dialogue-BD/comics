@@ -167,7 +167,7 @@
       beat: 'Little kids',
       items: [
         { art: 'kids', label: 'These are little kids. Little kids.' },
-        { art: { key: 'kid', count: 6 }, label: 'How many little kids? One, two, three, four, five, six. Six little kids. Six little kids.' }
+        { art: 'six_little_kids', label: 'How many little kids? One, two, three, four, five, six. Six little kids. Six little kids.' }
       ],
       script: '"These are little kids. Little kids." Ask: "How many little kids?" Count together: "One, two, three, four, five, six. Six little kids."',
       tpr: 'Pat a small head.',
@@ -409,7 +409,7 @@
         { art: { key: 'mashup', items: ['book_red_old', 'color_blue', 'color_black'] }, label: 'This book is red, and this book is blue, and this book is black. Red, blue, black.' },
         { art: { key: 'mashup', items: ['blue_bird', 'red_bird'] }, label: 'A blue bird and a red bird. A blue bird and a red bird.' },
         { art: { key: 'mashup', items: ['blue_bird', 'hummingbird'] }, label: 'A small blue bird and a big blue bird. A small blue bird and a big blue bird.' },
-        { art: { key: 'mashup', items: ['book', 'book_6'] }, label: 'A little blue book and a large blue book. A little blue book or a small blue book, and a large blue book or a big blue book.' }
+        { art: 'blue_books', label: 'A little blue book and a large blue book. A little blue book or a small blue book, and a large blue book or a big blue book.' }
       ],
       script: 'Hold up three books: "This book is red, and this book is blue, and this book is black." Then: "A blue bird and a red bird. A small blue bird and a big blue bird. A little blue book and a large blue book."',
       tpr: 'Point to each color.',
@@ -419,10 +419,10 @@
       type: 'intro',
       beat: 'Blue cups and red cups',
       items: [
-        { art: 'glass', label: 'This is a blue glass. A blue glass. A blue glass.' },
-        { art: { key: 'mashup', items: ['cup', 'cup'] }, label: 'These are blue cups, and these are red cups. Blue cups and red cups.' },
-        { art: 'teacup', label: 'This is a small blue cup. A little blue cup.' },
-        { art: 'book_red_old', label: 'This is an old blue book. An old blue book.' },
+        { art: 'blue_glass', label: 'This is a blue glass. A blue glass. A blue glass.' },
+        { art: 'blue_red_cups', label: 'These are blue cups, and these are red cups. Blue cups and red cups.' },
+        { art: 'small_blue_cup', label: 'This is a small blue cup. A little blue cup.' },
+        { art: 'old_blue_book', label: 'This is an old blue book. An old blue book.' },
         { art: 'book_red_old', label: 'This is a big red book. A big red book.' }
       ],
       script: '"This is a blue glass. These are blue cups, and these are red cups. This is a small blue cup. This is an old blue book. This is a big red book."',
@@ -434,9 +434,9 @@
       beat: 'Black things · red clothes',
       items: [
         { art: { key: 'mashup', items: ['phone', 'cat_black', 'color_black'] }, label: 'Black things. Black things.' },
-        { art: 'clothes_men', label: 'Black clothes.' },
+        { art: 'black_clothes', label: 'Black clothes.' },
         { art: 'jeans', label: 'Blue clothes.' },
-        { art: 'clothes_women', label: 'Red clothes.' },
+        { art: 'red_clothes', label: 'Red clothes.' },
         { art: { key: 'mashup', items: ['ball_red_big', 'car_red', 'color_red'] }, label: 'Red things.' }
       ],
       script: '"Black things. Black clothes. Blue clothes. Red clothes. Red things."',
@@ -447,12 +447,12 @@
       type: 'intro',
       beat: 'A red boathouse and blue water',
       items: [
-        { art: 'computer', label: 'A black computer.' },
+        { art: 'black_laptop', label: 'A black computer.' },
         { art: 'red_bird', label: 'A red bird.' },
-        { art: 'houseboat', label: 'A blue houseboat.' },
-        { art: 'boathouse', label: 'A red boathouse and blue water.' },
-        { art: { key: 'mashup', items: ['girl', 'horse'] }, label: 'This girl has a black horse. This girl has a black horse.' },
-        { art: 'dog_big', label: 'A big black dog. A big black dog.' }
+        { art: 'blue_houseboat', label: 'A blue houseboat.' },
+        { art: 'red_boathouse', label: 'A red boathouse and blue water.' },
+        { art: { key: 'mashup', items: ['girl', 'black_horse'] }, label: 'This girl has a black horse. This girl has a black horse.' },
+        { art: 'big_black_dog', label: 'A big black dog. A big black dog.' }
       ],
       script: '"A black computer. A red bird. A blue houseboat. A red boathouse and blue water. This girl has a black horse. A big black dog."',
       tpr: 'Point to the color.',
@@ -463,10 +463,10 @@
       beat: 'An old red car',
       items: [
         { art: 'car_old', label: 'An old red car.' },
-        { art: 'birdhouse', label: 'A little red birdhouse.' },
+        { art: 'red_birdhouse', label: 'A little red birdhouse.' },
         { art: 'cat_black', label: 'A black cat.' },
         { art: 'bike', label: 'A new blue bike.' },
-        { art: 'book', label: 'A black book.' },
+        { art: 'black_book', label: 'A black book.' },
         { art: { key: 'mashup', items: ['boy', 'ball_pit'] }, label: 'This boy has lots of blue balls. This boy has lots of little blue balls.' }
       ],
       script: '"An old red car. A little red birdhouse. A black cat. A new blue bike. A black book. This boy has lots of little blue balls."',
@@ -491,11 +491,11 @@
       beat: 'This boy has a blue plane',
       items: [
         { art: { key: 'mashup', items: ['boy', 'airplane'] }, label: 'This boy has a blue plane.' },
-        { art: { key: 'mashup', items: ['girl', 'airplane'] }, label: 'This girl has a red plane.' },
-        { art: 'car_new', label: 'A new black car.' },
+        { art: { key: 'mashup', items: ['girl', 'red_toy_plane'] }, label: 'This girl has a red plane.' },
+        { art: 'black_car', label: 'A new black car.' },
         { art: 'starfish', label: 'A red starfish.' },
-        { art: { key: 'mashup', items: ['boy', 'glasses'] }, label: 'This kid has big blue glasses.' },
-        { art: { key: 'mashup', items: ['boy', 'bike'] }, label: 'A big kid and a little red bike.' }
+        { art: { key: 'mashup', items: ['boy', 'blue_glasses'] }, label: 'This kid has big blue glasses.' },
+        { art: { key: 'mashup', items: ['boy', 'red_bike_small'] }, label: 'A big kid and a little red bike.' }
       ],
       script: '"This boy has a blue plane. This girl has a red plane. A new black car. A red starfish. This kid has big blue glasses. A big kid and a little red bike."',
       tpr: 'Fly a plane.',
@@ -581,11 +581,11 @@
       type: 'intro',
       beat: 'I have a blue boat',
       items: [
-        { art: { key: 'mashup', items: ['woman', 'clothes_women'] }, label: 'This woman has red clothes. This woman has red clothes.' },
-        { art: { key: 'mashup', items: ['woman', 'clothes_women'] }, label: 'This girl has red and black clothes.' },
-        { art: 'boat', label: 'I have a blue boat. I have a blue boat.' },
+        { art: { key: 'mashup', items: ['woman', 'red_clothes'] }, label: 'This woman has red clothes. This woman has red clothes.' },
+        { art: 'girl_red_black_clothes', label: 'This girl has red and black clothes.' },
+        { art: 'blue_boat', label: 'I have a blue boat. I have a blue boat.' },
         { art: { key: 'mashup', items: ['sam', 'car_old'] }, label: 'Hmm. I have an old blue car. I have an old blue car.', voice: 'sam' },
-        { art: 'cup_of_coffee', label: 'A red cup of coffee.' }
+        { art: 'red_coffee_cup', label: 'A red cup of coffee.' }
       ],
       script: '"This woman has red clothes. This girl has red and black clothes." Relax: "I have a blue boat." Scratch your head: "Hmm. I have an old blue car." Then: "A red cup of coffee."',
       tpr: 'Feet up on a boat; scratch your head.',
@@ -596,11 +596,11 @@
       beat: "We're small and red",
       items: [
         { art: { key: 'fish', count: 2 }, label: "Two small red fish. We're small and red.", as: 'two little goldfish' },
-        { art: 'star', label: 'One blue star.' },
-        { art: { key: 'mashup', items: ['boy', 'glasses'] }, label: 'I have red glasses! I have red glasses! I have red glasses, Mom!', as: 'a giggling little boy' },
-        { art: { key: 'mashup', items: ['lily', 'teacup', 'cup'] }, label: 'Lily has two cups. One is small, and one is big and blue.' },
+        { art: 'blue_star', label: 'One blue star.' },
+        { art: { key: 'mashup', items: ['boy', 'red_glasses'] }, label: 'I have red glasses! I have red glasses! I have red glasses, Mom!', as: 'a giggling little boy' },
+        { art: { key: 'mashup', items: ['lily', 'teacup', 'big_blue_cup'] }, label: 'Lily has two cups. One is small, and one is big and blue.' },
         { art: { key: 'mashup', items: ['lily', 'lots_cups'] }, label: 'Lily has lots of big red cups. Lily has lots of big red cups.' },
-        { art: { key: 'airplane', count: 2 }, label: 'Two planes. This one is red, and this one is blue.' }
+        { art: 'red_blue_toy_planes', label: 'Two planes. This one is red, and this one is blue.' }
       ],
       script: 'Speak for the fish: "We\'re small and red." Then: "One blue star." Speak for the giggling boy: "I have red glasses, Mom!" Then: "Lily has two cups. One is small, and one is big and blue. Lily has lots of big red cups. Two planes. This one is red, and this one is blue."',
       tpr: 'Swim; put on glasses.',
@@ -611,7 +611,7 @@
       beat: "I'm a black cat",
       items: [
         { art: 'cat_black', label: "I'm a black cat.", as: 'a cartoon black cat' },
-        { art: 'fish', label: "I'm a blue fish. Hi! I'm a blue fish.", as: 'a cartoon blue fish' },
+        { art: 'blue_fish', label: "I'm a blue fish. Hi! I'm a blue fish.", as: 'a cartoon blue fish' },
         { art: 'fish', label: "Hi! I'm a red fish.", as: 'a cartoon red fish' },
         { art: 'red_bird', label: "Hello! I'm a red bird!", as: 'a cartoon red bird' },
         { art: 'cat_black', label: "Hi! I'm a little black cat.", as: 'a tiny cartoon black cat' }
@@ -626,7 +626,7 @@
       items: [
         { art: 'color_blue', label: "I'm blue!", as: 'a fluffy blue monster' },
         { art: 'color_red', label: "I'm red!", as: 'a fluffy red monster' },
-        { art: 'chicken', label: "I'm a blue, red and black bird.", as: 'a funny cartoon turkey' },
+        { art: 'colorful_bird', label: "I'm a blue, red and black bird.", as: 'a funny cartoon turkey' },
         { art: 'rosa', label: "I'm old! I'm old!", as: 'an older woman' },
         { art: 'baby', label: "I'm not old! I'm not old!", as: 'a happy baby' }
       ],
@@ -672,7 +672,7 @@
         { art: 'elephant', label: 'big animal' },
         { art: 'mouse', label: 'small animal' },
         { art: 'old_red_plane', label: 'little old red airplane' },
-        { art: 'houseboat', label: 'blue houseboat' }
+        { art: 'blue_houseboat', label: 'blue houseboat' }
       ],
       script: '"Where\'s the red bird? Where\'s the blue bird? Where\'s the black cat? Where\'s the old car? Where\'s the new car? Where\'s the little old red airplane?"',
       tpr: 'Students point.',

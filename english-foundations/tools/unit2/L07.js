@@ -174,7 +174,7 @@
       type: 'contrast',
       beat: 'A cup · a glass',
       panels: [
-        { art: { key: 'cup', count: 2 }, cue: 'cup', label: 'This is a cup, and this is a cup.' },
+        { art: { key: 'mashup', items: ['cup', 'white_cup'] }, cue: 'cup', label: 'This is a cup, and this is a cup.' },
         { art: 'glass', cue: 'glass', label: 'And this is a glass. This is a glass.' }
       ],
       script: 'Hold up two cups: "This is a cup, and this is a cup." Then a glass: "And this is a glass. This is a glass."',
@@ -374,7 +374,7 @@
         { art: 'iced_coffee', label: 'Drink.' },
         { art: { key: 'mashup', items: ['elephant', 'zebra'] }, label: 'Animals.' },
         { art: { key: 'mashup', items: ['camera', 'sunglasses', 'phone'] }, label: 'Things.' },
-        { art: { key: 'movie', count: 3 }, label: 'Movies. Movies.' },
+        { art: 'movie', label: 'Movies. Movies.' },
         { art: { key: 'mashup', items: ['glasses', 'sunglasses', 'reading_glasses'] }, label: 'Lots of glasses. Lots of glasses.' }
       ],
       script: 'Review: "Cup of coffee. Drink. Animals. Things. Movies. Lots of glasses."',
@@ -399,7 +399,7 @@
       beat: 'We drink coffee',
       items: [
         { art: { key: 'mashup', items: ['man', 'cup_of_coffee'] }, label: 'I drink coffee. I drink coffee.', as: 'a friendly older man' },
-        { art: { key: 'mashup', items: ['couple', { key: 'cup_of_coffee', count: 2 }] }, label: 'We drink coffee. We drink coffee.', as: 'a friendly older woman' }
+        { art: { key: 'mashup', items: ['couple', 'two_coffees'] }, label: 'We drink coffee. We drink coffee.', as: 'a friendly older woman' }
       ],
       script: 'Speak for each: "I drink coffee. I drink coffee." Clink two mugs: "We drink coffee. We drink coffee."',
       tpr: 'Clink cups with a partner.',
@@ -480,7 +480,7 @@
       beat: "We're mermaids!",
       items: [
         { art: 'mermaid', label: "What am I? I'm a mermaid! I'm a mermaid!", as: 'a cheerful cartoon mermaid' },
-        { art: { key: 'mermaid', count: 3 }, label: "We're mermaids! We're mermaids!", as: 'a cheerful cartoon mermaid' }
+        { art: 'mermaids_group', label: "We're mermaids! We're mermaids!", as: 'a cheerful cartoon mermaid' }
       ],
       script: 'Speak for each: "What am I? I\'m a mermaid! I\'m a mermaid!" Then: "We\'re mermaids! We\'re mermaids!"',
       tpr: 'Swim with a tail.',
