@@ -197,6 +197,25 @@
     return line;
   }
 
+
+  // Show beat idx on the current TPR word-by-word deck (no-op if the slide has none).
+  function setTprBeat(idx) {
+    if (typeof document === 'undefined' || !document.querySelectorAll) return;
+    document.querySelectorAll('.tpr-beat').forEach(el => {
+      const on = Number(el.dataset.beat) === idx;
+      if (on && !el.classList.contains('is-active')) {
+        el.classList.remove('is-active');
+        void el.offsetWidth; // restart the motion animation
+      }
+      el.classList.toggle('is-active', on);
+    });
+    document.querySelectorAll('.tpr-beat-chip').forEach(el => {
+      const n = Number(el.dataset.beat);
+      el.classList.toggle('is-active', n === idx);
+      el.classList.toggle('is-done', n < idx);
+    });
+  }
+
   EFZ.FORM = { renderFormPair, renderEmphLine, contractionSplit, formWords };
 
   function renderSlide(slide, lesson, state, callbacks) {
@@ -443,7 +462,44 @@
     } else if (slide.type === 'tpr') {
       const wrap = h('div', 'tpr-stage');
       const visual = h('div', 'tpr-visual');
-      visual.appendChild(makeArt(slide.art || 'hand'));
+      if (Array.isArray(slide.beats) && slide.beats.length) {
+        // Word-by-word gesture pictures (e.g. No / Yes): the coach moves the active beat in time
+        // with its audio via EFZ.RENDER.setTprBeat(); tapping steps through them by hand.
+        visual.classList.add('has-beats');
+        const deck = h('div', 'tpr-beats');
+        slide.beats.forEach((b, bi) => {
+          const card = h('div', 'tpr-beat' + (bi === 0 ? ' is-active' : '') + (b.motion ? ` motion-${b.motion}` : ''));
+          card.dataset.beat = String(bi);
+          card.dataset.word = String(b.word || '').toLowerCase();
+          if (b.symbol) {
+            card.appendChild(h('div', `tpr-symbol tpr-symbol-${b.symbol}`, b.symbol === 'check' ? '✓' : '✕'));
+          } else if (b.art) {
+            const artBox = h('div', 'tpr-beat-art');
+            artBox.appendChild(makeArt(b.art, { noSoundBtn: true, noZoomBtn: true }));
+            card.appendChild(artBox);
+          }
+          card.appendChild(h('div', 'tpr-beat-word', b.word || ''));
+          if (b.how) card.appendChild(h('div', 'tpr-beat-how', b.how));
+          deck.appendChild(card);
+        });
+        visual.appendChild(deck);
+        const strip = h('div', 'tpr-beat-strip');
+        slide.beats.forEach((b, bi) => {
+          const chip = h('button', 'tpr-beat-chip' + (bi === 0 ? ' is-active' : ''), b.word || '');
+          chip.type = 'button';
+          chip.dataset.beat = String(bi);
+          chip.dataset.word = String(b.word || '').toLowerCase();
+          chip.addEventListener('click', ev => { ev.stopPropagation(); setTprBeat(bi); });
+          strip.appendChild(chip);
+        });
+        visual.appendChild(strip);
+        deck.addEventListener('click', () => {
+          const cur = Number((deck.querySelector('.tpr-beat.is-active') || {}).dataset?.beat || 0);
+          setTprBeat((cur + 1) % slide.beats.length);
+        });
+      } else {
+        visual.appendChild(makeArt(slide.art || 'hand'));
+      }
       wrap.appendChild(visual);
       const card = h('div', 'tpr-card');
       if (showCaptions) {
@@ -454,7 +510,11 @@
         }
       } else {
         card.appendChild(h('span', 'tpr-pill', state.appMode === 'student' ? '👀 Watch & Try Along!' : '👀 Look & Act!'));
-        card.appendChild(h('div', 'tpr-visual-cue', '👆  ✋  😊'));
+        if (Array.isArray(slide.beats) && slide.beats.length) {
+          card.appendChild(h('div', 'tpr-visual-cue tpr-beat-cue', '👍 ✅   ·   👎 ❌'));
+        } else {
+          card.appendChild(h('div', 'tpr-visual-cue', '👆  ✋  😊'));
+        }
       }
       wrap.appendChild(card);
       body.appendChild(wrap);
@@ -719,6 +779,7 @@
     interp,
     renderSlide,
     patchSlideState,
-    renderCompletionCard
+    renderCompletionCard,
+    setTprBeat
   };
 })(window);

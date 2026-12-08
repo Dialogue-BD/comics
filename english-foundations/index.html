@@ -3712,6 +3712,70 @@ button.form-row:hover { border-color: rgba(240, 230, 205, 0.55); }
 .efz-photo-count .efz-mashup-tile { aspect-ratio: auto; height: 100%; min-height: 0; }
 .efz-photo-count .efz-mashup-tile .efz-photo { width: 100%; height: 100%; object-fit: cover; }
 
+/* ── Word-synced TPR beats (Yes / No gestures) ───────────────────────────── */
+.tpr-visual.has-beats { display: flex; flex-direction: column; gap: 12px; align-items: stretch; }
+.tpr-beats { position: relative; width: 100%; aspect-ratio: 4 / 3; cursor: pointer; }
+.tpr-beat {
+  position: absolute; inset: 0; border-radius: 18px; overflow: hidden;
+  background: #f4efe2; opacity: 0; transform: scale(.94); pointer-events: none;
+  transition: opacity .18s ease, transform .18s ease;
+  display: flex; align-items: center; justify-content: center;
+}
+.tpr-beat.is-active { opacity: 1; transform: none; }
+.tpr-beat-art, .tpr-beat-art .efz-photo-wrap, .tpr-beat-art img, .tpr-beat-art svg { width: 100%; height: 100%; }
+.tpr-beat-art img { object-fit: cover; }
+.tpr-beat-word {
+  position: absolute; left: 50%; bottom: 12%; transform: translateX(-50%);
+  font: 800 clamp(28px, 6vw, 64px)/1 var(--font-display, Georgia, serif);
+  padding: .12em .5em; border-radius: 999px; color: #fff;
+  box-shadow: 0 6px 18px rgba(0,0,0,.25);
+}
+.tpr-beat[data-word="no"] .tpr-beat-word { background: #D8473A; }
+.tpr-beat[data-word="yes"] .tpr-beat-word { background: #2E9B57; }
+.tpr-beat-how {
+  position: absolute; top: 10px; left: 10px; font-size: 14px; font-weight: 700;
+  padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,.85); color: #103D21;
+}
+.tpr-symbol { font-size: clamp(120px, 22vw, 240px); font-weight: 900; line-height: 1; margin-bottom: 14%; }
+.tpr-symbol-cross { color: #D8473A; }
+.tpr-symbol-check { color: #2E9B57; }
+.tpr-beat-strip { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.tpr-beat-chip {
+  border: 0; border-radius: 999px; padding: 6px 12px; font-weight: 800; font-size: 15px; cursor: pointer;
+  background: #ece6d6; color: #6b6555; transition: transform .15s ease, background .15s ease, color .15s ease;
+}
+.tpr-beat-chip[data-word="no"].is-done, .tpr-beat-chip[data-word="no"].is-active { background: #F5C9C3; color: #8E2318; }
+.tpr-beat-chip[data-word="yes"].is-done, .tpr-beat-chip[data-word="yes"].is-active { background: #BFE5CC; color: #17592F; }
+.tpr-beat-chip.is-active { transform: scale(1.18); box-shadow: 0 3px 10px rgba(0,0,0,.18); }
+.tpr-beat-chip[data-word="no"].is-active { background: #D8473A; color: #fff; }
+.tpr-beat-chip[data-word="yes"].is-active { background: #2E9B57; color: #fff; }
+
+/* the gesture itself moves: shake, wag, nod, pop, pump */
+.tpr-beat.is-active.motion-shake .tpr-beat-art { animation: tprShake .5s ease-in-out 2; }
+.tpr-beat.is-active.motion-wag .tpr-beat-art { animation: tprWag .45s ease-in-out 2; transform-origin: 50% 90%; }
+.tpr-beat.is-active.motion-nod .tpr-beat-art { animation: tprNod .45s ease-in-out 2; transform-origin: 50% 20%; }
+.tpr-beat.is-active.motion-pop .tpr-beat-art { animation: tprPop .45s cubic-bezier(.3,1.6,.5,1); }
+.tpr-beat.is-active.motion-pump .tpr-beat-art { animation: tprPump .35s ease-in-out 2; }
+.tpr-beat.is-active .tpr-symbol { animation: tprStamp .35s cubic-bezier(.3,1.6,.5,1); }
+.tpr-beat.is-active .tpr-beat-word { animation: tprWordPop .3s cubic-bezier(.3,1.6,.5,1); }
+@keyframes tprShake { 0%,100% { transform: translateX(0) } 25% { transform: translateX(-4%) rotate(-2deg) } 75% { transform: translateX(4%) rotate(2deg) } }
+@keyframes tprWag { 0%,100% { transform: rotate(0) } 25% { transform: rotate(-4deg) } 75% { transform: rotate(4deg) } }
+@keyframes tprNod { 0%,100% { transform: translateY(0) } 50% { transform: translateY(4%) rotate(1deg) } }
+@keyframes tprPop { 0% { transform: scale(.85) } 100% { transform: scale(1) } }
+@keyframes tprPump { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-4%) } }
+@keyframes tprStamp { 0% { transform: scale(1.8); opacity: 0 } 100% { transform: scale(1); opacity: 1 } }
+@keyframes tprWordPop { 0% { transform: translateX(-50%) scale(.6) } 100% { transform: translateX(-50%) scale(1) } }
+@media (prefers-reduced-motion: reduce) {
+  .tpr-beat.is-active .tpr-beat-art, .tpr-beat.is-active .tpr-symbol, .tpr-beat.is-active .tpr-beat-word { animation: none; }
+}
+.tpr-visual.has-beats { overflow: visible; padding: 0; background: transparent; box-shadow: none; }
+.tpr-visual.has-beats .tpr-beats { flex: 1 1 auto; min-height: 0; aspect-ratio: auto; }
+.tpr-beat-word { bottom: 5%; font-size: clamp(22px, 3.6vw, 44px); }
+.tpr-beat-strip { gap: 4px; }
+.tpr-beat-chip { padding: 5px 9px; font-size: 14px; }
+.tpr-beat-how { z-index: 2; }
+.tpr-beat-cue { font-size: 34px; letter-spacing: 2px; }
+
   </style>
 </head>
 <body>
@@ -5478,6 +5542,14 @@ window.EFZ.COACH_MANIFEST = {"v":"1796700238","voice":"voice_5g1u7g744vkm","mode
     girl_alt1: { src: 'media/photos/girl_alt1.webp', alt: 'Another young girl smiling', pos: '50% 30%' },
     boy_alt1: { src: 'media/photos/boy_alt1.webp', alt: 'Another young boy smiling', pos: '50% 30%' },
     boy_alt2: { src: 'media/photos/boy_alt2.webp', alt: 'A third young boy smiling', pos: '50% 30%' },
+    gesture_no_headshake: { src: 'media/photos/gesture_no_headshake.webp', alt: 'A man shaking his head no', pos: '50% 30%' },
+    gesture_no_finger: { src: 'media/photos/gesture_no_finger.webp', alt: 'A woman wagging her finger no', pos: '50% 30%' },
+    gesture_no_crossed_arms: { src: 'media/photos/gesture_no_crossed_arms.webp', alt: 'A person crossing their arms in an X for no', pos: '50% 35%' },
+    gesture_no_thumbs_down: { src: 'media/photos/gesture_no_thumbs_down.webp', alt: 'A thumbs down for no', pos: '50% 35%' },
+    gesture_yes_nod: { src: 'media/photos/gesture_yes_nod.webp', alt: 'A woman nodding yes', pos: '50% 30%' },
+    gesture_yes_thumbs_up: { src: 'media/photos/gesture_yes_thumbs_up.webp', alt: 'A thumbs up for yes', pos: '50% 35%' },
+    gesture_yes_ok: { src: 'media/photos/gesture_yes_ok.webp', alt: 'An OK hand sign for yes', pos: '50% 35%' },
+    gesture_yes_fist: { src: 'media/photos/gesture_yes_fist.webp', alt: 'A happy fist pump for yes', pos: '50% 35%' },
     empty_closet: { src: 'media/photos/empty_closet.webp', alt: 'An empty closet', pos: '50% 50%' }
   };
 
@@ -9333,6 +9405,25 @@ window.EFZ.COACH_MANIFEST = {"v":"1796700238","voice":"voice_5g1u7g744vkm","mode
     return line;
   }
 
+
+  // Show beat idx on the current TPR word-by-word deck (no-op if the slide has none).
+  function setTprBeat(idx) {
+    if (typeof document === 'undefined' || !document.querySelectorAll) return;
+    document.querySelectorAll('.tpr-beat').forEach(el => {
+      const on = Number(el.dataset.beat) === idx;
+      if (on && !el.classList.contains('is-active')) {
+        el.classList.remove('is-active');
+        void el.offsetWidth; // restart the motion animation
+      }
+      el.classList.toggle('is-active', on);
+    });
+    document.querySelectorAll('.tpr-beat-chip').forEach(el => {
+      const n = Number(el.dataset.beat);
+      el.classList.toggle('is-active', n === idx);
+      el.classList.toggle('is-done', n < idx);
+    });
+  }
+
   EFZ.FORM = { renderFormPair, renderEmphLine, contractionSplit, formWords };
 
   function renderSlide(slide, lesson, state, callbacks) {
@@ -9579,7 +9670,44 @@ window.EFZ.COACH_MANIFEST = {"v":"1796700238","voice":"voice_5g1u7g744vkm","mode
     } else if (slide.type === 'tpr') {
       const wrap = h('div', 'tpr-stage');
       const visual = h('div', 'tpr-visual');
-      visual.appendChild(makeArt(slide.art || 'hand'));
+      if (Array.isArray(slide.beats) && slide.beats.length) {
+        // Word-by-word gesture pictures (e.g. No / Yes): the coach moves the active beat in time
+        // with its audio via EFZ.RENDER.setTprBeat(); tapping steps through them by hand.
+        visual.classList.add('has-beats');
+        const deck = h('div', 'tpr-beats');
+        slide.beats.forEach((b, bi) => {
+          const card = h('div', 'tpr-beat' + (bi === 0 ? ' is-active' : '') + (b.motion ? ` motion-${b.motion}` : ''));
+          card.dataset.beat = String(bi);
+          card.dataset.word = String(b.word || '').toLowerCase();
+          if (b.symbol) {
+            card.appendChild(h('div', `tpr-symbol tpr-symbol-${b.symbol}`, b.symbol === 'check' ? '✓' : '✕'));
+          } else if (b.art) {
+            const artBox = h('div', 'tpr-beat-art');
+            artBox.appendChild(makeArt(b.art, { noSoundBtn: true, noZoomBtn: true }));
+            card.appendChild(artBox);
+          }
+          card.appendChild(h('div', 'tpr-beat-word', b.word || ''));
+          if (b.how) card.appendChild(h('div', 'tpr-beat-how', b.how));
+          deck.appendChild(card);
+        });
+        visual.appendChild(deck);
+        const strip = h('div', 'tpr-beat-strip');
+        slide.beats.forEach((b, bi) => {
+          const chip = h('button', 'tpr-beat-chip' + (bi === 0 ? ' is-active' : ''), b.word || '');
+          chip.type = 'button';
+          chip.dataset.beat = String(bi);
+          chip.dataset.word = String(b.word || '').toLowerCase();
+          chip.addEventListener('click', ev => { ev.stopPropagation(); setTprBeat(bi); });
+          strip.appendChild(chip);
+        });
+        visual.appendChild(strip);
+        deck.addEventListener('click', () => {
+          const cur = Number((deck.querySelector('.tpr-beat.is-active') || {}).dataset?.beat || 0);
+          setTprBeat((cur + 1) % slide.beats.length);
+        });
+      } else {
+        visual.appendChild(makeArt(slide.art || 'hand'));
+      }
       wrap.appendChild(visual);
       const card = h('div', 'tpr-card');
       if (showCaptions) {
@@ -9590,7 +9718,11 @@ window.EFZ.COACH_MANIFEST = {"v":"1796700238","voice":"voice_5g1u7g744vkm","mode
         }
       } else {
         card.appendChild(h('span', 'tpr-pill', state.appMode === 'student' ? '👀 Watch & Try Along!' : '👀 Look & Act!'));
-        card.appendChild(h('div', 'tpr-visual-cue', '👆  ✋  😊'));
+        if (Array.isArray(slide.beats) && slide.beats.length) {
+          card.appendChild(h('div', 'tpr-visual-cue tpr-beat-cue', '👍 ✅   ·   👎 ❌'));
+        } else {
+          card.appendChild(h('div', 'tpr-visual-cue', '👆  ✋  😊'));
+        }
       }
       wrap.appendChild(card);
       body.appendChild(wrap);
@@ -9855,7 +9987,8 @@ window.EFZ.COACH_MANIFEST = {"v":"1796700238","voice":"voice_5g1u7g744vkm","mode
     interp,
     renderSlide,
     patchSlideState,
-    renderCompletionCard
+    renderCompletionCard,
+    setTprBeat
   };
 })(window);
   </script>
@@ -10418,6 +10551,20 @@ window.EFZ.COACH_MANIFEST = {"v":"1796700238","voice":"voice_5g1u7g744vkm","mode
       art: 'hand',
       action: 'Nod for YES. Shake your head for NO.',
       say: 'No. No. No. Yes. Yes. Yes. No. No. Yes. Yes.',
+      // One picture per spoken word, switched in time with the coach's audio (word onsets are
+      // found in the clip itself, so a re-recording stays in sync).
+      beats: [
+        { word: 'No', art: 'gesture_no_headshake', motion: 'shake', how: 'shake your head' },
+        { word: 'No', art: 'gesture_no_finger', motion: 'wag', how: 'wag your finger' },
+        { word: 'No', symbol: 'cross', how: 'a red X' },
+        { word: 'Yes', art: 'gesture_yes_nod', motion: 'nod', how: 'nod your head' },
+        { word: 'Yes', art: 'gesture_yes_thumbs_up', motion: 'pop', how: 'thumbs up' },
+        { word: 'Yes', symbol: 'check', how: 'a green check' },
+        { word: 'No', art: 'gesture_no_crossed_arms', motion: 'pop', how: 'cross your arms' },
+        { word: 'No', art: 'gesture_no_thumbs_down', motion: 'pop', how: 'thumbs down' },
+        { word: 'Yes', art: 'gesture_yes_ok', motion: 'pop', how: 'OK sign' },
+        { word: 'Yes', art: 'gesture_yes_fist', motion: 'pump', how: 'fist pump' }
+      ],
       gesture: 'Thumbs up and nod for yes; wag a finger, shake your head, or cross your arms for no.',
       script: 'Do the gestures with big energy and let the class copy: "No. No. No. Yes. Yes. Yes. No. No. Yes. Yes."',
       tpr: 'Thumbs up for yes, crossed arms for no.',
@@ -18545,6 +18692,100 @@ window.EFZ.COACH_MANIFEST = {"v":"1796700238","voice":"voice_5g1u7g744vkm","mode
     });
   }
 
+  // ── Word-synced TPR beats ("No. No. No. Yes…") ─────────────────────────────
+  // Finds where each spoken word starts in the clip itself (energy envelope), so the pictures
+  // stay in sync even after the line is re-recorded. Falls back to even spacing.
+  const beatOnsetCache = Object.create(null);
+
+  function detectWordOnsets(url, wanted) {
+    if (beatOnsetCache[url]) return beatOnsetCache[url];
+    const AC = global.AudioContext || global.webkitAudioContext;
+    if (!AC || typeof global.fetch !== 'function') return Promise.resolve(null);
+    const job = global.fetch(url)
+      .then(r => r.arrayBuffer())
+      .then(buf => new Promise((resolve, reject) => {
+        const ctx = new AC();
+        let settled = false;
+        const done = audio => {
+          if (settled) return;
+          settled = true;
+          try { const c = ctx.close(); if (c && c.catch) c.catch(() => {}); } catch (_) { /* ignore */ }
+          resolve(audio);
+        };
+        const p = ctx.decodeAudioData(buf, done, reject);
+        if (p && typeof p.then === 'function') p.then(done, reject);
+      }))
+      .then(audio => {
+        const data = audio.getChannelData(0);
+        const hop = Math.max(1, Math.round(audio.sampleRate * 0.02));
+        const rms = [];
+        for (let i = 0; i + hop <= data.length; i += hop) {
+          let sum = 0;
+          for (let j = i; j < i + hop; j++) sum += data[j] * data[j];
+          rms.push(Math.sqrt(sum / hop));
+        }
+        const peak = rms.reduce((m, v) => Math.max(m, v), 0);
+        const thr = Math.max(0.02, peak * 0.15);
+        let segs = [];
+        let start = -1;
+        rms.forEach((v, i) => {
+          if (v > thr && start < 0) start = i;
+          if (v <= thr && start >= 0) { segs.push([start, i]); start = -1; }
+        });
+        if (start >= 0) segs.push([start, rms.length]);
+        segs = segs.filter(sg => (sg[1] - sg[0]) * 0.02 >= 0.06);
+        // Merge the closest gaps until there is one segment per word.
+        while (segs.length > wanted) {
+          let best = 1;
+          for (let i = 2; i < segs.length; i++) {
+            if (segs[i][0] - segs[i - 1][1] < segs[best][0] - segs[best - 1][1]) best = i;
+          }
+          segs[best - 1][1] = segs[best][1];
+          segs.splice(best, 1);
+        }
+        return segs.length === wanted ? segs.map(sg => sg[0] * 0.02) : null;
+      })
+      .catch(() => null);
+    beatOnsetCache[url] = job;
+    return job;
+  }
+
+  function setBeat(idx) {
+    if (EFZ.RENDER && typeof EFZ.RENDER.setTprBeat === 'function') EFZ.RENDER.setTprBeat(idx);
+  }
+
+  // Drive the beat deck from an <audio> element's clock until the clip ends or the run changes.
+  function syncBeatsToAudio(audioEl, url, beats, durHint, myRunId) {
+    const n = beats.length;
+    let onsets = null;
+    detectWordOnsets(url, n).then(t => { onsets = t; });
+    setBeat(0);
+    const raf = global.requestAnimationFrame || (fn => global.setTimeout(fn, 50));
+    const tick = () => {
+      if (myRunId !== runCounter || audioEl.ended || clipAudioEl !== audioEl) return;
+      const t = audioEl.currentTime || 0;
+      let idx = 0;
+      if (onsets) {
+        for (let i = 0; i < n; i++) if (t >= onsets[i] - 0.06) idx = i;
+      } else {
+        const d = (audioEl.duration && isFinite(audioEl.duration)) ? audioEl.duration : (durHint || n);
+        idx = Math.min(n - 1, Math.floor((t / d) * n));
+      }
+      setBeat(idx);
+      raf(tick);
+    };
+    raf(tick);
+  }
+
+  // No studio audio (speech fallback / sound off): step the beats on an even clock.
+  function syncBeatsToClock(beats, totalMs, myRunId) {
+    const n = beats.length;
+    setBeat(0);
+    for (let i = 1; i < n; i++) {
+      addTimer(() => { if (myRunId === runCounter) setBeat(i); }, Math.round((totalMs / n) * i));
+    }
+  }
+
   function speakClip(clipId, fallbackText, myRunId, opts) {
     const o = opts || {};
     if (myRunId !== runCounter) return Promise.resolve(false);
@@ -18663,6 +18904,9 @@ window.EFZ.COACH_MANIFEST = {"v":"1796700238","voice":"voice_5g1u7g744vkm","mode
           }
         };
         applyAudioPitchAndRate(audioEl, o.rate || coachState.speed || 0.88);
+        if (typeof o.onAudio === 'function') {
+          try { o.onAudio(audioEl, srcUrl); } catch (_) { /* ignore */ }
+        }
         const p = audioEl.play();
         if (p && typeof p.then === 'function') {
           p.then(() => {
@@ -19179,7 +19423,24 @@ window.EFZ.COACH_MANIFEST = {"v":"1796700238","voice":"voice_5g1u7g744vkm","mode
       ? phrases.join(' ')
       : normalizeForSpeech(interp(slide.action || slide.say || slide.label || '', STUDENT_PROFILE));
     if (fullText) {
-      await speakClip(slideClipId(lesson, currentSlideIdx, 'main'), fullText, myRunId);
+      const beats = Array.isArray(slide.beats) && slide.beats.length ? slide.beats : null;
+      let gotAudio = false;
+      const clipId = slideClipId(lesson, currentSlideIdx, 'main');
+      const resolvedClip = beats ? resolveStudioClip(clipId) : null;
+      const opts = beats ? {
+        onAudio: (audioEl, url) => {
+          gotAudio = true;
+          syncBeatsToAudio(audioEl, url, beats, resolvedClip && resolvedClip.dur, myRunId);
+        }
+      } : undefined;
+      if (beats) {
+        // If no studio clip starts within a moment, run the pictures on an even clock instead.
+        addTimer(() => {
+          if (!gotAudio && myRunId === runCounter) syncBeatsToClock(beats, beats.length * 1100, myRunId);
+        }, 400);
+      }
+      await speakClip(clipId, fullText, myRunId, opts);
+      if (beats && myRunId === runCounter) setBeat(beats.length - 1);
     }
     if (myRunId === runCounter) {
       coachState.readyToContinue = true;

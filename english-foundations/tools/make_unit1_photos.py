@@ -68,6 +68,17 @@ SPECS.update({
 })
 
 
+SPECS.update({
+  'gesture_no_headshake': ('A man shaking his head no', 'gemini', 'a friendly man in his thirties shaking his head to say no, slight motion blur on his head, eyebrows raised, plain light background, head and shoulders', '50% 30%'),
+  'gesture_no_finger': ('A woman wagging her finger no', 'gemini', 'a smiling woman wagging her raised index finger side to side to say no-no, playful expression, plain light background, waist-up', '50% 30%'),
+  'gesture_no_crossed_arms': ('A person crossing their arms in an X for no', 'gemini', 'a young man holding both forearms crossed in a big X shape in front of his chest to say no, serious but friendly face, plain light background, waist-up', '50% 35%'),
+  'gesture_no_thumbs_down': ('A thumbs down for no', 'gemini', 'a woman giving a clear thumbs down with one hand toward the camera, mildly disappointed face, plain light background, waist-up', '50% 35%'),
+  'gesture_yes_nod': ('A woman nodding yes', 'gemini', 'a smiling woman nodding her head yes, chin moving down, slight motion blur, plain light background, head and shoulders', '50% 30%'),
+  'gesture_yes_thumbs_up': ('A thumbs up for yes', 'gemini', 'a happy young man giving a big thumbs up toward the camera, plain light background, waist-up', '50% 35%'),
+  'gesture_yes_ok': ('An OK hand sign for yes', 'gemini', 'a smiling woman making an OK hand sign (thumb and index finger in a circle) toward the camera, plain light background, waist-up', '50% 35%'),
+  'gesture_yes_fist': ('A happy fist pump for yes', 'gemini', 'an excited teenage girl doing a happy fist pump to say yes, big smile, plain light background, waist-up', '50% 35%'),
+})
+
 def load_key():
     k = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
     if not k and (Path.home() / ".gemini_key").exists():

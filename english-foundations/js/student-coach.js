@@ -550,6 +550,100 @@
     });
   }
 
+  // ── Word-synced TPR beats ("No. No. No. Yes…") ─────────────────────────────
+  // Finds where each spoken word starts in the clip itself (energy envelope), so the pictures
+  // stay in sync even after the line is re-recorded. Falls back to even spacing.
+  const beatOnsetCache = Object.create(null);
+
+  function detectWordOnsets(url, wanted) {
+    if (beatOnsetCache[url]) return beatOnsetCache[url];
+    const AC = global.AudioContext || global.webkitAudioContext;
+    if (!AC || typeof global.fetch !== 'function') return Promise.resolve(null);
+    const job = global.fetch(url)
+      .then(r => r.arrayBuffer())
+      .then(buf => new Promise((resolve, reject) => {
+        const ctx = new AC();
+        let settled = false;
+        const done = audio => {
+          if (settled) return;
+          settled = true;
+          try { const c = ctx.close(); if (c && c.catch) c.catch(() => {}); } catch (_) { /* ignore */ }
+          resolve(audio);
+        };
+        const p = ctx.decodeAudioData(buf, done, reject);
+        if (p && typeof p.then === 'function') p.then(done, reject);
+      }))
+      .then(audio => {
+        const data = audio.getChannelData(0);
+        const hop = Math.max(1, Math.round(audio.sampleRate * 0.02));
+        const rms = [];
+        for (let i = 0; i + hop <= data.length; i += hop) {
+          let sum = 0;
+          for (let j = i; j < i + hop; j++) sum += data[j] * data[j];
+          rms.push(Math.sqrt(sum / hop));
+        }
+        const peak = rms.reduce((m, v) => Math.max(m, v), 0);
+        const thr = Math.max(0.02, peak * 0.15);
+        let segs = [];
+        let start = -1;
+        rms.forEach((v, i) => {
+          if (v > thr && start < 0) start = i;
+          if (v <= thr && start >= 0) { segs.push([start, i]); start = -1; }
+        });
+        if (start >= 0) segs.push([start, rms.length]);
+        segs = segs.filter(sg => (sg[1] - sg[0]) * 0.02 >= 0.06);
+        // Merge the closest gaps until there is one segment per word.
+        while (segs.length > wanted) {
+          let best = 1;
+          for (let i = 2; i < segs.length; i++) {
+            if (segs[i][0] - segs[i - 1][1] < segs[best][0] - segs[best - 1][1]) best = i;
+          }
+          segs[best - 1][1] = segs[best][1];
+          segs.splice(best, 1);
+        }
+        return segs.length === wanted ? segs.map(sg => sg[0] * 0.02) : null;
+      })
+      .catch(() => null);
+    beatOnsetCache[url] = job;
+    return job;
+  }
+
+  function setBeat(idx) {
+    if (EFZ.RENDER && typeof EFZ.RENDER.setTprBeat === 'function') EFZ.RENDER.setTprBeat(idx);
+  }
+
+  // Drive the beat deck from an <audio> element's clock until the clip ends or the run changes.
+  function syncBeatsToAudio(audioEl, url, beats, durHint, myRunId) {
+    const n = beats.length;
+    let onsets = null;
+    detectWordOnsets(url, n).then(t => { onsets = t; });
+    setBeat(0);
+    const raf = global.requestAnimationFrame || (fn => global.setTimeout(fn, 50));
+    const tick = () => {
+      if (myRunId !== runCounter || audioEl.ended || clipAudioEl !== audioEl) return;
+      const t = audioEl.currentTime || 0;
+      let idx = 0;
+      if (onsets) {
+        for (let i = 0; i < n; i++) if (t >= onsets[i] - 0.06) idx = i;
+      } else {
+        const d = (audioEl.duration && isFinite(audioEl.duration)) ? audioEl.duration : (durHint || n);
+        idx = Math.min(n - 1, Math.floor((t / d) * n));
+      }
+      setBeat(idx);
+      raf(tick);
+    };
+    raf(tick);
+  }
+
+  // No studio audio (speech fallback / sound off): step the beats on an even clock.
+  function syncBeatsToClock(beats, totalMs, myRunId) {
+    const n = beats.length;
+    setBeat(0);
+    for (let i = 1; i < n; i++) {
+      addTimer(() => { if (myRunId === runCounter) setBeat(i); }, Math.round((totalMs / n) * i));
+    }
+  }
+
   function speakClip(clipId, fallbackText, myRunId, opts) {
     const o = opts || {};
     if (myRunId !== runCounter) return Promise.resolve(false);
@@ -668,6 +762,9 @@
           }
         };
         applyAudioPitchAndRate(audioEl, o.rate || coachState.speed || 0.88);
+        if (typeof o.onAudio === 'function') {
+          try { o.onAudio(audioEl, srcUrl); } catch (_) { /* ignore */ }
+        }
         const p = audioEl.play();
         if (p && typeof p.then === 'function') {
           p.then(() => {
@@ -1184,7 +1281,24 @@
       ? phrases.join(' ')
       : normalizeForSpeech(interp(slide.action || slide.say || slide.label || '', STUDENT_PROFILE));
     if (fullText) {
-      await speakClip(slideClipId(lesson, currentSlideIdx, 'main'), fullText, myRunId);
+      const beats = Array.isArray(slide.beats) && slide.beats.length ? slide.beats : null;
+      let gotAudio = false;
+      const clipId = slideClipId(lesson, currentSlideIdx, 'main');
+      const resolvedClip = beats ? resolveStudioClip(clipId) : null;
+      const opts = beats ? {
+        onAudio: (audioEl, url) => {
+          gotAudio = true;
+          syncBeatsToAudio(audioEl, url, beats, resolvedClip && resolvedClip.dur, myRunId);
+        }
+      } : undefined;
+      if (beats) {
+        // If no studio clip starts within a moment, run the pictures on an even clock instead.
+        addTimer(() => {
+          if (!gotAudio && myRunId === runCounter) syncBeatsToClock(beats, beats.length * 1100, myRunId);
+        }, 400);
+      }
+      await speakClip(clipId, fullText, myRunId, opts);
+      if (beats && myRunId === runCounter) setBeat(beats.length - 1);
     }
     if (myRunId === runCounter) {
       coachState.readyToContinue = true;

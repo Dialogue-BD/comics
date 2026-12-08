@@ -555,6 +555,20 @@
       art: 'hand',
       action: 'Nod for YES. Shake your head for NO.',
       say: 'No. No. No. Yes. Yes. Yes. No. No. Yes. Yes.',
+      // One picture per spoken word, switched in time with the coach's audio (word onsets are
+      // found in the clip itself, so a re-recording stays in sync).
+      beats: [
+        { word: 'No', art: 'gesture_no_headshake', motion: 'shake', how: 'shake your head' },
+        { word: 'No', art: 'gesture_no_finger', motion: 'wag', how: 'wag your finger' },
+        { word: 'No', symbol: 'cross', how: 'a red X' },
+        { word: 'Yes', art: 'gesture_yes_nod', motion: 'nod', how: 'nod your head' },
+        { word: 'Yes', art: 'gesture_yes_thumbs_up', motion: 'pop', how: 'thumbs up' },
+        { word: 'Yes', symbol: 'check', how: 'a green check' },
+        { word: 'No', art: 'gesture_no_crossed_arms', motion: 'pop', how: 'cross your arms' },
+        { word: 'No', art: 'gesture_no_thumbs_down', motion: 'pop', how: 'thumbs down' },
+        { word: 'Yes', art: 'gesture_yes_ok', motion: 'pop', how: 'OK sign' },
+        { word: 'Yes', art: 'gesture_yes_fist', motion: 'pump', how: 'fist pump' }
+      ],
       gesture: 'Thumbs up and nod for yes; wag a finger, shake your head, or cross your arms for no.',
       script: 'Do the gestures with big energy and let the class copy: "No. No. No. Yes. Yes. Yes. No. No. Yes. Yes."',
       tpr: 'Thumbs up for yes, crossed arms for no.',

@@ -432,6 +432,14 @@
     girl_alt1: { src: 'media/photos/girl_alt1.webp', alt: 'Another young girl smiling', pos: '50% 30%' },
     boy_alt1: { src: 'media/photos/boy_alt1.webp', alt: 'Another young boy smiling', pos: '50% 30%' },
     boy_alt2: { src: 'media/photos/boy_alt2.webp', alt: 'A third young boy smiling', pos: '50% 30%' },
+    gesture_no_headshake: { src: 'media/photos/gesture_no_headshake.webp', alt: 'A man shaking his head no', pos: '50% 30%' },
+    gesture_no_finger: { src: 'media/photos/gesture_no_finger.webp', alt: 'A woman wagging her finger no', pos: '50% 30%' },
+    gesture_no_crossed_arms: { src: 'media/photos/gesture_no_crossed_arms.webp', alt: 'A person crossing their arms in an X for no', pos: '50% 35%' },
+    gesture_no_thumbs_down: { src: 'media/photos/gesture_no_thumbs_down.webp', alt: 'A thumbs down for no', pos: '50% 35%' },
+    gesture_yes_nod: { src: 'media/photos/gesture_yes_nod.webp', alt: 'A woman nodding yes', pos: '50% 30%' },
+    gesture_yes_thumbs_up: { src: 'media/photos/gesture_yes_thumbs_up.webp', alt: 'A thumbs up for yes', pos: '50% 35%' },
+    gesture_yes_ok: { src: 'media/photos/gesture_yes_ok.webp', alt: 'An OK hand sign for yes', pos: '50% 35%' },
+    gesture_yes_fist: { src: 'media/photos/gesture_yes_fist.webp', alt: 'A happy fist pump for yes', pos: '50% 35%' },
     empty_closet: { src: 'media/photos/empty_closet.webp', alt: 'An empty closet', pos: '50% 50%' }
   };
 

@@ -3697,3 +3697,67 @@ button.form-row:hover { border-color: rgba(240, 230, 205, 0.55); }
 .efz-photo-count .efz-mashup-grid { gap: 4px; align-items: stretch; align-content: stretch; }
 .efz-photo-count .efz-mashup-tile { aspect-ratio: auto; height: 100%; min-height: 0; }
 .efz-photo-count .efz-mashup-tile .efz-photo { width: 100%; height: 100%; object-fit: cover; }
+
+/* ── Word-synced TPR beats (Yes / No gestures) ───────────────────────────── */
+.tpr-visual.has-beats { display: flex; flex-direction: column; gap: 12px; align-items: stretch; }
+.tpr-beats { position: relative; width: 100%; aspect-ratio: 4 / 3; cursor: pointer; }
+.tpr-beat {
+  position: absolute; inset: 0; border-radius: 18px; overflow: hidden;
+  background: #f4efe2; opacity: 0; transform: scale(.94); pointer-events: none;
+  transition: opacity .18s ease, transform .18s ease;
+  display: flex; align-items: center; justify-content: center;
+}
+.tpr-beat.is-active { opacity: 1; transform: none; }
+.tpr-beat-art, .tpr-beat-art .efz-photo-wrap, .tpr-beat-art img, .tpr-beat-art svg { width: 100%; height: 100%; }
+.tpr-beat-art img { object-fit: cover; }
+.tpr-beat-word {
+  position: absolute; left: 50%; bottom: 12%; transform: translateX(-50%);
+  font: 800 clamp(28px, 6vw, 64px)/1 var(--font-display, Georgia, serif);
+  padding: .12em .5em; border-radius: 999px; color: #fff;
+  box-shadow: 0 6px 18px rgba(0,0,0,.25);
+}
+.tpr-beat[data-word="no"] .tpr-beat-word { background: #D8473A; }
+.tpr-beat[data-word="yes"] .tpr-beat-word { background: #2E9B57; }
+.tpr-beat-how {
+  position: absolute; top: 10px; left: 10px; font-size: 14px; font-weight: 700;
+  padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,.85); color: #103D21;
+}
+.tpr-symbol { font-size: clamp(120px, 22vw, 240px); font-weight: 900; line-height: 1; margin-bottom: 14%; }
+.tpr-symbol-cross { color: #D8473A; }
+.tpr-symbol-check { color: #2E9B57; }
+.tpr-beat-strip { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.tpr-beat-chip {
+  border: 0; border-radius: 999px; padding: 6px 12px; font-weight: 800; font-size: 15px; cursor: pointer;
+  background: #ece6d6; color: #6b6555; transition: transform .15s ease, background .15s ease, color .15s ease;
+}
+.tpr-beat-chip[data-word="no"].is-done, .tpr-beat-chip[data-word="no"].is-active { background: #F5C9C3; color: #8E2318; }
+.tpr-beat-chip[data-word="yes"].is-done, .tpr-beat-chip[data-word="yes"].is-active { background: #BFE5CC; color: #17592F; }
+.tpr-beat-chip.is-active { transform: scale(1.18); box-shadow: 0 3px 10px rgba(0,0,0,.18); }
+.tpr-beat-chip[data-word="no"].is-active { background: #D8473A; color: #fff; }
+.tpr-beat-chip[data-word="yes"].is-active { background: #2E9B57; color: #fff; }
+
+/* the gesture itself moves: shake, wag, nod, pop, pump */
+.tpr-beat.is-active.motion-shake .tpr-beat-art { animation: tprShake .5s ease-in-out 2; }
+.tpr-beat.is-active.motion-wag .tpr-beat-art { animation: tprWag .45s ease-in-out 2; transform-origin: 50% 90%; }
+.tpr-beat.is-active.motion-nod .tpr-beat-art { animation: tprNod .45s ease-in-out 2; transform-origin: 50% 20%; }
+.tpr-beat.is-active.motion-pop .tpr-beat-art { animation: tprPop .45s cubic-bezier(.3,1.6,.5,1); }
+.tpr-beat.is-active.motion-pump .tpr-beat-art { animation: tprPump .35s ease-in-out 2; }
+.tpr-beat.is-active .tpr-symbol { animation: tprStamp .35s cubic-bezier(.3,1.6,.5,1); }
+.tpr-beat.is-active .tpr-beat-word { animation: tprWordPop .3s cubic-bezier(.3,1.6,.5,1); }
+@keyframes tprShake { 0%,100% { transform: translateX(0) } 25% { transform: translateX(-4%) rotate(-2deg) } 75% { transform: translateX(4%) rotate(2deg) } }
+@keyframes tprWag { 0%,100% { transform: rotate(0) } 25% { transform: rotate(-4deg) } 75% { transform: rotate(4deg) } }
+@keyframes tprNod { 0%,100% { transform: translateY(0) } 50% { transform: translateY(4%) rotate(1deg) } }
+@keyframes tprPop { 0% { transform: scale(.85) } 100% { transform: scale(1) } }
+@keyframes tprPump { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-4%) } }
+@keyframes tprStamp { 0% { transform: scale(1.8); opacity: 0 } 100% { transform: scale(1); opacity: 1 } }
+@keyframes tprWordPop { 0% { transform: translateX(-50%) scale(.6) } 100% { transform: translateX(-50%) scale(1) } }
+@media (prefers-reduced-motion: reduce) {
+  .tpr-beat.is-active .tpr-beat-art, .tpr-beat.is-active .tpr-symbol, .tpr-beat.is-active .tpr-beat-word { animation: none; }
+}
+.tpr-visual.has-beats { overflow: visible; padding: 0; background: transparent; box-shadow: none; }
+.tpr-visual.has-beats .tpr-beats { flex: 1 1 auto; min-height: 0; aspect-ratio: auto; }
+.tpr-beat-word { bottom: 5%; font-size: clamp(22px, 3.6vw, 44px); }
+.tpr-beat-strip { gap: 4px; }
+.tpr-beat-chip { padding: 5px 9px; font-size: 14px; }
+.tpr-beat-how { z-index: 2; }
+.tpr-beat-cue { font-size: 34px; letter-spacing: 2px; }
