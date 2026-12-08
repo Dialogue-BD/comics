@@ -114,7 +114,7 @@ PLAIN = {
   'white_bird': ('A large white bird', G, 'a large white egret standing on rocks by water', '50% 50%'),
   'dog_bw': ('A black-and-white dog', G, 'a black-and-white border collie dog lying on grass', '50% 45%'),
   'magpie': ('A black-and-white bird', G, 'a black-and-white magpie bird perched on a branch', '50% 50%'),
-  'pinto_horse': ('A black-and-white horse', G, 'a black-and-white patched pinto horse standing in a paddock', '50% 50%'),
+  'pinto_horse': ('A black-and-white horse', G, 'a black-and-white patched horse standing in a paddock: jet-black patches on a pure white coat, no brown at all, black mane', '50% 50%'),
   'yellow_shoes': ('Yellow shoes', G, 'a pair of bright yellow children\'s shoes on a floor', '50% 50%'),
   'yellow_fish': ('A yellow fish', G, 'a bright yellow boxfish swimming in a blue aquarium', '50% 50%'),
   'yellow_ball': ('A yellow ball', G, 'a bright yellow ball on green grass', '50% 50%'),
