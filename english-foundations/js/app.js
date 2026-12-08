@@ -367,6 +367,7 @@
 
   // ── Hub Rendering ─────────────────────────────────────────────────────────
   function renderCastStrip() {
+    if (!els.castStrip) return; // Tim (Dec 8): the cast isn't shown on the course page
     els.castStrip.innerHTML = '';
     EFZ.CAST.forEach(c => {
       const pill = document.createElement('div');

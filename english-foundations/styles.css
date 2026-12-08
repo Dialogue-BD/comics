@@ -1700,12 +1700,12 @@ body.is-stage-mode .stage-blackout-overlay {
   height: 100%;
   align-content: center;
   align-items: center;
+  justify-content: center;
 }
 .efz-mashup-tile {
   aspect-ratio: 4 / 3;
   width: 100%;
   height: auto;
-  max-height: 100%;
   border-radius: var(--r-sm);
   overflow: hidden;
   border: 1px solid var(--rule-strong);
@@ -3693,10 +3693,8 @@ button.form-row:hover { border-color: rgba(240, 230, 205, 0.55); }
 .form-tok .tk-b { color: #8EC9FF; font-weight: 700; }
 .form-to .tk-suffix { display: inline-block; animation: formPop 0.5s ease both; animation-delay: calc(var(--form-delay, 0.4s) + 0.5s); }
 
-/* Counting photos ("two men", "three eggs"): N photos fill the frame as tall strips */
-.efz-photo-count .efz-mashup-grid { gap: 4px; align-items: stretch; align-content: stretch; }
-.efz-photo-count .efz-mashup-tile { aspect-ratio: auto; height: 100%; min-height: 0; }
-.efz-photo-count .efz-mashup-tile .efz-photo { width: 100%; height: 100%; object-fit: cover; }
+/* Counting photos ("two men", "three eggs"): whole photos tiled in a grid (sized in art-core.js) */
+.efz-photo-count .efz-mashup-grid { gap: 6px; }
 
 /* ── Word-synced TPR beats (Yes / No gestures) ───────────────────────────── */
 .tpr-visual.has-beats { display: flex; flex-direction: column; gap: 12px; align-items: stretch; }

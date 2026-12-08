@@ -1714,12 +1714,12 @@ body.is-stage-mode .stage-blackout-overlay {
   height: 100%;
   align-content: center;
   align-items: center;
+  justify-content: center;
 }
 .efz-mashup-tile {
   aspect-ratio: 4 / 3;
   width: 100%;
   height: auto;
-  max-height: 100%;
   border-radius: var(--r-sm);
   overflow: hidden;
   border: 1px solid var(--rule-strong);
@@ -3707,10 +3707,8 @@ button.form-row:hover { border-color: rgba(240, 230, 205, 0.55); }
 .form-tok .tk-b { color: #8EC9FF; font-weight: 700; }
 .form-to .tk-suffix { display: inline-block; animation: formPop 0.5s ease both; animation-delay: calc(var(--form-delay, 0.4s) + 0.5s); }
 
-/* Counting photos ("two men", "three eggs"): N photos fill the frame as tall strips */
-.efz-photo-count .efz-mashup-grid { gap: 4px; align-items: stretch; align-content: stretch; }
-.efz-photo-count .efz-mashup-tile { aspect-ratio: auto; height: 100%; min-height: 0; }
-.efz-photo-count .efz-mashup-tile .efz-photo { width: 100%; height: 100%; object-fit: cover; }
+/* Counting photos ("two men", "three eggs"): whole photos tiled in a grid (sized in art-core.js) */
+.efz-photo-count .efz-mashup-grid { gap: 6px; }
 
 /* ── Word-synced TPR beats (Yes / No gestures) ───────────────────────────── */
 .tpr-visual.has-beats { display: flex; flex-direction: column; gap: 12px; align-items: stretch; }
@@ -4193,8 +4191,7 @@ body.mode-student .lesson-meta-mini { white-space: nowrap; margin-left: auto; fo
       </div>
     </section>
 
-    <section class="hub-toolbar" aria-label="Recurring cast, unit filter, and search">
-      <div class="cast-strip" id="cast-strip"></div>
+    <section class="hub-toolbar" aria-label="Unit filter and search">
       <div class="hub-controls-row">
         <div class="unit-filter-bar" id="unit-filter-bar" role="tablist" aria-label="Filter by unit"></div>
         <div class="hub-search-box">
@@ -6883,7 +6880,26 @@ window.EFZ.COACH_MANIFEST = {"v":"1796723480","voice":"voice_5g1u7g744vkm","mode
 
     const grid = document.createElement('div');
     grid.className = 'efz-mashup-grid';
-    grid.style.gridTemplateColumns = `repeat(${Math.max(1, itemsPhotos.length)}, minmax(0, 1fr))`;
+    // Whole 4:3 photos tiled in the grid that makes them biggest for the frame (2 × 2 for four,
+    // 3 × 2 for six on a wide frame, one column on a tall phone frame), never thin cropped strips.
+    const n = Math.max(1, itemsPhotos.length);
+    const firstCols = n <= 3 ? n : n === 4 ? 2 : n <= 9 ? 3 : 4;
+    grid.style.gridTemplateColumns = `repeat(${firstCols}, minmax(0, 1fr))`;
+    const fitTiles = () => {
+      const W = grid.clientWidth, H = grid.clientHeight;
+      if (!W || !H) return;
+      const gap = parseFloat(getComputedStyle(grid).columnGap) || 0;
+      let best = { w: 0, cols: firstCols };
+      for (let cols = 1; cols <= n; cols++) {
+        const rows = Math.ceil(n / cols);
+        const w = Math.min((W - gap * (cols - 1)) / cols, ((H - gap * (rows - 1)) / rows) * 4 / 3);
+        if (w > best.w + 0.5) best = { w, cols };
+      }
+      grid.style.gridTemplateColumns = `repeat(${best.cols}, ${Math.floor(best.w)}px)`;
+    };
+    if (n > 1 && typeof ResizeObserver !== 'undefined') {
+      new ResizeObserver(fitTiles).observe(grid);
+    }
 
     itemsPhotos.forEach(itemPhoto => {
       const tile = document.createElement('div');
@@ -23322,6 +23338,7 @@ window.EFZ.COACH_MANIFEST = {"v":"1796723480","voice":"voice_5g1u7g744vkm","mode
 
   // ── Hub Rendering ─────────────────────────────────────────────────────────
   function renderCastStrip() {
+    if (!els.castStrip) return; // Tim (Dec 8): the cast isn't shown on the course page
     els.castStrip.innerHTML = '';
     EFZ.CAST.forEach(c => {
       const pill = document.createElement('div');
