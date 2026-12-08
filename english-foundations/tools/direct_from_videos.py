@@ -313,6 +313,8 @@ def direct_lesson(
     parsed = json.loads(raw_text)
     usage = extract_usage(interaction)
     cost = estimate_cost(model, usage)
+    import gemini_usage
+    gemini_usage.log(model, "voice_direction", usage=usage, note=lesson_id)
 
     directed_by_id = {c["id"]: c for c in parsed.get("clips", []) if isinstance(c, dict) and c.get("id")}
     merged_clips = {}
