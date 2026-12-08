@@ -607,6 +607,10 @@
         if (el) {
           el.onended = null;
           el.onerror = null;
+          // Stop the clip whenever its turn ends (slide change, pause, replay, safety timer).
+          // cancelSpeechOnly() calls this before it looks at clipAudioEl, so without this pause
+          // the old clip kept playing under the next slide's audio.
+          try { if (!el.paused && !el.ended) el.pause(); } catch (_) { /* ignore */ }
           if (clipAudioEl === el) clipAudioEl = null;
         }
         revokeActiveBlob();
