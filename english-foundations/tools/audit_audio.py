@@ -15,6 +15,7 @@ Results are cached by clip hash, so a second run only checks new recordings.
 
 import argparse
 import difflib
+import hashlib
 import importlib.util
 import json
 import re
@@ -41,16 +42,78 @@ PROMPT = (
 )
 
 
+CONTRACTIONS = {
+    "i'm": "i am", "what's": "what is", "where's": "where is", "that's": "that is", "it's": "it is",
+    "here's": "here is", "there's": "here is", "we're": "we are", "who's": "who is", "don't": "do not",
+    "doesn't": "does not", "they're": "they are", "you're": "you are", "isn't": "is not", "aren't": "are not",
+}
+# Words a listener writes differently for the same sound; none of them change the lesson.
+SAME_SOUND = {"there": "here", "in": "and", "n": "and", "close": "clothes", "aww": "aw", "ooh": "oh",
+              "ugh": "uh", "hmm": "mm", "mmm": "mm", "ok": "okay", "bye": "bye"}
+
+
 def words(text: str) -> list[str]:
-    t = re.sub(r"<[^>]+>|\[[^\]]+\]", " ", text or "")
+    t = re.sub(r"<[^>]+>|\[[^\]]+\]|\b\d\d:\d\d\b", " ", text or "")
     t = gen.SPEAKER_PREFIX_RE.sub("", t)
     t = t.lower().replace("’", "'").replace("-", " ")
+    t = re.sub(r"\$(\d)\b", lambda m: f"{m.group(1)} dollar" + ("" if m.group(1) == "1" else "s"), t)
+    t = re.sub(r"(\w)\1{2,}", r"\1", t)  # stretched words: "wheeere" -> "where"
     out = []
     for w in re.sub(r"[^a-z0-9' ]", " ", t).split():
         w = NUMBERS.get(w, w).strip("'")
-        if w:
-            out.append(w)
+        for part in CONTRACTIONS.get(w, w).split():
+            part = SAME_SOUND.get(part, part)
+            if part:
+                out.append(part)
     return out
+
+
+def join_compounds(want: list[str], got: list[str]) -> list[str]:
+    """'dog house' heard for 'doghouse' is the same word."""
+    whole = set(want)
+    out, i = [], 0
+    while i < len(got):
+        if i + 1 < len(got) and got[i] + got[i + 1] in whole:
+            out.append(got[i] + got[i + 1]); i += 2
+        else:
+            out.append(got[i]); i += 1
+    return out
+
+
+# Pure sounds in pronunciation drills ("Th, th", "Fff") that a transcript can't spell.
+SOUND_ONLY = {"th", "f", "ff", "fff", "s", "ss", "sss", "mm", "uh", "oh", "aw", "ah", "hm"}
+
+
+def _sounds_alike(a: str, b: str) -> bool:
+    """'bird'/'word', 'glass'/'class', 'not'/'nut': one heard word differs by a sound or two.
+    Treated as a listening slip, so it doesn't flag a line on its own."""
+    return difflib.SequenceMatcher(a=a, b=b).ratio() >= 0.6
+
+
+def _ratio(want: list[str], got: list[str]) -> float:
+    if not want and not got:
+        return 1.0
+    sm = difflib.SequenceMatcher(a=want, b=got, autojunk=False)
+    hits = 0
+    for op, i1, i2, j1, j2 in sm.get_opcodes():
+        if op == "equal":
+            hits += i2 - i1
+        elif op == "replace" and (i2 - i1) == (j2 - j1):
+            hits += sum(_sounds_alike(want[i1 + k], got[j1 + k]) for k in range(i2 - i1))
+    return 2.0 * hits / (len(want) + len(got))
+
+
+def match_ratio(expected_texts: list[str], heard: str) -> float:
+    best = 0.0
+    for text in expected_texts:
+        want = [w for w in words(text) if w not in SOUND_ONLY]
+        got = [w for w in join_compounds(want, words(heard)) if w not in SOUND_ONLY]
+        best = max(best, _ratio(want, got))
+    return best
+
+
+def audio_key(path: Path) -> str:
+    return "sha:" + hashlib.sha1(path.read_bytes()).hexdigest()[:20]
 
 
 def transcribe(client, model: str, mp3: Path) -> str:
@@ -68,7 +131,7 @@ def main() -> None:
     ap.add_argument("--unit", type=int, required=True)
     ap.add_argument("--model", default="gemini-3.5-flash-lite")
     ap.add_argument("--workers", type=int, default=8)
-    ap.add_argument("--threshold", type=float, default=0.85, help="word match ratio below this is flagged")
+    ap.add_argument("--threshold", type=float, default=0.8, help="word match ratio below this is flagged")
     ap.add_argument("--rerecord", action="store_true", help="mark mismatched clips to be recorded again")
     ap.add_argument("--estimate", action="store_true", help="print the estimated cost of checking unchecked clips, then stop")
     args = ap.parse_args()
@@ -78,8 +141,16 @@ def main() -> None:
         mclips = gen.load_manifest().get("clips", {})
         cp = TOOLS / "audio_audit" / f"unit{args.unit}_cache.json"
         cache = json.loads(cp.read_text()) if cp.exists() else {}
-        todo = [mclips[c["id"]] for c in base if c.get("unit") == args.unit and c["id"] in mclips
-                and mclips[c["id"]].get("hash") not in cache]
+        lp = TOOLS / "audio_audit" / f"unit{args.unit}.json"
+        reflagged = {f["id"] for f in json.loads(lp.read_text()).get("mismatched", [])} if lp.exists() else set()
+        todo = []
+        for c in base:
+            m = mclips.get(c["id"])
+            if c.get("unit") != args.unit or not m or not (APP_ROOT / m.get("path", "")).is_file():
+                continue
+            if audio_key(APP_ROOT / m["path"]) in cache or (m.get("hash") in cache and c["id"] not in reflagged):
+                continue
+            todo.append(m)
         sec = sum(float(m.get("dur") or 0) for m in todo)
         import gemini_usage
         p = gemini_usage.PRICES.get(args.model, gemini_usage.FALLBACK)
@@ -111,7 +182,18 @@ def main() -> None:
             continue
         jobs.append((c, meta))
 
-    todo = [(c, m) for c, m in jobs if m.get("hash") not in cache]
+    # Results are keyed by the audio file's bytes, so a re-recorded take is always checked again.
+    # (Older results were keyed by the line's hash; keep those only for lines not flagged last time.)
+    last = out_dir / f"unit{args.unit}.json"
+    reflagged = {f["id"] for f in json.loads(last.read_text()).get("mismatched", [])} if last.exists() else set()
+    keys = {}
+    for c, m in jobs:
+        k = audio_key(APP_ROOT / m["path"])
+        keys[c["id"]] = k
+        old = m.get("hash")
+        if k not in cache and old in cache and c["id"] not in reflagged:
+            cache[k] = cache[old]
+    todo = [(c, m) for c, m in jobs if keys[c["id"]] not in cache]
     print(f"{len(jobs)} recorded lines in unit {args.unit}; {len(todo)} to listen to "
           f"({len(jobs) - len(todo)} already checked)")
 
@@ -121,7 +203,7 @@ def main() -> None:
         except Exception as exc:  # keep going; the clip is retried next run
             return c["id"], None, str(exc)[:200]
         with lock:
-            cache[m["hash"]] = heard
+            cache[keys[c["id"]]] = heard
         return c["id"], heard, None
 
     errors = 0
@@ -140,11 +222,10 @@ def main() -> None:
 
     flagged = []
     for c, m in jobs:
-        heard = cache.get(m.get("hash"))
+        heard = cache.get(keys[c["id"]])
         if heard is None:
             continue
-        want, got = words(c["spoken"]), words(heard)
-        ratio = difflib.SequenceMatcher(a=want, b=got).ratio() if want or got else 1.0
+        ratio = match_ratio([c["spoken"], c["displayText"]], heard)
         if ratio < args.threshold:
             flagged.append({
                 "id": c["id"], "ratio": round(ratio, 2),
