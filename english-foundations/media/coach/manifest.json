@@ -1,5 +1,5 @@
 {
-  "v": "1796722651",
+  "v": "1796723480",
   "voice": "voice_5g1u7g744vkm",
   "model": "gemini-3.8-flash-tts",
   "clips": {
@@ -17587,9 +17587,9 @@
     },
     "L34_s1_r3": {
       "path": "media/coach/L34/L34_s1_r3.mp3",
-      "text": "they. THEM. I see Lily and Leo. I see THEM!",
-      "dur": 5.64,
-      "hash": "30a4dac4fcc5e1d2",
+      "text": "they. THEM. I see Lily & Leo. I see THEM!",
+      "dur": 6.21,
+      "hash": "c7d2a01de8123c18",
       "spk": "maya"
     },
     "L34_s2_i1": {
@@ -17615,16 +17615,16 @@
     },
     "L34_s5_q0": {
       "path": "media/coach/L34/L34_s5_q0.mp3",
-      "text": "Where's the her?",
-      "dur": 1.61,
-      "hash": "4153fcc46005be40",
+      "text": "Tap: her!",
+      "dur": 1.42,
+      "hash": "a37245f6620fcf0a",
       "spk": "maya"
     },
     "L34_s5_ok0": {
       "path": "media/coach/L34/L34_s5_ok0.mp3",
-      "text": "Here! her! Good job!",
-      "dur": 3.02,
-      "hash": "ebfe320ab4cba27f",
+      "text": "Yes! her! Good job!",
+      "dur": 2.54,
+      "hash": "084dff9209c4a0f6",
       "spk": "maya"
     },
     "L34_s4_main": {
@@ -17635,17 +17635,17 @@
       "spk": "maya"
     },
     "L34_s5_tap0": {
-      "path": "media/coach/L34/L34_s5_tap0.mp3",
-      "text": "That's her.",
-      "dur": 0.79,
-      "hash": "b75b3c16116ec6d8",
+      "path": "media/coach/L02/L02_s44_tap8.mp3",
+      "text": "Not that one.",
+      "dur": 0.97,
+      "hash": "267948cff9e8cf07",
       "spk": "maya"
     },
     "L34_s5_q1": {
       "path": "media/coach/L34/L34_s5_q1.mp3",
-      "text": "Where's the him?",
-      "dur": 1.3,
-      "hash": "76cc4e1e38cc80a0",
+      "text": "Tap: him!",
+      "dur": 0.69,
+      "hash": "c8c9f547fd60df36",
       "spk": "maya"
     },
     "L34_s5_i0": {
@@ -17657,16 +17657,16 @@
     },
     "L34_s5_ok1": {
       "path": "media/coach/L34/L34_s5_ok1.mp3",
-      "text": "Here! him! Good job!",
-      "dur": 2.71,
-      "hash": "753660aeac70e3f1",
+      "text": "Yes! him! Good job!",
+      "dur": 2.83,
+      "hash": "15bca1e5ca172c8b",
       "spk": "maya"
     },
     "L34_s5_tap1": {
-      "path": "media/coach/L34/L34_s5_tap1.mp3",
-      "text": "That's him.",
-      "dur": 0.82,
-      "hash": "4e6110f06eb80afe",
+      "path": "media/coach/L02/L02_s44_tap8.mp3",
+      "text": "Not that one.",
+      "dur": 0.97,
+      "hash": "267948cff9e8cf07",
       "spk": "maya"
     },
     "L34_s5_i1": {
@@ -17678,16 +17678,16 @@
     },
     "L34_s5_q2": {
       "path": "media/coach/L34/L34_s5_q2.mp3",
-      "text": "Where are the us?",
-      "dur": 2.09,
-      "hash": "e7f2411e08c577a4",
+      "text": "Tap: us!",
+      "dur": 1.69,
+      "hash": "9da64194c7c238b0",
       "spk": "maya"
     },
     "L34_s5_tap2": {
-      "path": "media/coach/L34/L34_s5_tap2.mp3",
-      "text": "That's us.",
-      "dur": 0.72,
-      "hash": "cd93b4fa69d80b46",
+      "path": "media/coach/L02/L02_s44_tap8.mp3",
+      "text": "Not that one.",
+      "dur": 0.97,
+      "hash": "267948cff9e8cf07",
       "spk": "maya"
     },
     "L34_s5_i2": {
@@ -17699,37 +17699,37 @@
     },
     "L34_s5_ok2": {
       "path": "media/coach/L34/L34_s5_ok2.mp3",
-      "text": "Here! us! Good job!",
-      "dur": 3.0,
-      "hash": "38f18a49bfe5ae21",
+      "text": "Yes! us! Good job!",
+      "dur": 2.98,
+      "hash": "547185e9d907a5ef",
       "spk": "maya"
     },
     "L34_s5_q3": {
       "path": "media/coach/L34/L34_s5_q3.mp3",
-      "text": "Where's the them?",
-      "dur": 1.13,
-      "hash": "0a2cdd8878c24dd4",
+      "text": "Tap: them!",
+      "dur": 1.65,
+      "hash": "a360fcfe66dbecd8",
       "spk": "maya"
     },
     "L34_s5_tap3": {
-      "path": "media/coach/L34/L34_s5_tap3.mp3",
-      "text": "That's them.",
-      "dur": 0.84,
-      "hash": "f53b7fe6bc69a085",
+      "path": "media/coach/L02/L02_s44_tap8.mp3",
+      "text": "Not that one.",
+      "dur": 0.97,
+      "hash": "267948cff9e8cf07",
       "spk": "maya"
     },
     "L34_s6_tap3": {
-      "path": "media/coach/L34/L34_s5_tap3.mp3",
-      "text": "That's them.",
-      "dur": 0.84,
-      "hash": "f53b7fe6bc69a085",
+      "path": "media/coach/L02/L02_s44_tap8.mp3",
+      "text": "Not that one.",
+      "dur": 0.97,
+      "hash": "267948cff9e8cf07",
       "spk": "maya"
     },
     "L34_s5_ok3": {
       "path": "media/coach/L34/L34_s5_ok3.mp3",
-      "text": "Here! them! Good job!",
-      "dur": 1.92,
-      "hash": "122c517d615c757e",
+      "text": "Yes! them! Good job!",
+      "dur": 2.68,
+      "hash": "c510a3913dce4c67",
       "spk": "maya"
     },
     "L34_s5_i3": {
@@ -17741,9 +17741,9 @@
     },
     "L34_s5_tap4": {
       "path": "media/coach/L34/L34_s5_tap4.mp3",
-      "text": "That's stuff.",
-      "dur": 1.15,
-      "hash": "160cc2473b71d8eb",
+      "text": "That's the stuff.",
+      "dur": 0.81,
+      "hash": "a8bf7f957a57866d",
       "spk": "maya"
     },
     "L34_s5_q4": {
@@ -17755,9 +17755,9 @@
     },
     "L34_s5_ok4": {
       "path": "media/coach/L34/L34_s5_ok4.mp3",
-      "text": "Here! stuff! Good job!",
-      "dur": 2.57,
-      "hash": "492c307647331b07",
+      "text": "Here's the stuff! Good job!",
+      "dur": 2.4,
+      "hash": "fcd342a4555459a2",
       "spk": "maya"
     },
     "L34_s5_i4": {
@@ -17776,16 +17776,16 @@
     },
     "L34_s5_ok5": {
       "path": "media/coach/L34/L34_s5_ok5.mp3",
-      "text": "Here! trash! Good job!",
-      "dur": 2.69,
-      "hash": "f8263df78aa553c9",
+      "text": "Here's the trash! Good job!",
+      "dur": 2.48,
+      "hash": "1627d41024629b54",
       "spk": "maya"
     },
     "L34_s5_tap5": {
       "path": "media/coach/L34/L34_s5_tap5.mp3",
-      "text": "That's trash.",
-      "dur": 1.22,
-      "hash": "888ea03a807341c7",
+      "text": "That's the trash.",
+      "dur": 1.33,
+      "hash": "fd4fba059cc1b3a7",
       "spk": "maya"
     },
     "L34_s5_i5": {
@@ -17803,10 +17803,10 @@
       "spk": "maya"
     },
     "L34_s6_q0": {
-      "path": "media/coach/L34/L34_s6_q0.mp3",
-      "text": "Where's the her?",
-      "dur": 1.44,
-      "hash": "51fd73e55d2daf0d",
+      "path": "media/coach/L34/L34_s5_q0.mp3",
+      "text": "Tap: her!",
+      "dur": 1.42,
+      "hash": "a37245f6620fcf0a",
       "spk": "maya"
     },
     "L34_s6_intro": {
@@ -17817,17 +17817,17 @@
       "spk": "maya"
     },
     "L34_s6_ok0": {
-      "path": "media/coach/L34/L34_s6_ok0.mp3",
-      "text": "Here! her! Good job!",
-      "dur": 2.62,
-      "hash": "171397453744b0f6",
+      "path": "media/coach/L34/L34_s5_ok0.mp3",
+      "text": "Yes! her! Good job!",
+      "dur": 2.54,
+      "hash": "084dff9209c4a0f6",
       "spk": "maya"
     },
     "L34_s6_tap0": {
-      "path": "media/coach/L34/L34_s6_tap0.mp3",
-      "text": "That's her.",
-      "dur": 0.84,
-      "hash": "c9ff1e69714e75c0",
+      "path": "media/coach/L02/L02_s44_tap8.mp3",
+      "text": "Not that one.",
+      "dur": 0.97,
+      "hash": "267948cff9e8cf07",
       "spk": "maya"
     },
     "L34_s6_i1": {
@@ -17838,24 +17838,24 @@
       "spk": "maya"
     },
     "L34_s6_q1": {
-      "path": "media/coach/L34/L34_s6_q1.mp3",
-      "text": "Where's the him?",
-      "dur": 1.87,
-      "hash": "e06b949dbeb08dd0",
+      "path": "media/coach/L34/L34_s5_q1.mp3",
+      "text": "Tap: him!",
+      "dur": 0.69,
+      "hash": "c8c9f547fd60df36",
       "spk": "maya"
     },
     "L34_s6_tap1": {
-      "path": "media/coach/L34/L34_s6_tap1.mp3",
-      "text": "That's him.",
-      "dur": 0.84,
-      "hash": "7b810c81bab71d38",
+      "path": "media/coach/L02/L02_s44_tap8.mp3",
+      "text": "Not that one.",
+      "dur": 0.97,
+      "hash": "267948cff9e8cf07",
       "spk": "maya"
     },
     "L34_s6_ok1": {
-      "path": "media/coach/L34/L34_s6_ok1.mp3",
-      "text": "Here! him! Good job!",
-      "dur": 2.4,
-      "hash": "0a5d925266c38be9",
+      "path": "media/coach/L34/L34_s5_ok1.mp3",
+      "text": "Yes! him! Good job!",
+      "dur": 2.83,
+      "hash": "15bca1e5ca172c8b",
       "spk": "maya"
     },
     "L34_s6_i2": {
@@ -17866,24 +17866,24 @@
       "spk": "maya"
     },
     "L34_s6_q2": {
-      "path": "media/coach/L34/L34_s6_q2.mp3",
-      "text": "Where are the us?",
-      "dur": 3.02,
-      "hash": "c5d844acee23d9a0",
+      "path": "media/coach/L34/L34_s5_q2.mp3",
+      "text": "Tap: us!",
+      "dur": 1.69,
+      "hash": "9da64194c7c238b0",
       "spk": "maya"
     },
     "L34_s6_ok2": {
-      "path": "media/coach/L34/L34_s6_ok2.mp3",
-      "text": "Here! us! Good job!",
-      "dur": 2.69,
-      "hash": "85e3abf05c50daf7",
+      "path": "media/coach/L34/L34_s5_ok2.mp3",
+      "text": "Yes! us! Good job!",
+      "dur": 2.98,
+      "hash": "547185e9d907a5ef",
       "spk": "maya"
     },
     "L34_s6_tap2": {
-      "path": "media/coach/L34/L34_s6_tap2.mp3",
-      "text": "That's us.",
-      "dur": 1.01,
-      "hash": "914bde00680f725f",
+      "path": "media/coach/L02/L02_s44_tap8.mp3",
+      "text": "Not that one.",
+      "dur": 0.97,
+      "hash": "267948cff9e8cf07",
       "spk": "maya"
     },
     "L34_s6_i3": {
@@ -17894,17 +17894,17 @@
       "spk": "maya"
     },
     "L34_s6_q3": {
-      "path": "media/coach/L34/L34_s6_q3.mp3",
-      "text": "Where's the them?",
-      "dur": 1.85,
-      "hash": "ef0c11c04df17cdc",
+      "path": "media/coach/L34/L34_s5_q3.mp3",
+      "text": "Tap: them!",
+      "dur": 1.65,
+      "hash": "a360fcfe66dbecd8",
       "spk": "maya"
     },
     "L34_s6_ok3": {
-      "path": "media/coach/L34/L34_s6_ok3.mp3",
-      "text": "Here! them! Good job!",
-      "dur": 2.64,
-      "hash": "8cfc40cbde082886",
+      "path": "media/coach/L34/L34_s5_ok3.mp3",
+      "text": "Yes! them! Good job!",
+      "dur": 2.68,
+      "hash": "c510a3913dce4c67",
       "spk": "maya"
     },
     "L34_s6_i4": {
@@ -17923,16 +17923,16 @@
     },
     "L34_s6_ok4": {
       "path": "media/coach/L34/L34_s6_ok4.mp3",
-      "text": "Here! either! Good job!",
-      "dur": 2.78,
-      "hash": "abb39708f8afd0fb",
+      "text": "Here's the either! Good job!",
+      "dur": 2.64,
+      "hash": "0a65effc5c0c4464",
       "spk": "maya"
     },
     "L34_s6_tap4": {
       "path": "media/coach/L34/L34_s6_tap4.mp3",
-      "text": "That's either.",
-      "dur": 0.82,
-      "hash": "0e3cd9372e09341e",
+      "text": "That's the either.",
+      "dur": 1.21,
+      "hash": "7c54fee4b6f0668c",
       "spk": "maya"
     },
     "L34_s6_i5": {
@@ -17951,16 +17951,16 @@
     },
     "L34_s6_ok5": {
       "path": "media/coach/L34/L34_s6_ok5.mp3",
-      "text": "Here! neither! Good job!",
-      "dur": 2.93,
-      "hash": "c5adc927fc83985c",
+      "text": "Here's the neither! Good job!",
+      "dur": 2.29,
+      "hash": "db2232685b0e7f32",
       "spk": "maya"
     },
     "L34_s6_tap5": {
       "path": "media/coach/L34/L34_s6_tap5.mp3",
-      "text": "That's neither.",
-      "dur": 0.98,
-      "hash": "9b748e2c5a36b4ee",
+      "text": "That's the neither.",
+      "dur": 1.14,
+      "hash": "46eb71dc1ed20629",
       "spk": "maya"
     },
     "L34_s6_i6": {
@@ -17978,17 +17978,17 @@
       "spk": "maya"
     },
     "L34_s6_tap6": {
-      "path": "media/coach/L34/L34_s6_tap6.mp3",
-      "text": "That's stuff.",
-      "dur": 1.32,
-      "hash": "d3d53a4f4f25eb83",
+      "path": "media/coach/L34/L34_s5_tap4.mp3",
+      "text": "That's the stuff.",
+      "dur": 0.81,
+      "hash": "a8bf7f957a57866d",
       "spk": "maya"
     },
     "L34_s6_ok6": {
-      "path": "media/coach/L34/L34_s6_ok6.mp3",
-      "text": "Here! stuff! Good job!",
-      "dur": 2.09,
-      "hash": "9419d38ce9b4a3b6",
+      "path": "media/coach/L34/L34_s5_ok4.mp3",
+      "text": "Here's the stuff! Good job!",
+      "dur": 2.4,
+      "hash": "fcd342a4555459a2",
       "spk": "maya"
     },
     "L34_s6_q7": {
@@ -18006,17 +18006,17 @@
       "spk": "maya"
     },
     "L34_s6_tap7": {
-      "path": "media/coach/L34/L34_s6_tap7.mp3",
-      "text": "That's trash.",
-      "dur": 1.13,
-      "hash": "fa2944783736654c",
+      "path": "media/coach/L34/L34_s5_tap5.mp3",
+      "text": "That's the trash.",
+      "dur": 1.33,
+      "hash": "fd4fba059cc1b3a7",
       "spk": "maya"
     },
     "L34_s6_ok7": {
-      "path": "media/coach/L34/L34_s6_ok7.mp3",
-      "text": "Here! trash! Good job!",
-      "dur": 2.81,
-      "hash": "40f83741db1c55e0",
+      "path": "media/coach/L34/L34_s5_ok5.mp3",
+      "text": "Here's the trash! Good job!",
+      "dur": 2.48,
+      "hash": "1627d41024629b54",
       "spk": "maya"
     },
     "L34_1_s1_i0": {
@@ -28268,23 +28268,23 @@
     },
     "L06_s45_q0": {
       "path": "media/coach/L06/L06_s45_q0.mp3",
-      "text": "Where are the a few eggs?",
-      "dur": 2.97,
-      "hash": "ea96f7703a1761ef",
+      "text": "Show me a few eggs!",
+      "dur": 3.48,
+      "hash": "2c7e8d4551b763ce",
       "spk": "maya"
     },
     "L06_s45_ok0": {
       "path": "media/coach/L06/L06_s45_ok0.mp3",
-      "text": "Here are the a few eggs! Good job!",
-      "dur": 2.49,
-      "hash": "60a40d66b026bc87",
+      "text": "Yes! That's a few eggs! Good job!",
+      "dur": 3.68,
+      "hash": "ee7e4340aa28b1f8",
       "spk": "maya"
     },
     "L06_s45_tap0": {
       "path": "media/coach/L06/L06_s45_tap0.mp3",
-      "text": "Those are the a few eggs.",
-      "dur": 2.43,
-      "hash": "5e1b8422ff6e23e7",
+      "text": "That's a few eggs.",
+      "dur": 1.51,
+      "hash": "b0dafc735438775c",
       "spk": "maya"
     },
     "L06_s45_i0": {
@@ -28296,23 +28296,23 @@
     },
     "L06_s45_q1": {
       "path": "media/coach/L06/L06_s45_q1.mp3",
-      "text": "Where are the a lot of eggs?",
-      "dur": 3.87,
-      "hash": "003039ebad899ce3",
+      "text": "Show me a lot of eggs!",
+      "dur": 2.47,
+      "hash": "1084584d197c732e",
       "spk": "maya"
     },
     "L06_s45_ok1": {
       "path": "media/coach/L06/L06_s45_ok1.mp3",
-      "text": "Here are the a lot of eggs! Good job!",
-      "dur": 3.02,
-      "hash": "e69cbfd7a34f8bf0",
+      "text": "Yes! That's a lot of eggs! Good job!",
+      "dur": 4.01,
+      "hash": "ebf43fff210d1469",
       "spk": "maya"
     },
     "L06_s45_tap1": {
       "path": "media/coach/L06/L06_s45_tap1.mp3",
-      "text": "Those are the a lot of eggs.",
-      "dur": 1.83,
-      "hash": "b2eb07b39c15ba7d",
+      "text": "That's a lot of eggs.",
+      "dur": 2.0,
+      "hash": "36a759032ca702d3",
       "spk": "maya"
     },
     "L06_s45_i1": {
@@ -28324,30 +28324,30 @@
     },
     "L06_s45_ok3": {
       "path": "media/coach/L06/L06_s45_ok3.mp3",
-      "text": "Here's the a lot of money! Good job!",
-      "dur": 3.06,
-      "hash": "4c4edfbf8631452c",
+      "text": "Yes! That's a lot of money! Good job!",
+      "dur": 3.69,
+      "hash": "0eb276b67f56cf49",
       "spk": "maya"
     },
     "L06_s46_ok7": {
       "path": "media/coach/L06/L06_s45_ok3.mp3",
-      "text": "Here's the a lot of money! Good job!",
-      "dur": 3.06,
-      "hash": "4c4edfbf8631452c",
+      "text": "Yes! That's a lot of money! Good job!",
+      "dur": 3.69,
+      "hash": "0eb276b67f56cf49",
       "spk": "maya"
     },
     "L06_s45_ok2": {
       "path": "media/coach/L06/L06_s45_ok2.mp3",
-      "text": "Here's the a little money! Good job!",
-      "dur": 2.17,
-      "hash": "ddeb3541bd592c2f",
+      "text": "Yes! That's a little money! Good job!",
+      "dur": 3.77,
+      "hash": "e8f13f6df117be28",
       "spk": "maya"
     },
     "L06_s45_tap2": {
       "path": "media/coach/L06/L06_s45_tap2.mp3",
-      "text": "That's the a little money.",
-      "dur": 1.6,
-      "hash": "afcbdc302cf4c730",
+      "text": "That's a little money.",
+      "dur": 1.08,
+      "hash": "c7e44fe5e6117a61",
       "spk": "maya"
     },
     "L06_s45_i2": {
@@ -28359,37 +28359,37 @@
     },
     "L06_s45_q2": {
       "path": "media/coach/L06/L06_s45_q2.mp3",
-      "text": "Where's the a little money?",
-      "dur": 3.38,
-      "hash": "35809b72d72eca61",
+      "text": "Show me a little money!",
+      "dur": 1.75,
+      "hash": "3986cb00ea587320",
       "spk": "maya"
     },
     "L06_s45_q3": {
       "path": "media/coach/L06/L06_s45_q3.mp3",
-      "text": "Where's the a lot of money?",
-      "dur": 3.1,
-      "hash": "8333e3b8c9ca9b8a",
+      "text": "Show me a lot of money!",
+      "dur": 3.06,
+      "hash": "122d15702c253a64",
       "spk": "maya"
     },
     "L06_s46_q7": {
       "path": "media/coach/L06/L06_s45_q3.mp3",
-      "text": "Where's the a lot of money?",
-      "dur": 3.1,
-      "hash": "8333e3b8c9ca9b8a",
+      "text": "Show me a lot of money!",
+      "dur": 3.06,
+      "hash": "122d15702c253a64",
       "spk": "maya"
     },
     "L06_s45_tap3": {
       "path": "media/coach/L06/L06_s45_tap3.mp3",
-      "text": "That's the a lot of money.",
-      "dur": 1.99,
-      "hash": "b8b2ba3b65606087",
+      "text": "That's a lot of money.",
+      "dur": 1.63,
+      "hash": "a94f6107d30b1772",
       "spk": "maya"
     },
     "L06_s46_tap7": {
       "path": "media/coach/L06/L06_s45_tap3.mp3",
-      "text": "That's the a lot of money.",
-      "dur": 1.99,
-      "hash": "b8b2ba3b65606087",
+      "text": "That's a lot of money.",
+      "dur": 1.63,
+      "hash": "a94f6107d30b1772",
       "spk": "maya"
     },
     "L06_s45_i3": {
@@ -28401,16 +28401,16 @@
     },
     "L06_s45_tap4": {
       "path": "media/coach/L06/L06_s45_tap4.mp3",
-      "text": "That's the a little water.",
-      "dur": 2.15,
-      "hash": "498d3fd234b854a6",
+      "text": "That's a little water.",
+      "dur": 1.37,
+      "hash": "1c59c039863ebaae",
       "spk": "maya"
     },
     "L06_s46_tap6": {
-      "path": "media/coach/L06/L06_s45_tap4.mp3",
-      "text": "That's the a little water.",
-      "dur": 2.15,
-      "hash": "498d3fd234b854a6",
+      "path": "media/coach/L06/L06_s46_tap6.mp3",
+      "text": "That's a little water.",
+      "dur": 1.22,
+      "hash": "45a60482bdf4d44e",
       "spk": "maya"
     },
     "L06_s45_i4": {
@@ -28422,44 +28422,44 @@
     },
     "L06_s45_ok4": {
       "path": "media/coach/L06/L06_s45_ok4.mp3",
-      "text": "Here's the a little water! Good job!",
-      "dur": 2.74,
-      "hash": "b582dbeeb63a7012",
+      "text": "Yes! That's a little water! Good job!",
+      "dur": 3.37,
+      "hash": "435461f2ab5eac29",
       "spk": "maya"
     },
     "L06_s46_ok6": {
       "path": "media/coach/L06/L06_s45_ok4.mp3",
-      "text": "Here's the a little water! Good job!",
-      "dur": 2.74,
-      "hash": "b582dbeeb63a7012",
+      "text": "Yes! That's a little water! Good job!",
+      "dur": 3.37,
+      "hash": "435461f2ab5eac29",
       "spk": "maya"
     },
     "L06_s45_q4": {
       "path": "media/coach/L06/L06_s45_q4.mp3",
-      "text": "Where's the a little water?",
-      "dur": 3.21,
-      "hash": "1d53eb97d1394504",
+      "text": "Show me a little water!",
+      "dur": 2.25,
+      "hash": "13ccb66e7a816835",
       "spk": "maya"
     },
     "L06_s46_q6": {
       "path": "media/coach/L06/L06_s45_q4.mp3",
-      "text": "Where's the a little water?",
-      "dur": 3.21,
-      "hash": "1d53eb97d1394504",
+      "text": "Show me a little water!",
+      "dur": 2.25,
+      "hash": "13ccb66e7a816835",
       "spk": "maya"
     },
     "L06_s45_ok5": {
       "path": "media/coach/L06/L06_s45_ok5.mp3",
-      "text": "Here's the a lot of water! Good job!",
-      "dur": 2.86,
-      "hash": "1db200ece2dfb14d",
+      "text": "Yes! That's a lot of water! Good job!",
+      "dur": 3.46,
+      "hash": "1b5798adf60e06d7",
       "spk": "maya"
     },
     "L06_s45_tap5": {
       "path": "media/coach/L06/L06_s45_tap5.mp3",
-      "text": "That's the a lot of water.",
-      "dur": 2.02,
-      "hash": "2b07c92d1d76a21b",
+      "text": "That's a lot of water.",
+      "dur": 1.57,
+      "hash": "d7f8ab835fea8914",
       "spk": "maya"
     },
     "L06_s45_i5": {
@@ -28471,9 +28471,9 @@
     },
     "L06_s45_q5": {
       "path": "media/coach/L06/L06_s45_q5.mp3",
-      "text": "Where's the a lot of water?",
-      "dur": 2.98,
-      "hash": "5101664051fcad94",
+      "text": "Show me a lot of water!",
+      "dur": 2.89,
+      "hash": "c7a2b26bbb97785d",
       "spk": "maya"
     },
     "L06_s45_q6": {
@@ -28688,16 +28688,16 @@
     },
     "L06_s46_tap4": {
       "path": "media/coach/L06/L06_s46_tap4.mp3",
-      "text": "That's the a few people.",
-      "dur": 2.2,
-      "hash": "c84cd9ab152b8547",
+      "text": "That's a few people.",
+      "dur": 1.14,
+      "hash": "37d8c19a5f6635fe",
       "spk": "maya"
     },
     "L06_s46_q4": {
       "path": "media/coach/L06/L06_s46_q4.mp3",
-      "text": "Where's the a few people?",
-      "dur": 3.03,
-      "hash": "1b4c633c46f8e2bf",
+      "text": "Show me a few people!",
+      "dur": 2.37,
+      "hash": "8b28ad6f33f7e361",
       "spk": "maya"
     },
     "L06_s46_i5": {
@@ -28709,9 +28709,9 @@
     },
     "L06_s46_ok4": {
       "path": "media/coach/L06/L06_s46_ok4.mp3",
-      "text": "Here's the a few people! Good job!",
-      "dur": 2.95,
-      "hash": "e515abb7c5b49cb3",
+      "text": "Yes! That's a few people! Good job!",
+      "dur": 3.37,
+      "hash": "03f96b1f6c878888",
       "spk": "maya"
     },
     "L06_s46_ok5": {
@@ -29501,7 +29501,7 @@
     "L07_s31_i3": {
       "path": "media/coach/L07/L07_s31_i3.mp3",
       "text": "We're dogs and we're animals! We're dogs and we're animals!",
-      "dur": 6.4,
+      "dur": 5.7,
       "hash": "2cd73830ea980bf0",
       "spk": "maya"
     },
@@ -30572,7 +30572,7 @@
     "L08_s19_i2": {
       "path": "media/coach/L08/L08_s19_i2.mp3",
       "text": "Old,",
-      "dur": 0.56,
+      "dur": 0.7,
       "hash": "7169f0b8a2fb50bd",
       "spk": "maya"
     },
@@ -32006,23 +32006,23 @@
     },
     "L08_s51_ok9": {
       "path": "media/coach/L08/L08_s51_ok9.mp3",
-      "text": "Here's the a little old red airplane! Good job!",
-      "dur": 3.44,
-      "hash": "4a753107604eef94",
+      "text": "Yes! That's a little old red airplane! Good job!",
+      "dur": 4.49,
+      "hash": "21abd61b9b0a3c62",
       "spk": "maya"
     },
     "L08_s51_q9": {
       "path": "media/coach/L08/L08_s51_q9.mp3",
-      "text": "Where's the a little old red airplane?",
-      "dur": 3.83,
-      "hash": "8095f3b4722044bf",
+      "text": "Show me a little old red airplane!",
+      "dur": 4.4,
+      "hash": "98185db2640f4b75",
       "spk": "maya"
     },
     "L08_s51_tap9": {
       "path": "media/coach/L08/L08_s51_tap9.mp3",
-      "text": "That's the a little old red airplane.",
-      "dur": 2.98,
-      "hash": "cf0f39dd65b7c130",
+      "text": "That's a little old red airplane.",
+      "dur": 2.43,
+      "hash": "0cc2107644204b8d",
       "spk": "maya"
     },
     "L09_s1_i2": {
@@ -32385,7 +32385,7 @@
     "L09_s19_i0": {
       "path": "media/coach/L09/L09_s19_i0.mp3",
       "text": "T, w, o. Two.",
-      "dur": 4.02,
+      "dur": 3.88,
       "hash": "2fe23869479a83bb",
       "spk": "maya"
     },
@@ -32721,7 +32721,7 @@
     "L09_s30_f3": {
       "path": "media/coach/L09/L09_s30_f3.mp3",
       "text": "We are: we're, or we're.",
-      "dur": 4.41,
+      "dur": 5.14,
       "hash": "359bc2e210dc3bc8",
       "spk": "maya"
     },
@@ -33595,23 +33595,23 @@
     },
     "L09_s45_q5": {
       "path": "media/coach/L09/L09_s45_q5.mp3",
-      "text": "Where's the me too?",
-      "dur": 2.62,
-      "hash": "92775ccf622e11a5",
+      "text": "Tap: me too!",
+      "dur": 2.41,
+      "hash": "b99c9791400f3bcf",
       "spk": "maya"
     },
     "L09_s45_tap5": {
-      "path": "media/coach/L09/L09_s45_tap5.mp3",
-      "text": "That's the me too.",
-      "dur": 1.18,
-      "hash": "d63b9d97ed3e4579",
+      "path": "media/coach/L02/L02_s44_tap8.mp3",
+      "text": "Not that one.",
+      "dur": 0.97,
+      "hash": "267948cff9e8cf07",
       "spk": "maya"
     },
     "L09_s45_ok5": {
       "path": "media/coach/L09/L09_s45_ok5.mp3",
-      "text": "Here's the me too! Good job!",
-      "dur": 3.59,
-      "hash": "12670619f32b1784",
+      "text": "Yes! me too! Good job!",
+      "dur": 3.03,
+      "hash": "1d974736416c0e29",
       "spk": "maya"
     },
     "L09_s45_q6": {
