@@ -95,3 +95,13 @@
 {"t": "2026-12-08T10:28:36", "run": "", "tool": "audio_check", "model": "gemini-3.5-flash-lite", "in": 170, "in_audio": 132, "out": 3, "usd": 0.000151, "priced": true, "note": "L01_s4_f1.mp3"}
 {"t": "2026-12-08T10:28:36", "run": "", "tool": "audio_check", "model": "gemini-3.5-flash-lite", "in": 141, "in_audio": 103, "out": 9, "usd": 0.000137, "priced": true, "note": "L01_s23_ok7.mp3"}
 {"t": "2026-12-08T10:28:36", "run": "", "tool": "audio_check", "model": "gemini-3.5-flash-lite", "in": 141, "in_audio": 103, "out": 9, "usd": 0.000137, "priced": true, "note": "L01_s23_ok7.mp3"}
+{"t": "2026-12-08T10:49:50", "run": "", "tool": "dialogue_photos", "model": "gemini-nano-banana-2.1", "in": 1239, "in_audio": 0, "out": 1792, "usd": 0.108139, "priced": true, "note": "dlg_l01_where_man"}
+{"t": "2026-12-08T10:49:57", "run": "", "tool": "dialogue_photos", "model": "gemini-nano-banana-2.1", "in": 2394, "in_audio": 0, "out": 2207, "usd": 0.133617, "priced": true, "note": "dlg_l05_egg_clothes"}
+{"t": "2026-12-08T10:50:05", "run": "", "tool": "dialogue_photos", "model": "gemini-nano-banana-2.1", "in": 2400, "in_audio": 0, "out": 2215, "usd": 0.1341, "priced": true, "note": "dlg_l05_babyfood_phone"}
+{"t": "2026-12-08T10:50:07", "run": "", "tool": "dialogue_photos", "model": "gemini-nano-banana-2.1", "in": 2395, "in_audio": 0, "out": 2100, "usd": 0.127197, "priced": true, "note": "dlg_l05_water_rock"}
+{"t": "2026-12-08T10:50:10", "run": "", "tool": "dialogue_photos", "model": "gemini-nano-banana-2.1", "in": 1242, "in_audio": 0, "out": 2511, "usd": 0.151281, "priced": true, "note": "dlg_l01_im_the_man"}
+{"t": "2026-12-08T10:50:20", "run": "", "tool": "dialogue_photos", "model": "gemini-nano-banana-2.1", "in": 2394, "in_audio": 0, "out": 2521, "usd": 0.152457, "priced": true, "note": "dlg_l05_ball_money"}
+{"t": "2026-12-08T10:50:29", "run": "", "tool": "dialogue_photos", "model": "gemini-nano-banana-2.1", "in": 2393, "in_audio": 0, "out": 2145, "usd": 0.129896, "priced": true, "note": "dlg_l05_sam_bird"}
+{"t": "2026-12-08T10:50:36", "run": "", "tool": "dialogue_photos", "model": "gemini-nano-banana-2.1", "in": 2401, "in_audio": 0, "out": 2158, "usd": 0.130681, "priced": true, "note": "dlg_l05_maya_fish"}
+{"t": "2026-12-08T10:50:51", "run": "", "tool": "dialogue_photos", "model": "gemini-nano-banana-2.1", "in": 2400, "in_audio": 0, "out": 2509, "usd": 0.15174, "priced": true, "note": "dlg_l05_maya_looks"}
+{"t": "2026-12-08T10:50:59", "run": "", "tool": "dialogue_photos", "model": "gemini-nano-banana-2.1", "in": 2400, "in_audio": 0, "out": 2336, "usd": 0.14136, "priced": true, "note": "dlg_l05_sam_fish"}

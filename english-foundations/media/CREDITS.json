@@ -2736,6 +2736,86 @@
       "license": "generated",
       "source": "gemini",
       "url": ""
+    },
+    "dlg_l01_where_man": {
+      "title": "Maya alone, shading her eyes with one hand and looking around the room with a curious, searching face",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l01_im_the_man": {
+      "title": "Sam alone, smiling proudly and pointing at his own chest with both thumbs",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l05_egg_clothes": {
+      "title": "Maya and Sam standing side by side. Maya holds up one white egg. Sam holds a neat pile of folded clothes",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l05_water_rock": {
+      "title": "Maya and Sam standing side by side. Maya holds up a clear glass of water. Sam holds up a big grey rock",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l05_babyfood_phone": {
+      "title": "Maya and Sam standing side by side. Maya holds up a small glass jar of orange baby food with a baby spoon. Sam holds up a smartphone",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l05_ball_money": {
+      "title": "Maya and Sam standing side by side. Maya holds up a colourful ball. Sam holds up a few US dollar bills",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l05_maya_fish": {
+      "title": "Maya proudly holds up a big fresh fish with both hands. Sam stands next to her with empty hands, looking at the fish and wishing he had it",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l05_sam_bird": {
+      "title": "Sam points excitedly up at the sky. Maya, still holding the big fish, turns to look where he points",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l05_maya_looks": {
+      "title": "Maya looks up, searching the sky for a bird. Behind her back, Sam sneakily takes the big fish from her hand with a cheeky grin",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l05_sam_fish": {
+      "title": "Sam grins and holds up the big fish. Maya, now with empty hands, has her hands on her hips with a playful, annoyed face",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
     }
   },
   "sounds": {
