@@ -329,6 +329,11 @@
         "Sam: I'm the man!",
         'Maya: Right! Sam is a man.'
       ],
+      lineArt: [
+        'dlg_l01_where_man',
+        'dlg_l01_im_the_man',
+        { key: 'mashup', items: ['maya', 'sam'] }
+      ],
       script: 'Ask Sam: "Where\'s the man?" Then in Sam\'s voice, both thumbs to the chest: "I\'m the man!" Laugh: "Right! Sam is a man."',
       tpr: 'Both thumbs to your chest for "I’m the man!".',
       check: 'Ask a male student "Where’s the man?" He can point to himself.'
@@ -688,6 +693,13 @@
         'Is Kiwi a boy? No.',
         'Is Kiwi a cat? No, Kiwi is not a cat!',
         'What is Kiwi? Kiwi is a bird!'
+      ],
+      lineArt: [
+        'bird',
+        { key: 'mashup', items: ['bird', 'sam'] },
+        { key: 'mashup', items: ['bird', 'boy'] },
+        { key: 'mashup', items: ['bird', 'cat'] },
+        'bird'
       ],
       script: 'Read like a riddle. Cover the picture if you can. "This is Kiwi. What is Kiwi? Is Kiwi a man? No, Kiwi is not a man. Is Kiwi a boy? No. Is Kiwi a cat? No, Kiwi is not a cat! What is Kiwi? Kiwi is a bird!"',
       tpr: 'Shake your head on every "No".',
@@ -1437,6 +1449,20 @@
         'Maya: What are those?',
         'Sam: These are women.'
       ],
+      lineArt: [
+        'people',
+        'people',
+        'houses_2_far',
+        'houses_2_far',
+        'leo',
+        'leo',
+        'glass',
+        'glass',
+        'men',
+        'men',
+        'women',
+        'women'
+      ],
       script: 'Read both parts, or invite a student to be Sam. Put things near you and near the student, then ask across the desk: "Sam, what are these?" "Those are people." The person far away says "those"; the person near says "these".',
       tpr: 'The asker points to things near themselves; the answerer points across.',
       check: 'This is the big practice of the lesson. Beth and Andrew do it across a table.'
@@ -1461,6 +1487,22 @@
         'Maya: These are glasses of water.',
         'Sam: And those?',
         'Maya: These are birds.'
+      ],
+      lineArt: [
+        'kids',
+        'kids',
+        { key: 'fish', count: 3 },
+        { key: 'fish', count: 3 },
+        'books_2_near',
+        'books_2_near',
+        'glass',
+        'glass',
+        { key: 'horse', count: 2 },
+        { key: 'horse', count: 2 },
+        { key: 'glass', count: 2 },
+        { key: 'glass', count: 2 },
+        { key: 'bird', count: 3 },
+        { key: 'bird', count: 3 }
       ],
       script: 'Swap roles. Now Sam asks. Put real classroom things near you and near a student, and do it for real across a desk.',
       tpr: 'Point near and across.',
@@ -2404,6 +2446,16 @@
         'Maya: I have a ball. Sam has money.',
         'Sam: I have money. Maya has a ball.'
       ],
+      lineArt: [
+        'dlg_l05_egg_clothes',
+        'dlg_l05_egg_clothes',
+        'dlg_l05_water_rock',
+        'dlg_l05_water_rock',
+        'dlg_l05_babyfood_phone',
+        'dlg_l05_babyfood_phone',
+        'dlg_l05_ball_money',
+        'dlg_l05_ball_money'
+      ],
       script: 'Do it with a student and real things. You hold one thing, the student holds another: "I have an egg. Sam has clothes." The student: "I have clothes. Maya has an egg."',
       tpr: 'Hold up your thing for "I have"; point to your partner for "has".',
       check: 'Pairs of students can swap things and do it again.'
@@ -2573,6 +2625,15 @@
         "Sam: I have a fish, and Maya doesn't!",
         'Maya: Hey!',
         "Sam: I have a fish, and Maya doesn't."
+      ],
+      lineArt: [
+        'dlg_l05_maya_fish',
+        'dlg_l05_maya_fish',
+        'dlg_l05_sam_bird',
+        'dlg_l05_maya_looks',
+        'dlg_l05_sam_fish',
+        'dlg_l05_sam_fish',
+        'dlg_l05_sam_fish'
       ],
       script: 'Act it out with a student and a toy (or a paper) fish. Show off the fish. The student points away: "Maya, a bird!" You look away; the student grabs the fish: "I have a fish, and Maya doesn\'t!" "Hey!"',
       tpr: 'Point away for "a bird!"; grab the fish.',

@@ -4,6 +4,16 @@
 
   const PHOTOS = {
     maya: { src: 'media/photos/maya.webp', alt: 'Maya smiling warmly at home', pos: '50% 20%', reel: 'woman' },
+    dlg_l01_where_man: { src: 'media/photos/dlg_l01_where_man.webp', alt: 'Maya looking around for the man', pos: '50% 40%' },
+    dlg_l01_im_the_man: { src: 'media/photos/dlg_l01_im_the_man.webp', alt: "Sam pointing at himself: I'm the man!", pos: '50% 40%' },
+    dlg_l05_egg_clothes: { src: 'media/photos/dlg_l05_egg_clothes.webp', alt: 'Maya has an egg; Sam has clothes', pos: '50% 40%' },
+    dlg_l05_water_rock: { src: 'media/photos/dlg_l05_water_rock.webp', alt: 'Maya has a glass of water; Sam has a rock', pos: '50% 40%' },
+    dlg_l05_babyfood_phone: { src: 'media/photos/dlg_l05_babyfood_phone.webp', alt: 'Maya has baby food; Sam has a phone', pos: '50% 40%' },
+    dlg_l05_ball_money: { src: 'media/photos/dlg_l05_ball_money.webp', alt: 'Maya has a ball; Sam has money', pos: '50% 40%' },
+    dlg_l05_maya_fish: { src: 'media/photos/dlg_l05_maya_fish.webp', alt: "Maya has a fish, and Sam doesn't", pos: '50% 40%' },
+    dlg_l05_sam_bird: { src: 'media/photos/dlg_l05_sam_bird.webp', alt: 'Sam points up: Maya, a bird!', pos: '50% 40%' },
+    dlg_l05_maya_looks: { src: 'media/photos/dlg_l05_maya_looks.webp', alt: 'Maya looks for the bird while Sam takes the fish', pos: '50% 40%' },
+    dlg_l05_sam_fish: { src: 'media/photos/dlg_l05_sam_fish.webp', alt: "Sam has the fish, and Maya doesn't: Hey!", pos: '50% 40%' },
     woman_glasses: { src: 'media/photos/woman_glasses.webp', alt: 'A woman wearing glasses', pos: '50% 30%' },
     maya_glasses: { src: 'media/photos/maya_glasses.webp', alt: 'Maya wearing glasses and smiling', pos: '50% 20%', reel: 'woman' },
     sam: { src: 'media/photos/sam.webp', alt: 'Sam smiling in a casual blue shirt', pos: '50% 20%', reel: 'man' },

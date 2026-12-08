@@ -521,7 +521,10 @@
     } else if (slide.type === 'storybook') {
       const wrap = h('div', 'storybook-stage');
       const artBox = h('div', 'storybook-art');
-      artBox.appendChild(makeArt(slide.art));
+      // A dialogue can show a picture for each line (slide.lineArt), matching what is said.
+      const artIdx = storyArtIndex(slide, activeLine);
+      artBox.dataset.artIdx = String(artIdx);
+      artBox.appendChild(makeArt(storyArtSpec(slide, artIdx)));
       wrap.appendChild(artBox);
       const textCol = h('div', 'storybook-text');
       if (slide.bookTitle) {
@@ -680,6 +683,18 @@
     }
 
     if (slide.type === 'storybook') {
+      const artBox = root.querySelector('.storybook-art');
+      const artIdx = storyArtIndex(slide, activeLine);
+      if (artBox && artBox.dataset.artIdx !== String(artIdx)) {
+        const prevSpec = JSON.stringify(storyArtSpec(slide, Number(artBox.dataset.artIdx)));
+        artBox.dataset.artIdx = String(artIdx);
+        if (JSON.stringify(storyArtSpec(slide, artIdx)) !== prevSpec) {
+          artBox.innerHTML = '';
+          const art = makeArt(storyArtSpec(slide, artIdx));
+          art.classList.add('story-art-swap');
+          artBox.appendChild(art);
+        }
+      }
       const btns = root.querySelectorAll('.story-line-btn');
       btns.forEach((btn, idx) => {
         btn.classList.toggle('is-active', activeLine === idx);
@@ -692,6 +707,15 @@
     }
 
     return false;
+  }
+
+  function storyArtIndex(slide, activeLine) {
+    if (!Array.isArray(slide.lineArt) || !slide.lineArt.length) return -1;
+    const i = (typeof activeLine === 'number' && activeLine >= 0) ? activeLine : 0;
+    return Math.min(i, slide.lineArt.length - 1);
+  }
+  function storyArtSpec(slide, idx) {
+    return (idx >= 0 && Array.isArray(slide.lineArt) && slide.lineArt[idx]) || slide.art;
   }
 
   function renderCompletionCard(lesson, nextLesson, profile, callbacks, opts) {

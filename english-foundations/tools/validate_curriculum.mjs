@@ -143,6 +143,7 @@ for (const lesson of EFZ.LESSONS) {
     // Gather all art specs on slide
     const specs = [];
     if (slide.art) collectArtSpecs(slide.art, specs);
+    if (Array.isArray(slide.lineArt)) slide.lineArt.forEach(a => a && collectArtSpecs(a, specs));
     if (Array.isArray(slide.beats)) slide.beats.forEach(b => b.art && collectArtSpecs(b.art, specs));
     if (Array.isArray(slide.heroArts)) slide.heroArts.forEach(a => collectArtSpecs(a, specs));
     if (slide.left) collectArtSpecs(slide.left, specs);
