@@ -16,7 +16,7 @@ properly (1 FPS frames + audio) and saves two files per lesson:
 
 Those files drive the Unit 1 parity rewrite in js/data-unit1.js.
 
-Usage (key is read from GEMINI_API_KEY / GOOGLE_API_KEY or ~/.gemini_key):
+Usage (key is read from the macOS Keychain via gemini_key.py; manage it with `gemini-key`):
   python3 tools/analyze_beth_videos.py --lessons L01-L05
   python3 tools/analyze_beth_videos.py --lessons L02 --force
 """
@@ -176,12 +176,8 @@ ANALYSIS_SCHEMA = {
 
 
 def load_api_key() -> str:
-    key = (os.environ.get("GEMINI_API_KEY") or "").strip() or (os.environ.get("GOOGLE_API_KEY") or "").strip()
-    if not key:
-        p = Path.home() / ".gemini_key"
-        if p.exists():
-            key = p.read_text(encoding="utf-8").strip()
-    return key
+    from gemini_key import load_key  # Keychain item "gemini-api-key" (see gemini_key.py)
+    return load_key()
 
 
 def lesson_ids(spec: str) -> list[str]:
@@ -318,7 +314,7 @@ def main() -> None:
 
     key = load_api_key()
     if not key:
-        sys.exit("No Gemini API key: set GEMINI_API_KEY (or GOOGLE_API_KEY), or put it in ~/.gemini_key")
+        from gemini_key import HOW_TO_FIX; sys.exit(HOW_TO_FIX)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     client = genai.Client(api_key=key)
 

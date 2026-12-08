@@ -13,10 +13,10 @@ VENV=/tmp/efz-venv
 [ -x "$VENV/bin/python" ] || python3 -m venv "$VENV"
 "$VENV/bin/pip" install -q -U google-genai pillow
 
-if [ -z "${GEMINI_API_KEY:-}" ]; then
-  read -rsp "Gemini API key: " GEMINI_API_KEY; echo
-fi
-export GEMINI_API_KEY
+# Key comes from the macOS Keychain (item "gemini-api-key"); manage with `gemini-key set|test`.
+GEMINI_API_KEY="$(/usr/bin/security find-generic-password -s gemini-api-key -w 2>/dev/null)"
+[ -n "$GEMINI_API_KEY" ] || { echo "No Gemini key in Keychain: copy it in AI Studio, then run gemini-key set"; exit 1; }
+export GEMINI_API_KEY; unset GOOGLE_API_KEY
 
 echo "── 1/4 Photos"
 "$VENV/bin/python" tools/make_unit1_photos.py || echo "   (some photos failed; re-run this script to retry them)"

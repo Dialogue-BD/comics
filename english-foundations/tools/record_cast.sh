@@ -11,22 +11,23 @@ echo "── Setting up Python"
 [ -x "$V/bin/python" ] || python3 -m venv "$V" || exit 1
 "$V/bin/pip" install -q -U google-genai pillow || exit 1
 
-# Uses $GEMINI_API_KEY if set, else ~/.gemini_key (what the earlier runs
-# used), else the key saved in your Keychain (item "gemini-api-key"). Asks only the first time, then saves it there.
-# No format check: any key Google AI Studio issues is accepted as is.
-KEY="${GEMINI_API_KEY:-}"
-[ -z "$KEY" ] && [ -s "$HOME/.gemini_key" ] && KEY="$(tr -d '[:space:]' < "$HOME/.gemini_key")"
-[ -z "$KEY" ] && KEY="$(security find-generic-password -s gemini-api-key -w 2>/dev/null)"
+# The key comes from the macOS Keychain (item "gemini-api-key"), never from a prompt.
+# Manage it with ~/.local/bin/gemini-key (set / test). See gemini_key.py.
+KEY="$(/usr/bin/security find-generic-password -s gemini-api-key -w 2>/dev/null | tr -d '[:space:]')"
 if [ -z "$KEY" ]; then
-  while [ -z "$KEY" ]; do
-    read -rsp "Paste your Gemini API key (asked once, then kept in your Keychain): " KEY < /dev/tty; echo
-    KEY="$(printf %s "$KEY" | tr -d '[:space:]')"
-  done
-  security add-generic-password -U -a "$USER" -s gemini-api-key -w "$KEY" 2>/dev/null && echo "   saved to your Keychain"
+  echo "   No Gemini key in your Keychain. Copy your key at https://aistudio.google.com/api-keys,"
+  echo "   then run:  gemini-key set   and run this script again."
+  exit 1
+fi
+CODE="$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 -H "x-goog-api-key: $KEY" \
+  'https://generativelanguage.googleapis.com/v1beta/models?pageSize=1')"
+if [ "$CODE" != 200 ]; then
+  echo "   Google rejected the saved key (HTTP $CODE). Make a new key in AI Studio, copy it, run: gemini-key set"
+  exit 1
 fi
 export GEMINI_API_KEY="$KEY"
 unset GOOGLE_API_KEY
-echo "   key loaded"
+echo "   key loaded from Keychain and checked"
 
 echo "── 1/4 Gesture photos"
 "$V/bin/python" tools/make_unit1_photos.py --only gesture_no_headshake,gesture_no_finger,gesture_no_crossed_arms,gesture_no_thumbs_down,gesture_yes_nod,gesture_yes_thumbs_up,gesture_yes_ok,gesture_yes_fist \

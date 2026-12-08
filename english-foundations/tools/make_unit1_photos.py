@@ -79,11 +79,9 @@ SPECS.update({
   'gesture_yes_fist': ('A happy fist pump for yes', 'gemini', 'an excited teenage girl doing a happy fist pump to say yes, big smile, plain light background, waist-up', '50% 35%'),
 })
 
-def load_key():
-    k = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
-    if not k and (Path.home() / ".gemini_key").exists():
-        k = (Path.home() / ".gemini_key").read_text().strip()
-    return k
+def load_key() -> str:
+    from gemini_key import load_key  # Keychain item "gemini-api-key" (see gemini_key.py)
+    return load_key()
 
 
 def save_webp(raw: bytes, key: str):
@@ -160,7 +158,7 @@ def main():
     if any(SPECS[k][1] == "gemini" for k in todo):
         api_key = load_key()
         if not api_key:
-            sys.exit("Set GEMINI_API_KEY first.")
+            from gemini_key import HOW_TO_FIX; sys.exit(HOW_TO_FIX)
         from google import genai
         client = genai.Client(api_key=api_key)
     credits = json.loads(CREDITS.read_text()) if CREDITS.exists() else {}

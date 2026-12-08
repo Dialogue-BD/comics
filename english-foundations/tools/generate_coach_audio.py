@@ -89,12 +89,8 @@ _stop_flag = threading.Event()
 
 
 def load_api_key() -> str:
-    key = (os.environ.get("GEMINI_API_KEY") or "").strip() or (os.environ.get("GOOGLE_API_KEY") or "").strip()
-    if not key:
-        p = Path.home() / ".gemini_key"
-        if p.exists():
-            key = p.read_text(encoding="utf-8").strip()
-    return key.strip()
+    from gemini_key import load_key  # Keychain item "gemini-api-key" (see gemini_key.py)
+    return load_key()
 
 
 def get_client(api_key: str) -> genai.Client:
@@ -478,7 +474,7 @@ def main() -> None:
     if not args.dry_run:
         api_key = load_api_key()
         if not api_key:
-            sys.exit("GOOGLE_API_KEY / GEMINI_API_KEY is not set.")
+            from gemini_key import HOW_TO_FIX; sys.exit(HOW_TO_FIX)
 
     if args.design_voice:
         if args.dry_run:
