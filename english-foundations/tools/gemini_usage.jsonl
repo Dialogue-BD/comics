@@ -105,3 +105,12 @@
 {"t": "2026-12-08T10:50:36", "run": "", "tool": "dialogue_photos", "model": "gemini-nano-banana-2.1", "in": 2401, "in_audio": 0, "out": 2158, "usd": 0.130681, "priced": true, "note": "dlg_l05_maya_fish"}
 {"t": "2026-12-08T10:50:51", "run": "", "tool": "dialogue_photos", "model": "gemini-nano-banana-2.1", "in": 2400, "in_audio": 0, "out": 2509, "usd": 0.15174, "priced": true, "note": "dlg_l05_maya_looks"}
 {"t": "2026-12-08T10:50:59", "run": "", "tool": "dialogue_photos", "model": "gemini-nano-banana-2.1", "in": 2400, "in_audio": 0, "out": 2336, "usd": 0.14136, "priced": true, "note": "dlg_l05_sam_fish"}
+{"t": "2026-12-08T11:55:35", "run": "u2-analyze", "tool": "analyze_beth_videos", "model": "gemini-4-hydrogen", "in": 98821, "in_audio": 0, "out": 15415, "usd": 0.263844, "priced": true, "note": "2xSecbDcf3M"}
+{"t": "2026-12-08T11:55:53", "run": "u2-analyze", "tool": "analyze_beth_videos", "model": "gemini-4-hydrogen", "in": 127996, "in_audio": 0, "out": 21241, "usd": 0.351301, "priced": true, "note": "ZCY2J-la0pQ"}
+{"t": "2026-12-08T11:55:56", "run": "u2-analyze", "tool": "analyze_beth_videos", "model": "gemini-4-hydrogen", "in": 165395, "in_audio": 0, "out": 21055, "usd": 0.406005, "priced": true, "note": "s-BxgWlLnUo"}
+{"t": "2026-12-08T11:57:24", "run": "u2-analyze", "tool": "analyze_beth_videos", "model": "gemini-4-hydrogen", "in": 129533, "in_audio": 0, "out": 16925, "usd": 0.321237, "priced": true, "note": "ZCY2J-la0pQ"}
+{"t": "2026-12-08T11:57:27", "run": "u2-analyze", "tool": "analyze_beth_videos", "model": "gemini-4-hydrogen", "in": 100358, "in_audio": 0, "out": 24866, "usd": 0.337032, "priced": true, "note": "2xSecbDcf3M"}
+{"t": "2026-12-08T11:57:44", "run": "u2-analyze", "tool": "analyze_beth_videos", "model": "gemini-4-hydrogen", "in": 166932, "in_audio": 0, "out": 23677, "usd": 0.427976, "priced": true, "note": "s-BxgWlLnUo"}
+{"t": "2026-12-08T11:59:35", "run": "u2-analyze", "tool": "analyze_beth_videos", "model": "gemini-4-hydrogen", "in": 162538, "in_audio": 0, "out": 24955, "usd": 0.43097, "priced": true, "note": "633kdTFRzV8"}
+{"t": "2026-12-08T11:59:49", "run": "u2-analyze", "tool": "analyze_beth_videos", "model": "gemini-4-hydrogen", "in": 129042, "in_audio": 0, "out": 19264, "usd": 0.338043, "priced": true, "note": "QjB-2MyWMmA"}
+{"t": "2026-12-08T12:02:07", "run": "u2-analyze", "tool": "analyze_beth_videos", "model": "gemini-4-hydrogen", "in": 164075, "in_audio": 0, "out": 33733, "usd": 0.49911, "priced": true, "note": "633kdTFRzV8"}

@@ -1,0 +1,1235 @@
+{
+  "lessonId": "L07",
+  "youtubeId": "2xSecbDcf3M",
+  "model": "gemini-4-hydrogen",
+  "fps": 1.0,
+  "analyzedAt": "2026-12-08T05:57:27Z",
+  "usage": {
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 5607
+      },
+      {
+        "modality": "video",
+        "tokens": 94751
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 15101
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 100358,
+    "total_output_tokens": 15101,
+    "total_thought_tokens": 9765,
+    "total_tokens": 125224,
+    "total_tool_use_tokens": 0,
+    "initial_input_tokens": 100358
+  },
+  "title": "Lesson 7",
+  "durationSeconds": 938,
+  "oneParagraphSummary": "In Lesson 7 of Easy English, Beth (joined by Andrew and baby Naomi) introduces the number seven, quantifiers (a few, a little, many, a lot of, lots of), key vocabulary (coffee, drink, cup, glass, movie, people, animals, things, mermaid), and first-person singular and plural grammar (I vs. we, I'm vs. we are/we're, I'm not, have/has/don't have/doesn't, drink/don't drink/doesn't drink). She builds meaning through a conversational skit, realia demonstrations, stock-photo collages, explicit categorization contrasts (person vs. animal vs. thing), counting checks, animated speech-bubble drills contrasting full and contracted forms, and ends with a playful mermaid riddle and a cat-fish mashup joke ('mercat').",
+  "segments": [
+    {
+      "start": "00:00",
+      "end": "00:16",
+      "name": "Title and Counting 1 to 7",
+      "purpose": "Open Lesson 7, review numbers 1 to 6, and introduce number 7.",
+      "language": [
+        "Lesson 7",
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six",
+        "seven",
+        "This is Lesson seven"
+      ],
+      "exactUtterances": [
+        "Lesson seven.",
+        "One, two, three, four, five, six, seven.",
+        "This is Lesson seven."
+      ],
+      "visuals": "Beth on white background holding up fingers 1 through 7; on-screen text 'Lesson 7', then word and numeral pairs 'one 1' through 'seven 7'.",
+      "teachingMoves": [
+        "Display lesson title and count aloud on fingers one by one.",
+        "Pair spoken number with written word and Arabic numeral on screen.",
+        "Model full introductory sentence 'This is Lesson seven.'"
+      ]
+    },
+    {
+      "start": "00:16",
+      "end": "01:33",
+      "name": "Possession and Quantifiers Skit (Beth and Andrew)",
+      "purpose": "Introduce quantifiers (many, lots of, a few) and contrast affirmative and negative forms of 'have' with 'we' and 'people'.",
+      "language": [
+        "Hello, I'm Beth",
+        "And I'm Andrew",
+        "many people",
+        "lots of people",
+        "a few people",
+        "have",
+        "do have",
+        "don't have",
+        "do not have",
+        "No, we don't",
+        "kid",
+        "kids",
+        "dogs",
+        "cats",
+        "birds",
+        "turtles",
+        "horses",
+        "cars",
+        "bikes",
+        "boat",
+        "plane"
+      ],
+      "exactUtterances": [
+        "Hello, I'm Beth.",
+        "And I'm Andrew.",
+        "Many people have kids.",
+        "We have a kid.",
+        "We do have a kid. Naomi.",
+        "Lots of people have kids, and lots of people don't have kids.",
+        "Lots of people have dogs, or cats, or birds.",
+        "A few people have turtles.",
+        "Right.",
+        "We don't have a dog, or a cat, or a turtle.",
+        "A few people have horses.",
+        "But we don't have a horse.",
+        "No, we don't.",
+        "Many people have cars. We have a car.",
+        "Many people have bikes, but we don't have bikes.",
+        "No, we don't.",
+        "A few people have a boat.",
+        "We don't have a boat.",
+        "A few people have a plane, but we do not have a plane.",
+        "No plane."
+      ],
+      "visuals": "Beth and Andrew seated together; baby Naomi pops up in a lamb hat; cutouts of dogs, cats, birds, and turtles appear; negated items (dog, cat, turtle, horse, bike, boat, plane) appear with large red X marks; car appears without X.",
+      "teachingMoves": [
+        "Greet learners using contracted 'I'm'.",
+        "Use hand gestures (wide arms for 'many'/'lots of', pinching fingers for 'a few', pointing to self/partner for 'we').",
+        "Contrast affirmative ('We have', emphatic 'We do have') and negative ('We don't have', full form 'We do not have', short answer 'No, we don't').",
+        "Highlight plural nouns after 'have' for general groups ('dogs, or cats, or birds', 'bikes') vs. singular 'a' + noun ('a kid', 'a dog', 'a car', 'a boat', 'a plane')."
+      ]
+    },
+    {
+      "start": "01:34",
+      "end": "02:37",
+      "name": "Vocabulary and Quantity: Coffee",
+      "purpose": "Introduce the uncountable noun 'coffee' and contrast quantities 'a little', 'a lot of', and 'lots of'.",
+      "language": [
+        "What's this?",
+        "This is coffee",
+        "coffee",
+        "a little coffee",
+        "a lot of coffee",
+        "lots of coffee"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is coffee. Coffee.",
+        "This is coffee.",
+        "Mmm.",
+        "Ah, coffee. This is coffee.",
+        "Coffee. Coffee.",
+        "Coffee. Coffee.",
+        "Coffee. Coffee.",
+        "A little coffee. A little coffee.",
+        "A lot of coffee.",
+        "Lots of coffee. Lots of coffee."
+      ],
+      "visuals": "Beth holds a French press, plunges it, pours coffee into a patterned mug, smells and sips it with text 'coffee'; stock photos/clips of steaming cup and beans, espresso pour, three-way coffee split-screen, pour-over dripper ('a little coffee'), and large coffee roaster full of beans ('a lot of coffee', 'lots of coffee').",
+      "teachingMoves": [
+        "Elicit with 'What's this?' and pause briefly before answering.",
+        "Use realia and sensory actions (pressing, pouring, smelling, sipping).",
+        "Repeat target word multiple times across varied visual contexts.",
+        "Contrast small vs. large uncountable amounts using 'a little' vs. 'a lot of' / 'lots of' without plural '-s'."
+      ]
+    },
+    {
+      "start": "02:38",
+      "end": "03:30",
+      "name": "Verb 'Drink' and Personal Preference Dialogue",
+      "purpose": "Introduce the verb 'drink' and contrast first-person affirmative/negative and third-person singular negative forms.",
+      "language": [
+        "drink",
+        "Many people drink coffee",
+        "I drink coffee",
+        "Andrew, coffee?",
+        "No thank you",
+        "I don't drink coffee",
+        "Andrew doesn't drink coffee",
+        "Andrew doesn't"
+      ],
+      "exactUtterances": [
+        "Drink.",
+        "Drink.",
+        "Drink.",
+        "Drink.",
+        "Many people drink coffee. Many people drink coffee.",
+        "I drink coffee.",
+        "I drink coffee.",
+        "Andrew, coffee?",
+        "Mmm, no thank you. I don't drink coffee.",
+        "Andrew doesn't drink coffee. I drink coffee, but Andrew doesn't."
+      ],
+      "visuals": "Four clips of diverse people drinking water or juice with on-screen text 'drink'; Beth holding her coffee mug and drinking; Beth offering the mug to Andrew who waves it away; Beth pointing to Andrew and herself.",
+      "teachingMoves": [
+        "Teach verb meaning through multiple action clips before putting it into sentences.",
+        "Model 'I drink coffee' while performing the action.",
+        "Role-play a polite refusal ('No thank you. I don't drink coffee.').",
+        "Contrast 1st-person 'I drink / I don't drink' with 3rd-person singular 'Andrew doesn't drink' and elliptical 'Andrew doesn't'."
+      ]
+    },
+    {
+      "start": "03:31",
+      "end": "05:35",
+      "name": "Vocabulary: Cup, Glass, and Container Phrases",
+      "purpose": "Introduce 'cup' and 'glass', contrast 'a cup of water' vs. 'a glass of water' vs. 'a cup of coffee', and reinforce 'has/have'.",
+      "language": [
+        "What's this?",
+        "This is a cup",
+        "cup",
+        "lots of cups",
+        "This is a glass",
+        "a cup of water",
+        "a glass of water",
+        "a cup of coffee",
+        "two cups of coffee",
+        "These women have cups of coffee and food",
+        "This woman has glasses and a cup of coffee",
+        "This woman has a phone and a cup of coffee",
+        "A computer and a book and a cup of coffee",
+        "Naomi has a lot of cups",
+        "Naomi has lots of cups"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is a cup. Cup. Cup.",
+        "Cup. Cup.",
+        "Cup. Cup.",
+        "Cup. Cup.",
+        "Lots of cups. Lots of cups.",
+        "This is a cup, and this is a cup. And this is a glass. This is a glass.",
+        "This is a cup of water, and this is a glass of water. A cup of water, a glass of water.",
+        "This is a cup of water, and this is a cup of coffee. A cup of water, a cup of coffee.",
+        "A cup of coffee. A cup of coffee.",
+        "Two cups of coffee. Two cups of coffee.",
+        "These women have cups of coffee and food.",
+        "This woman has glasses and a cup of coffee.",
+        "This woman has a phone and a cup of coffee.",
+        "A computer and a book and a cup of coffee.",
+        "Naomi has a lot of cups. Naomi has lots of cups."
+      ],
+      "visuals": "Beth holding red and blue plastic cups, a clear drinking glass of water, and a coffee mug; stock photos/clips of ceramic cup, paper cup, woman drinking, stacks of paper cups ('lots of cups'), green espresso cup ('a cup of coffee'), pouring into two cups ('two cups of coffee'), three women at a table, woman with glasses, businesswoman with phone, desk with laptop/notebook/coffee, and Naomi stacking red plastic cups.",
+      "teachingMoves": [
+        "Elicit with 'What's this?' before labeling 'cup'.",
+        "Use minimal-pair props side by side to distinguish 'cup' vs. 'glass' and 'cup of water' vs. 'cup of coffee'.",
+        "Show plural container shift: 'a cup of coffee' -> 'two cups of coffee' -> 'cups of coffee'.",
+        "Embed new nouns into natural 'has/have' sentences describing people and objects."
+      ]
+    },
+    {
+      "start": "05:36",
+      "end": "06:51",
+      "name": "Vocabulary: Movie, Pronunciation [u], and Mini-Review",
+      "purpose": "Introduce 'movie', highlight the vowel pronunciation [u] for 'o', contrast 'book' vs. 'movie', and quickly review four lesson words.",
+      "language": [
+        "What's this?",
+        "This is a movie",
+        "movie",
+        "book",
+        "coffee",
+        "cup",
+        "drink"
+      ],
+      "exactUtterances": [
+        "What's this?",
+        "This is a movie. Movie.",
+        "Movie. Movie.",
+        "Movie. Movie.",
+        "Movie. Movie.",
+        "Movie. Movie. Movie.",
+        "A book, a movie. Book, movie. Book, movie.",
+        "Coffee.",
+        "Cup.",
+        "Drink.",
+        "Movie. Movie."
+      ],
+      "visuals": "Beth gesturing to a movie theater photo and home projector photo with red arrows, text 'movie' and red IPA symbol '[u]' beneath the 'o'; theater audience, couple on couch, three women watching a laptop; pairs of book and film adaptation covers (Narnia, Lord of the Rings, Little Women); quick montage of latte art 'Coffee', stirring cup ('cup'), drinking ('drink'), and animated film camera ('movie').",
+      "teachingMoves": [
+        "Use red arrows to isolate the screen/movie itself rather than the audience or room.",
+        "Explicitly draw attention to non-phonetic spelling by flashing '[u]' under the letter 'o' in 'movie'.",
+        "Contrast familiar 'book' with new 'movie' using famous story pairs.",
+        "Run a rapid four-item visual recap (coffee, cup, drink, movie)."
+      ]
+    },
+    {
+      "start": "06:52",
+      "end": "08:46",
+      "name": "Superordinate Categories: People, Animals, Things",
+      "purpose": "Group known vocabulary into three major noun categories ('people', 'animals', 'things') and contrast 'animals' vs. 'things'.",
+      "language": [
+        "a girl",
+        "a man",
+        "a boy",
+        "a woman",
+        "a baby",
+        "these are people",
+        "people",
+        "a horse",
+        "a cat",
+        "a dog",
+        "a fish",
+        "a turtle",
+        "a bird",
+        "a zebra",
+        "these are animals",
+        "animals",
+        "a boat",
+        "a house",
+        "a car",
+        "a phone",
+        "a computer",
+        "a cup",
+        "glasses",
+        "a bicycle",
+        "a plane",
+        "a bed",
+        "a rock",
+        "a photo",
+        "these are things",
+        "things"
+      ],
+      "exactUtterances": [
+        "A girl, a man, a boy, a woman, a baby—these are people. People.",
+        "A horse, a cat, a dog, a fish, a turtle, a bird, a zebra—these are animals. Animals. Animals. Animals.",
+        "Animals. Animals. Animals. Animals.",
+        "A boat, a house, a car, a phone, a computer, a cup, glasses, a bicycle, a plane, a bed, a rock, a photo—these are things. Things. Things.",
+        "Things. Things.",
+        "Animals. Things. Animals. Things. Things.",
+        "Animals. Things. Things. Things."
+      ],
+      "visuals": "Beth on white screen holding out her palm as cutouts appear above her hand for people, animals, and objects, followed by text labels 'people', 'animals', 'things'; four wildlife collages; suitcase packing; alternating illustrated groups of animals vs. school/office supplies; wildlife collage, flatlay travel items, and cleaning bottles.",
+      "teachingMoves": [
+        "Build categories inductively: name specific concrete examples first, then introduce the umbrella plural noun ('these are people/animals/things').",
+        "Reinforce each category with rich photographic collages.",
+        "Explicitly alternate 'animals' and 'things' to solidify the living vs. non-living distinction."
+      ]
+    },
+    {
+      "start": "08:47",
+      "end": "10:19",
+      "name": "Categorization Checks and Real-World Combinations",
+      "purpose": "Check understanding of 'thing' vs. 'animal' vs. 'person' via explicit negation, and combine categories with quantifiers.",
+      "language": [
+        "Naomi has lots of animals",
+        "Naomi has many animals",
+        "A cup is a thing",
+        "It's not a person",
+        "it's not an animal",
+        "it's a thing",
+        "A turtle is an animal",
+        "It's not a thing",
+        "It's not a person",
+        "it's an animal",
+        "things",
+        "a phone",
+        "two balls",
+        "money",
+        "glasses",
+        "coffee",
+        "people and things",
+        "a few people and lots of things",
+        "things for women"
+      ],
+      "exactUtterances": [
+        "Naomi has lots of animals. Naomi has many animals.",
+        "A cup is a thing. A cup is a thing. It's not a person, it's not an animal, it's a thing. A thing.",
+        "A turtle is an animal. It's not a thing, it's not a person, it's an animal. A turtle is an animal.",
+        "Things. Things. A phone, two balls, money, glasses, coffee.",
+        "Things. Things.",
+        "People and things.",
+        "A few people and lots of things. A few people and lots of things.",
+        "Things for women. Things for women."
+      ],
+      "visuals": "Naomi surrounded by stuffed animals; Beth holding a blue cup with on-screen text 'person' (red X), 'animal' (red X), 'thing' (green checkmark); Beth gesturing to a turtle cutout with 'thing' (red X), 'person' (red X), 'animal' (green checkmark); cluttered desk photo with red arrows pointing to items; market stalls with shoppers ('people and things', 'a few people and lots of things'); flatlay of jewelry, perfume, and glasses ('things for women').",
+      "teachingMoves": [
+        "Model concept boundaries explicitly using negative elimination ('It's not a person, it's not an animal, it's a thing').",
+        "Use color-coded visual symbols (red X vs. green checkmark) to reinforce affirmative/negative categorization.",
+        "Identify individual objects inside a busy scene using arrows before summarizing with 'things'."
+      ]
+    },
+    {
+      "start": "10:20",
+      "end": "11:47",
+      "name": "Vocabulary Recap and Counting/Quantifier Drill",
+      "purpose": "Review target words and drill 'how many...?' counting alongside 'a few' vs. 'many / lots of / a lot of'.",
+      "language": [
+        "cup of coffee",
+        "drink",
+        "animals",
+        "things",
+        "movies",
+        "lots of glasses",
+        "a few birds",
+        "how many birds?",
+        "five birds",
+        "many birds",
+        "lots of birds",
+        "a lot of birds",
+        "a few horses",
+        "how many horses?",
+        "four horses",
+        "lots of horses",
+        "many horses"
+      ],
+      "exactUtterances": [
+        "Cup of coffee.",
+        "Drink.",
+        "Animals.",
+        "Things.",
+        "Movies. Movies.",
+        "Lots of glasses. Lots of glasses.",
+        "A few birds. How many birds? One, two, three, four, five. Five birds.",
+        "Many birds. Lots of birds. A lot of birds.",
+        "A few horses. How many horses? One, two, three, four. Four horses. A few horses.",
+        "Lots of horses. Many horses."
+      ],
+      "visuals": "Photo clips with bold white text: coffee cup, woman drinking with straw, wildlife at watering hole, pink flatlay items, movie posters, table covered in colorful glasses, five hummingbirds on a branch with numbers 1-5 popping onto each bird, large flock of birds in sunset sky, four horses standing together with numbers 1-4 popping onto each horse, and a large herd of running horses.",
+      "teachingMoves": [
+        "Conduct quick comprehension/vocabulary naming checks with stock scenes.",
+        "Quantify 'a few' concretely by asking 'How many...?' and counting items one by one (5 birds, 4 horses).",
+        "Contrast small countable groups ('a few') directly with large groups ('many', 'lots of', 'a lot of') showing synonymy of the three large-quantity expressions."
+      ]
+    },
+    {
+      "start": "11:48",
+      "end": "14:16",
+      "name": "Pronoun and Verb Drill: I vs. We and Full vs. Contracted Forms",
+      "purpose": "Drill first-person singular ('I', 'I'm') and plural ('we', 'we are', 'we're') with 'drink', 'be', and 'have'.",
+      "language": [
+        "I drink coffee",
+        "We drink coffee",
+        "We are animals!",
+        "We're animals!",
+        "I'm a dog, and I'm a cat",
+        "We're dogs and we're animals!",
+        "We're cats and we're animals!",
+        "I'm a baby turtle, and I have an egg",
+        "I'm a cat and I have a bed",
+        "I'm a turtle, and I'm an animal",
+        "We have two animals!",
+        "We're animals and we have a boat!",
+        "We're animals and we have clothes and food!",
+        "I have a book and a cup of coffee"
+      ],
+      "exactUtterances": [
+        "I drink coffee. I drink coffee.",
+        "We drink coffee. We drink coffee.",
+        "We are animals! We are animals!",
+        "We're animals! We're animals!",
+        "I'm a dog, and I'm a cat. We're animals!",
+        "We're dogs and we're animals! We're dogs and we're animals!",
+        "We're cats and we're animals! We're cats and we're animals!",
+        "I'm a baby turtle, and I have an egg. I'm a baby turtle, and I have an egg.",
+        "I'm a cat and I have a bed. I'm a cat and I have a bed.",
+        "I'm a turtle, and I'm an animal. I'm a turtle, and I'm an animal.",
+        "We have two animals! We have two animals!",
+        "We're animals and we have a boat! We're animals and we have a boat!",
+        "We're animals and we have clothes and food! We're animals and we have clothes and food!",
+        "I have a book and a cup of coffee. I have a book and a cup of coffee."
+      ],
+      "visuals": "Photos of an older man and an older couple with speech bubbles; animated forest and cartoon animal scenes with speech bubbles demonstrating 'We are animals!' followed immediately by 'We're animals!', dog + cat individually ('I'm a dog', 'I'm a cat') then together ('We're animals!'), groups of dogs/cats, baby turtle in egg, cat on bed, walking turtle, couple holding dog and cat, two rabbits in boat, three winter-dressed animals with food, and a woman reading/writing with coffee.",
+      "teachingMoves": [
+        "Contrast singular 'I' vs. plural 'We' with identical verb 'drink' first.",
+        "Contrast uncontracted 'We are animals!' with contracted 'We're animals!' back-to-back.",
+        "Show how two singular speakers ('I'm a dog', 'I'm a cat') combine into plural 'We're animals!'.",
+        "Combine 'be' and 'have' in compound 'and' sentences ('I'm a..., and I have a...'; 'We're... and we have...')."
+      ]
+    },
+    {
+      "start": "14:17",
+      "end": "15:24",
+      "name": "Mermaid Riddle, Baby Check, and 'Mercat' Joke",
+      "purpose": "Practice 'What am I?', 'Am I...?', 'I'm not...', 'Is this...or...?', and end with a playful visual joke.",
+      "language": [
+        "What am I?",
+        "Am I a woman?",
+        "Or am I a fish?",
+        "I'm not a woman, and I'm not a fish!",
+        "I'm a mermaid!",
+        "We're mermaids!",
+        "Is this a baby girl or a mermaid?",
+        "What's that?",
+        "Is that a cat? Or a fish?",
+        "It's a 'mercat!'"
+      ],
+      "exactUtterances": [
+        "What am I? Am I a woman? Or am I a fish? I'm not a woman, and I'm not a fish! I'm a mermaid!",
+        "What am I? I'm a mermaid! I'm a mermaid!",
+        "We're mermaids! We're mermaids!",
+        "Is this a baby girl or a mermaid?",
+        "Is this a baby girl or a mermaid?",
+        "What's that? Is that a cat? Or a fish? It's a 'mercat!'"
+      ],
+      "visuals": "Animated orange-haired mermaid with speech bubbles; blonde mermaid; three mermaids swimming together; two real photos of babies dressed in knitted mermaid tails; underwater scene where a cartoon orange cat with a mermaid fish tail floats in, text 'It's a \"mercat!\"' and a laughing emoji with laugh sound effect.",
+      "teachingMoves": [
+        "Use a riddle format ('What am I? Am I a...? Or am I a...?') to drill question inversion with 'I'.",
+        "Model negative 'I'm not...' before revealing the new word 'mermaid'.",
+        "Prompt learner guessing with real-world baby photos ('Is this a baby girl or a mermaid?').",
+        "Create a humorous mashup ('mercat') blending 'mermaid' and 'cat' to keep engagement high."
+      ]
+    },
+    {
+      "start": "15:25",
+      "end": "15:38",
+      "name": "Sign-Off and End Screen",
+      "purpose": "Close the lesson.",
+      "language": [
+        "Bye!"
+      ],
+      "exactUtterances": [
+        "Bye!"
+      ],
+      "visuals": "Beth waving goodbye, followed by an overhead video of coffee beans being ground with text 'Next lesson! Coming soon!', 'Subscribe', and 'Playlist of lessons'.",
+      "teachingMoves": [
+        "Wave and say goodbye warmly."
+      ]
+    }
+  ],
+  "grammarPoints": [
+    {
+      "point": "Quantifiers with plural countable and uncountable nouns (a few, a little, many, a lot of, lots of)",
+      "emphasis": "central",
+      "approxSecondsSpent": 165,
+      "timestamps": [
+        "00:21",
+        "00:30",
+        "00:44",
+        "00:54",
+        "01:03",
+        "01:17",
+        "01:24",
+        "02:21",
+        "02:37",
+        "03:58",
+        "05:28",
+        "08:48",
+        "10:02",
+        "10:47",
+        "11:47"
+      ],
+      "howTaught": "Introduced in conversation with hand gestures (wide arms for 'many'/'lots of', pinched fingers for 'a few'), paired with countable plural nouns (kids, dogs, turtles, horses, cars, bikes) and singulars with 'a' ('a boat', 'a plane'). Then taught on screen with uncountable 'coffee' contrasting 'a little coffee' vs. 'a lot of coffee' / 'lots of coffee'. Later reviewed with 'lots of cups', 'a lot of cups', 'lots of animals', 'many animals', 'lots of glasses', and finally drilled by counting small 'a few' sets (5 birds, 4 horses) vs. large groups labeled interchangeably as 'many', 'lots of', and 'a lot of'.",
+      "formsContrasted": [
+        "a little coffee vs. a lot of coffee / lots of coffee",
+        "a few people vs. many people / lots of people",
+        "a few birds (5) vs. many birds / lots of birds / a lot of birds",
+        "a few horses (4) vs. lots of horses / many horses"
+      ],
+      "onScreenText": [
+        "a little coffee",
+        "a lot of coffee",
+        "lots of coffee",
+        "lots of cups",
+        "a few people and lots of things",
+        "lots of glasses",
+        "a few birds",
+        "five birds",
+        "many birds",
+        "lots of birds",
+        "a lot of birds",
+        "a few horses",
+        "four horses",
+        "lots of horses",
+        "many horses"
+      ],
+      "allExamples": [
+        "Many people have kids.",
+        "Lots of people have kids, and lots of people don't have kids.",
+        "Lots of people have dogs, or cats, or birds.",
+        "A few people have turtles.",
+        "A few people have horses.",
+        "Many people have cars.",
+        "Many people have bikes, but we don't have bikes.",
+        "A few people have a boat.",
+        "A few people have a plane, but we do not have a plane.",
+        "A little coffee.",
+        "A lot of coffee.",
+        "Lots of coffee.",
+        "Many people drink coffee.",
+        "Lots of cups.",
+        "Naomi has a lot of cups.",
+        "Naomi has lots of cups.",
+        "Naomi has lots of animals.",
+        "Naomi has many animals.",
+        "A few people and lots of things.",
+        "Lots of glasses.",
+        "A few birds.",
+        "Many birds.",
+        "Lots of birds.",
+        "A lot of birds.",
+        "A few horses.",
+        "Lots of horses.",
+        "Many horses."
+      ],
+      "exampleCount": 27
+    },
+    {
+      "point": "First-person singular and plural 'to be' (I'm, I'm not, Am I...?, We are, We're) and pronoun shift (I -> We)",
+      "emphasis": "central",
+      "approxSecondsSpent": 155,
+      "timestamps": [
+        "00:17",
+        "00:20",
+        "12:06",
+        "14:08",
+        "14:17",
+        "15:00"
+      ],
+      "howTaught": "Introduced briefly in self-introductions ('I'm Beth / I'm Andrew'). Taught intensively in the final animated section: first contrasts full 'We are animals!' with contracted 'We're animals!' back-to-back, then shows two singular 'I'm' statements combining into 'We're animals!', drills plural group identity ('We're dogs and we're animals!'), drills 'I'm a... and I'm an...', and culminates in the mermaid riddle contrasting question inversion ('What am I?', 'Am I a...?'), negative contraction ('I'm not a...'), and positive statement ('I'm a mermaid!', 'We're mermaids!').",
+      "formsContrasted": [
+        "We are animals! -> We're animals!",
+        "I'm a dog, and I'm a cat. -> We're animals!",
+        "What am I? / Am I a woman? / Or am I a fish? -> I'm not a woman, and I'm not a fish! -> I'm a mermaid!",
+        "I'm a mermaid! -> We're mermaids!"
+      ],
+      "onScreenText": [
+        "We are animals!",
+        "We're animals!",
+        "I'm a dog",
+        "and I'm a cat.",
+        "We're dogs and we're animals!",
+        "We're cats and we're animals!",
+        "I'm a baby turtle, and I have an egg.",
+        "I'm a cat and I have a bed.",
+        "I'm a turtle, and I'm an animal.",
+        "We're animals and we have a boat!",
+        "We're animals and we have clothes and food!",
+        "What am I?",
+        "Am I a woman?",
+        "Or am I a fish?",
+        "I'm not a woman,",
+        "and I'm not a fish!",
+        "I'm a mermaid!",
+        "We're mermaids!"
+      ],
+      "allExamples": [
+        "Hello, I'm Beth.",
+        "And I'm Andrew.",
+        "We are animals!",
+        "We're animals!",
+        "I'm a dog, and I'm a cat.",
+        "We're animals!",
+        "We're dogs and we're animals!",
+        "We're cats and we're animals!",
+        "I'm a baby turtle, and I have an egg.",
+        "I'm a cat and I have a bed.",
+        "I'm a turtle, and I'm an animal.",
+        "We're animals and we have a boat!",
+        "We're animals and we have clothes and food!",
+        "What am I?",
+        "Am I a woman?",
+        "Or am I a fish?",
+        "I'm not a woman, and I'm not a fish!",
+        "I'm a mermaid!",
+        "I'm a mermaid!",
+        "We're mermaids!"
+      ],
+      "exampleCount": 20
+    },
+    {
+      "point": "Present simple 'have' and 'drink': affirmative, emphatic 'do', and negative 'don't' / 'do not' / 'doesn't'",
+      "emphasis": "central",
+      "approxSecondsSpent": 140,
+      "timestamps": [
+        "00:21",
+        "01:33",
+        "02:56",
+        "03:30",
+        "11:48",
+        "12:05",
+        "13:02",
+        "14:16"
+      ],
+      "howTaught": "Introduced in the opening skit comparing what 'many/lots of/a few people' have vs. what 'we' have or don't have, explicitly showing full negative ('we do not have'), contracted negative ('we don't have'), emphatic affirmative ('We do have'), and short refusal ('No, we don't'). Re-taught with 'drink' in Beth and Andrew's coffee exchange, contrasting 1st-person 'I drink / I don't drink' with 3rd-person singular 'Andrew doesn't drink' and elliptical 'Andrew doesn't'. Reinforced in the animated section with 'I drink', 'We drink', 'I have', and 'We have'.",
+      "formsContrasted": [
+        "We have a kid. / We do have a kid.",
+        "Lots of people have kids, and lots of people don't have kids.",
+        "We don't have a boat. / we do not have a plane. / No, we don't.",
+        "I drink coffee. -> I don't drink coffee. -> Andrew doesn't drink coffee. -> Andrew doesn't."
+      ],
+      "onScreenText": [
+        "I drink coffee.",
+        "We drink coffee.",
+        "I'm a baby turtle, and I have an egg.",
+        "I'm a cat and I have a bed.",
+        "We have two animals!",
+        "We're animals and we have a boat!",
+        "We're animals and we have clothes and food!",
+        "I have a book and a cup of coffee."
+      ],
+      "allExamples": [
+        "Many people have kids.",
+        "We have a kid.",
+        "We do have a kid.",
+        "Lots of people have kids, and lots of people don't have kids.",
+        "Lots of people have dogs, or cats, or birds.",
+        "A few people have turtles.",
+        "We don't have a dog, or a cat, or a turtle.",
+        "A few people have horses.",
+        "But we don't have a horse.",
+        "No, we don't.",
+        "Many people have cars.",
+        "We have a car.",
+        "Many people have bikes, but we don't have bikes.",
+        "A few people have a boat.",
+        "We don't have a boat.",
+        "A few people have a plane, but we do not have a plane.",
+        "Many people drink coffee.",
+        "I drink coffee.",
+        "I don't drink coffee.",
+        "Andrew doesn't drink coffee.",
+        "I drink coffee, but Andrew doesn't.",
+        "We drink coffee.",
+        "I'm a baby turtle, and I have an egg.",
+        "I'm a cat and I have a bed.",
+        "We have two animals!",
+        "We're animals and we have a boat!",
+        "We're animals and we have clothes and food!",
+        "I have a book and a cup of coffee."
+      ],
+      "exampleCount": 28
+    },
+    {
+      "point": "Singular vs. plural nouns and articles (a / an + singular vs. plural -s / irregular 'people', 'women', 'glasses')",
+      "emphasis": "major",
+      "approxSecondsSpent": 120,
+      "timestamps": [
+        "00:21",
+        "01:33",
+        "03:31",
+        "04:55",
+        "06:52",
+        "10:19",
+        "12:08",
+        "13:34"
+      ],
+      "howTaught": "Contrasted naturally throughout: singular 'a kid / a dog / a car / a cup / a glass / a movie' vs. plural 'kids / dogs / cars / cups / movies', plus 'an' before vowel-initial 'animal' and 'egg' ('an animal', 'an egg'). Irregular plural 'people' and 'women' ('these women') and plural-only 'glasses' are paired with plural verbs and 'these are'. Uncountable 'coffee', 'water', 'food', 'money' take no article or '-s'.",
+      "formsContrasted": [
+        "a kid -> kids; a cup -> lots of cups; a movie -> movies; a bird -> five birds; a horse -> four horses",
+        "a dog / a cat / a thing vs. an animal / an egg",
+        "This woman has... vs. These women have..."
+      ],
+      "onScreenText": [
+        "lots of cups",
+        "two cups of coffee",
+        "people",
+        "animals",
+        "things",
+        "thing",
+        "animal",
+        "person",
+        "movies",
+        "lots of glasses",
+        "five birds",
+        "four horses",
+        "things for women"
+      ],
+      "allExamples": [
+        "We have a kid.",
+        "Many people have kids.",
+        "This is a cup.",
+        "Lots of cups.",
+        "These women have cups of coffee and food.",
+        "This woman has glasses and a cup of coffee.",
+        "A girl, a man, a boy, a woman, a baby—these are people.",
+        "A horse, a cat, a dog, a fish, a turtle, a bird, a zebra—these are animals.",
+        "A cup is a thing.",
+        "A turtle is an animal.",
+        "I'm a baby turtle, and I have an egg.",
+        "I'm a turtle, and I'm an animal."
+      ],
+      "exampleCount": 12
+    },
+    {
+      "point": "Container partitive phrases with 'of' (a cup of ..., a glass of ..., two cups of ...)",
+      "emphasis": "major",
+      "approxSecondsSpent": 75,
+      "timestamps": [
+        "04:18",
+        "05:27",
+        "10:20",
+        "14:10"
+      ],
+      "howTaught": "After teaching 'cup', 'glass', and 'coffee' separately, Beth holds two filled vessels side-by-side to contrast container ('a cup of water' vs. 'a glass of water') and contents ('a cup of water' vs. 'a cup of coffee'). She then shows singular vs. plural container inflection on screen ('a cup of coffee' -> 'two cups of coffee') and uses 'cups of coffee' in a scene sentence.",
+      "formsContrasted": [
+        "a cup of water vs. a glass of water",
+        "a cup of water vs. a cup of coffee",
+        "a cup of coffee -> two cups of coffee -> cups of coffee"
+      ],
+      "onScreenText": [
+        "a cup of coffee",
+        "two cups of coffee",
+        "cup of coffee",
+        "I have a book and a cup of coffee."
+      ],
+      "allExamples": [
+        "This is a cup of water, and this is a glass of water.",
+        "A cup of water, a glass of water.",
+        "This is a cup of water, and this is a cup of coffee.",
+        "A cup of water, a cup of coffee.",
+        "A cup of coffee.",
+        "Two cups of coffee.",
+        "These women have cups of coffee and food.",
+        "This woman has glasses and a cup of coffee.",
+        "This woman has a phone and a cup of coffee.",
+        "A computer and a book and a cup of coffee.",
+        "Cup of coffee.",
+        "I have a book and a cup of coffee."
+      ],
+      "exampleCount": 12
+    },
+    {
+      "point": "Negative 'to be' identification ('It's not a...', 'I'm not a...') and 'or' in choices/negations",
+      "emphasis": "minor",
+      "approxSecondsSpent": 65,
+      "timestamps": [
+        "00:40",
+        "00:53",
+        "09:07",
+        "09:26",
+        "14:21",
+        "14:38",
+        "15:01",
+        "15:20"
+      ],
+      "howTaught": "In the categorization segment, Beth rejects incorrect categories with 'It's not a...' paired with red X marks on screen before affirming with a green checkmark. In the mermaid and mercat riddles, she uses 'or' to present two options in questions ('Am I a woman? Or am I a fish?', 'Is this a baby girl or a mermaid?', 'Is that a cat? Or a fish?') and 'It's not / I'm not' to negate both options. Earlier, she also uses 'or' in lists ('dogs, or cats, or birds'; 'We don't have a dog, or a cat, or a turtle').",
+      "formsContrasted": [
+        "It's not a person, it's not an animal, it's a thing.",
+        "It's not a thing, it's not a person, it's an animal.",
+        "Am I a woman? Or am I a fish? -> I'm not a woman, and I'm not a fish! I'm a mermaid!"
+      ],
+      "onScreenText": [
+        "person [red X]",
+        "animal [red X]",
+        "thing [green check]",
+        "thing [red X]",
+        "person [red X]",
+        "animal [green check]",
+        "Am I a woman?",
+        "Or am I a fish?",
+        "I'm not a woman,",
+        "and I'm not a fish!",
+        "Is that a cat? Or a fish?"
+      ],
+      "allExamples": [
+        "Lots of people have dogs, or cats, or birds.",
+        "We don't have a dog, or a cat, or a turtle.",
+        "It's not a person, it's not an animal, it's a thing.",
+        "It's not a thing, it's not a person, it's an animal.",
+        "Am I a woman? Or am I a fish?",
+        "I'm not a woman, and I'm not a fish!",
+        "Is this a baby girl or a mermaid?",
+        "Is that a cat? Or a fish?"
+      ],
+      "exampleCount": 8
+    },
+    {
+      "point": "Demonstratives (this, that, these) in identification and questions",
+      "emphasis": "minor",
+      "approxSecondsSpent": 55,
+      "timestamps": [
+        "00:14",
+        "01:34",
+        "03:31",
+        "04:04",
+        "04:56",
+        "05:11",
+        "05:37",
+        "07:00",
+        "07:18",
+        "08:03",
+        "15:01",
+        "15:15"
+      ],
+      "howTaught": "Used consistently as core framing: singular 'What's this? -> This is...' for items in Beth's hand or close up; plural 'These are...' when grouping multiple cutouts into categories; determiner 'This woman' vs. 'These women' in photo descriptions; and 'that' for the distant/sliding mercat ('What's that? Is that a cat?').",
+      "formsContrasted": [
+        "What's this? -> This is a cup. / This is coffee. / This is a movie.",
+        "This woman has... vs. These women have...",
+        "These are people. / These are animals. / These are things.",
+        "Is this a baby girl...? vs. What's that? Is that a cat?"
+      ],
+      "onScreenText": [
+        "What's that?",
+        "Is that a cat? Or a fish?"
+      ],
+      "allExamples": [
+        "This is Lesson seven.",
+        "What's this? This is coffee.",
+        "What's this? This is a cup.",
+        "This is a cup, and this is a cup. And this is a glass.",
+        "These women have cups of coffee and food.",
+        "This woman has glasses and a cup of coffee.",
+        "This woman has a phone and a cup of coffee.",
+        "What's this? This is a movie.",
+        "These are people.",
+        "These are animals.",
+        "These are things.",
+        "Is this a baby girl or a mermaid?",
+        "What's that? Is that a cat? Or a fish?"
+      ],
+      "exampleCount": 13
+    },
+    {
+      "point": "Third-person singular 'has' vs. plural 'have', and prepositional phrase 'things for women'",
+      "emphasis": "incidental",
+      "approxSecondsSpent": 35,
+      "timestamps": [
+        "04:56",
+        "05:35",
+        "08:48",
+        "08:56",
+        "10:12",
+        "10:18"
+      ],
+      "howTaught": "Modeled naturally in consecutive photo captions without explicit rule explanation: plural 'These women have...' immediately followed by singular 'This woman has...' (twice) and 'Naomi has...'. 'For' is introduced incidentally in the flatlay caption 'things for women'.",
+      "formsContrasted": [
+        "These women have... vs. This woman has... / Naomi has..."
+      ],
+      "onScreenText": [
+        "things for women"
+      ],
+      "allExamples": [
+        "These women have cups of coffee and food.",
+        "This woman has glasses and a cup of coffee.",
+        "This woman has a phone and a cup of coffee.",
+        "Naomi has a lot of cups. Naomi has lots of cups.",
+        "Naomi has lots of animals. Naomi has many animals.",
+        "Things for women."
+      ],
+      "exampleCount": 6
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "seven",
+      "firstAt": "00:01",
+      "howShown": "Beth holds up 7 fingers; text 'Lesson 7', then 'seven 7' after counting 1 to 6.",
+      "timesSaid": 3,
+      "newOrReview": "new"
+    },
+    {
+      "word": "many",
+      "firstAt": "00:21",
+      "howShown": "Spoken by Beth and Andrew with open-hand gestures; later shown on screen in 'many birds', 'many horses', and 'how many...?'.",
+      "timesSaid": 10,
+      "newOrReview": "new"
+    },
+    {
+      "word": "lots of",
+      "firstAt": "00:30",
+      "howShown": "Spoken with wide gestures; shown on screen in 'lots of coffee', 'lots of cups', 'lots of things', 'lots of glasses', 'lots of birds', 'lots of horses'.",
+      "timesSaid": 15,
+      "newOrReview": "new"
+    },
+    {
+      "word": "a few",
+      "firstAt": "00:44",
+      "howShown": "Spoken by Andrew and Beth with finger-pinching gesture; shown on screen in 'a few people and lots of things', 'a few birds', 'a few horses'.",
+      "timesSaid": 9,
+      "newOrReview": "new"
+    },
+    {
+      "word": "coffee",
+      "firstAt": "01:41",
+      "howShown": "Beth presses and pours real coffee from a French press into a mug, smells and sips it, followed by multiple stock photos/clips with text 'coffee'.",
+      "timesSaid": 43,
+      "newOrReview": "new"
+    },
+    {
+      "word": "a little",
+      "firstAt": "02:21",
+      "howShown": "Pour-over coffee dripper photo with on-screen text 'a little coffee', contrasted with 'a lot of coffee'.",
+      "timesSaid": 2,
+      "newOrReview": "new"
+    },
+    {
+      "word": "a lot of",
+      "firstAt": "02:27",
+      "howShown": "Full coffee roaster clip with on-screen text 'a lot of coffee'; also used with 'cups' and 'birds'.",
+      "timesSaid": 3,
+      "newOrReview": "new"
+    },
+    {
+      "word": "drink",
+      "firstAt": "02:40",
+      "howShown": "Four video clips of people drinking water and juice with on-screen text 'drink', then Beth drinking coffee.",
+      "timesSaid": 17,
+      "newOrReview": "new"
+    },
+    {
+      "word": "cup",
+      "firstAt": "03:34",
+      "howShown": "Beth holds up red and blue plastic cups, followed by teacup, paper cup, drinking clip, and stacks of cups with text 'cup' / 'lots of cups'.",
+      "timesSaid": 36,
+      "newOrReview": "new"
+    },
+    {
+      "word": "glass",
+      "firstAt": "04:13",
+      "howShown": "Beth holds up a clear glass of water beside plastic cups to contrast 'cup' and 'glass'.",
+      "timesSaid": 4,
+      "newOrReview": "new"
+    },
+    {
+      "word": "movie",
+      "firstAt": "05:39",
+      "howShown": "Photos of a movie theater screen and home projector with red arrows, text 'movie', phonetic symbol '[u]', video clips of viewers, and book-to-movie cover pairs.",
+      "timesSaid": 18,
+      "newOrReview": "new"
+    },
+    {
+      "word": "people",
+      "firstAt": "00:21",
+      "howShown": "Used in opening dialogue, then explicitly defined at 06:52 by grouping cutouts of a girl, man, boy, woman, and baby under text 'people'.",
+      "timesSaid": 17,
+      "newOrReview": "new"
+    },
+    {
+      "word": "animals",
+      "firstAt": "07:19",
+      "howShown": "Cutouts of horse, cat, dog, fish, turtle, bird, and zebra grouped under text 'animals', followed by wildlife collages; singular 'animal' shown with turtle.",
+      "timesSaid": 35,
+      "newOrReview": "new"
+    },
+    {
+      "word": "things",
+      "firstAt": "08:04",
+      "howShown": "Cutouts of boat, house, car, phone, computer, cup, glasses, bicycle, plane, bed, rock, and photo grouped under text 'things'; singular 'thing' shown with blue cup.",
+      "timesSaid": 26,
+      "newOrReview": "new"
+    },
+    {
+      "word": "mermaid",
+      "firstAt": "14:35",
+      "howShown": "Three animated mermaid scenes with speech bubbles, plus two real photos of babies wearing knitted mermaid tails.",
+      "timesSaid": 7,
+      "newOrReview": "new"
+    },
+    {
+      "word": "mercat",
+      "firstAt": "15:21",
+      "howShown": "Humorous cartoon mashup of an orange cat with a mermaid fish tail underwater, with text 'It's a \"mercat!\"'.",
+      "timesSaid": 1,
+      "newOrReview": "new"
+    },
+    {
+      "word": "one / two / three / four / five / six",
+      "firstAt": "00:04",
+      "howShown": "Beth counts on fingers with numerals and words on screen; two, four, five are reused later in counting drills.",
+      "timesSaid": 17,
+      "newOrReview": "review"
+    },
+    {
+      "word": "dog / cat / bird / turtle / horse / fish",
+      "firstAt": "00:39",
+      "howShown": "Cutouts and stock photos/clips used in the 'have' skit, 'animals' category, counting drills, and animated dialogues.",
+      "timesSaid": 32,
+      "newOrReview": "review"
+    },
+    {
+      "word": "car / bike / bicycle / boat / plane / house / bed / phone / computer / book / photo",
+      "firstAt": "01:04",
+      "howShown": "Cutouts and photos used in the 'have' skit, book vs. movie pairs, and 'things' category.",
+      "timesSaid": 20,
+      "newOrReview": "review"
+    },
+    {
+      "word": "girl / man / boy / woman / women / baby / kid / kids",
+      "firstAt": "00:22",
+      "howShown": "Naomi pop-in, stock scenes, 'people' cutouts, and baby mermaid photos.",
+      "timesSaid": 17,
+      "newOrReview": "review"
+    },
+    {
+      "word": "water",
+      "firstAt": "04:19",
+      "howShown": "Clear plastic cup and drinking glass filled with water.",
+      "timesSaid": 4,
+      "newOrReview": "review"
+    },
+    {
+      "word": "glasses",
+      "firstAt": "05:05",
+      "howShown": "Woman wearing eyeglasses, cutout in 'things', desk item with arrow, flatlay of sunglasses and eyeglasses.",
+      "timesSaid": 6,
+      "newOrReview": "review"
+    },
+    {
+      "word": "food / clothes / money / rock / zebra / egg / balls",
+      "firstAt": "04:59",
+      "howShown": "Briefly named in scene descriptions, category cutouts, desk items, and animated speech bubbles.",
+      "timesSaid": 7,
+      "newOrReview": "review"
+    }
+  ],
+  "questionAnswerPatterns": [
+    {
+      "question": "What's this?",
+      "answers": [
+        "This is coffee.",
+        "This is a cup.",
+        "This is a movie."
+      ],
+      "timestamps": [
+        "01:34",
+        "03:31",
+        "05:37"
+      ]
+    },
+    {
+      "question": "Andrew, coffee?",
+      "answers": [
+        "Mmm, no thank you. I don't drink coffee."
+      ],
+      "timestamps": [
+        "03:16"
+      ]
+    },
+    {
+      "question": "How many birds?",
+      "answers": [
+        "One, two, three, four, five. Five birds."
+      ],
+      "timestamps": [
+        "10:59"
+      ]
+    },
+    {
+      "question": "How many horses?",
+      "answers": [
+        "One, two, three, four. Four horses."
+      ],
+      "timestamps": [
+        "11:26"
+      ]
+    },
+    {
+      "question": "What am I? Am I a woman? Or am I a fish?",
+      "answers": [
+        "I'm not a woman, and I'm not a fish! I'm a mermaid!"
+      ],
+      "timestamps": [
+        "14:18",
+        "14:40"
+      ]
+    },
+    {
+      "question": "Is this a baby girl or a mermaid?",
+      "answers": [
+        "No spoken answer given (open visual prompt for learners)."
+      ],
+      "timestamps": [
+        "15:01",
+        "15:07"
+      ]
+    },
+    {
+      "question": "What's that? Is that a cat? Or a fish?",
+      "answers": [
+        "It's a 'mercat!'"
+      ],
+      "timestamps": [
+        "15:14"
+      ]
+    }
+  ],
+  "practiceAndChecks": [
+    {
+      "at": "01:34",
+      "prompt": "What's this? (Beth holds up French press of coffee and plunges it, pausing 6 seconds before answering.)",
+      "expectedAnswer": "This is coffee. / Coffee.",
+      "type": "Wait-time object identification"
+    },
+    {
+      "at": "03:31",
+      "prompt": "What's this? (Beth holds up a red plastic cup and tilts it, pausing 2 seconds.)",
+      "expectedAnswer": "This is a cup. / Cup.",
+      "type": "Wait-time object identification"
+    },
+    {
+      "at": "05:37",
+      "prompt": "What's this? (Beth gestures toward a photo of a movie theater screen with a red arrow.)",
+      "expectedAnswer": "This is a movie. / Movie.",
+      "type": "Wait-time image identification"
+    },
+    {
+      "at": "10:59",
+      "prompt": "How many birds? (Video pauses on five hummingbirds before numbers 1-5 appear one by one.)",
+      "expectedAnswer": "Five birds.",
+      "type": "Counting comprehension check"
+    },
+    {
+      "at": "11:26",
+      "prompt": "How many horses? (Video pauses on four horses before numbers 1-4 appear one by one.)",
+      "expectedAnswer": "Four horses.",
+      "type": "Counting comprehension check"
+    },
+    {
+      "at": "14:18",
+      "prompt": "What am I? Am I a woman? Or am I a fish? (Animated mermaid riddle with pause.)",
+      "expectedAnswer": "I'm a mermaid!",
+      "type": "Riddle / concept guess"
+    },
+    {
+      "at": "14:40",
+      "prompt": "What am I? (Second animated mermaid appears; brief pause before answer.)",
+      "expectedAnswer": "I'm a mermaid!",
+      "type": "Recall check"
+    },
+    {
+      "at": "15:01",
+      "prompt": "Is this a baby girl or a mermaid? (Photo of sleeping newborn in knitted mermaid costume, repeated at 15:07 with a smiling baby.)",
+      "expectedAnswer": "A baby girl (dressed as a mermaid).",
+      "type": "Playful binary choice question"
+    },
+    {
+      "at": "15:14",
+      "prompt": "What's that? Is that a cat? Or a fish? (Cartoon cat-fish hybrid swims in.)",
+      "expectedAnswer": "It's a 'mercat!'",
+      "type": "Humorous riddle / guessing check"
+    }
+  ],
+  "reviewOfEarlierLessons": [
+    "00:04-00:11: Numbers 1 through 6 ('one, two, three, four, five, six') reviewed before introducing 7.",
+    "00:17-00:20: Self-introductions 'Hello, I'm Beth' and 'And I'm Andrew'.",
+    "00:39-01:33: Known nouns used inside new 'have/don't have' and quantifier frames (dogs, cats, birds, turtles, horses, cars, bikes, boat, plane, kids).",
+    "01:34, 03:31, 05:37: Established question frame 'What's this? -> This is a...'.",
+    "04:19-04:37: Known noun 'water' contrasted with new 'coffee', 'cup', and 'glass'.",
+    "04:56-05:35: Known nouns (food, phone, computer, book) and 'woman/women', 'has/have' recycled with 'cup of coffee'.",
+    "06:16-06:30: Known noun 'book' paired directly with new 'movie'.",
+    "06:52-08:11: Previously learned people nouns (girl, man, boy, woman, baby), animal nouns (horse, cat, dog, fish, turtle, bird), and object nouns (boat, house, car, phone, computer, bicycle, plane, bed) gathered into the three new superordinate categories 'people', 'animals', and 'things'."
+  ],
+  "humorAndStory": [
+    "00:26-00:29: Baby Naomi wearing a fuzzy white lamb hat unexpectedly pops up between Beth and Andrew with a comic pop sound effect.",
+    "01:51-01:58: Beth pours coffee and gives an exaggerated, blissful 'Mmm... Ah!' reaction.",
+    "03:14-03:20: Beth cheerfully offers Andrew coffee; he gently waves it away ('Mmm, no thank you. I don't drink coffee.') while Beth points at him to report 'Andrew doesn't drink coffee'.",
+    "05:28-05:35 & 08:47-09:00: Real-life home clips of toddler Naomi enthusiastically playing with red plastic cups and sitting in a mountain of stuffed animals.",
+    "14:17-15:00: Mini-story riddle of a mermaid asking 'Am I a woman? Or am I a fish?' before revealing 'I'm a mermaid!' and joining two friends ('We're mermaids!').",
+    "15:01-15:12: Cute visual twist showing two real babies dressed in crocheted mermaid tails ('Is this a baby girl or a mermaid?').",
+    "15:13-15:24: Ending punchline where an orange cat with a fish tail floats underwater: 'What's that? Is that a cat? Or a fish? It's a \"mercat!\"' accompanied by a laughing emoji and laugh-track audio."
+  ],
+  "uncertain": [
+    "Because earlier lessons (Lessons 1-6) are not shown here, it is inferred from Beth's rapid, unglossed presentation that words like 'glasses', 'zebra', 'rock', 'egg', 'balls', 'money', 'clothes', 'food', and 'kids' are review items, though some (such as 'zebra', 'rock', 'egg', or 'money') could be incidental vocabulary appearing for the first time.",
+    "The exact total spoken count for 'two' and other small review numbers/articles across the full 15-minute track was summarized rather than separately itemized for every single function word, though all target Lesson 7 vocabulary counts were tallied verbatim.",
+    "At 15:01 and 15:07, Beth asks 'Is this a baby girl or a mermaid?' without stating an answer aloud, leaving the expected answer open to learner interpretation."
+  ]
+}
