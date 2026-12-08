@@ -133,6 +133,22 @@ PLAIN = {
   # Dec 8 follow-up: the last Unit 2 drawings, free stock photo first (5th item = Commons search)
   'drink': ('A girl drinking a glass of water', G, 'a girl drinking water from a plain clear tumbler glass (not a wine glass), tilting the glass to her lips, plain light background', '50% 40%', 'girl drinking glass of water'),
   'dress': ('A blue dress', G, 'a simple blue summer dress on a wooden hanger against a plain light wall', '50% 50%', 'blue dress on hanger'),
+  # Dec 8 (Tim): L10 colour words must match the photo
+  'white_hen': ('A white hen', 'stock', 'a white hen with a red comb standing on green grass', '50% 50%', 'white leghorn hen'),
+  'white_duck': ('A white duck', 'stock', 'a white duck with an orange beak standing by a pond', '50% 50%', 'Pekin duck white'),
+  'white_egg': ('A white egg', G, 'a single plain white hen egg on a light wooden table', '50% 50%'),
+  'white_shoes': ('White shoes', G, 'a pair of plain all-white sneakers with white laces on a light floor, no logos', '50% 50%'),
+  'bw_shoes': ('Black-and-white shoes', G, 'a pair of black-and-white saddle shoes on a light floor, black and white only, no logos', '50% 50%'),
+  'white_house_plain': ('A white house', G, 'a simple white two-storey house with a white fence and green lawn, clearly painted all white, blue sky', '50% 50%'),
+  'black_horse': ('A black horse', 'stock', 'a big black horse standing in a green field, all black coat', '50% 50%', 'Friesian horse black'),
+  'red_house_yellow_trees': ('A little red house and yellow trees', G, 'a little red wooden house in the countryside surrounded by trees with bright yellow autumn leaves', '50% 50%'),
+  'lots_yellow_chairs': ('Lots of yellow chairs', G, 'many identical bright yellow chairs in neat rows in an empty hall, clearly a lot of yellow chairs', '50% 50%'),
+  'lots_white_chairs': ('Lots of white chairs', G, 'many white folding chairs in neat rows on a lawn set up for an outdoor event, clearly a lot of white chairs', '50% 50%'),
+  'old_yellow_chair': ('An old yellow chair', G, 'an old worn yellow wooden chair with chipped, faded paint against a plain wall', '50% 50%'),
+  'white_coffee_table': ('A white coffee table', G, 'a low white coffee table in front of a grey sofa in a bright living room, the white coffee table is the focus', '50% 60%'),
+  'red_chair': ('A red chair', G, 'a single plain bright red chair against a plain light wall', '50% 50%'),
+  'white_cup': ('A white cup', G, 'a plain white cup on a matching white saucer on a light table, no pattern', '50% 50%'),
+  'yellow_bananas': ('Yellow bananas', 'stock', 'a bunch of ripe yellow bananas on a plain light table', '50% 50%', 'bunch of yellow bananas'),
   'old_dress': ('An old dress', 'stock', 'an old faded vintage cotton dress with a worn hem on a hanger against an old wooden wall', '50% 50%', 'old worn cotton dress'),  # Dec 8: Commons' first 'blue dress' hit was a worn green dress; it is this photo now
 }
 
