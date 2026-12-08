@@ -2816,6 +2816,864 @@
       "source": "gemini",
       "url": "",
       "refs": true
+    },
+    "hand_7": {
+      "title": "two hands held up against a plain light background, one hand showing five fingers and the other hand showing two fingers, seven fingers in total, clearly countable",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "hand_8": {
+      "title": "two hands held up against a plain light background, one hand showing five fingers and the other hand showing three fingers, eight fingers in total, clearly countable",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "hand_9": {
+      "title": "two hands held up against a plain light background, one hand showing five fingers and the other hand showing four fingers, nine fingers in total, clearly countable",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "hand_10": {
+      "title": "two open hands held up side by side against a plain light background, all ten fingers spread, clearly countable",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_people": {
+      "title": "a huge crowd of many smiling people filling a city square, seen from a little above, clearly a lot of people",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_men": {
+      "title": "a large group of many men standing together in rows at an outdoor event, clearly a lot of men, no women",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_women": {
+      "title": "a large group of many women in colourful clothes walking together in a festival parade, clearly a lot of women",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_rocks": {
+      "title": "a beach covered with thousands of smooth grey rocks and pebbles, close view, clearly a lot of rocks",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_zebras": {
+      "title": "a huge herd of dozens of zebras standing together on the savanna",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_eggs": {
+      "title": "hundreds of white eggs in rows of egg trays, clearly a lot of eggs",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_fish": {
+      "title": "a huge school of many silver and yellow fish swimming together underwater in blue water",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_houses": {
+      "title": "aerial view of a neighbourhood with many rows of houses, clearly a lot of houses",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_stars": {
+      "title": "a night sky full of countless bright stars over a dark hill, clearly a lot of stars",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_bikes": {
+      "title": "hundreds of bicycles parked in long rows outside a station, clearly a lot of bikes",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_boats": {
+      "title": "a harbour packed with many colourful fishing boats, seen from above, clearly a lot of boats",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_beds": {
+      "title": "a long bright dormitory room with many neat single beds in rows, clearly a lot of beds",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_cars": {
+      "title": "a parking lot packed full of many cars in rows, seen from above, clearly a lot of cars",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_planes": {
+      "title": "many white passenger airplanes parked close together at a big airport, seen from above, clearly a lot of planes, no airline logos",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_clothes": {
+      "title": "a huge mountain of colourful clothes piled high on a bed, clearly a lot of clothes",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_books": {
+      "title": "a library aisle with tall shelves full of books from floor to ceiling, clearly a lot of books, no readable titles",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_dogs": {
+      "title": "a big group of many different friendly dogs together on grass, clearly a lot of dogs",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_cats": {
+      "title": "many cats lounging and walking around a sunny courtyard, clearly a lot of cats",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_food": {
+      "title": "a long table covered with many plates and bowls of food, rice, curries, bread and fruit, clearly a lot of food",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_water": {
+      "title": "a big waterfall pouring a lot of water over rocks into a pool",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "little_water": {
+      "title": "a clear drinking glass with only a little water in the bottom, on a table",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "little_food": {
+      "title": "a big white plate with only a little food on it, a small spoonful of rice and a few vegetables",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "ball_pit": {
+      "title": "a ball pit full of hundreds of small plastic balls, mostly blue, a few yellow and white",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "bed_for_dogs": {
+      "title": "a small dog sitting in a round soft grey dog bed on a floor",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "bed_for_baby": {
+      "title": "a baby sleeping peacefully in a wooden crib (a bed for a baby), soft blanket",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "baby_turtle": {
+      "title": "a tiny baby sea turtle crawling on wet sand toward the waves",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_baby_turtles": {
+      "title": "many tiny baby sea turtles crawling across a beach toward the sea at sunset",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "private_jet": {
+      "title": "a sleek white private jet parked on an airport runway with its door steps down, no logos",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "small_plane": {
+      "title": "a small white single-engine propeller plane parked on green grass, mountains behind",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "little_coffee": {
+      "title": "a tiny white espresso cup on a saucer with a little dark coffee in it",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_cups": {
+      "title": "many tall stacks of red plastic cups, clearly a lot of cups",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_birds": {
+      "title": "a huge flock of many birds flying across an orange sunset sky",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_horses": {
+      "title": "a big herd of many horses running across a green field",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "baby_mermaid": {
+      "title": "a sleeping newborn baby on a fluffy white blanket wearing a crocheted pink top and a green crocheted mermaid tail",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "cat_coffee": {
+      "title": "a funny black cat wearing a white shirt collar and a blue striped tie, sitting at a table with a mug of black coffee in front of it, plain bright blue background",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "bonsai": {
+      "title": "a small bonsai tree in a little pot on a table",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "big_rock": {
+      "title": "a huge boulder beside a mountain river, a person-sized rock",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "short_glass": {
+      "title": "a small short drinking glass of water on a table",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "pony": {
+      "title": "a small brown and white pony standing in a field",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "ostrich": {
+      "title": "a single ostrich walking on dry ground, full body",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "hummingbird": {
+      "title": "a tiny green hummingbird perched on a thin twig, close up",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "ostrich_egg": {
+      "title": "a very large white ostrich egg held up in two hands",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "big_cats": {
+      "title": "a tiger and a lion resting near each other in tall grass, the big cats",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "man_ostriches": {
+      "title": "a farmer standing behind a wooden fence feeding green leaves to exactly seven ostriches",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "old_things": {
+      "title": "a table of old antique things: an old rotary telephone, old keys, an old camera, an old lantern and old books",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "new_things": {
+      "title": "a table of shiny new things: a new laptop, a new smartwatch, new earbuds, new sneakers and a new phone",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "old_shoes": {
+      "title": "a pair of very old worn-out dirty work boots with holes",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "old_bike": {
+      "title": "an old black vintage bicycle with a basket, a bit rusty",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "old_boat": {
+      "title": "an old weathered wooden rowboat on a beach, peeling paint",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "old_phone": {
+      "title": "an old green rotary telephone on a wooden table",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "old_photo": {
+      "title": "an old black-and-white family photograph with worn edges lying on a wooden table",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "little_old_house": {
+      "title": "a tiny old wooden cabin with a crooked roof in a snowy field",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "big_new_house": {
+      "title": "a big new modern grey and white two-storey house with a large garage",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "old_red_plane": {
+      "title": "a little old red biplane on a grassy airfield",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "blue_bird": {
+      "title": "a blue jay bird perched on a branch",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "red_bird": {
+      "title": "a bright red cardinal bird perched on a branch",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "blue_eggs": {
+      "title": "six light blue robin eggs in a bird nest",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "red_egg": {
+      "title": "a single bright red dyed egg in a straw basket",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "fish_eggs": {
+      "title": "a small glass bowl of shiny red fish eggs (roe) next to a small bowl of black fish eggs, with a spoon",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "blueberries": {
+      "title": "a bowl of fresh blueberries",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "baby_shoes": {
+      "title": "a pair of tiny blue and white baby shoes held in two hands",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "baby_socks": {
+      "title": "tiny baby socks, white and blue striped, laid out on a soft blanket",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_shoes": {
+      "title": "a shop wall of shelves with many rows of new colourful sneakers, no logos",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "lots_socks": {
+      "title": "a big colourful pile of many striped and spotted socks",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "cat_milk": {
+      "title": "an orange cat drinking milk from a yellow mug on a kitchen table",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "cracked_phone": {
+      "title": "a smartphone with a badly cracked screen held in a hand",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "red_dress": {
+      "title": "a woman in a long flowing red dress standing in a field of red flowers, seen from a distance",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "black_dress": {
+      "title": "a short simple black dress on a hanger",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "yellow_dress": {
+      "title": "a young woman in a yellow summer dress smiling outdoors",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "kilt_warrior": {
+      "title": "a proud bearded Scottish man wearing a red tartan kilt, standing in the highlands, arms crossed",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "the_white_house": {
+      "title": "File:The White House June 2024.jpg",
+      "creator": "<a href=\"//commons.wikimedia.org/wiki/User:DJTechYT\" title=\"User:DJTechYT\">DJTechYT</a>",
+      "license": "CC BY-SA 4.0",
+      "source": "wikimedia",
+      "url": "https://commons.wikimedia.org/wiki/File:The_White_House_June_2024.jpg"
+    },
+    "white_bird": {
+      "title": "a large white egret standing on rocks by water",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "dog_bw": {
+      "title": "a black-and-white border collie dog lying on grass",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "magpie": {
+      "title": "a black-and-white magpie bird perched on a branch",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "pinto_horse": {
+      "title": "a black-and-white patched pinto horse standing in a paddock",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "yellow_shoes": {
+      "title": "a pair of bright yellow children's shoes on a floor",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "yellow_fish": {
+      "title": "a bright yellow boxfish swimming in a blue aquarium",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "yellow_ball": {
+      "title": "a bright yellow ball on green grass",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "blue_flowers": {
+      "title": "a big bunch of bright blue hydrangea flowers",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "red_flower": {
+      "title": "a single red peony flower in bloom",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "white_flower": {
+      "title": "a single white flower blossom close up",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "white_chair": {
+      "title": "a single simple white chair against a plain wall",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "yellow_chair": {
+      "title": "a single bright yellow armchair against a plain wall",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "blue_chairs": {
+      "title": "exactly six blue armchairs and one yellow armchair arranged in a circle, seen from above",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "plane_seats": {
+      "title": "a row of three empty airplane seats next to the windows inside a plane",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "kid_in_bed": {
+      "title": "a little boy asleep in bed under the blanket, head on the pillow",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "kid_on_bed": {
+      "title": "a little boy in pyjamas jumping on top of a made bed",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "friends_on_car": {
+      "title": "a group of smiling friends sitting on the roof of an SUV parked outdoors",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "people_on_roof": {
+      "title": "two people standing on the snowy roof of a red house, shovelling snow",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "monkey": {
+      "title": "a small monkey sitting on a tree branch",
+      "creator": "Generated with Gemini (gemini-3.1-flash-lite-image)",
+      "license": "generated",
+      "source": "gemini",
+      "url": ""
+    },
+    "plane_for_kids": {
+      "title": "Lily sitting inside a colourful metal playground airplane, turning its red steering wheel, autumn trees around",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l06_few_kids": {
+      "title": "Maya and Sam sitting across a small café table with coffee cups; Sam is talking, Maya is listening with interest",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l06_six_kids": {
+      "title": "Maya and Sam at a café table; Sam proudly holds up six fingers (five on one hand, one on the other); Maya looks very surprised with wide eyes and a hand on her cheek",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l06_no_plane": {
+      "title": "Maya and Sam sitting side by side on a sofa; Sam shakes his head and shows his empty hands, a few dollar bills on the table; a toy airplane on the shelf behind them",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l06_lily_bed": {
+      "title": "Lily stands happily in her small wooden toddler bed full of blankets and dolls; Maya lies on the floor rug next to the bed, pointing up at Lily and laughing",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l06_sam_floor": {
+      "title": "Maya and Lily lie comfortably on a big quilted bed; Sam lies flat on his back on the floor rug beside the bed, looking funny and sad; Maya points down at Sam",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l07_maya_coffee": {
+      "title": "Maya and Sam sitting side by side; Maya holds a patterned mug of coffee and holds it out toward Sam",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l07_no_thanks": {
+      "title": "Maya holds a mug of coffee; Sam smiles politely, shakes his head and waves one hand: no thank you",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l08_maya_coffee_lily": {
+      "title": "Maya sits next to Lily holding a mug of coffee; Lily looks at the mug and Maya shakes her head with a smile: not for little kids",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l08_lily_water": {
+      "title": "Maya hands Lily a clear children's water bottle; Lily drinks the water happily",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l09_cat": {
+      "title": "Maya and Sam look at a funny black cat in a shirt collar and tie sitting at a table with a mug of coffee; Sam has his hand on his chin, doubtful; Maya points at the cat with her thumb and smiles",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l09_we": {
+      "title": "Maya and Sam standing side by side; Maya points back and forth between herself and Sam",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l09_you": {
+      "title": "Maya and Sam standing facing each other, each pointing a finger at the other person",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l09_shoes_ask": {
+      "title": "Sam turns to Maya with a curious face, asking a question; Maya listens",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l09_blue_shoes": {
+      "title": "Maya smiles and holds up a pair of blue shoes; Sam looks at them and nods",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l09_black_shoes": {
+      "title": "Maya smiles and holds up a pair of black shoes; Sam looks impressed",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l09_no_red_shoes": {
+      "title": "Maya shakes her head with empty hands; Sam nods kindly",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l09_cafe": {
+      "title": "a café counter; Sam is the barista behind the counter with a notepad, smiling; Maya is the customer, holding up one finger to order one small coffee; a small paper coffee cup on the counter",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l09_doctor": {
+      "title": "a doctor's office; Maya is the doctor in a white coat with a clipboard; Sam is the patient sitting on the exam table; Maya holds up a big glass of water for him",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l09_sam_mirror": {
+      "title": "Sam holds a hand mirror and looks at his face, sad and worried, touching his forehead; Maya stands beside him",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l09_comfort": {
+      "title": "Maya puts a kind hand on Sam's shoulder and shakes her head with a smile; Sam holds a hand mirror and looks sad",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l09_both_mugs": {
+      "title": "Maya and Sam stand side by side, each holding an identical patterned coffee mug; Maya looks at Sam with a doubtful, teasing face",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l09_sam_yuck": {
+      "title": "Sam has just sipped from his coffee mug and pulls a funny disgusted face; Maya laughs and points at him",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l10_white_dress": {
+      "title": "a clothes shop; a smiling shop assistant holds up a white dress on a hanger; Maya, the customer, looks at it and shakes her head politely",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
+    },
+    "dlg_l10_coffee_table": {
+      "title": "Maya, Sam and Lily sit on a sofa eating from bowls held in their hands; there is no table in front of them; Maya gestures at the empty space in front of the sofa",
+      "creator": "Generated with Gemini (gemini-nano-banana-2.1)",
+      "license": "generated",
+      "source": "gemini",
+      "url": "",
+      "refs": true
     }
   },
   "sounds": {

@@ -1,588 +1,1980 @@
 {
   "lessonId": "L06",
   "youtubeId": "ZCY2J-la0pQ",
-  "model": "gemini-3.5-flash-lite",
-  "fps": 0.2,
-  "directedAt": "2026-12-07T16:12:49Z",
-  "lessonSummary": "Lesson 6 covers quantities and nouns such as turtle, airplane, bed, a few, a lot, lots, many, and a little with Coach Maya.",
+  "model": "gemini-4-hydrogen",
+  "fps": 1.0,
+  "directedAt": "2026-12-08T08:35:51Z",
+  "lessonSummary": "Lesson 6 introduces the number six, the nouns airplane/plane, bed, and turtle, the verb have/don't have, and quantity contrasts distinguishing countable nouns (a few, a lot of, lots of, many, how many) from uncountable nouns (a little, a lot of, lots of). Coach Maya delivers the material with bright, expressive pitch curves, clear rhythmic pauses, playful sound effects, and warm, encouraging conversational pacing.",
   "usageMetadata": {
-    "initial_input_tokens": 51215,
     "input_tokens_by_modality": [
       {
-        "modality": "video",
-        "tokens": 46438
+        "modality": "text",
+        "tokens": 22327
       },
       {
+        "modality": "video",
+        "tokens": 122816
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
         "modality": "text",
-        "tokens": 4777
+        "tokens": 21416
       }
     ],
     "total_cached_tokens": 0,
-    "total_input_tokens": 51215,
-    "total_output_tokens": 5013,
-    "total_thought_tokens": 0,
-    "total_tokens": 56228,
-    "total_tool_use_tokens": 0
+    "total_input_tokens": 145143,
+    "total_output_tokens": 21416,
+    "total_thought_tokens": 2901,
+    "total_tokens": 169460,
+    "total_tool_use_tokens": 0,
+    "initial_input_tokens": 145143
   },
-  "estimatedUsd": 0.0279,
+  "estimatedUsd": 0.40009,
   "clips": {
     "L06_s0_title": {
       "id": "L06_s0_title",
       "role": "title",
       "slideIdx": 0,
-      "spoken": "Hi! I am Maya. One, two, three, four, five... SIX! Look! Lots of turtles!",
-      "displayText": "Hi! I am Maya. One, two, three, four, five... SIX! Look! Lots of turtles!",
-      "style": "Warm, welcoming, and high-energy pitch curve with enthusiastic finger counting on six.",
-      "actingNotes": "00:00 — Holds up fingers counting 1 to 5, then pops a thumb out for six with a huge welcoming smile."
+      "spoken": "Lesson six. <short pause> Hi there. <short pause> I'm Maya, and this is lesson six.",
+      "displayText": "Lesson six. Hi there. I'm Maya, and this is lesson six.",
+      "style": "Warm, bright, and welcoming with an inviting smile; crisp articulation on 'six' and gentle upward lilt on the greeting.",
+      "actingNotes": "00:00 — holds up five fingers and one thumb for six, smiles brightly, then waves warmly on 'Hi there' before welcoming the learner."
     },
-    "L06_s1_i0": {
-      "id": "L06_s1_i0",
-      "role": "intro_item",
+    "L06_s1_f0": {
+      "id": "L06_s1_f0",
+      "role": "form_step",
       "slideIdx": 1,
-      "spoken": "turtle",
-      "displayText": "turtle",
-      "style": "Playful, rounded curiosity tone, stretching the vowel softly.",
-      "actingNotes": "02:00 — Cups one hand over the other like a shell while smiling brightly."
+      "spoken": "One, two, three, four, five, six.",
+      "displayText": "One, two, three, four, five, six.",
+      "style": "Steady, rhythmic counting pace with a cheerful rising inflection on each number and a clear landing on six.",
+      "actingNotes": "00:11 — counts up clearly on her fingers one by one, looking back and forth between her hand and the camera."
     },
-    "L06_s1_i1": {
-      "id": "L06_s1_i1",
-      "role": "intro_item",
+    "L06_s1_f1": {
+      "id": "L06_s1_f1",
+      "role": "form_step",
       "slideIdx": 1,
-      "spoken": "airplane or plane",
-      "displayText": "airplane or plane",
-      "style": "Upbeat, energetic tone with sweeping arm gestures.",
-      "actingNotes": "02:10 — Spreads both arms wide like wings to demonstrate flying."
-    },
-    "L06_s1_i2": {
-      "id": "L06_s1_i2",
-      "role": "intro_item",
-      "slideIdx": 1,
-      "spoken": "bed",
-      "displayText": "bed",
-      "style": "Gentle, cozy tone with soft inflection.",
-      "actingNotes": "02:20 — Rests cheek on folded hands with closed eyes."
+      "spoken": "Six. <short pause> Six. <short pause> Six.",
+      "displayText": "Six. Six. Six.",
+      "style": "Clear, focused instructional tone that highlights the crisp final consonant cluster without over-exaggerating.",
+      "actingNotes": "00:16 — holds all six fingers up steady while articulating the 'ks' ending cleanly."
     },
     "L06_s2_i0": {
       "id": "L06_s2_i0",
-      "role": "contrast_item",
+      "role": "intro_item",
       "slideIdx": 2,
-      "spoken": "a few turtles",
-      "displayText": "a few turtles",
-      "style": "Light, precise, and crisp conversational tone.",
-      "actingNotes": "03:23 — Pinches index finger and thumb together to represent a small group."
+      "spoken": "What's THIS? <long pause> This is an airplane. <short pause> Airplane, <short pause> or plane. <short pause> Airplane, <short pause> or plane. <short pause> This is a plane.",
+      "displayText": "What's this? This is an airplane. Airplane, or plane. Airplane, or plane. This is a plane.",
+      "style": "Playful, curious rising pitch on the question, followed by a joyful reveal and smooth, contrasting cadence on the two forms.",
+      "actingNotes": "00:20 — tracks the flying plane graphic onto her open palm, tilts her head with raised eyebrows on 'What's this?', then smiles as she introduces both words."
     },
     "L06_s2_i1": {
       "id": "L06_s2_i1",
-      "role": "contrast_item",
+      "role": "intro_item",
       "slideIdx": 2,
-      "spoken": "lots of, a lot of, many turtles",
-      "displayText": "lots of, a lot of, many turtles",
-      "style": "Expansive, enthusiastic, and warm tone.",
-      "actingNotes": "03:40 — Sweeps both arms wide across the body to show a large quantity."
+      "spoken": "Plane. <short pause> Plane.",
+      "displayText": "Plane. Plane.",
+      "style": "Calm, steady narrator voice with a clear, natural cadence that leaves space for visual absorption.",
+      "actingNotes": "00:46 — calm voiceover over footage of a small white propeller plane on grass and a passenger jet taxiing."
+    },
+    "L06_s2_i2": {
+      "id": "L06_s2_i2",
+      "role": "intro_item",
+      "slideIdx": 2,
+      "spoken": "Airplane, <short pause> or plane.",
+      "displayText": "Airplane, or plane.",
+      "style": "Gentle, measured instructional tone with a slight rise on 'airplane' and relaxed fall on 'plane'.",
+      "actingNotes": "00:58 — voiced over the blue and white biplane rolling across a field."
     },
     "L06_s3_i0": {
       "id": "L06_s3_i0",
-      "role": "contrast_item",
+      "role": "intro_item",
       "slideIdx": 3,
-      "spoken": "a little water or money",
-      "displayText": "a little water or money",
-      "style": "Soft, compact, and careful vocal delivery.",
-      "actingNotes": "13:25 — Pinches fingers together tightly to indicate a tiny amount."
+      "spoken": "One plane.",
+      "displayText": "One plane.",
+      "style": "Clear, unhurried, and friendly, establishing a counting rhythm.",
+      "actingNotes": "01:04 — voiced calmly as a single silhouette jet climbs into a sunset sky."
     },
     "L06_s3_i1": {
       "id": "L06_s3_i1",
-      "role": "contrast_item",
+      "role": "intro_item",
       "slideIdx": 3,
-      "spoken": "a lot of water or money",
-      "displayText": "a lot of water or money",
-      "style": "Grand, open, and cheerful pitch curve.",
-      "actingNotes": "13:30 — Opens palms wide in opposite directions to show a huge amount."
+      "spoken": "Two planes.",
+      "displayText": "Two planes.",
+      "style": "Stepped-up cheerful tone matching the plural ending clearly.",
+      "actingNotes": "01:08 — voiced smoothly as two stunt planes leave twin trails across the sky."
     },
-    "L06_s4_q0": {
-      "id": "L06_s4_q0",
-      "role": "quiz_prompt",
-      "slideIdx": 4,
-      "spoken": "Where are the lots of turtles?",
-      "displayText": "Where are the lots of turtles?",
-      "style": "Inquiring, bright, and playful tone with a rising prompt inflection.",
-      "actingNotes": "05:25 — Tilts head with curious wide eyes and gestures to the screen."
+    "L06_s3_i2": {
+      "id": "L06_s3_i2",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "Three planes.",
+      "displayText": "Three planes.",
+      "style": "Bright, rhythmic counting voice with crisp plural sibilance.",
+      "actingNotes": "01:12 — voiced over three aerobatic planes curving downward."
     },
-    "L06_s4_ok0": {
-      "id": "L06_s4_ok0",
-      "role": "quiz_hit",
-      "slideIdx": 4,
-      "spoken": "Here! lots of turtles! Good job!",
-      "displayText": "Here! lots of turtles! Good job!",
-      "style": "Extremely encouraging and warm approval.",
-      "actingNotes": "05:28 — Nods affirmatively with a big rewarding smile and thumbs up."
+    "L06_s3_i3": {
+      "id": "L06_s3_i3",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "Four planes.",
+      "displayText": "Four planes.",
+      "style": "Even, engaging pace, keeping the counting sequence lively.",
+      "actingNotes": "01:16 — voiced over four distant planes flying in golden clouds."
     },
-    "L06_s4_tap0": {
-      "id": "L06_s4_tap0",
-      "role": "quiz_tap",
-      "slideIdx": 4,
-      "spoken": "That is lots of turtles.",
-      "displayText": "That is lots of turtles.",
-      "style": "Clear, informative, and satisfied confirmation tone.",
-      "actingNotes": "05:30 — Points directly at the screen with an open hand."
+    "L06_s3_i4": {
+      "id": "L06_s3_i4",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "Five planes.",
+      "displayText": "Five planes.",
+      "style": "Warm, building anticipation toward the target number six.",
+      "actingNotes": "01:21 — voiced over five planes flying in a V-formation against blue sky."
+    },
+    "L06_s3_i5": {
+      "id": "L06_s3_i5",
+      "role": "intro_item",
+      "slideIdx": 3,
+      "spoken": "One, two, three, four, five, six planes. <short pause> Six planes.",
+      "displayText": "One, two, three, four, five, six planes. Six planes.",
+      "style": "Brisk, upbeat counting followed by a satisfied, proud confirmation on 'six planes'.",
+      "actingNotes": "01:27 — counts rapidly as six distinct planes pop onto a rainbow backdrop, then repeats with warm emphasis."
     },
     "L06_s4_i0": {
       "id": "L06_s4_i0",
       "role": "intro_item",
       "slideIdx": 4,
-      "spoken": "lots of turtles",
-      "displayText": "lots of turtles",
-      "style": "Friendly and clear vocabulary emphasis.",
-      "actingNotes": "05:32 — Smiles brightly while looking straight at the learner."
-    },
-    "L06_s4_q1": {
-      "id": "L06_s4_q1",
-      "role": "quiz_prompt",
-      "slideIdx": 4,
-      "spoken": "Where are the a few turtles?",
-      "displayText": "Where are the a few turtles?",
-      "style": "Curious, playful rising query tone.",
-      "actingNotes": "05:35 — Raises eyebrows with a gentle questioning tilt."
-    },
-    "L06_s4_ok1": {
-      "id": "L06_s4_ok1",
-      "role": "quiz_hit",
-      "slideIdx": 4,
-      "spoken": "Here! a few turtles! Good job!",
-      "displayText": "Here! a few turtles! Good job!",
-      "style": "Upbeat, happy reinforcement tone.",
-      "actingNotes": "05:38 — Claps hands together lightly with joy."
-    },
-    "L06_s4_tap1": {
-      "id": "L06_s4_tap1",
-      "role": "quiz_tap",
-      "slideIdx": 4,
-      "spoken": "That is a few turtles.",
-      "displayText": "That is a few turtles.",
-      "style": "Calm, reassuring confirmation voice.",
-      "actingNotes": "05:40 — Points smoothly toward the visual example."
+      "spoken": "Lily, this is an airplane. <short pause> This is an airplane. <short pause> Airplane. <short pause> Plane.",
+      "displayText": "Lily, this is an airplane. This is an airplane. Airplane. Plane.",
+      "style": "Tender, affectionate parent-to-child tone, gentle and encouraging with soft rising curiosity.",
+      "actingNotes": "01:36 — speaks softly and lovingly like a mother holding her toddler under the wing of a red-and-white Cessna, pointing to the wing."
     },
     "L06_s4_i1": {
       "id": "L06_s4_i1",
       "role": "intro_item",
       "slideIdx": 4,
-      "spoken": "a few turtles",
-      "displayText": "a few turtles",
-      "style": "Soft, clear articulation.",
-      "actingNotes": "05:42 — Nods slowly with a pleasant expression."
+      "spoken": "Lily, and a plane for kids. <short pause> This is a plane for kids. <short pause> Lily is a pilot. <short pause> You're a pilot, Lily!",
+      "displayText": "Lily, and a plane for kids. This is a plane for kids. Lily is a pilot. You're a pilot, Lily!",
+      "style": "Playful, warm, and encouraging, finishing with an affectionate, smiling tease to the child.",
+      "actingNotes": "01:50 — bright, playful tone watching the toddler steer the red-and-blue playground airplane in autumn woods."
     },
-    "L06_s4_q2": {
-      "id": "L06_s4_q2",
-      "role": "quiz_prompt",
-      "slideIdx": 4,
-      "spoken": "Where is the airplane?",
-      "displayText": "Where is the airplane?",
-      "style": "Engaging, inquisitive query style.",
-      "actingNotes": "06:10 — Holds hand out flat pointing toward visual content."
-    },
-    "L06_s4_ok2": {
-      "id": "L06_s4_ok2",
-      "role": "quiz_hit",
-      "slideIdx": 4,
-      "spoken": "Here! airplane! Good job!",
-      "displayText": "Here! airplane! Good job!",
-      "style": "Enthusiastic and celebratory tone.",
-      "actingNotes": "06:15 — Gives a bright nod and warm smile."
-    },
-    "L06_s4_tap2": {
-      "id": "L06_s4_tap2",
-      "role": "quiz_tap",
-      "slideIdx": 4,
-      "spoken": "That is airplane.",
-      "displayText": "That is airplane.",
-      "style": "Direct and friendly confirmation.",
-      "actingNotes": "06:18 — Gestures cleanly to the screen."
-    },
-    "L06_s4_i2": {
-      "id": "L06_s4_i2",
+    "L06_s5_i0": {
+      "id": "L06_s5_i0",
       "role": "intro_item",
-      "slideIdx": 4,
-      "spoken": "airplane or plane",
-      "displayText": "airplane or plane",
-      "style": "Fluid and clear dual-form introduction.",
-      "actingNotes": "06:22 — Smiles warmly while speaking."
-    },
-    "L06_s4_q3": {
-      "id": "L06_s4_q3",
-      "role": "quiz_prompt",
-      "slideIdx": 4,
-      "spoken": "Where is the bed?",
-      "displayText": "Where is the bed?",
-      "style": "Soft and curious inquiry voice.",
-      "actingNotes": "06:48 — Rests hand playfully near cheek."
-    },
-    "L06_s4_ok3": {
-      "id": "L06_s4_ok3",
-      "role": "quiz_hit",
-      "slideIdx": 4,
-      "spoken": "Here! bed! Good job!",
-      "displayText": "Here! bed! Good job!",
-      "style": "Warm, cheerful praise.",
-      "actingNotes": "06:52 — Smiles with high energy and approval."
-    },
-    "L06_s4_tap3": {
-      "id": "L06_s4_tap3",
-      "role": "quiz_tap",
-      "slideIdx": 4,
-      "spoken": "That is bed.",
-      "displayText": "That is bed.",
-      "style": "Calm, reassuring instructional tone.",
-      "actingNotes": "06:55 — Points gently toward the graphic."
-    },
-    "L06_s4_i3": {
-      "id": "L06_s4_i3",
-      "role": "intro_item",
-      "slideIdx": 4,
-      "spoken": "bed",
-      "displayText": "bed",
-      "style": "Comforting and clear articulation.",
-      "actingNotes": "06:58 — Nods gently with a relaxed smile."
-    },
-    "L06_s4_q4": {
-      "id": "L06_s4_q4",
-      "role": "quiz_prompt",
-      "slideIdx": 4,
-      "spoken": "Where are the many books?",
-      "displayText": "Where are the many books?",
-      "style": "Bright, inquiring tone with open curiosity.",
-      "actingNotes": "07:35 — Gestures widely to indicate a large collection."
-    },
-    "L06_s4_ok4": {
-      "id": "L06_s4_ok4",
-      "role": "quiz_hit",
-      "slideIdx": 4,
-      "spoken": "Here! many books! Good job!",
-      "displayText": "Here! many books! Good job!",
-      "style": "Excited, positive reinforcement voice.",
-      "actingNotes": "07:38 — Smiles broadly with a lively nod."
-    },
-    "L06_s4_tap4": {
-      "id": "L06_s4_tap4",
-      "role": "quiz_tap",
-      "slideIdx": 4,
-      "spoken": "That is many books.",
-      "displayText": "That is many books.",
-      "style": "Clear, satisfying confirmation.",
-      "actingNotes": "07:40 — Points cleanly to the book stack."
-    },
-    "L06_s4_i4": {
-      "id": "L06_s4_i4",
-      "role": "intro_item",
-      "slideIdx": 4,
-      "spoken": "many books",
-      "displayText": "many books",
-      "style": "Enthusiastic vocabulary presentation.",
-      "actingNotes": "07:42 — Maintains a friendly, inviting gaze."
-    },
-    "L06_s4_q5": {
-      "id": "L06_s4_q5",
-      "role": "quiz_prompt",
-      "slideIdx": 4,
-      "spoken": "Where are the a few eggs?",
-      "displayText": "Where are the a few eggs?",
-      "style": "Playful, inquisitive prompt voice.",
-      "actingNotes": "08:10 — Pinches fingers together playfully."
-    },
-    "L06_s4_ok5": {
-      "id": "L06_s4_ok5",
-      "role": "quiz_hit",
-      "slideIdx": 4,
-      "spoken": "Here! a few eggs! Good job!",
-      "displayText": "Here! a few eggs! Good job!",
-      "style": "Happy and encouraging tone.",
-      "actingNotes": "08:13 — Nods happily with a rewarding smile."
-    },
-    "L06_s4_tap5": {
-      "id": "L06_s4_tap5",
-      "role": "quiz_tap",
-      "slideIdx": 4,
-      "spoken": "That is a few eggs.",
-      "displayText": "That is a few eggs.",
-      "style": "Direct, supportive confirmation.",
-      "actingNotes": "08:15 — Points toward the target image."
-    },
-    "L06_s4_i5": {
-      "id": "L06_s4_i5",
-      "role": "intro_item",
-      "slideIdx": 4,
-      "spoken": "a few eggs",
-      "displayText": "a few eggs",
-      "style": "Clear and simple pronunciation.",
-      "actingNotes": "08:18 — Smiles gently at the camera."
-    },
-    "L06_s5_main": {
-      "id": "L06_s5_main",
-      "role": "scene",
       "slideIdx": 5,
-      "spoken": "Look! A turtle, a bed, and an airplane! Does a turtle have a bed? No, a turtle DOES NOT have a bed! Do we have an airplane? No, we DO NOT have a plane!",
-      "displayText": "Look! A turtle, a bed, and an airplane! Does a turtle have a bed? No, a turtle doesn't have a bed! Do we have an airplane? No, we don't have a plane!",
-      "style": "Playful disbelief and humorous tone with strong contrast stress on negative verbs.",
-      "actingNotes": "17:24 — Shakes head playfully with crossed arms and amused facial expressions."
+      "spoken": "What's THIS? <long pause> This is a bed. <short pause> Bed. <short pause> Bed.",
+      "displayText": "What's this? This is a bed. Bed. Bed.",
+      "style": "Curious, inviting rise on the question, then clear, grounded naming with relaxed repetition.",
+      "actingNotes": "02:07 — tilts head looking at the bed floating above her hand, smiles warmly, and enunciates 'bed' clearly."
     },
-    "L06_s6_intro": {
-      "id": "L06_s6_intro",
-      "role": "review_intro",
-      "slideIdx": 6,
-      "spoken": "Six, turtle, airplane, plane, bed, a few, a lot, lots, many, a little. Bye!",
-      "displayText": "Six, turtle, airplane, plane, bed, a few, a lot, lots, many, a little. Bye!",
-      "style": "Breezy, cheerful wrap-up pace with a warm final wave.",
-      "actingNotes": "19:58 — Waves goodbye with a bright, satisfied smile as the lesson concludes."
+    "L06_s5_i1": {
+      "id": "L06_s5_i1",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "Bed. <short pause> <sigh> Ah, bed.",
+      "displayText": "Bed. Ah, bed.",
+      "style": "Starts neutral, then melts into a deeply relieved, cozy sigh as if flopping onto soft pillows.",
+      "actingNotes": "02:24 — delivers a dramatic, happy sigh right as the man dives face-first onto the sunlit bed."
+    },
+    "L06_s5_i2": {
+      "id": "L06_s5_i2",
+      "role": "intro_item",
+      "slideIdx": 5,
+      "spoken": "A girl and a bed. <short pause> A girl and a bed.",
+      "displayText": "A girl and a bed. A girl and a bed.",
+      "style": "Bouncy, cheerful storytelling voice matching a kid's playful energy.",
+      "actingNotes": "02:38 — light, smiling rhythm watching a little girl bounce joyfully on a pink bed."
     },
     "L06_s6_i0": {
       "id": "L06_s6_i0",
-      "role": "review_item",
+      "role": "intro_item",
       "slideIdx": 6,
-      "spoken": "six",
-      "displayText": "six",
-      "style": "Crisp, energetic review tone.",
-      "actingNotes": "20:00 — Holds up six fingers clearly."
-    },
-    "L06_s6_q0": {
-      "id": "L06_s6_q0",
-      "role": "review_quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Where is the six?",
-      "displayText": "Where is the six?",
-      "style": "Curious, inviting review prompt.",
-      "actingNotes": "20:02 — Gestures toward the number six."
-    },
-    "L06_s6_ok0": {
-      "id": "L06_s6_ok0",
-      "role": "review_quiz_hit",
-      "slideIdx": 6,
-      "spoken": "Here! six! Good job!",
-      "displayText": "Here! six! Good job!",
-      "style": "Warm, upbeat praise.",
-      "actingNotes": "20:04 — Nods approvingly."
-    },
-    "L06_s6_tap0": {
-      "id": "L06_s6_tap0",
-      "role": "review_quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That is six.",
-      "displayText": "That is six.",
-      "style": "Clear confirmation voice.",
-      "actingNotes": "20:05 — Points to the target."
+      "spoken": "This is a bed for dogs. <short pause> A bed for dogs.",
+      "displayText": "This is a bed for dogs. A bed for dogs.",
+      "style": "Warm, amused, and clear, placing gentle stress on 'dogs' to highlight who the bed belongs to.",
+      "actingNotes": "02:45 — friendly emphasis as a red arrow points to a grey pet bed with a small terrier and chihuahuas."
     },
     "L06_s6_i1": {
       "id": "L06_s6_i1",
-      "role": "review_item",
+      "role": "intro_item",
       "slideIdx": 6,
-      "spoken": "turtle",
-      "displayText": "turtle",
-      "style": "Friendly review articulation.",
-      "actingNotes": "20:06 — Cups hands gently."
-    },
-    "L06_s6_q1": {
-      "id": "L06_s6_q1",
-      "role": "review_quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Where is the turtle?",
-      "displayText": "Where is the turtle?",
-      "style": "Playful review prompt tone.",
-      "actingNotes": "20:07 — Tilts head with a smile."
-    },
-    "L06_s6_ok1": {
-      "id": "L06_s6_ok1",
-      "role": "review_quiz_hit",
-      "slideIdx": 6,
-      "spoken": "Here! turtle! Good job!",
-      "displayText": "Here! turtle! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "20:08 — Smiles warmly."
-    },
-    "L06_s6_tap1": {
-      "id": "L06_s6_tap1",
-      "role": "review_quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That is turtle.",
-      "displayText": "That is turtle.",
-      "style": "Satisfied confirmation.",
-      "actingNotes": "20:09 — Points clearly."
+      "spoken": "This is a bed for a kid. <short pause> A bed for a kid.",
+      "displayText": "This is a bed for a kid. A bed for a kid.",
+      "style": "Bright, cheerful tone with light stress on 'kid'.",
+      "actingNotes": "02:55 — upbeat voiceover over a colorful rainbow-striped kid's bed with teddy bears."
     },
     "L06_s6_i2": {
       "id": "L06_s6_i2",
+      "role": "intro_item",
+      "slideIdx": 6,
+      "spoken": "This is a bed for a baby. <short pause> A bed for a baby.",
+      "displayText": "This is a bed for a baby. A bed for a baby.",
+      "style": "Soft, tender, hushed warmth suited to a nursery scene.",
+      "actingNotes": "03:01 — lowers her voice tenderly over video of a baby cooing inside a wooden crib."
+    },
+    "L06_s7_i0": {
+      "id": "L06_s7_i0",
+      "role": "contrast_item",
+      "slideIdx": 7,
+      "spoken": "A few.",
+      "displayText": "A few.",
+      "style": "Small, compact, slightly pinched vocal quality with a gentle rise.",
+      "actingNotes": "03:18 — holds out one hand modestly to frame the small group on the left."
+    },
+    "L06_s7_i1": {
+      "id": "L06_s7_i1",
+      "role": "contrast_item",
+      "slideIdx": 7,
+      "spoken": "A lot.",
+      "displayText": "A lot.",
+      "style": "Expansive, open, emphatic tone with a broad downward sweep.",
+      "actingNotes": "03:19 — opens both palms wide to contrast the large crowd on the right."
+    },
+    "L06_s8_f0": {
+      "id": "L06_s8_f0",
+      "role": "form_step",
+      "slideIdx": 8,
+      "spoken": "A few people. <short pause> A lot of people. <short pause> A lot of people.",
+      "displayText": "A few people. A lot of people. A lot of people.",
+      "style": "Clear contrast between light, brief delivery on 'a few' and wider, fuller emphasis on 'a lot of'.",
+      "actingNotes": "03:36 — gestures toward the small row on her right hand, then spreads her left arm wide for the big crowd."
+    },
+    "L06_s8_f1": {
+      "id": "L06_s8_f1",
+      "role": "form_step",
+      "slideIdx": 8,
+      "spoken": "Or, <short pause> LOTS of people.",
+      "displayText": "Or, lots of people.",
+      "style": "Conversational, helpful alternate phrasing with lively stress on 'lots'.",
+      "actingNotes": "03:46 — tilts head slightly with raised eyebrows to introduce the synonym 'lots of'."
+    },
+    "L06_s8_f2": {
+      "id": "L06_s8_f2",
+      "role": "form_step",
+      "slideIdx": 8,
+      "spoken": "Or, <short pause> MANY people.",
+      "displayText": "Or, many people.",
+      "style": "Bright, clear instructional tone giving equal weight to 'many'.",
+      "actingNotes": "03:50 — nods lightly and stresses 'many' while gesturing to the same large crowd."
+    },
+    "L06_s8_f3": {
+      "id": "L06_s8_f3",
+      "role": "form_step",
+      "slideIdx": 8,
+      "spoken": "A few. <short pause> A lot, <short pause> or lots, <short pause> or many.",
+      "displayText": "A few. A lot, or lots, or many.",
+      "style": "Crisp, rhythmic summary pace linking all three high-quantity words cleanly.",
+      "actingNotes": "04:07 — summarizes smoothly using hand balances between the two sides."
+    },
+    "L06_s9_i0": {
+      "id": "L06_s9_i0",
+      "role": "contrast_item",
+      "slideIdx": 9,
+      "spoken": "A few men.",
+      "displayText": "A few men.",
+      "style": "Light, conversational, matter-of-fact tone.",
+      "actingNotes": "04:39 — calm delivery over three men chatting over coffee."
+    },
+    "L06_s9_i1": {
+      "id": "L06_s9_i1",
+      "role": "contrast_item",
+      "slideIdx": 9,
+      "spoken": "A lot of men. <short pause> Lots of men. <short pause> Many men.",
+      "displayText": "A lot of men. Lots of men. Many men.",
+      "style": "Steady, rhythmic trio with broad, confident emphasis on each quantifier.",
+      "actingNotes": "04:43 — firm, sweeping cadence matching rows of uniformed soldiers marching."
+    },
+    "L06_s10_i0": {
+      "id": "L06_s10_i0",
+      "role": "contrast_item",
+      "slideIdx": 10,
+      "spoken": "A few women.",
+      "displayText": "A few women.",
+      "style": "Warm, clear, unhurried tone.",
+      "actingNotes": "04:52 — relaxed delivery over three women at an office table."
+    },
+    "L06_s10_i1": {
+      "id": "L06_s10_i1",
+      "role": "contrast_item",
+      "slideIdx": 10,
+      "spoken": "A lot of women. <short pause> Lots of women. <short pause> Many women.",
+      "displayText": "A lot of women. Lots of women. Many women.",
+      "style": "Lively, upbeat cadence matching a festive street scene.",
+      "actingNotes": "04:56 — energetic voiceover over a parade of dancers in green feathered headdresses."
+    },
+    "L06_s11_i0": {
+      "id": "L06_s11_i0",
+      "role": "contrast_item",
+      "slideIdx": 11,
+      "spoken": "A few rocks.",
+      "displayText": "A few rocks.",
+      "style": "Simple, grounded, clear delivery.",
+      "actingNotes": "05:07 — spoken softly over cupped hands holding pebbles."
+    },
+    "L06_s11_i1": {
+      "id": "L06_s11_i1",
+      "role": "contrast_item",
+      "slideIdx": 11,
+      "spoken": "A lot of rocks. <short pause> Lots of rocks. <short pause> Many rocks.",
+      "displayText": "A lot of rocks. Lots of rocks. Many rocks.",
+      "style": "Even, steady trio showing the abundance across the rocky shoreline.",
+      "actingNotes": "05:11 — voiced steadily over a vast beach covered in smooth stones."
+    },
+    "L06_s12_i0": {
+      "id": "L06_s12_i0",
+      "role": "contrast_item",
+      "slideIdx": 12,
+      "spoken": "A few zebras.",
+      "displayText": "A few zebras.",
+      "style": "Calm, observant documentary-like warmth.",
+      "actingNotes": "05:23 — gentle pacing as a small group of zebras drinks at a watering hole."
+    },
+    "L06_s12_i1": {
+      "id": "L06_s12_i1",
+      "role": "contrast_item",
+      "slideIdx": 12,
+      "spoken": "A lot of zebras. <short pause> A lot of zebras.",
+      "displayText": "A lot of zebras. A lot of zebras.",
+      "style": "Impressed, wide-eyed vocal color on 'a lot of'.",
+      "actingNotes": "05:27 — voiced with slight awe over a massive herd of zebras."
+    },
+    "L06_s12_i2": {
+      "id": "L06_s12_i2",
+      "role": "contrast_item",
+      "slideIdx": 12,
+      "spoken": "A few eggs.",
+      "displayText": "A few eggs.",
+      "style": "Light, crisp, everyday tone.",
+      "actingNotes": "05:36 — simple, clear delivery over a small basket of brown eggs."
+    },
+    "L06_s12_i3": {
+      "id": "L06_s12_i3",
+      "role": "contrast_item",
+      "slideIdx": 12,
+      "spoken": "A lot of eggs.",
+      "displayText": "A lot of eggs.",
+      "style": "Full, slightly amazed emphasis on 'a lot of'.",
+      "actingNotes": "05:40 — steady voiceover over conveyor belts packed with hundreds of white eggs."
+    },
+    "L06_s13_i0": {
+      "id": "L06_s13_i0",
+      "role": "contrast_item",
+      "slideIdx": 13,
+      "spoken": "A lot of fish.",
+      "displayText": "A lot of fish.",
+      "style": "Smooth, flowing tone matching underwater movement.",
+      "actingNotes": "05:45 — light, fluid delivery over a dense school of blue and yellow fish."
+    },
+    "L06_s13_i1": {
+      "id": "L06_s13_i1",
+      "role": "contrast_item",
+      "slideIdx": 13,
+      "spoken": "A few people.",
+      "displayText": "A few people.",
+      "style": "Warm, gentle tone suited to a sunset silhouette.",
+      "actingNotes": "05:50 — soft, calm voiceover over four friends with arms around each other."
+    },
+    "L06_s13_i2": {
+      "id": "L06_s13_i2",
+      "role": "contrast_item",
+      "slideIdx": 13,
+      "spoken": "A lot of people, <short pause> or lots of people, <short pause> or many people. <short pause> Many, MANY people.",
+      "displayText": "A lot of people, or lots of people, or many people. Many, many people.",
+      "style": "Builds excitement from clear contrast into emphatic awe on the final repeated 'many'.",
+      "actingNotes": "05:54 — ramps up energy as the crowd collage switches to a roaring stadium full of cheering fans."
+    },
+    "L06_s14_i0": {
+      "id": "L06_s14_i0",
+      "role": "contrast_item",
+      "slideIdx": 14,
+      "spoken": "A few houses.",
+      "displayText": "A few houses.",
+      "style": "Clear, steady aerial-view narration.",
+      "actingNotes": "06:09 — calm voiceover looking down at a quiet cul-de-sac of several homes."
+    },
+    "L06_s14_i1": {
+      "id": "L06_s14_i1",
+      "role": "contrast_item",
+      "slideIdx": 14,
+      "spoken": "A lot of houses.",
+      "displayText": "A lot of houses.",
+      "style": "Expanded, impressed emphasis on 'a lot of'.",
+      "actingNotes": "06:13 — broader tone sweeping over rows and rows of suburban rooftops."
+    },
+    "L06_s14_i2": {
+      "id": "L06_s14_i2",
+      "role": "contrast_item",
+      "slideIdx": 14,
+      "spoken": "A few stars.",
+      "displayText": "A few stars.",
+      "style": "Gentle, bright, slightly whimsical tone.",
+      "actingNotes": "06:17 — soft, warm delivery over a few glowing star string lights."
+    },
+    "L06_s14_i3": {
+      "id": "L06_s14_i3",
+      "role": "contrast_item",
+      "slideIdx": 14,
+      "spoken": "A lot of stars.",
+      "displayText": "A lot of stars.",
+      "style": "Sparkling, expressive fullness on 'a lot of'.",
+      "actingNotes": "06:21 — animated voiceover as dozens of bright yellow stars scatter across black."
+    },
+    "L06_s15_i0": {
+      "id": "L06_s15_i0",
+      "role": "contrast_item",
+      "slideIdx": 15,
+      "spoken": "A few bikes.",
+      "displayText": "A few bikes.",
+      "style": "Crisp, everyday observational tone.",
+      "actingNotes": "06:25 — clean voiceover over a small rack of bicycles."
+    },
+    "L06_s15_i1": {
+      "id": "L06_s15_i1",
+      "role": "contrast_item",
+      "slideIdx": 15,
+      "spoken": "A lot of bikes, <short pause> or lots of bikes.",
+      "displayText": "A lot of bikes, or lots of bikes.",
+      "style": "Lively, slightly amused contrast as the scene reveals a huge bike lot.",
+      "actingNotes": "06:30 — upbeat tone over a crowded European train-station bike plaza."
+    },
+    "L06_s15_i2": {
+      "id": "L06_s15_i2",
+      "role": "contrast_item",
+      "slideIdx": 15,
+      "spoken": "A few boats.",
+      "displayText": "A few boats.",
+      "style": "Relaxed, sunny, unhurried pace.",
+      "actingNotes": "06:36 — calm voiceover over several longtail boats lined along a sandy beach."
+    },
+    "L06_s15_i3": {
+      "id": "L06_s15_i3",
+      "role": "contrast_item",
+      "slideIdx": 15,
+      "spoken": "Lots of boats. <short pause> Wow, a lot of boats. <short pause> Many boats.",
+      "displayText": "Lots of boats. Wow, a lot of boats. Many boats.",
+      "style": "Genuine surprise and delight on 'Wow', settling into clear rhythmic reinforcement.",
+      "actingNotes": "06:41 — bursts out with a genuine 'Wow!' looking over a harbor packed with hundreds of colorful fishing boats."
+    },
+    "L06_s16_i0": {
+      "id": "L06_s16_i0",
+      "role": "contrast_item",
+      "slideIdx": 16,
+      "spoken": "Lots of beds.",
+      "displayText": "Lots of beds.",
+      "style": "Clean, direct, steady cadence.",
+      "actingNotes": "06:52 — crisp delivery over a grid of neat hospital beds."
+    },
+    "L06_s16_i1": {
+      "id": "L06_s16_i1",
+      "role": "contrast_item",
+      "slideIdx": 16,
+      "spoken": "A few cars.",
+      "displayText": "A few cars.",
+      "style": "Simple, light, understated delivery.",
+      "actingNotes": "06:56 — calm voiceover over an overhead shot of a nearly empty parking lot."
+    },
+    "L06_s16_i2": {
+      "id": "L06_s16_i2",
+      "role": "contrast_item",
+      "slideIdx": 16,
+      "spoken": "Lots of cars. <short pause> A lot of cars. <short pause> Many cars.",
+      "displayText": "Lots of cars. A lot of cars. Many cars.",
+      "style": "Playfully impressed with a low whistle of amazement before naming the packed lot.",
+      "actingNotes": "07:00 — lets out a playful whistle at 07:03 seeing the massive packed parking lot, then lists all three quantifiers."
+    },
+    "L06_s16_i3": {
+      "id": "L06_s16_i3",
+      "role": "contrast_item",
+      "slideIdx": 16,
+      "spoken": "A few planes. <long pause> A lot of planes. <short pause> Lots of planes. <short pause> Many planes.",
+      "displayText": "A few planes. A lot of planes. Lots of planes. Many planes.",
+      "style": "Clean contrast shifting from small scale on the airfield to broad scale across rows of airliners.",
+      "actingNotes": "07:12 — transitions smoothly from five small Cessnas to rows of large commercial jets."
+    },
+    "L06_s17_i0": {
+      "id": "L06_s17_i0",
+      "role": "contrast_item",
+      "slideIdx": 17,
+      "spoken": "A few clothes.",
+      "displayText": "A few clothes.",
+      "style": "Light, clear, casual tone.",
+      "actingNotes": "07:26 — crisp voiceover over a modest pile of folded shirts."
+    },
+    "L06_s17_i1": {
+      "id": "L06_s17_i1",
+      "role": "contrast_item",
+      "slideIdx": 17,
+      "spoken": "A lot of clothes.",
+      "displayText": "A lot of clothes.",
+      "style": "Full, slightly playful surprise at the towering heap.",
+      "actingNotes": "07:30 — raised vocal weight over a giant mountain of laundry next to a suitcase."
+    },
+    "L06_s17_i2": {
+      "id": "L06_s17_i2",
+      "role": "contrast_item",
+      "slideIdx": 17,
+      "spoken": "A lot of books. <short pause> A lot of books.",
+      "displayText": "A lot of books. A lot of books.",
+      "style": "Warm, admiring tone gliding through library aisles.",
+      "actingNotes": "07:35 — smooth repetition as the camera glides down tall library shelves."
+    },
+    "L06_s18_f0": {
+      "id": "L06_s18_f0",
+      "role": "form_step",
+      "slideIdx": 18,
+      "spoken": "A few books. <short pause> How MANY books?",
+      "displayText": "A few books. How many books?",
+      "style": "Grounded statement followed by an inquisitive, rising question prompt.",
+      "actingNotes": "07:42 — shifts smoothly from a stack of four illustrated books to a curious question."
+    },
+    "L06_s18_f1": {
+      "id": "L06_s18_f1",
+      "role": "form_step",
+      "slideIdx": 18,
+      "spoken": "One, two, three, four. <short pause> Four books.",
+      "displayText": "One, two, three, four. Four books.",
+      "style": "Crisp, playful counting pace ending in a bright, satisfied confirmation.",
+      "actingNotes": "07:47 — counts aloud in sync as numbers 1 through 4 pop up beside the stacked books."
+    },
+    "L06_s18_f2": {
+      "id": "L06_s18_f2",
+      "role": "form_step",
+      "slideIdx": 18,
+      "spoken": "What? <short pause> Where? <short pause> Who? <short pause> How MANY? <short pause> How many? <short pause> How many?",
+      "displayText": "What? Where? Who? How many? How many? How many?",
+      "style": "Curiously rising pitch on each question word, repeating 'how many' with gentle pedagogical emphasis.",
+      "actingNotes": "07:54 — crisp question-word drill, lingering warmly on the new phrase 'how many'."
+    },
+    "L06_s19_i0": {
+      "id": "L06_s19_i0",
+      "role": "intro_item",
+      "slideIdx": 19,
+      "spoken": "A few dogs. <short pause> How many dogs? <long pause> One, two, three, four, five. <short pause> Five dogs. <short pause> Five dogs. <short pause> A few dogs.",
+      "displayText": "A few dogs. How many dogs? One, two, three, four, five. Five dogs. Five dogs. A few dogs.",
+      "style": "Warm and interactive, pausing after the question so learners can count along before confirming.",
+      "actingNotes": "08:10 — asks playfully over five dogs sitting on sunny grass, pauses briefly, then counts left to right."
+    },
+    "L06_s19_i1": {
+      "id": "L06_s19_i1",
+      "role": "intro_item",
+      "slideIdx": 19,
+      "spoken": "A lot of dogs. <short pause> A lot of dogs.",
+      "displayText": "A lot of dogs. A lot of dogs.",
+      "style": "Lively, amused energy matching a noisy crowd of dogs.",
+      "actingNotes": "08:30 — upbeat delivery over dozens of barking, wagging dogs."
+    },
+    "L06_s19_i2": {
+      "id": "L06_s19_i2",
+      "role": "intro_item",
+      "slideIdx": 19,
+      "spoken": "A few cats. <short pause> How many cats? <long pause> One, two, three. <short pause> Three cats. <short pause> A few cats.",
+      "displayText": "A few cats. How many cats? One, two, three. Three cats. A few cats.",
+      "style": "Gentle, curious prompt with a clear pause, then bright counting and warm wrap-up.",
+      "actingNotes": "08:37 — counts three cats grooming against a bright blue door."
+    },
+    "L06_s19_i3": {
+      "id": "L06_s19_i3",
+      "role": "intro_item",
+      "slideIdx": 19,
+      "spoken": "Lots of cats.",
+      "displayText": "Lots of cats.",
+      "style": "Smiling, lightly impressed delivery.",
+      "actingNotes": "08:53 — amused tone over a sunny patio full of lounging cats."
+    },
+    "L06_s20_ln0": {
+      "id": "L06_s20_ln0",
+      "role": "story_line",
+      "slideIdx": 20,
+      "spoken": "I have a few kids.",
+      "displayText": "I have a few kids.",
+      "style": "Casual, friendly, slightly understated male voice at a coffee table.",
+      "actingNotes": "08:58 — voiced casually by the male speaker holding a coffee cup with a relaxed smile."
+    },
+    "L06_s20_ln1": {
+      "id": "L06_s20_ln1",
+      "role": "story_line",
+      "slideIdx": 20,
+      "spoken": "Oh? How many? How many kids?",
+      "displayText": "Oh? How many? How many kids?",
+      "style": "Lightly intrigued and conversational female voice with gentle rising curiosity.",
+      "actingNotes": "09:01 — Maya responds with warm curiosity from across the cafe table."
+    },
+    "L06_s20_ln2": {
+      "id": "L06_s20_ln2",
+      "role": "story_line",
+      "slideIdx": 20,
+      "spoken": "Six! I have six kids!",
+      "displayText": "Six! I have six kids!",
+      "style": "Cheerful, proud, matter-of-fact male voice enjoying the surprise reveal.",
+      "actingNotes": "09:07 — the male speaker grins widely and announces six with bright pride."
+    },
+    "L06_s20_ln3": {
+      "id": "L06_s20_ln3",
+      "role": "story_line",
+      "slideIdx": 20,
+      "spoken": "Six? That's a lot! That's a lot of kids!",
+      "displayText": "Six? That's a lot! That's a lot of kids!",
+      "style": "Wide-eyed, genuinely shocked and amused female voice with big expressive pitch rise on 'Six'.",
+      "actingNotes": "09:11 — Maya reacts with playful disbelief and a surprised laugh in her voice."
+    },
+    "L06_s21_i0": {
+      "id": "L06_s21_i0",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "A few clothes.",
+      "displayText": "A few clothes.",
+      "style": "Quiet, clear, understated voiceover.",
+      "actingNotes": "09:21 — calm delivery as a woman sits looking at three shirts hanging in an empty closet."
+    },
+    "L06_s21_i1": {
+      "id": "L06_s21_i1",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "A lot of clothes. <short pause> A lot of clothes, and a lot of people.",
+      "displayText": "A lot of clothes. A lot of clothes, and a lot of people.",
+      "style": "Bustling, lively tone capturing a busy indoor clothing market.",
+      "actingNotes": "09:23 — brisk, fuller delivery over racks of clothes and shoppers."
+    },
+    "L06_s21_i2": {
+      "id": "L06_s21_i2",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "A woman and a girl, <short pause> and a lot of balls.",
+      "displayText": "A woman and a girl, and a lot of balls.",
+      "style": "Playful, happy energy matching laughter in a ball pit.",
+      "actingNotes": "09:31 — warm, smiling cadence watching a woman and girl tossing colorful balls."
+    },
+    "L06_s21_i3": {
+      "id": "L06_s21_i3",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "This girl has a lot of books. <short pause> This girl has a lot of books.",
+      "displayText": "This girl has a lot of books. This girl has a lot of books.",
+      "style": "Clear, steady narrative voice highlighting the new verb 'has'.",
+      "actingNotes": "09:39 — clear emphasis on 'has' and 'a lot of' as a young woman carries a chin-high stack of books."
+    },
+    "L06_s21_i4": {
+      "id": "L06_s21_i4",
+      "role": "intro_item",
+      "slideIdx": 21,
+      "spoken": "One person, <short pause> and a lot of starfish. <short pause> One person and a lot of starfish.",
+      "displayText": "One person, and a lot of starfish. One person and a lot of starfish.",
+      "style": "Calm, airy, slightly amazed underwater narration.",
+      "actingNotes": "09:46 — smooth voiceover over a snorkeler swimming above dozens of dark starfish on white sand."
+    },
+    "L06_s22_i0": {
+      "id": "L06_s22_i0",
+      "role": "intro_item",
+      "slideIdx": 22,
+      "spoken": "This girl has a lot of cats. <short pause> This girl has a lot of cats.",
+      "displayText": "This girl has a lot of cats. This girl has a lot of cats.",
+      "style": "Friendly, mildly amused storytelling tone.",
+      "actingNotes": "09:58 — lighthearted tone over a young woman surrounded by wandering cats on a porch."
+    },
+    "L06_s22_i1": {
+      "id": "L06_s22_i1",
+      "role": "intro_item",
+      "slideIdx": 22,
+      "spoken": "This boy has lots of balls. <short pause> This boy has many balls.",
+      "displayText": "This boy has lots of balls. This boy has many balls.",
+      "style": "Cheerful, upbeat pace alternating 'lots of' and 'many' smoothly.",
+      "actingNotes": "10:08 — playful voiceover as a boy lies grinning in a sea of blue, yellow, and white balls."
+    },
+    "L06_s22_i2": {
+      "id": "L06_s22_i2",
+      "role": "intro_item",
+      "slideIdx": 22,
+      "spoken": "A bed, and lots of clothes. <short pause> One bed, and lots of clothes.",
+      "displayText": "A bed, and lots of clothes. One bed, and lots of clothes.",
+      "style": "Light, slightly humorous observational tone.",
+      "actingNotes": "10:18 — amused voiceover over an unmade bed buried in tangled clothes."
+    },
+    "L06_s22_i3": {
+      "id": "L06_s22_i3",
+      "role": "intro_item",
+      "slideIdx": 22,
+      "spoken": "This man has glasses, <short pause> and lots of books. <short pause> This man has glasses and lots of books.",
+      "displayText": "This man has glasses, and lots of books. This man has glasses and lots of books.",
+      "style": "Warm, pleasant conversational cadence linking prior vocabulary 'glasses' with 'books'.",
+      "actingNotes": "10:26 — steady narration as a bearded man adjusts his glasses behind a tall stack of books."
+    },
+    "L06_s23_i0": {
+      "id": "L06_s23_i0",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "One man, and two boys, and a bed. <short pause> One man and two boys and a bed.",
+      "displayText": "One man, and two boys, and a bed. One man and two boys and a bed.",
+      "style": "Playful, energetic voice matching a lively family pillow fight.",
+      "actingNotes": "10:37 — upbeat pacing as a dad and two young sons wrestle with pillows on a bed."
+    },
+    "L06_s23_i1": {
+      "id": "L06_s23_i1",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "Five kids, <short pause> and lots of balls. <short pause> Five kids and lots of balls.",
+      "displayText": "Five kids, and lots of balls. Five kids and lots of balls.",
+      "style": "Bright, joyful, rhythmic delivery.",
+      "actingNotes": "10:48 — cheerful tone as five laughing children toss balls up into the air."
+    },
+    "L06_s23_i2": {
+      "id": "L06_s23_i2",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "A baby and many fish. <short pause> A baby and many fish.",
+      "displayText": "A baby and many fish. A baby and many fish.",
+      "style": "Soft, wondering, gentle tone suited to a toddler gazing at an aquarium.",
+      "actingNotes": "10:59 — tender, quiet voiceover watching a small child stand transfixed before a giant tank of silver fish."
+    },
+    "L06_s24_i0": {
+      "id": "L06_s24_i0",
+      "role": "intro_item",
+      "slideIdx": 24,
+      "spoken": "Lots of rocks, <short pause> and <breath> oh! What's THAT? <long pause> That's a turtle! <short pause> A baby turtle!",
+      "displayText": "Lots of rocks, and oh! What's that? That's a turtle! A baby turtle!",
+      "style": "Starts descriptive, breaks into a tiny startled gasp of delight on 'oh!', then tender excitement on revealing the hatchling.",
+      "actingNotes": "11:08 — gasps gently as a tiny camouflaged turtle wriggles up between smooth beach stones, lowering her voice affectionately on 'baby turtle'."
+    },
+    "L06_s24_i1": {
+      "id": "L06_s24_i1",
+      "role": "intro_item",
+      "slideIdx": 24,
+      "spoken": "A turtle. <short pause> This is a turtle. <short pause> Turtle.",
+      "displayText": "A turtle. This is a turtle. Turtle.",
+      "style": "Clear, calm, grounded naming with steady pauses for repetition.",
+      "actingNotes": "11:22 — steady narration over a box turtle standing alert on a gravel path."
+    },
+    "L06_s24_i2": {
+      "id": "L06_s24_i2",
+      "role": "intro_item",
+      "slideIdx": 24,
+      "spoken": "This is a turtle. <short pause> Turtle. <short pause> A turtle, <short pause> and water.",
+      "displayText": "This is a turtle. Turtle. A turtle, and water.",
+      "style": "Smooth, flowing pace matching a sea turtle gliding underwater.",
+      "actingNotes": "11:30 — calm, fluid voiceover as a sea turtle swims upward in deep blue water."
+    },
+    "L06_s24_i3": {
+      "id": "L06_s24_i3",
+      "role": "intro_item",
+      "slideIdx": 24,
+      "spoken": "A turtle, <short pause> and rocks, <short pause> and water.",
+      "displayText": "A turtle, and rocks, and water.",
+      "style": "Relaxed, rhythmic listing linking familiar words cleanly.",
+      "actingNotes": "11:40 — steady voiceover over a sea turtle swimming over a reef with a sea lion behind it."
+    },
+    "L06_s25_i0": {
+      "id": "L06_s25_i0",
+      "role": "intro_item",
+      "slideIdx": 25,
+      "spoken": "Aw, a baby turtle.",
+      "displayText": "Aw, a baby turtle.",
+      "style": "Very soft, melted, affectionate warmth.",
+      "actingNotes": "11:48 — sighs softly with an affectionate 'Aw' watching a hatchling crawl through shallow surf."
+    },
+    "L06_s25_i1": {
+      "id": "L06_s25_i1",
+      "role": "intro_item",
+      "slideIdx": 25,
+      "spoken": "Lots of baby turtles. <short pause> Lots of baby turtles.",
+      "displayText": "Lots of baby turtles. Lots of baby turtles.",
+      "style": "Warm, gentle amazement over a golden sunset beach.",
+      "actingNotes": "11:55 — soft, glowing delivery as dozens of hatchlings head toward the sunset waves."
+    },
+    "L06_s25_i2": {
+      "id": "L06_s25_i2",
+      "role": "intro_item",
+      "slideIdx": 25,
+      "spoken": "A few turtles. <short pause> A few turtles, and water.",
+      "displayText": "A few turtles. A few turtles, and water.",
+      "style": "Calm, clear narrative voice.",
+      "actingNotes": "12:53 — grounded pacing over several painted turtles basking on a log in pond water."
+    },
+    "L06_s26_i0": {
+      "id": "L06_s26_i0",
+      "role": "intro_item",
+      "slideIdx": 26,
+      "spoken": "I'm a turtle! <short pause> I'm a turtle!",
+      "displayText": "I'm a turtle! I'm a turtle!",
+      "style": "Cheerful, cute character voice for an animated cartoon turtle.",
+      "actingNotes": "12:04 — uses a bright, cheerful cartoon-character delivery as the green turtle smiles and waves."
+    },
+    "L06_s26_i1": {
+      "id": "L06_s26_i1",
+      "role": "intro_item",
+      "slideIdx": 26,
+      "spoken": "We are turtles.",
+      "displayText": "We are turtles.",
+      "style": "Clear, friendly plural character voice with steady emphasis on 'we are'.",
+      "actingNotes": "12:12 — articulates the full form 'We are turtles' clearly for the pair of cartoon turtles."
+    },
+    "L06_s26_i2": {
+      "id": "L06_s26_i2",
+      "role": "intro_item",
+      "slideIdx": 26,
+      "spoken": "We're turtles! <short pause> We're turtles!",
+      "displayText": "We're turtles! We're turtles!",
+      "style": "Upbeat, playful, celebratory chorus feel for the contraction 'we're'.",
+      "actingNotes": "12:19 — bright, bouncy character tone as three smiling turtles wave their arms."
+    },
+    "L06_s27_i0": {
+      "id": "L06_s27_i0",
+      "role": "intro_item",
+      "slideIdx": 27,
+      "spoken": "I'm a turtle, and I have glasses.",
+      "displayText": "I'm a turtle, and I have glasses.",
+      "style": "Playful, proud character voice with a cute smile.",
+      "actingNotes": "12:28 — cheerful cartoon voice as an orange turtle wearing round red glasses strolls past."
+    },
+    "L06_s27_i1": {
+      "id": "L06_s27_i1",
+      "role": "intro_item",
+      "slideIdx": 27,
+      "spoken": "I'm a turtle, and I have clothes.",
+      "displayText": "I'm a turtle, and I have clothes.",
+      "style": "Cozy, cheerful character voice with light emphasis on 'clothes'.",
+      "actingNotes": "12:39 — warm, whimsical delivery as a turtle bundled in a red sweater and knit hat walks in snow."
+    },
+    "L06_s27_i2": {
+      "id": "L06_s27_i2",
+      "role": "intro_item",
+      "slideIdx": 27,
+      "spoken": "I'm a turtle, and I have books.",
+      "displayText": "I'm a turtle, and I have books.",
+      "style": "Bright, enthusiastic character voice.",
+      "actingNotes": "12:47 — upbeat, grinning cartoon voice as a 3D turtle holds a rainbow stack of books."
+    },
+    "L06_s28_i0": {
+      "id": "L06_s28_i0",
+      "role": "intro_item",
+      "slideIdx": 28,
+      "spoken": "This woman has lots of turtles, <short pause> and lots of fish.",
+      "displayText": "This woman has lots of turtles, and lots of fish.",
+      "style": "Clear, matter-of-fact storytelling tone with gentle stress on 'lots of'.",
+      "actingNotes": "13:01 — clear voiceover over a market vendor sitting beside blue tubs brimming with turtles and goldfish."
+    },
+    "L06_s28_i1": {
+      "id": "L06_s28_i1",
+      "role": "intro_item",
+      "slideIdx": 28,
+      "spoken": "Three birds, <short pause> and many turtles. <short pause> Three birds and many turtles.",
+      "displayText": "Three birds, and many turtles. Three birds and many turtles.",
+      "style": "Calm, pleasant observational tone contrasting the three birds with the crowded raft of turtles.",
+      "actingNotes": "13:08 — gentle delivery over a floating wooden raft crowded with basking turtles and three birds."
+    },
+    "L06_s29_i0": {
+      "id": "L06_s29_i0",
+      "role": "contrast_item",
+      "slideIdx": 29,
+      "spoken": "A little.",
+      "displayText": "A little.",
+      "style": "Tiny, delicate, lightly pinched inflection.",
+      "actingNotes": "13:20 — soft, compact tone introducing the uncountable small-quantity term."
+    },
+    "L06_s29_i1": {
+      "id": "L06_s29_i1",
+      "role": "contrast_item",
+      "slideIdx": 29,
+      "spoken": "A lot.",
+      "displayText": "A lot.",
+      "style": "Broad, full, sweeping contrast.",
+      "actingNotes": "13:21 — opens both arms wide as the waterfall graphic appears."
+    },
+    "L06_s30_f0": {
+      "id": "L06_s30_f0",
+      "role": "form_step",
+      "slideIdx": 30,
+      "spoken": "A few money? <long pause> <chuckle> No.",
+      "displayText": "A few money? No.",
+      "style": "Starts with a quizzical, doubtful upward curve, pauses, then gives a warm chuckle and gentle shake-your-head 'No'.",
+      "actingNotes": "13:48 — tilts head skeptically at the question mark over 'a few money', then chuckles gently as the red X crosses out 'few'."
+    },
+    "L06_s30_f1": {
+      "id": "L06_s30_f1",
+      "role": "form_step",
+      "slideIdx": 30,
+      "spoken": "A LITTLE money. <short pause> A little money.",
+      "displayText": "A little money. A little money.",
+      "style": "Warm, reassuring correction, stressing 'little' clearly.",
+      "actingNotes": "13:53 — gestures warmly with one palm up as the correct phrase 'a little money' appears."
+    },
+    "L06_s30_f2": {
+      "id": "L06_s30_f2",
+      "role": "form_step",
+      "slideIdx": 30,
+      "spoken": "A lot of money. <short pause> Or, lots of money.",
+      "displayText": "A lot of money. Or, lots of money.",
+      "style": "Bright, clear instructional tone smoothly offering both large-quantity options.",
+      "actingNotes": "13:57 — spreads both arms wide, nodding slightly as the stack of bills grows."
+    },
+    "L06_s31_i0": {
+      "id": "L06_s31_i0",
+      "role": "contrast_item",
+      "slideIdx": 31,
+      "spoken": "A little money.",
+      "displayText": "A little money.",
+      "style": "Light, modest vocal size.",
+      "actingNotes": "14:04 — glances to her right hand holding a small bundle of bills."
+    },
+    "L06_s31_i1": {
+      "id": "L06_s31_i1",
+      "role": "contrast_item",
+      "slideIdx": 31,
+      "spoken": "A lot of money. <short pause> Lots of money.",
+      "displayText": "A lot of money. Lots of money.",
+      "style": "Broad, confident delivery highlighting both forms.",
+      "actingNotes": "14:06 — glances to her left hand with the big pile of cash."
+    },
+    "L06_s32_i0": {
+      "id": "L06_s32_i0",
+      "role": "contrast_item",
+      "slideIdx": 32,
+      "spoken": "A little food.",
+      "displayText": "A little food.",
+      "style": "Small, light, gentle rising inflection.",
+      "actingNotes": "14:12 — points gracefully toward the small plate of samosas."
+    },
+    "L06_s32_i1": {
+      "id": "L06_s32_i1",
+      "role": "contrast_item",
+      "slideIdx": 32,
+      "spoken": "A lot of food.",
+      "displayText": "A lot of food.",
+      "style": "Full, warm, appreciative tone.",
+      "actingNotes": "14:15 — opens arms wide toward the table spread of dishes."
+    },
+    "L06_s33_i0": {
+      "id": "L06_s33_i0",
+      "role": "contrast_item",
+      "slideIdx": 33,
+      "spoken": "A little water.",
+      "displayText": "A little water.",
+      "style": "Delicate, brief, airy tone.",
+      "actingNotes": "14:25 — turns toward the tiny water droplets on her right palm."
+    },
+    "L06_s33_i1": {
+      "id": "L06_s33_i1",
+      "role": "contrast_item",
+      "slideIdx": 33,
+      "spoken": "A lot of water.",
+      "displayText": "A lot of water.",
+      "style": "Broad, flowing emphasis matching a rushing waterfall.",
+      "actingNotes": "14:28 — opens wide toward the waterfall illustration with a smile."
+    },
+    "L06_s34_r0": {
+      "id": "L06_s34_r0",
+      "role": "matrix_row",
+      "slideIdx": 34,
+      "spoken": "Books. <short pause> A few books. <short pause> A lot of books.",
+      "displayText": "Books. A few books. A lot of books.",
+      "style": "Crisp, clear contrast drill with clean pauses between noun, small quantity, and large quantity.",
+      "actingNotes": "Clear studio matrix drill pairing countable 'books' with 'a few' and 'a lot of'."
+    },
+    "L06_s34_r1": {
+      "id": "L06_s34_r1",
+      "role": "matrix_row",
+      "slideIdx": 34,
+      "spoken": "People. <short pause> A few people. <short pause> Lots of people. <short pause> Many people.",
+      "displayText": "People. A few people. Lots of people. Many people.",
+      "style": "Steady, rhythmic drill cadence emphasizing each plural quantifier cleanly.",
+      "actingNotes": "Measured studio pacing reinforcing all plural synonyms for people."
+    },
+    "L06_s34_r2": {
+      "id": "L06_s34_r2",
+      "role": "matrix_row",
+      "slideIdx": 34,
+      "spoken": "Money. <short pause> A little money. <short pause> A lot of money.",
+      "displayText": "Money. A little money. A lot of money.",
+      "style": "Clear, helpful contrast highlighting 'a little' for uncountable money.",
+      "actingNotes": "Crisp instructional rhythm contrasting 'a little money' with 'a lot of money'."
+    },
+    "L06_s34_r3": {
+      "id": "L06_s34_r3",
+      "role": "matrix_row",
+      "slideIdx": 34,
+      "spoken": "Food. <short pause> A little food. <short pause> Lots of food.",
+      "displayText": "Food. A little food. Lots of food.",
+      "style": "Warm, rhythmic contrast moving cleanly from small to large.",
+      "actingNotes": "Clear studio pacing pairing uncountable 'food' with 'a little' and 'lots of'."
+    },
+    "L06_s34_r4": {
+      "id": "L06_s34_r4",
+      "role": "matrix_row",
+      "slideIdx": 34,
+      "spoken": "Water. <short pause> A little water. <short pause> A lot of water.",
+      "displayText": "Water. A little water. A lot of water.",
+      "style": "Smooth, clear contrast rounding out the matrix.",
+      "actingNotes": "Even, reassuring cadence pairing 'water' with 'a little' and 'a lot of'."
+    },
+    "L06_s35_i0": {
+      "id": "L06_s35_i0",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "I have a little money. <short pause> I have a little money.",
+      "displayText": "I have a little money. I have a little money.",
+      "style": "Playful, modest smile in the voice while fanning a few bills.",
+      "actingNotes": "14:38 — holds up a small fan of dollar bills cheerfully, glancing at them as she speaks."
+    },
+    "L06_s35_i1": {
+      "id": "L06_s35_i1",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "I have a LOT of money! <cheer> Woo! <short pause> I have a lot of money!",
+      "displayText": "I have a lot of money! Woo! I have a lot of money!",
+      "style": "Overjoyed, celebratory, laughing excitement as money rains down.",
+      "actingNotes": "14:47 — throws her hands up, tilts her head back smiling wide, and cheers 'Woo!' under a shower of falling bills."
+    },
+    "L06_s35_i2": {
+      "id": "L06_s35_i2",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "A little food. <short pause> A little food.",
+      "displayText": "A little food. A little food.",
+      "style": "Light, appetizing, quiet voiceover.",
+      "actingNotes": "14:56 — calm voiceover over a single wooden bowl of salad."
+    },
+    "L06_s35_i3": {
+      "id": "L06_s35_i3",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "A lot of food. <short pause> A lot of food.",
+      "displayText": "A lot of food. A lot of food.",
+      "style": "Impressed, abundant vocal warmth.",
+      "actingNotes": "15:01 — brighter, fuller voiceover panning across a huge banquet table."
+    },
+    "L06_s35_i4": {
+      "id": "L06_s35_i4",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "A lot of money. <short pause> This is a lot of money.",
+      "displayText": "A lot of money. This is a lot of money.",
+      "style": "Playfully awed emphasis on 'a lot of'.",
+      "actingNotes": "15:08 — amused tone watching hundred-dollar bills fall into an overflowing suitcase."
+    },
+    "L06_s36_ln0": {
+      "id": "L06_s36_ln0",
+      "role": "story_line",
+      "slideIdx": 36,
+      "spoken": "Sam, do we have an airplane?",
+      "displayText": "Sam, do we have an airplane?",
+      "style": "Hopeful, playful curiosity with a crisp rising yes-no question curve.",
+      "actingNotes": "15:15 — Maya turns warmly to Sam, pointing from him to herself on 'we' with an inquisitive smile."
+    },
+    "L06_s36_ln1": {
+      "id": "L06_s36_ln1",
+      "role": "story_line",
+      "slideIdx": 36,
+      "spoken": "No, we don't have an airplane. We have a little money, but we don't have money for a plane.",
+      "displayText": "No, we don't have an airplane. We have a little money, but we don't have money for a plane.",
+      "style": "Gentle, wryly amused male voice shaking his head with relaxed conversational humor.",
+      "actingNotes": "15:20 — Sam shakes his head kindly and spreads his hands wryly, shrugging with a smile."
+    },
+    "L06_s36_ln2": {
+      "id": "L06_s36_ln2",
+      "role": "story_line",
+      "slideIdx": 36,
+      "spoken": "That's a lot of money.",
+      "displayText": "That's a lot of money.",
+      "style": "Understanding nod in the voice, wry and warm.",
+      "actingNotes": "15:30 — Maya nods thoughtfully, smiling back at Sam."
+    },
+    "L06_s37_i0": {
+      "id": "L06_s37_i0",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "Lily and a little water. <short pause> Lily and a little water.",
+      "displayText": "Lily and a little water. Lily and a little water.",
+      "style": "Affectionate, cheerful parent-watching tone.",
+      "actingNotes": "15:34 — warm, smiling delivery as the toddler plays with a trickle from a green garden hose."
+    },
+    "L06_s37_i1": {
+      "id": "L06_s37_i1",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "I have a bed. <short pause> I have a bed.",
+      "displayText": "I have a bed. I have a bed.",
+      "style": "Sleepy, content, cozy first-person delivery.",
+      "actingNotes": "15:53 — soft, peaceful voice for the cartoon boy tucked snugly in bed."
+    },
+    "L06_s37_i2": {
+      "id": "L06_s37_i2",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "These boys have planes. <short pause> These boys have planes. <short pause> We have planes! <short pause> We have planes!",
+      "displayText": "These boys have planes. These boys have planes. We have planes! We have planes!",
+      "style": "Shifts from joyful narrator to excited, breezy kids leaning out a car window.",
+      "actingNotes": "16:01 — bright narrative voice followed by upbeat kid-like pride as two boys fly wooden planes out a car window."
+    },
+    "L06_s38_i0": {
+      "id": "L06_s38_i0",
+      "role": "intro_item",
+      "slideIdx": 38,
+      "spoken": "This baby boy has a little water. <short pause> This baby boy has a little water.",
+      "displayText": "This baby boy has a little water. This baby boy has a little water.",
+      "style": "Tender, soft tone suited to a baby sipping from a bottle.",
+      "actingNotes": "16:15 — gentle voiceover watching a toddler drink from a blue-capped bottle."
+    },
+    "L06_s38_i1": {
+      "id": "L06_s38_i1",
+      "role": "intro_item",
+      "slideIdx": 38,
+      "spoken": "This woman has a lot of water. <short pause> This woman has a lot of water.",
+      "displayText": "This woman has a lot of water. This woman has a lot of water.",
+      "style": "Slightly amused, energetic contrast over the giant water jug.",
+      "actingNotes": "16:23 — brighter, amused voiceover as an athletic woman chugs from a huge blue jug."
+    },
+    "L06_s38_i2": {
+      "id": "L06_s38_i2",
+      "role": "intro_item",
+      "slideIdx": 38,
+      "spoken": "This kid has a little food. <short pause> This kid has a little food.",
+      "displayText": "This kid has a little food. This kid has a little food.",
+      "style": "Dryly amused, gentle tone matching the girl's skeptical face.",
+      "actingNotes": "16:33 — light, amused delivery as a girl reluctantly nibbles a lettuce leaf."
+    },
+    "L06_s38_i3": {
+      "id": "L06_s38_i3",
+      "role": "intro_item",
+      "slideIdx": 38,
+      "spoken": "These girls have a lot of food. <short pause> These girls have a lot of food.",
+      "displayText": "These girls have a lot of food. These girls have a lot of food.",
+      "style": "Happy, bright, bustling kitchen energy.",
+      "actingNotes": "16:43 — cheerful voiceover as two smiling girls pile vegetables onto a crowded counter."
+    },
+    "L06_s39_i0": {
+      "id": "L06_s39_i0",
+      "role": "intro_item",
+      "slideIdx": 39,
+      "spoken": "A few people, <short pause> and a lot of fish, <short pause> and a lot of water. <short pause> A few people and a lot of fish and a lot of water.",
+      "displayText": "A few people, and a lot of fish, and a lot of water. A few people and a lot of fish and a lot of water.",
+      "style": "Smooth, calm underwater rhythm combining three quantifiers cleanly.",
+      "actingNotes": "16:56 — steady, flowing delivery over scuba divers surrounded by reef fish."
+    },
+    "L06_s39_i1": {
+      "id": "L06_s39_i1",
+      "role": "intro_item",
+      "slideIdx": 39,
+      "spoken": "A photo of Maya and Lily, <short pause> and a lot of water. <short pause> A photo of Maya and Lily and a lot of water.",
+      "displayText": "A photo of Maya and Lily, and a lot of water. A photo of Maya and Lily and a lot of water.",
+      "style": "Warm, nostalgic, smiling voiceover looking at a snapshot.",
+      "actingNotes": "17:11 — fond, cheerful voice as a snapshot of Maya holding Lily by a vast blue lake drops onto wood."
+    },
+    "L06_s40_ln0": {
+      "id": "L06_s40_ln0",
+      "role": "story_line",
+      "slideIdx": 40,
+      "spoken": "Lily has a bed, and I don't.",
+      "displayText": "Lily has a bed, and I don't.",
+      "style": "Playfully dramatic contrast stress on 'don't', smiling up from the floor.",
+      "actingNotes": "17:24 — Maya lies flat on her back on the grey rug, pointing up at Lily in her crib while emphasizing 'I don't'."
+    },
+    "L06_s40_ln1": {
+      "id": "L06_s40_ln1",
+      "role": "story_line",
+      "slideIdx": 40,
+      "spoken": "Lily has a bed, and I don't.",
+      "displayText": "Lily has a bed, and I don't.",
+      "style": "Slightly softer, smiling repeat sitting beside the crib.",
+      "actingNotes": "17:31 — sits up next to the crib smiling warmly as she repeats the contrast."
+    },
+    "L06_s40_ln2": {
+      "id": "L06_s40_ln2",
+      "role": "story_line",
+      "slideIdx": 40,
+      "spoken": "We have a bed, and Sam doesn't.",
+      "displayText": "We have a bed, and Sam doesn't.",
+      "style": "Cheeky, amused contrast stress on 'doesn't' from the comfort of the bed.",
+      "actingNotes": "17:37 — lounges with Lily on the quilt bed in a photo while Sam lies flat on the floor beside them."
+    },
+    "L06_s40_ln3": {
+      "id": "L06_s40_ln3",
+      "role": "story_line",
+      "slideIdx": 40,
+      "spoken": "We have a bed, and Sam doesn't.",
+      "displayText": "We have a bed, and Sam doesn't.",
+      "style": "Playful, steady repeat reinforcing the negative third-person contraction.",
+      "actingNotes": "17:44 — repeats clearly while gesturing down toward Sam on the floor."
+    },
+    "L06_s41_i0": {
+      "id": "L06_s41_i0",
+      "role": "intro_item",
+      "slideIdx": 41,
+      "spoken": "These kids have planes. <short pause> These two kids have planes.",
+      "displayText": "These kids have planes. These two kids have planes.",
+      "style": "Warm, breezy sunset energy.",
+      "actingNotes": "17:50 — upbeat voiceover as two kids run across a golden meadow holding toy planes aloft."
+    },
+    "L06_s41_i1": {
+      "id": "L06_s41_i1",
+      "role": "intro_item",
+      "slideIdx": 41,
+      "spoken": "<sigh> Ah, I have a bed.",
+      "displayText": "Ah, I have a bed.",
+      "style": "Cozy, relieved sigh melting into pure comfort.",
+      "actingNotes": "18:01 — happy, relaxed sigh as a woman flops sideways onto a plush white mattress."
+    },
+    "L06_s41_i2": {
+      "id": "L06_s41_i2",
+      "role": "intro_item",
+      "slideIdx": 41,
+      "spoken": "These people have phones, <short pause> and a kid, <short pause> and a bed. <short pause> These people have phones and a kid and a bed.",
+      "displayText": "These people have phones, and a kid, and a bed. These people have phones and a kid and a bed.",
+      "style": "Lightly amused, conversational storytelling cadence.",
+      "actingNotes": "18:07 — warm, slightly humorous delivery watching a couple scroll on their phones next to a sleeping child."
+    },
+    "L06_s41_i3": {
+      "id": "L06_s41_i3",
+      "role": "intro_item",
+      "slideIdx": 41,
+      "spoken": "I have a LOT of clothes. <short pause> I have a lot of clothes.",
+      "displayText": "I have a lot of clothes. I have a lot of clothes.",
+      "style": "Bright, proud, slightly dramatic reveal after sliding open the closet door.",
+      "actingNotes": "18:24 — slides open a wooden closet packed with shirts, turns to camera smiling wide, and spreads her palm out."
+    },
+    "L06_s42_i0": {
+      "id": "L06_s42_i0",
+      "role": "intro_item",
+      "slideIdx": 42,
+      "spoken": "This man has a PLANE! <short pause> This man has a plane.",
+      "displayText": "This man has a plane! This man has a plane.",
+      "style": "Excited, admiring first delivery followed by calm confirmation.",
+      "actingNotes": "18:33 — bright, impressed tone as a businessman waves from the doorway of a private jet."
+    },
+    "L06_s42_i1": {
+      "id": "L06_s42_i1",
+      "role": "intro_item",
+      "slideIdx": 42,
+      "spoken": "I have an airplane. <short pause> I have a plane. <short pause> <sigh> I have a plane.",
+      "displayText": "I have an airplane. I have a plane. I have a plane.",
+      "style": "Starts with smooth male confidence, then shifts into a hilariously bored, nonchalant sigh.",
+      "actingNotes": "18:41 — male voice delivers the first two lines briskly, then lets out a dramatic bored sigh leaning on a leather jet seat."
+    },
+    "L06_s42_i2": {
+      "id": "L06_s42_i2",
+      "role": "intro_item",
+      "slideIdx": 42,
+      "spoken": "We have a lot of money, <short pause> and we have a plane.",
+      "displayText": "We have a lot of money, and we have a plane.",
+      "style": "Smooth, relaxed, self-assured male toast.",
+      "actingNotes": "18:55 — male voice speaks smoothly over champagne glasses clinking aboard a sunlit jet."
+    },
+    "L06_s42_i3": {
+      "id": "L06_s42_i3",
+      "role": "intro_item",
+      "slideIdx": 42,
+      "spoken": "Yes, we have a plane.",
+      "displayText": "Yes, we have a plane.",
+      "style": "Poised, contented, slightly wry female agreement.",
+      "actingNotes": "19:01 — Maya voices the smiling businesswoman calmly raising her glass."
+    },
+    "L06_s42_i4": {
+      "id": "L06_s42_i4",
+      "role": "intro_item",
+      "slideIdx": 42,
+      "spoken": "This man has a lot of money, <short pause> and a plane. <short pause> This man has lots of money, <short pause> and an airplane.",
+      "displayText": "This man has a lot of money, and a plane. This man has lots of money, and an airplane.",
+      "style": "Calm, admiring narrator voice alternating both plane and quantifier forms.",
+      "actingNotes": "19:06 — smooth narration over a man seated in a luxury jet cabin checking his watch."
+    },
+    "L06_s43_i0": {
+      "id": "L06_s43_i0",
+      "role": "intro_item",
+      "slideIdx": 43,
+      "spoken": "I have LOTS of money. <short pause> I have lots of money.",
+      "displayText": "I have lots of money. I have lots of money.",
+      "style": "Deadpan, haughty, playfully boastful character voice.",
+      "actingNotes": "19:19 — channels the straight-faced older woman in leopard print fanning herself with cash."
+    },
+    "L06_s43_i1": {
+      "id": "L06_s43_i1",
+      "role": "intro_item",
+      "slideIdx": 43,
+      "spoken": "<sigh> I don't have any money. <short pause> I don't have any money.",
+      "displayText": "I don't have any money. I don't have any money.",
+      "style": "Dramatic, comical groan of disappointment from a male speaker.",
+      "actingNotes": "19:27 — male voice sighs heavily as a young man shakes his empty wallet upside down."
+    },
+    "L06_s43_i2": {
+      "id": "L06_s43_i2",
+      "role": "intro_item",
+      "slideIdx": 43,
+      "spoken": "<sigh> I don't have any food!",
+      "displayText": "I don't have any food!",
+      "style": "Exasperated, hungry male lament staring into an empty fridge.",
+      "actingNotes": "19:37 — male voice lets out a theatrical groan matching the man throwing his hands up at the fridge."
+    },
+    "L06_s44_i0": {
+      "id": "L06_s44_i0",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "This man has a few fish.",
+      "displayText": "This man has a few fish.",
+      "style": "Clear, brisk outdoor narration.",
+      "actingNotes": "19:45 — steady voiceover as an ice fisherman carries two fish in each hand across snow."
+    },
+    "L06_s44_i1": {
+      "id": "L06_s44_i1",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "These people have many fish. <short pause> These people have a lot of fish.",
+      "displayText": "These people have many fish. These people have a lot of fish.",
+      "style": "Bright, energetic conclusion highlighting the huge haul.",
+      "actingNotes": "19:50 — upbeat voiceover over an aerial shot of villagers pulling in a brimming beach net."
+    },
+    "L06_s45_q0": {
+      "id": "L06_s45_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where are a few eggs?",
+      "displayText": "Where are a few eggs?",
+      "style": "Bright, curious quiz prompt with a clean upward inflection.",
+      "actingNotes": "Clear studio prompt inviting the learner to find the small basket of eggs."
+    },
+    "L06_s45_ok0": {
+      "id": "L06_s45_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE are a few eggs! <short pause> Good job!",
+      "displayText": "Here are a few eggs! Good job!",
+      "style": "Warm, encouraging praise with bright emphasis on 'here'.",
+      "actingNotes": "Upbeat celebratory feedback confirming the learner's choice."
+    },
+    "L06_s45_tap0": {
+      "id": "L06_s45_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 45,
+      "spoken": "Those are a few eggs.",
+      "displayText": "Those are a few eggs.",
+      "style": "Gentle, informative confirmation with calm falling pitch.",
+      "actingNotes": "Clear studio tap-confirmation reinforcing the phrase."
+    },
+    "L06_s45_i0": {
+      "id": "L06_s45_i0",
+      "role": "intro_item",
+      "slideIdx": 45,
+      "spoken": "A few eggs.",
+      "displayText": "A few eggs.",
+      "style": "Clean, crisp vocabulary naming.",
+      "actingNotes": "Direct, neutral-warm studio tile label."
+    },
+    "L06_s45_q1": {
+      "id": "L06_s45_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where are a lot of eggs?",
+      "displayText": "Where are a lot of eggs?",
+      "style": "Bright, curious quiz prompt with clear rising question tone.",
+      "actingNotes": "Inviting quiz prompt directing focus to the large quantity of eggs."
+    },
+    "L06_s45_ok1": {
+      "id": "L06_s45_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE are a lot of eggs! <short pause> Good job!",
+      "displayText": "Here are a lot of eggs! Good job!",
+      "style": "Cheerful, congratulatory praise with upbeat energy.",
+      "actingNotes": "Warm confirmation rewarding a correct tap."
+    },
+    "L06_s45_tap1": {
+      "id": "L06_s45_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 45,
+      "spoken": "Those are a lot of eggs.",
+      "displayText": "Those are a lot of eggs.",
+      "style": "Friendly, clear statement.",
+      "actingNotes": "Steady tap feedback naming the tile."
+    },
+    "L06_s45_i1": {
+      "id": "L06_s45_i1",
+      "role": "intro_item",
+      "slideIdx": 45,
+      "spoken": "A lot of eggs.",
+      "displayText": "A lot of eggs.",
+      "style": "Clear, steady tile readout.",
+      "actingNotes": "Crisp vocabulary label."
+    },
+    "L06_s45_q2": {
+      "id": "L06_s45_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's a little money?",
+      "displayText": "Where's a little money?",
+      "style": "Curious, encouraging quiz prompt with gentle rise.",
+      "actingNotes": "Inviting question prompt contrasting 'a little' with 'a lot'."
+    },
+    "L06_s45_ok2": {
+      "id": "L06_s45_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE'S a little money! <short pause> Good job!",
+      "displayText": "Here's a little money! Good job!",
+      "style": "Bright, pleased affirmation.",
+      "actingNotes": "Warm praise with a smile in the voice."
+    },
+    "L06_s45_tap2": {
+      "id": "L06_s45_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's a little money.",
+      "displayText": "That's a little money.",
+      "style": "Calm, reassuring confirmation.",
+      "actingNotes": "Gentle feedback identifying the tapped image."
+    },
+    "L06_s45_i2": {
+      "id": "L06_s45_i2",
+      "role": "intro_item",
+      "slideIdx": 45,
+      "spoken": "A little money.",
+      "displayText": "A little money.",
+      "style": "Clear, modest vocabulary readout.",
+      "actingNotes": "Clean studio label."
+    },
+    "L06_s45_q3": {
+      "id": "L06_s45_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's a lot of money?",
+      "displayText": "Where's a lot of money?",
+      "style": "Lively, inquisitive quiz prompt.",
+      "actingNotes": "Crisp rising intonation prompting the learner."
+    },
+    "L06_s45_ok3": {
+      "id": "L06_s45_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE'S a lot of money! <short pause> Good job!",
+      "displayText": "Here's a lot of money! Good job!",
+      "style": "Enthusiastic, warm praise.",
+      "actingNotes": "Bright celebratory response."
+    },
+    "L06_s45_tap3": {
+      "id": "L06_s45_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's a lot of money.",
+      "displayText": "That's a lot of money.",
+      "style": "Clear, natural confirmation.",
+      "actingNotes": "Steady tap confirmation."
+    },
+    "L06_s45_i3": {
+      "id": "L06_s45_i3",
+      "role": "intro_item",
+      "slideIdx": 45,
+      "spoken": "A lot of money.",
+      "displayText": "A lot of money.",
+      "style": "Full, clear vocabulary label.",
+      "actingNotes": "Clean tile readout."
+    },
+    "L06_s45_q4": {
+      "id": "L06_s45_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's a little water?",
+      "displayText": "Where's a little water?",
+      "style": "Gentle, curious prompt with a clear rising end.",
+      "actingNotes": "Warm, unhurried quiz question."
+    },
+    "L06_s45_ok4": {
+      "id": "L06_s45_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE'S a little water! <short pause> Good job!",
+      "displayText": "Here's a little water! Good job!",
+      "style": "Warm, encouraging praise.",
+      "actingNotes": "Cheerful affirmation for the correct answer."
+    },
+    "L06_s45_tap4": {
+      "id": "L06_s45_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's a little water.",
+      "displayText": "That's a little water.",
+      "style": "Calm, clear identification.",
+      "actingNotes": "Direct tap label."
+    },
+    "L06_s45_i4": {
+      "id": "L06_s45_i4",
+      "role": "intro_item",
+      "slideIdx": 45,
+      "spoken": "A little water.",
+      "displayText": "A little water.",
+      "style": "Light, crisp label.",
+      "actingNotes": "Clean tile naming."
+    },
+    "L06_s45_q5": {
+      "id": "L06_s45_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's a lot of water?",
+      "displayText": "Where's a lot of water?",
+      "style": "Bright, curious question prompt.",
+      "actingNotes": "Clear rising inflection inviting a tap."
+    },
+    "L06_s45_ok5": {
+      "id": "L06_s45_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE'S a lot of water! <short pause> Good job!",
+      "displayText": "Here's a lot of water! Good job!",
+      "style": "Joyful, supportive praise.",
+      "actingNotes": "Warm celebratory feedback."
+    },
+    "L06_s45_tap5": {
+      "id": "L06_s45_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's a lot of water.",
+      "displayText": "That's a lot of water.",
+      "style": "Clear, grounded confirmation.",
+      "actingNotes": "Steady tap response."
+    },
+    "L06_s45_i5": {
+      "id": "L06_s45_i5",
+      "role": "intro_item",
+      "slideIdx": 45,
+      "spoken": "A lot of water.",
+      "displayText": "A lot of water.",
+      "style": "Clear, rounded tile readout.",
+      "actingNotes": "Direct vocabulary label."
+    },
+    "L06_s45_q6": {
+      "id": "L06_s45_q6",
+      "role": "quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's the airplane?",
+      "displayText": "Where's the airplane?",
+      "style": "Playful, curious rising prompt.",
+      "actingNotes": "Friendly question inviting the learner to spot the airplane."
+    },
+    "L06_s45_ok6": {
+      "id": "L06_s45_ok6",
+      "role": "quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE'S the airplane! <short pause> Good job!",
+      "displayText": "Here's the airplane! Good job!",
+      "style": "Upbeat, warm affirmation.",
+      "actingNotes": "Bright praise confirming the airplane tile."
+    },
+    "L06_s45_tap6": {
+      "id": "L06_s45_tap6",
+      "role": "quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's the airplane.",
+      "displayText": "That's the airplane.",
+      "style": "Clear, natural confirmation.",
+      "actingNotes": "Steady tap feedback."
+    },
+    "L06_s45_i6": {
+      "id": "L06_s45_i6",
+      "role": "intro_item",
+      "slideIdx": 45,
+      "spoken": "Airplane.",
+      "displayText": "Airplane.",
+      "style": "Crisp, clear single-word label.",
+      "actingNotes": "Clean tile readout."
+    },
+    "L06_s45_q7": {
+      "id": "L06_s45_q7",
+      "role": "quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's the bed?",
+      "displayText": "Where's the bed?",
+      "style": "Warm, inquisitive rising prompt.",
+      "actingNotes": "Simple, inviting question prompt."
+    },
+    "L06_s45_ok7": {
+      "id": "L06_s45_ok7",
+      "role": "quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE'S the bed! <short pause> Good job!",
+      "displayText": "Here's the bed! Good job!",
+      "style": "Cheerful, affirming praise.",
+      "actingNotes": "Warm congratulatory feedback."
+    },
+    "L06_s45_tap7": {
+      "id": "L06_s45_tap7",
+      "role": "quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's the bed.",
+      "displayText": "That's the bed.",
+      "style": "Relaxed, clear confirmation.",
+      "actingNotes": "Steady tap identification."
+    },
+    "L06_s45_i7": {
+      "id": "L06_s45_i7",
+      "role": "intro_item",
+      "slideIdx": 45,
+      "spoken": "Bed.",
+      "displayText": "Bed.",
+      "style": "Simple, grounded single-word readout.",
+      "actingNotes": "Clean tile label."
+    },
+    "L06_s45_q8": {
+      "id": "L06_s45_q8",
+      "role": "quiz_prompt",
+      "slideIdx": 45,
+      "spoken": "Where's the turtle?",
+      "displayText": "Where's the turtle?",
+      "style": "Playful, curious rising question.",
+      "actingNotes": "Warm prompt inviting the learner to find the turtle."
+    },
+    "L06_s45_ok8": {
+      "id": "L06_s45_ok8",
+      "role": "quiz_hit",
+      "slideIdx": 45,
+      "spoken": "HERE'S the turtle! <short pause> Good job!",
+      "displayText": "Here's the turtle! Good job!",
+      "style": "Bright, pleased affirmation.",
+      "actingNotes": "Cheerful praise for spotting the turtle."
+    },
+    "L06_s45_tap8": {
+      "id": "L06_s45_tap8",
+      "role": "quiz_tap",
+      "slideIdx": 45,
+      "spoken": "That's the turtle.",
+      "displayText": "That's the turtle.",
+      "style": "Friendly, clear confirmation.",
+      "actingNotes": "Steady tap response."
+    },
+    "L06_s45_i8": {
+      "id": "L06_s45_i8",
+      "role": "intro_item",
+      "slideIdx": 45,
+      "spoken": "Turtle.",
+      "displayText": "Turtle.",
+      "style": "Clear, gentle single-word label.",
+      "actingNotes": "Clean vocabulary readout."
+    },
+    "L06_s46_intro": {
+      "id": "L06_s46_intro",
+      "role": "review_intro",
+      "slideIdx": 46,
+      "spoken": "Six. <short pause> Airplane, or plane. <short pause> Bed. <short pause> Turtle. <short pause> A few people. <short pause> A lot of people, lots of people, many people. <short pause> A little water. <short pause> A lot of money. <short pause> How many books? <short pause> Four books. <short pause> Bye!",
+      "displayText": "Six. Airplane, or plane. Bed. Turtle. A few people. A lot of people, lots of people, many people. A little water. A lot of money. How many books? Four books. Bye!",
+      "style": "Brisk, cheerful review pace tying every key lesson concept together, closing with a warm, smiling farewell.",
+      "actingNotes": "19:58 — taps briskly through the final summary review and waves goodbye warmly on 'Bye!'."
+    },
+    "L06_s46_i0": {
+      "id": "L06_s46_i0",
       "role": "review_item",
-      "slideIdx": 6,
-      "spoken": "airplane or plane",
-      "displayText": "airplane or plane",
-      "style": "Fluid dual-form review.",
-      "actingNotes": "20:10 — Extends arms slightly."
+      "slideIdx": 46,
+      "spoken": "Six.",
+      "displayText": "Six.",
+      "style": "Crisp, clear single-word review.",
+      "actingNotes": "Clean tile readout for six."
     },
-    "L06_s6_q2": {
-      "id": "L06_s6_q2",
+    "L06_s46_q0": {
+      "id": "L06_s46_q0",
       "role": "review_quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Where is the airplane?",
-      "displayText": "Where is the airplane?",
-      "style": "Inquiring review prompt.",
-      "actingNotes": "20:11 — Smiles inquisitively."
+      "slideIdx": 46,
+      "spoken": "Where's the six?",
+      "displayText": "Where's the six?",
+      "style": "Bright, curious review prompt.",
+      "actingNotes": "Inviting question prompting the learner to tap six."
     },
-    "L06_s6_ok2": {
-      "id": "L06_s6_ok2",
+    "L06_s46_ok0": {
+      "id": "L06_s46_ok0",
       "role": "review_quiz_hit",
-      "slideIdx": 6,
-      "spoken": "Here! airplane! Good job!",
-      "displayText": "Here! airplane! Good job!",
-      "style": "Happy praise tone.",
-      "actingNotes": "20:12 — Nods happily."
+      "slideIdx": 46,
+      "spoken": "HERE'S the six! <short pause> Good job!",
+      "displayText": "Here's the six! Good job!",
+      "style": "Cheerful, warm praise.",
+      "actingNotes": "Encouraging confirmation."
     },
-    "L06_s6_tap2": {
-      "id": "L06_s6_tap2",
+    "L06_s46_tap0": {
+      "id": "L06_s46_tap0",
       "role": "review_quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That is airplane.",
-      "displayText": "That is airplane.",
-      "style": "Direct confirmation.",
-      "actingNotes": "20:13 — Points to screen."
+      "slideIdx": 46,
+      "spoken": "That's the six.",
+      "displayText": "That's the six.",
+      "style": "Clear, calm identification.",
+      "actingNotes": "Steady tap feedback."
     },
-    "L06_s6_i3": {
-      "id": "L06_s6_i3",
+    "L06_s46_i1": {
+      "id": "L06_s46_i1",
       "role": "review_item",
-      "slideIdx": 6,
-      "spoken": "bed",
-      "displayText": "bed",
-      "style": "Cozy review articulation.",
-      "actingNotes": "20:14 — Rests hands near face."
+      "slideIdx": 46,
+      "spoken": "Airplane, <short pause> or plane.",
+      "displayText": "Airplane, or plane.",
+      "style": "Friendly, balanced two-form readout.",
+      "actingNotes": "Clean review tile naming both variants."
     },
-    "L06_s6_q3": {
-      "id": "L06_s6_q3",
+    "L06_s46_q1": {
+      "id": "L06_s46_q1",
       "role": "review_quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Where is the bed?",
-      "displayText": "Where is the bed?",
-      "style": "Soft review prompt.",
-      "actingNotes": "20:15 — Smiles gently."
+      "slideIdx": 46,
+      "spoken": "Where's the airplane?",
+      "displayText": "Where's the airplane?",
+      "style": "Upbeat, curious quiz prompt.",
+      "actingNotes": "Rising prompt directing focus to the airplane."
     },
-    "L06_s6_ok3": {
-      "id": "L06_s6_ok3",
+    "L06_s46_ok1": {
+      "id": "L06_s46_ok1",
       "role": "review_quiz_hit",
-      "slideIdx": 6,
-      "spoken": "Here! bed! Good job!",
-      "displayText": "Here! bed! Good job!",
-      "style": "Warm encouragement.",
-      "actingNotes": "20:16 — Gives a positive nod."
+      "slideIdx": 46,
+      "spoken": "HERE'S the airplane! <short pause> Good job!",
+      "displayText": "Here's the airplane! Good job!",
+      "style": "Warm, joyful affirmation.",
+      "actingNotes": "Bright praise confirming the choice."
     },
-    "L06_s6_tap3": {
-      "id": "L06_s6_tap3",
+    "L06_s46_tap1": {
+      "id": "L06_s46_tap1",
       "role": "review_quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That is bed.",
-      "displayText": "That is bed.",
-      "style": "Calm confirmation.",
-      "actingNotes": "20:17 — Points cleanly."
+      "slideIdx": 46,
+      "spoken": "That's the airplane.",
+      "displayText": "That's the airplane.",
+      "style": "Clear, natural confirmation.",
+      "actingNotes": "Steady tap response."
     },
-    "L06_s6_i4": {
-      "id": "L06_s6_i4",
+    "L06_s46_i2": {
+      "id": "L06_s46_i2",
       "role": "review_item",
-      "slideIdx": 6,
-      "spoken": "a few",
-      "displayText": "a few",
-      "style": "Crisp and concise review tone.",
-      "actingNotes": "20:18 — Pinches fingers slightly."
+      "slideIdx": 46,
+      "spoken": "Bed.",
+      "displayText": "Bed.",
+      "style": "Clean, grounded single-word review.",
+      "actingNotes": "Direct tile label."
     },
-    "L06_s6_q4": {
-      "id": "L06_s6_q4",
+    "L06_s46_q2": {
+      "id": "L06_s46_q2",
       "role": "review_quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Where is the a few?",
-      "displayText": "Where is the a few?",
-      "style": "Curious review prompt.",
-      "actingNotes": "20:19 — Raises eyebrows playfully."
+      "slideIdx": 46,
+      "spoken": "Where's the bed?",
+      "displayText": "Where's the bed?",
+      "style": "Friendly, rising question prompt.",
+      "actingNotes": "Simple review question."
     },
-    "L06_s6_ok4": {
-      "id": "L06_s6_ok4",
+    "L06_s46_ok2": {
+      "id": "L06_s46_ok2",
       "role": "review_quiz_hit",
-      "slideIdx": 6,
-      "spoken": "Here! a few! Good job!",
-      "displayText": "Here! a few! Good job!",
-      "style": "Upbeat praise.",
-      "actingNotes": "20:20 — Smiles brightly."
+      "slideIdx": 46,
+      "spoken": "HERE'S the bed! <short pause> Good job!",
+      "displayText": "Here's the bed! Good job!",
+      "style": "Warm, encouraging praise.",
+      "actingNotes": "Upbeat affirmative feedback."
     },
-    "L06_s6_tap4": {
-      "id": "L06_s6_tap4",
+    "L06_s46_tap2": {
+      "id": "L06_s46_tap2",
       "role": "review_quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That is a few.",
-      "displayText": "That is a few.",
-      "style": "Clear confirmation.",
-      "actingNotes": "20:21 — Points to image."
+      "slideIdx": 46,
+      "spoken": "That's the bed.",
+      "displayText": "That's the bed.",
+      "style": "Clear, relaxed confirmation.",
+      "actingNotes": "Steady tap identification."
     },
-    "L06_s6_i5": {
-      "id": "L06_s6_i5",
+    "L06_s46_i3": {
+      "id": "L06_s46_i3",
       "role": "review_item",
-      "slideIdx": 6,
-      "spoken": "a lot, lots, many",
-      "displayText": "a lot, lots, many",
-      "style": "Expansive, enthusiastic review.",
-      "actingNotes": "20:22 — Sweeps arms wide."
+      "slideIdx": 46,
+      "spoken": "Turtle.",
+      "displayText": "Turtle.",
+      "style": "Warm, clear single-word review.",
+      "actingNotes": "Direct tile readout."
     },
-    "L06_s6_q5": {
-      "id": "L06_s6_q5",
+    "L06_s46_q3": {
+      "id": "L06_s46_q3",
       "role": "review_quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Tap: a lot!",
-      "displayText": "Tap: a lot!",
-      "style": "Excited review prompt.",
-      "actingNotes": "20:23 — Smiles eagerly."
+      "slideIdx": 46,
+      "spoken": "Where's the turtle?",
+      "displayText": "Where's the turtle?",
+      "style": "Playful, curious review prompt.",
+      "actingNotes": "Inviting question prompting the turtle tile."
     },
-    "L06_s6_ok5": {
-      "id": "L06_s6_ok5",
+    "L06_s46_ok3": {
+      "id": "L06_s46_ok3",
       "role": "review_quiz_hit",
-      "slideIdx": 6,
-      "spoken": "Here! a lot! Good job!",
-      "displayText": "Here! a lot! Good job!",
-      "style": "Enthusiastic celebration.",
-      "actingNotes": "20:24 — Nods vigorously."
+      "slideIdx": 46,
+      "spoken": "HERE'S the turtle! <short pause> Good job!",
+      "displayText": "Here's the turtle! Good job!",
+      "style": "Cheerful, bright praise.",
+      "actingNotes": "Warm congratulatory feedback."
     },
-    "L06_s6_tap5": {
-      "id": "L06_s6_tap5",
+    "L06_s46_tap3": {
+      "id": "L06_s46_tap3",
       "role": "review_quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That is a lot.",
-      "displayText": "That is a lot.",
-      "style": "Satisfied confirmation.",
-      "actingNotes": "20:25 — Points broadly."
+      "slideIdx": 46,
+      "spoken": "That's the turtle.",
+      "displayText": "That's the turtle.",
+      "style": "Friendly, clear confirmation.",
+      "actingNotes": "Steady tap feedback."
     },
-    "L06_s6_i6": {
-      "id": "L06_s6_i6",
+    "L06_s46_i4": {
+      "id": "L06_s46_i4",
       "role": "review_item",
-      "slideIdx": 6,
-      "spoken": "a little",
-      "displayText": "a little",
-      "style": "Soft, concise review tone.",
-      "actingNotes": "20:26 — Pinches fingers together."
+      "slideIdx": 46,
+      "spoken": "A few people.",
+      "displayText": "A few people.",
+      "style": "Light, clear phrase readout.",
+      "actingNotes": "Clean review tile label."
     },
-    "L06_s6_q6": {
-      "id": "L06_s6_q6",
+    "L06_s46_q4": {
+      "id": "L06_s46_q4",
       "role": "review_quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Where is the a little?",
-      "displayText": "Where is the a little?",
-      "style": "Curious final review prompt.",
-      "actingNotes": "20:27 — Tilts head gently."
+      "slideIdx": 46,
+      "spoken": "Where are a few people?",
+      "displayText": "Where are a few people?",
+      "style": "Curious, rising review prompt.",
+      "actingNotes": "Clear question pointing to the small group."
     },
-    "L06_s6_ok6": {
-      "id": "L06_s6_ok6",
+    "L06_s46_ok4": {
+      "id": "L06_s46_ok4",
       "role": "review_quiz_hit",
-      "slideIdx": 6,
-      "spoken": "Here! a little! Good job!",
-      "displayText": "Here! a little! Good job!",
-      "style": "Warm final praise.",
-      "actingNotes": "20:28 — Smiles warmly."
+      "slideIdx": 46,
+      "spoken": "HERE are a few people! <short pause> Good job!",
+      "displayText": "Here are a few people! Good job!",
+      "style": "Warm, supportive praise.",
+      "actingNotes": "Bright confirmation for a correct tap."
     },
-    "L06_s6_tap6": {
-      "id": "L06_s6_tap6",
+    "L06_s46_tap4": {
+      "id": "L06_s46_tap4",
       "role": "review_quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That is a little.",
-      "displayText": "That is a little.",
-      "style": "Clear final confirmation.",
-      "actingNotes": "20:29 — Points gracefully to finish."
+      "slideIdx": 46,
+      "spoken": "Those are a few people.",
+      "displayText": "Those are a few people.",
+      "style": "Clear, natural confirmation.",
+      "actingNotes": "Steady tap feedback."
+    },
+    "L06_s46_i5": {
+      "id": "L06_s46_i5",
+      "role": "review_item",
+      "slideIdx": 46,
+      "spoken": "A lot of, lots of, many people.",
+      "displayText": "A lot of, lots of, many people.",
+      "style": "Smooth, rhythmic trio review.",
+      "actingNotes": "Clear review label grouping all three plural quantifiers."
+    },
+    "L06_s46_q5": {
+      "id": "L06_s46_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 46,
+      "spoken": "Where are a lot of people?",
+      "displayText": "Where are a lot of people?",
+      "style": "Upbeat, curious review prompt.",
+      "actingNotes": "Clear rising question directing focus to the large crowd."
+    },
+    "L06_s46_ok5": {
+      "id": "L06_s46_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 46,
+      "spoken": "HERE are a lot of people! <short pause> Good job!",
+      "displayText": "Here are a lot of people! Good job!",
+      "style": "Enthusiastic, encouraging praise.",
+      "actingNotes": "Warm congratulatory feedback."
+    },
+    "L06_s46_tap5": {
+      "id": "L06_s46_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 46,
+      "spoken": "Those are a lot of people.",
+      "displayText": "Those are a lot of people.",
+      "style": "Clear, grounded confirmation.",
+      "actingNotes": "Direct tap response."
+    },
+    "L06_s46_i6": {
+      "id": "L06_s46_i6",
+      "role": "review_item",
+      "slideIdx": 46,
+      "spoken": "A little water.",
+      "displayText": "A little water.",
+      "style": "Light, gentle phrase readout.",
+      "actingNotes": "Clean review label."
+    },
+    "L06_s46_q6": {
+      "id": "L06_s46_q6",
+      "role": "review_quiz_prompt",
+      "slideIdx": 46,
+      "spoken": "Where's a little water?",
+      "displayText": "Where's a little water?",
+      "style": "Gentle, curious quiz prompt.",
+      "actingNotes": "Clear rising prompt."
+    },
+    "L06_s46_ok6": {
+      "id": "L06_s46_ok6",
+      "role": "review_quiz_hit",
+      "slideIdx": 46,
+      "spoken": "HERE'S a little water! <short pause> Good job!",
+      "displayText": "Here's a little water! Good job!",
+      "style": "Warm, pleased praise.",
+      "actingNotes": "Bright affirmation."
+    },
+    "L06_s46_tap6": {
+      "id": "L06_s46_tap6",
+      "role": "review_quiz_tap",
+      "slideIdx": 46,
+      "spoken": "That's a little water.",
+      "displayText": "That's a little water.",
+      "style": "Calm, clear confirmation.",
+      "actingNotes": "Steady tap feedback."
+    },
+    "L06_s46_i7": {
+      "id": "L06_s46_i7",
+      "role": "review_item",
+      "slideIdx": 46,
+      "spoken": "A lot of money.",
+      "displayText": "A lot of money.",
+      "style": "Clear, rounded phrase readout.",
+      "actingNotes": "Clean review label."
+    },
+    "L06_s46_q7": {
+      "id": "L06_s46_q7",
+      "role": "review_quiz_prompt",
+      "slideIdx": 46,
+      "spoken": "Where's a lot of money?",
+      "displayText": "Where's a lot of money?",
+      "style": "Lively, inquisitive quiz prompt.",
+      "actingNotes": "Upbeat question prompt."
+    },
+    "L06_s46_ok7": {
+      "id": "L06_s46_ok7",
+      "role": "review_quiz_hit",
+      "slideIdx": 46,
+      "spoken": "HERE'S a lot of money! <short pause> Good job!",
+      "displayText": "Here's a lot of money! Good job!",
+      "style": "Bright, encouraging praise.",
+      "actingNotes": "Warm congratulatory response."
+    },
+    "L06_s46_tap7": {
+      "id": "L06_s46_tap7",
+      "role": "review_quiz_tap",
+      "slideIdx": 46,
+      "spoken": "That's a lot of money.",
+      "displayText": "That's a lot of money.",
+      "style": "Clear, natural confirmation.",
+      "actingNotes": "Direct tap identification."
+    },
+    "L06_s46_i8": {
+      "id": "L06_s46_i8",
+      "role": "review_item",
+      "slideIdx": 46,
+      "spoken": "How many books? <short pause> Four books.",
+      "displayText": "How many books? Four books.",
+      "style": "Curious rising question followed by a bright, satisfied answer.",
+      "actingNotes": "Clean review tile pairing question and answer."
+    },
+    "L06_s46_q8": {
+      "id": "L06_s46_q8",
+      "role": "review_quiz_prompt",
+      "slideIdx": 46,
+      "spoken": "Where are four books?",
+      "displayText": "Where are four books?",
+      "style": "Clear, curious review prompt.",
+      "actingNotes": "Inviting question pointing to the stack of four books."
+    },
+    "L06_s46_ok8": {
+      "id": "L06_s46_ok8",
+      "role": "review_quiz_hit",
+      "slideIdx": 46,
+      "spoken": "HERE are four books! <short pause> Good job!",
+      "displayText": "Here are four books! Good job!",
+      "style": "Warm, joyful praise wrapping up the quiz.",
+      "actingNotes": "Celebratory closing praise."
+    },
+    "L06_s46_tap8": {
+      "id": "L06_s46_tap8",
+      "role": "review_quiz_tap",
+      "slideIdx": 46,
+      "spoken": "Those are four books.",
+      "displayText": "Those are four books.",
+      "style": "Friendly, clear final confirmation.",
+      "actingNotes": "Steady tap feedback."
     }
   }
 }

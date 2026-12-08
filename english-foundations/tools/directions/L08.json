@@ -1,633 +1,2457 @@
 {
   "lessonId": "L08",
   "youtubeId": "s-BxgWlLnUo",
-  "model": "gemini-3.5-flash-lite",
-  "fps": 0.2,
-  "directedAt": "2026-12-07T16:12:53Z",
-  "lessonSummary": "Lesson 8 covers key descriptive adjectives including big, large, small, old, new, red, blue, and black, along with the phrase 'is called'.",
+  "model": "gemini-4-hydrogen",
+  "fps": 1.0,
+  "directedAt": "2026-12-08T08:37:19Z",
+  "lessonSummary": "Lesson 8 introduces the number eight, size contrasts (big/large vs. small/little), age contrasts (old vs. new), the indefinite article rule (a before consonants, an before vowels), and three primary/neutral colors (red, blue, black) through vivid object comparisons, counting, playful character voices, and interactive picture prompts led by Coach Maya.",
   "usageMetadata": {
-    "initial_input_tokens": 64974,
     "input_tokens_by_modality": [
       {
-        "modality": "video",
-        "tokens": 60035
+        "modality": "text",
+        "tokens": 26534
       },
       {
+        "modality": "video",
+        "tokens": 158789
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
         "modality": "text",
-        "tokens": 4939
+        "tokens": 27002
       }
     ],
     "total_cached_tokens": 0,
-    "total_input_tokens": 64974,
-    "total_output_tokens": 5326,
-    "total_thought_tokens": 0,
-    "total_tokens": 70300,
-    "total_tool_use_tokens": 0
+    "total_input_tokens": 185323,
+    "total_output_tokens": 27002,
+    "total_thought_tokens": 3563,
+    "total_tokens": 215888,
+    "total_tool_use_tokens": 0,
+    "initial_input_tokens": 185323
   },
-  "estimatedUsd": 0.03281,
+  "estimatedUsd": 0.50722,
   "clips": {
     "L08_s0_title": {
       "id": "L08_s0_title",
       "role": "title",
       "slideIdx": 0,
-      "spoken": "Hi! I am Maya. <short pause> Today: BIG, LARGE, SMALL, OLD, NEW, RED, BLUE, BLACK!",
-      "displayText": "Hi! I am Maya. Today: BIG, LARGE, SMALL, OLD, NEW, RED, BLUE, BLACK!",
-      "style": "Warm, welcoming, and high-energy introduction with animated hand gestures.",
-      "actingNotes": "00:18 — Maya smiles warmly, stretching arms wide on big and pinching fingers for small."
+      "spoken": "Lesson eight. <short pause> Eight. <short pause> One, two, three, four, five, six, seven, eight. <short pause> Eight. <short pause> Hi, I'm Maya.",
+      "displayText": "Lesson eight. Eight. One, two, three, four, five, six, seven, eight. Eight. Hi, I'm Maya.",
+      "style": "Warm, bright, and welcoming with clear articulation on each number and a cheerful upward lilt when introducing yourself.",
+      "actingNotes": "00:00 — Maya holds up five fingers on her right hand and three on her left to show eight, counts each digit cleanly across 00:05–00:16, then smiles broadly and waves hello at 00:18."
     },
-    "L08_s1_i0": {
-      "id": "L08_s1_i0",
-      "role": "contrast_item",
+    "L08_s1_f0": {
+      "id": "L08_s1_f0",
+      "role": "form_step",
       "slideIdx": 1,
-      "spoken": "a BIG or LARGE house",
-      "displayText": "a big or large house",
-      "style": "Enthusiastic, descriptive tone emphasizing scale with open arm gestures.",
-      "actingNotes": "00:30 — Maya extends arms open wide to illustrate size."
+      "spoken": "One, two, three, four, five, six, seven, <short pause> eight. <short pause> Eight.",
+      "displayText": "One, two, three, four, five, six, seven, eight. Eight.",
+      "style": "Steady, rhythmic counting pace with a gentle build in pitch on seven and a crisp, satisfied landing on eight.",
+      "actingNotes": "00:05 — Maya raises one finger at a time, glancing playfully at her hands before holding all eight fingers high and grinning on the final eight at 00:15."
     },
-    "L08_s1_i1": {
-      "id": "L08_s1_i1",
-      "role": "contrast_item",
+    "L08_s1_f1": {
+      "id": "L08_s1_f1",
+      "role": "form_step",
       "slideIdx": 1,
-      "spoken": "a SMALL house",
-      "displayText": "a small house",
-      "style": "Soft, playful voice with fingers pinched close together.",
-      "actingNotes": "00:40 — Maya pinches thumb and index finger close to show tiny scale."
+      "spoken": "Eight. <short pause> Eight.",
+      "displayText": "Eight. Eight.",
+      "style": "Clear, confident, and encouraging with a slight nod on the second repetition to anchor the target number.",
+      "actingNotes": "00:13 — Maya beams toward the camera holding five fingers on one hand and three on the other, repeating the number cleanly."
     },
     "L08_s2_i0": {
       "id": "L08_s2_i0",
       "role": "contrast_item",
       "slideIdx": 2,
-      "spoken": "an OLD car",
-      "displayText": "an old car",
-      "style": "Slower pace with a thoughtful, weathered tone.",
-      "actingNotes": "07:15 — Maya gestures sideways with a gentle slump to indicate age."
+      "spoken": "Big, <short pause> large. <short pause> Big. Large.",
+      "displayText": "Big, large. Big. Large.",
+      "style": "Deep, expansive tone with rounded vowels that sound physically wide and grand.",
+      "actingNotes": "00:21 — Over the illustration of the giant elephant, the narration drops slightly in resonance to emphasize scale."
     },
     "L08_s2_i1": {
       "id": "L08_s2_i1",
       "role": "contrast_item",
       "slideIdx": 2,
-      "spoken": "a NEW car",
-      "displayText": "a new car",
-      "style": "Bright, snappy delivery with a cheerful smile.",
-      "actingNotes": "07:16 — Maya brightens posture and snaps fingers lightly on new."
+      "spoken": "Small, <short pause> little. <short pause> Small. Little.",
+      "displayText": "Small, little. Small. Little.",
+      "style": "Light, delicate, slightly higher pitch that narrows softly to contrast with the big elephant.",
+      "actingNotes": "00:25 — As the tiny mouse pops into the bottom right corner, the voice turns crisp and dainty."
     },
     "L08_s3_i0": {
       "id": "L08_s3_i0",
       "role": "contrast_item",
       "slideIdx": 3,
-      "spoken": "RED",
-      "displayText": "RED",
-      "style": "Vibrant and punchy with clear articulation.",
-      "actingNotes": "10:45 — Maya presents an open palm with warm eye contact."
+      "spoken": "Big, <short pause> or large. <short pause> Big, <short pause> large.",
+      "displayText": "Big, or large. Big, large.",
+      "style": "Open, expressive delivery with a rising curiosity on 'or' and broad, grounded emphasis on both synonyms.",
+      "actingNotes": "00:31 — Maya holds her palm out beneath a huge leafy tree, looking up at it with admiring warmth as she pairs the two words."
     },
     "L08_s3_i1": {
       "id": "L08_s3_i1",
       "role": "contrast_item",
       "slideIdx": 3,
-      "spoken": "BLUE",
-      "displayText": "BLUE",
-      "style": "Smooth, gentle voice with welcoming inflection.",
-      "actingNotes": "10:47 — Maya points outward toward the color sample."
+      "spoken": "Small, <short pause> or little. <short pause> Small, <short pause> little.",
+      "displayText": "Small, or little. Small, little.",
+      "style": "Playful, pinched-in vocal lightness with a bright smile audible in every syllable.",
+      "actingNotes": "00:40 — Maya pinches her thumb and index finger close together beside the miniature bonsai tree, squinting slightly to show how tiny it is."
     },
-    "L08_s3_i2": {
-      "id": "L08_s3_i2",
-      "role": "contrast_item",
-      "slideIdx": 3,
-      "spoken": "BLACK",
-      "displayText": "BLACK",
-      "style": "Firm, crisp tone with a confident smile.",
-      "actingNotes": "10:50 — Maya nods firmly on the word."
-    },
-    "L08_s4_i0": {
-      "id": "L08_s4_i0",
-      "role": "intro_item",
+    "L08_s4_f0": {
+      "id": "L08_s4_f0",
+      "role": "form_step",
       "slideIdx": 4,
-      "spoken": "This is CALLED a mermaid.",
-      "displayText": "This is called a mermaid.",
-      "style": "Curious, inviting tone with a slight pause before the term.",
-      "actingNotes": "22:20 — Maya points to the picture with a bright smile."
+      "spoken": "This is a BIG book, <short pause> or a large book.",
+      "displayText": "This is a big book, or a large book.",
+      "style": "Enthusiastic and instructive, leaning warmly into 'big' before smoothly offering the synonym.",
+      "actingNotes": "00:59 — Maya holds up a heavy blue hardcover book and taps its cover with her index finger."
     },
-    "L08_s4_i1": {
-      "id": "L08_s4_i1",
-      "role": "intro_item",
+    "L08_s4_f1": {
+      "id": "L08_s4_f1",
+      "role": "form_step",
       "slideIdx": 4,
-      "spoken": "This is called a doghouse.",
-      "displayText": "This is called a doghouse.",
-      "style": "Clear, instructive voice with friendly emphasis.",
-      "actingNotes": "05:45 — Maya cups hands slightly near mouth while speaking."
+      "spoken": "And this is a small book, <short pause> or a little book.",
+      "displayText": "And this is a small book, or a little book.",
+      "style": "Gentle, contrasting upward inflection on 'small' and 'little' to highlight the tiny size difference.",
+      "actingNotes": "01:05 — Maya lifts a slim black pocket-sized book in her right hand, tilting it side to side next to the big blue volume."
     },
-    "L08_s5_q0": {
-      "id": "L08_s5_q0",
-      "role": "quiz_prompt",
-      "slideIdx": 5,
-      "spoken": "Where is the BIG red ball?",
-      "displayText": "Where is the big red ball?",
-      "style": "Engaging, inquisitive pitch rising on the question.",
-      "actingNotes": "01:50 — Maya tilts head with curious curiosity."
-    },
-    "L08_s5_ok0": {
-      "id": "L08_s5_ok0",
-      "role": "quiz_hit",
-      "slideIdx": 5,
-      "spoken": "HERE! <short pause> BIG red ball! <short pause> Good job!",
-      "displayText": "HERE! Big red ball! Good job!",
-      "style": "Cheering and celebratory tone with high energy.",
-      "actingNotes": "01:51 — Maya claps hands enthusiastically."
-    },
-    "L08_s5_tap0": {
-      "id": "L08_s5_tap0",
-      "role": "quiz_tap",
-      "slideIdx": 5,
-      "spoken": "That is the BIG red ball.",
-      "displayText": "That is the big red ball.",
-      "style": "Affirming and clear instructional voice.",
-      "actingNotes": "01:52 — Maya points directly at the screen tile."
+    "L08_s4_f2": {
+      "id": "L08_s4_f2",
+      "role": "form_step",
+      "slideIdx": 4,
+      "spoken": "A big book, <short pause> a large book, <short pause> a small book, <short pause> a little book.",
+      "displayText": "A big book, a large book, a small book, a little book.",
+      "style": "Brisk, musical four-beat rhythm alternating heavy-open and light-pinched vocal energy.",
+      "actingNotes": "01:11 — Maya raises the big book twice for the first two phrases, then shakes the little book twice for the last two."
     },
     "L08_s5_i0": {
       "id": "L08_s5_i0",
-      "role": "intro_item",
+      "role": "contrast_item",
       "slideIdx": 5,
-      "spoken": "big red ball",
-      "displayText": "big red ball",
-      "style": "Warm, descriptive pace.",
-      "actingNotes": "01:53 — Maya smiles and nods at the camera."
-    },
-    "L08_s5_q1": {
-      "id": "L08_s5_q1",
-      "role": "quiz_prompt",
-      "slideIdx": 5,
-      "spoken": "Where is the SMALL blue ball?",
-      "displayText": "Where is the small blue ball?",
-      "style": "Inquisitive, playful tone.",
-      "actingNotes": "02:22 — Maya gestures toward the screen with a smile."
-    },
-    "L08_s5_ok1": {
-      "id": "L08_s5_ok1",
-      "role": "quiz_hit",
-      "slideIdx": 5,
-      "spoken": "HERE! <short pause> SMALL blue ball! <short pause> Good job!",
-      "displayText": "HERE! Small blue ball! Good job!",
-      "style": "Excited and encouraging praise.",
-      "actingNotes": "02:23 — Maya gives a double thumbs-up."
-    },
-    "L08_s5_tap1": {
-      "id": "L08_s5_tap1",
-      "role": "quiz_tap",
-      "slideIdx": 5,
-      "spoken": "That is the SMALL blue ball.",
-      "displayText": "That is the small blue ball.",
-      "style": "Clear, affirming statement.",
-      "actingNotes": "02:24 — Maya touches the screen graphic."
+      "spoken": "This is a big rock,",
+      "displayText": "This is a big rock,",
+      "style": "Grounded, steady, and clear with a slight open pause inviting the upcoming contrast.",
+      "actingNotes": "01:21 — Maya gestures toward a large jagged boulder floating above her right palm."
     },
     "L08_s5_i1": {
       "id": "L08_s5_i1",
-      "role": "intro_item",
+      "role": "contrast_item",
       "slideIdx": 5,
-      "spoken": "small blue ball",
-      "displayText": "small blue ball",
-      "style": "Gentle, descriptive tone.",
-      "actingNotes": "02:25 — Maya pinches fingers slightly."
-    },
-    "L08_s5_q2": {
-      "id": "L08_s5_q2",
-      "role": "quiz_prompt",
-      "slideIdx": 5,
-      "spoken": "Where is the BLACK cat?",
-      "displayText": "Where is the black cat?",
-      "style": "Curious, searching tone.",
-      "actingNotes": "03:30 — Maya looks back and forth playfully."
-    },
-    "L08_s5_ok2": {
-      "id": "L08_s5_ok2",
-      "role": "quiz_hit",
-      "slideIdx": 5,
-      "spoken": "HERE! <short pause> BLACK cat! <short pause> Good job!",
-      "displayText": "HERE! Black cat! Good job!",
-      "style": "Joyful confirmation.",
-      "actingNotes": "03:31 — Maya beams with approval."
-    },
-    "L08_s5_tap2": {
-      "id": "L08_s5_tap2",
-      "role": "quiz_tap",
-      "slideIdx": 5,
-      "spoken": "That is the BLACK cat.",
-      "displayText": "That is the black cat.",
-      "style": "Direct instructional voice.",
-      "actingNotes": "03:32 — Maya points to the picture."
+      "spoken": "and this is a small rock.",
+      "displayText": "and this is a small rock.",
+      "style": "Lighter, tighter tone lifting cleanly at the end to mirror the tiny pebble.",
+      "actingNotes": "01:23 — Maya extends her left hand under a tiny gray pebble, holding both palms out in balance."
     },
     "L08_s5_i2": {
       "id": "L08_s5_i2",
-      "role": "intro_item",
+      "role": "contrast_item",
       "slideIdx": 5,
-      "spoken": "black cat",
-      "displayText": "black cat",
-      "style": "Smooth and clear.",
-      "actingNotes": "03:33 — Maya nods affirmatively."
-    },
-    "L08_s5_q3": {
-      "id": "L08_s5_q3",
-      "role": "quiz_prompt",
-      "slideIdx": 5,
-      "spoken": "Where is the OLD red book?",
-      "displayText": "Where is the old red book?",
-      "style": "Inquisitive, wondering tone.",
-      "actingNotes": "06:48 — Maya tilts head quizzically."
-    },
-    "L08_s5_ok3": {
-      "id": "L08_s5_ok3",
-      "role": "quiz_hit",
-      "slideIdx": 5,
-      "spoken": "HERE! <short pause> OLD red book! <short pause> Good job!",
-      "displayText": "HERE! Old red book! Good job!",
-      "style": "Enthusiastic and celebratory.",
-      "actingNotes": "06:49 — Maya smiles brightly and claps."
-    },
-    "L08_s5_tap3": {
-      "id": "L08_s5_tap3",
-      "role": "quiz_tap",
-      "slideIdx": 5,
-      "spoken": "That is the OLD red book.",
-      "displayText": "That is the old red book.",
-      "style": "Clear, instructional statement.",
-      "actingNotes": "06:50 — Maya points to the book graphic."
-    },
-    "L08_s5_i3": {
-      "id": "L08_s5_i3",
-      "role": "intro_item",
-      "slideIdx": 5,
-      "spoken": "old red book",
-      "displayText": "old red book",
-      "style": "Warm, descriptive tone.",
-      "actingNotes": "06:51 — Maya holds hands together gently."
-    },
-    "L08_s5_q4": {
-      "id": "L08_s5_q4",
-      "role": "quiz_prompt",
-      "slideIdx": 5,
-      "spoken": "Where is the NEW blue phone?",
-      "displayText": "Where is the new blue phone?",
-      "style": "Bright, curious query.",
-      "actingNotes": "07:25 — Maya gestures toward the phone image."
-    },
-    "L08_s5_ok4": {
-      "id": "L08_s5_ok4",
-      "role": "quiz_hit",
-      "slideIdx": 5,
-      "spoken": "HERE! <short pause> NEW blue phone! <short pause> Good job!",
-      "displayText": "HERE! New blue phone! Good job!",
-      "style": "Excited praise.",
-      "actingNotes": "07:26 — Maya cheers with a big smile."
-    },
-    "L08_s5_tap4": {
-      "id": "L08_s5_tap4",
-      "role": "quiz_tap",
-      "slideIdx": 5,
-      "spoken": "That is the NEW blue phone.",
-      "displayText": "That is the new blue phone.",
-      "style": "Clear, affirming statement.",
-      "actingNotes": "07:27 — Maya taps screen area."
-    },
-    "L08_s5_i4": {
-      "id": "L08_s5_i4",
-      "role": "intro_item",
-      "slideIdx": 5,
-      "spoken": "new blue phone",
-      "displayText": "new blue phone",
-      "style": "Crisp and clear pronunciation.",
-      "actingNotes": "07:28 — Maya nods with satisfaction."
-    },
-    "L08_s5_q5": {
-      "id": "L08_s5_q5",
-      "role": "quiz_prompt",
-      "slideIdx": 5,
-      "spoken": "Where is the mermaid?",
-      "displayText": "Where is the mermaid?",
-      "style": "Playful, searching query.",
-      "actingNotes": "22:20 — Maya scans the screen curiously."
-    },
-    "L08_s5_ok5": {
-      "id": "L08_s5_ok5",
-      "role": "quiz_hit",
-      "slideIdx": 5,
-      "spoken": "HERE! <short pause> Mermaid! <short pause> Good job!",
-      "displayText": "HERE! Mermaid! Good job!",
-      "style": "Delighted confirmation.",
-      "actingNotes": "22:21 — Maya smiles and points firmly."
-    },
-    "L08_s5_tap5": {
-      "id": "L08_s5_tap5",
-      "role": "quiz_tap",
-      "slideIdx": 5,
-      "spoken": "That is the mermaid.",
-      "displayText": "That is the mermaid.",
-      "style": "Clear, instructional voice.",
-      "actingNotes": "22:22 — Maya touches the image."
-    },
-    "L08_s5_i5": {
-      "id": "L08_s5_i5",
-      "role": "intro_item",
-      "slideIdx": 5,
-      "spoken": "mermaid",
-      "displayText": "mermaid",
-      "style": "Warm and friendly tone.",
-      "actingNotes": "22:23 — Maya nods happily."
-    },
-    "L08_s6_intro": {
-      "id": "L08_s6_intro",
-      "role": "review_intro",
-      "slideIdx": 6,
-      "spoken": "Big, large, small, old, new, red, blue, black, is called, mermaid! <short pause> Bye!",
-      "displayText": "Big, large, small, old, new, red, blue, black, is called, mermaid! Bye!",
-      "style": "Rapid, energetic spiral review concluding with a cheerful goodbye.",
-      "actingNotes": "25:50 — Maya waves happily as the review wraps up."
+      "spoken": "This is a small cup. <short pause> A small cup.",
+      "displayText": "This is a small cup. A small cup.",
+      "style": "Sweet, amused, and tender with a gentle pinch gesture implied in the voice.",
+      "actingNotes": "01:27 — Maya holds a miniature purple toy teacup between two fingers, pointing at it and pinching her other fingers to show how tiny it is."
     },
     "L08_s6_i0": {
       "id": "L08_s6_i0",
-      "role": "review_item",
+      "role": "contrast_item",
       "slideIdx": 6,
-      "spoken": "big or large",
-      "displayText": "big or large",
-      "style": "Clear, descriptive presentation.",
-      "actingNotes": "16:55 — Maya opens arms wide."
-    },
-    "L08_s6_q0": {
-      "id": "L08_s6_q0",
-      "role": "review_quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Find: BIG!",
-      "displayText": "Find: big!",
-      "style": "Encouraging, active prompt voice.",
-      "actingNotes": "16:56 — Maya points to the review tile."
-    },
-    "L08_s6_ok0": {
-      "id": "L08_s6_ok0",
-      "role": "review_quiz_hit",
-      "slideIdx": 6,
-      "spoken": "HERE! <short pause> BIG! <short pause> Good job!",
-      "displayText": "HERE! Big! Good job!",
-      "style": "Enthusiastic reinforcement.",
-      "actingNotes": "16:57 — Maya claps with a smile."
-    },
-    "L08_s6_tap0": {
-      "id": "L08_s6_tap0",
-      "role": "review_quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That is BIG.",
-      "displayText": "That is big.",
-      "style": "Clear affirmation.",
-      "actingNotes": "16:58 — Maya nods at the correct selection."
+      "spoken": "Big, <short pause> large. <short pause> A big glass, or a large glass. <short pause> A big glass of water,",
+      "displayText": "Big, large. A big glass, or a large glass. A big glass of water,",
+      "style": "Clear, measured demonstration tone with a fuller, open vowel on 'big' and 'large'.",
+      "actingNotes": "01:33 — Maya holds a tall glass of water in her right hand, lifting it slightly at 01:43 as she adds 'of water'."
     },
     "L08_s6_i1": {
       "id": "L08_s6_i1",
-      "role": "review_item",
+      "role": "contrast_item",
       "slideIdx": 6,
-      "spoken": "small",
-      "displayText": "small",
-      "style": "Soft, gentle tone.",
-      "actingNotes": "17:05 — Maya pinches fingers together."
+      "spoken": "small, <short pause> little. <short pause> A small glass, or a little glass. <short pause> A small glass of water.",
+      "displayText": "Small, little. A small glass, or a little glass. A small glass of water.",
+      "style": "Crisp, lighter contrast tone with a bright lift on 'small' and 'little'.",
+      "actingNotes": "01:38 — Maya raises a short, squat glass of water in her left hand, glancing between both glasses at 01:45."
     },
-    "L08_s6_q1": {
-      "id": "L08_s6_q1",
+    "L08_s7_i0": {
+      "id": "L08_s7_i0",
+      "role": "contrast_item",
+      "slideIdx": 7,
+      "spoken": "A big ball,",
+      "displayText": "A big ball,",
+      "style": "Round, buoyant pitch with open warmth.",
+      "actingNotes": "01:50 — Maya presents a colorful beach ball over her right palm with an inviting smile."
+    },
+    "L08_s7_i1": {
+      "id": "L08_s7_i1",
+      "role": "contrast_item",
+      "slideIdx": 7,
+      "spoken": "and a small ball.",
+      "displayText": "and a small ball.",
+      "style": "Compact, cheerful cadence tapering neatly at the end.",
+      "actingNotes": "01:52 — Maya holds out her left hand under a tiny blue ball, looking straight into the lens."
+    },
+    "L08_s7_i2": {
+      "id": "L08_s7_i2",
+      "role": "contrast_item",
+      "slideIdx": 7,
+      "spoken": "A large cup of coffee,",
+      "displayText": "A large cup of coffee,",
+      "style": "Warm, rich, slightly lengthened vowels suggesting a generous mug.",
+      "actingNotes": "01:56 — Maya looks up toward a tall black takeout coffee cup floating above her right hand."
+    },
+    "L08_s7_i3": {
+      "id": "L08_s7_i3",
+      "role": "contrast_item",
+      "slideIdx": 7,
+      "spoken": "a small cup of coffee.",
+      "displayText": "a small cup of coffee.",
+      "style": "Neat, brisk, and delicate to match a tiny espresso cup.",
+      "actingNotes": "01:59 — Maya glances toward a little espresso cup and saucer above her left palm."
+    },
+    "L08_s8_i0": {
+      "id": "L08_s8_i0",
+      "role": "contrast_item",
+      "slideIdx": 8,
+      "spoken": "Big, <short pause> large. <short pause> A big horse, or a large horse,",
+      "displayText": "Big, large. A big horse, or a large horse,",
+      "style": "Bold and animated with wide vocal energy on 'big' and 'large'.",
+      "actingNotes": "02:04 — Maya gestures beneath a tall black Clydesdale horse above her right hand."
+    },
+    "L08_s8_i1": {
+      "id": "L08_s8_i1",
+      "role": "contrast_item",
+      "slideIdx": 8,
+      "spoken": "small, <short pause> little. <short pause> A small horse, or a little horse.",
+      "displayText": "Small, little. A small horse, or a little horse.",
+      "style": "Gentle, affectionate tone softening slightly on 'little horse'.",
+      "actingNotes": "02:09 — Maya points toward a miniature pony above her left hand, smiling warmly."
+    },
+    "L08_s8_i2": {
+      "id": "L08_s8_i2",
+      "role": "contrast_item",
+      "slideIdx": 8,
+      "spoken": "This is a big bird,",
+      "displayText": "This is a big bird,",
+      "style": "Bright, clear, and conversational.",
+      "actingNotes": "02:15 — Maya holds up a large plush blue jay in her right hand."
+    },
+    "L08_s8_i3": {
+      "id": "L08_s8_i3",
+      "role": "contrast_item",
+      "slideIdx": 8,
+      "spoken": "and this is a small bird.",
+      "displayText": "and this is a small bird.",
+      "style": "Sweet, higher-pitched finish matching the miniature toy bird.",
+      "actingNotes": "02:17 — Maya lifts a tiny plush blue jay in her left hand, tilting her head with a smile."
+    },
+    "L08_s9_i0": {
+      "id": "L08_s9_i0",
+      "role": "contrast_item",
+      "slideIdx": 9,
+      "spoken": "A large ball.",
+      "displayText": "A large ball.",
+      "style": "Clean, steady narrator voice with a rounded emphasis on 'large'.",
+      "actingNotes": "02:21 — Split-screen video shows an oversized gray exercise ball on a yoga mat."
+    },
+    "L08_s9_i1": {
+      "id": "L08_s9_i1",
+      "role": "contrast_item",
+      "slideIdx": 9,
+      "spoken": "A small ball.",
+      "displayText": "A small ball.",
+      "style": "Lighter, quick-landing narrator tone highlighting 'small'.",
+      "actingNotes": "02:23 — Split-screen right side shows a hand picking up a tiny white golf ball from green grass."
+    },
+    "L08_s9_i2": {
+      "id": "L08_s9_i2",
+      "role": "contrast_item",
+      "slideIdx": 9,
+      "spoken": "A large boat.",
+      "displayText": "A large boat.",
+      "style": "Broad, measured tone conveying the size of an ocean cargo ship.",
+      "actingNotes": "02:27 — Aerial view of a massive red cargo ship gliding across open sea."
+    },
+    "L08_s9_i3": {
+      "id": "L08_s9_i3",
+      "role": "contrast_item",
+      "slideIdx": 9,
+      "spoken": "A small boat.",
+      "displayText": "A small boat.",
+      "style": "Light, easy, slightly higher cadence for the little passenger boat.",
+      "actingNotes": "02:30 — Footage of a modest blue wooden boat carrying passengers on calm water."
+    },
+    "L08_s10_i0": {
+      "id": "L08_s10_i0",
+      "role": "contrast_item",
+      "slideIdx": 10,
+      "spoken": "Water and big rocks.",
+      "displayText": "Water and big rocks.",
+      "style": "Descriptive and grounded with firm stress on 'big'.",
+      "actingNotes": "02:33 — Rushing river water splashes over heavy boulders on the left half of the screen."
+    },
+    "L08_s10_i1": {
+      "id": "L08_s10_i1",
+      "role": "contrast_item",
+      "slideIdx": 10,
+      "spoken": "Water and small rocks.",
+      "displayText": "Water and small rocks.",
+      "style": "Bright, rippling cadence matching shallow water flowing over pebbles.",
+      "actingNotes": "02:37 — Clear stream water washes gently over colorful tiny pebbles on the right."
+    },
+    "L08_s11_i0": {
+      "id": "L08_s11_i0",
+      "role": "contrast_item",
+      "slideIdx": 11,
+      "spoken": "A small cup of coffee,",
+      "displayText": "A small cup of coffee,",
+      "style": "Crisp and brisk with a light upward inflection.",
+      "actingNotes": "03:00 — Left panel shows dark coffee pouring into a small white espresso cup."
+    },
+    "L08_s11_i1": {
+      "id": "L08_s11_i1",
+      "role": "contrast_item",
+      "slideIdx": 11,
+      "spoken": "a big cup of coffee. <sigh>",
+      "displayText": "a big cup of coffee.",
+      "style": "Warm, relaxed delivery ending with a cozy, contented sigh.",
+      "actingNotes": "03:02 — Right panel shows a man in a bathrobe holding a giant white mug with both hands and breathing in happily at 03:04."
+    },
+    "L08_s11_i2": {
+      "id": "L08_s11_i2",
+      "role": "contrast_item",
+      "slideIdx": 11,
+      "spoken": "A big bird,",
+      "displayText": "A big bird,",
+      "style": "Clear, slightly lower emphasis on 'big' to fit the huge ostrich.",
+      "actingNotes": "03:07 — Left panel shows a tall black-and-white ostrich pecking the ground."
+    },
+    "L08_s11_i3": {
+      "id": "L08_s11_i3",
+      "role": "contrast_item",
+      "slideIdx": 11,
+      "spoken": "a small bird.",
+      "displayText": "a small bird.",
+      "style": "Quick, fluttering lightness matching the tiny hummingbird.",
+      "actingNotes": "03:09 — Right panel shows a tiny iridescent green hummingbird perched on a twig."
+    },
+    "L08_s12_i0": {
+      "id": "L08_s12_i0",
+      "role": "intro_item",
+      "slideIdx": 12,
+      "spoken": "One big turtle <short pause> and one little turtle.",
+      "displayText": "One big turtle and one little turtle.",
+      "style": "Delighted, storytelling tone contrasting wide 'big' and affectionate 'little'.",
+      "actingNotes": "03:15 — Close-up of a tiny baby turtle riding peacefully on the shell of a large pond turtle."
+    },
+    "L08_s12_i1": {
+      "id": "L08_s12_i1",
+      "role": "intro_item",
+      "slideIdx": 12,
+      "spoken": "This boy has a large egg. <short pause> This boy has a large egg.",
+      "displayText": "This boy has a large egg. This boy has a large egg.",
+      "style": "Impressed, clear repetition with a slight smile on 'large egg'.",
+      "actingNotes": "03:22 — A smiling boy stands in front of an ostrich fence holding up a huge white ostrich egg."
+    },
+    "L08_s12_i2": {
+      "id": "L08_s12_i2",
+      "role": "intro_item",
+      "slideIdx": 12,
+      "spoken": "These are big cats. <short pause> Big cats. <short pause> Big cats.",
+      "displayText": "These are big cats. Big cats. Big cats.",
+      "style": "Awestruck yet crisp and steady, letting each repetition land cleanly.",
+      "actingNotes": "03:30 — Four-panel montage of a tiger, lynx, clouded leopard, and lion with cubs."
+    },
+    "L08_s12_i3": {
+      "id": "L08_s12_i3",
+      "role": "intro_item",
+      "slideIdx": 12,
+      "spoken": "A baby boy <short pause> and a small dog.",
+      "displayText": "A baby boy and a small dog.",
+      "style": "Warm, tender, smiling voice suited to a cute baby and puppy.",
+      "actingNotes": "03:40 — A toddler in overalls sits on a play mat beside a small fawn pug."
+    },
+    "L08_s12_i4": {
+      "id": "L08_s12_i4",
+      "role": "intro_item",
+      "slideIdx": 12,
+      "spoken": "A man and seven large birds.",
+      "displayText": "A man and seven large birds.",
+      "style": "Friendly, clear observational tone with gentle stress on 'seven' and 'large'.",
+      "actingNotes": "03:46 — A smiling man feeds greens by hand to a flock of seven ostriches over a wooden fence."
+    },
+    "L08_s13_i0": {
+      "id": "L08_s13_i0",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "These are little kids. <short pause> Little kids.",
+      "displayText": "These are little kids. Little kids.",
+      "style": "Warm, affectionate, slightly upbeat tone with a soft smile.",
+      "actingNotes": "03:55 — Four-panel grid of smiling toddlers against colorful backgrounds."
+    },
+    "L08_s13_i1": {
+      "id": "L08_s13_i1",
+      "role": "intro_item",
+      "slideIdx": 13,
+      "spoken": "How many little kids? <short pause> One, two, three, four, five, six. <short pause> Six little kids. <short pause> Six little kids.",
+      "displayText": "How many little kids? One, two, three, four, five, six. Six little kids. Six little kids.",
+      "style": "Inquisitive rising question, rhythmic playful counting, then bright celebration on 'six little kids'.",
+      "actingNotes": "04:01 — Six excited kids raise their arms around a birthday cake as numbers 1 through 6 pop over each child."
+    },
+    "L08_s14_ln0": {
+      "id": "L08_s14_ln0",
+      "role": "story_line",
+      "slideIdx": 14,
+      "spoken": "I drink coffee. Lily doesn't. Lily doesn't drink coffee.",
+      "displayText": "I drink coffee. Lily doesn't. Lily doesn't drink coffee.",
+      "style": "Playful, conversational contrast, nodding proudly on 'I drink coffee' then shaking gently on 'doesn't'.",
+      "actingNotes": "04:13 — Maya holds her patterned coffee mug, points beside her at the toddler, and shakes her head lightly."
+    },
+    "L08_s14_ln1": {
+      "id": "L08_s14_ln1",
+      "role": "story_line",
+      "slideIdx": 14,
+      "spoken": "Lily is a little kid, and little kids don't drink coffee.",
+      "displayText": "Lily is a little kid, and little kids don't drink coffee.",
+      "style": "Warm, lightly teasing parent-coach tone with playful emphasis on 'don't'.",
+      "actingNotes": "04:22 — Maya points kindly at the little girl while holding her mug out of reach, then looks down smiling fondly."
+    },
+    "L08_s14_ln2": {
+      "id": "L08_s14_ln2",
+      "role": "story_line",
+      "slideIdx": 14,
+      "spoken": "Here, take a drink.",
+      "displayText": "Here, take a drink.",
+      "style": "Soft, encouraging, gentle caregiver voice.",
+      "actingNotes": "04:33 — Maya brings out a clear bottle of water and tilts the spout kindly toward the toddler."
+    },
+    "L08_s14_ln3": {
+      "id": "L08_s14_ln3",
+      "role": "story_line",
+      "slideIdx": 14,
+      "spoken": "I want more.",
+      "displayText": "I want more.",
+      "style": "Eager, cute toddler-like voice asking sweetly for the bottle.",
+      "actingNotes": "04:34 — The little girl reaches out excitedly with both hands for the water bottle."
+    },
+    "L08_s14_ln4": {
+      "id": "L08_s14_ln4",
+      "role": "story_line",
+      "slideIdx": 14,
+      "spoken": "There you go. Lily drinks water.",
+      "displayText": "There you go. Lily drinks water.",
+      "style": "Warm, pleased approval on 'There you go', then clear narration on 'Lily drinks water'.",
+      "actingNotes": "04:36 — Maya hands over the water bottle and points approvingly as the toddler sips happily."
+    },
+    "L08_s15_i0": {
+      "id": "L08_s15_i0",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "A big kid <short pause> and a little bike.",
+      "displayText": "A big kid and a little bike.",
+      "style": "Upbeat and slightly amused contrast between 'big kid' and 'little bike'.",
+      "actingNotes": "04:48 — A teenager in a plaid shirt pops a wheelie on a small BMX bike at a skate park."
+    },
+    "L08_s15_i1": {
+      "id": "L08_s15_i1",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "This woman has big glasses.",
+      "displayText": "This woman has big glasses.",
+      "style": "Calm, observant, crystal-clear phrasing with gentle stress on 'big'.",
+      "actingNotes": "04:55 — Close-up of a woman wearing oversized wire-frame glasses."
+    },
+    "L08_s15_i2": {
+      "id": "L08_s15_i2",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "This woman has three small dogs.",
+      "displayText": "This woman has three small dogs.",
+      "style": "Warm, lively pacing highlighting 'three' and 'small'.",
+      "actingNotes": "05:01 — Three tiny Chihuahua-mix dogs walk on leashes across green grass beside a woman's legs."
+    },
+    "L08_s15_i3": {
+      "id": "L08_s15_i3",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "Two large birds.",
+      "displayText": "Two large birds.",
+      "style": "Measured, spacious delivery giving weight to 'large'.",
+      "actingNotes": "05:07 — Two ostriches trot across dry desert terrain."
+    },
+    "L08_s15_i4": {
+      "id": "L08_s15_i4",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "Four small birds.",
+      "displayText": "Four small birds.",
+      "style": "Quick, bright, airy voice matching fluttering hummingbirds.",
+      "actingNotes": "05:13 — Four tiny dark-blue hummingbirds hover around a red nectar feeder."
+    },
+    "L08_s15_i5": {
+      "id": "L08_s15_i5",
+      "role": "intro_item",
+      "slideIdx": 15,
+      "spoken": "A small plane.",
+      "displayText": "A small plane.",
+      "style": "Clear, calm, gently descending cadence.",
+      "actingNotes": "05:18 — Rear view of a single-engine propeller plane parked on grass facing snowy mountains."
+    },
+    "L08_s16_f0": {
+      "id": "L08_s16_f0",
+      "role": "form_step",
+      "slideIdx": 16,
+      "spoken": "Who is this? <long pause> This is Kiwi.",
+      "displayText": "Who is this? This is Kiwi.",
+      "style": "Playful, curious rising pitch on the question, pausing to let learners look before a bright, cheerful reveal.",
+      "actingNotes": "05:23 — Maya points excitedly at the featured bird character on screen, waiting a beat before introducing it with a broad smile."
+    },
+    "L08_s16_f1": {
+      "id": "L08_s16_f1",
+      "role": "form_step",
+      "slideIdx": 16,
+      "spoken": "This bird is called Kiwi. <short pause> This is Kiwi.",
+      "displayText": "This bird is called Kiwi. This is Kiwi.",
+      "style": "Clear, friendly instructional cadence stressing 'is called' smoothly so learners hear the new phrase pattern.",
+      "actingNotes": "05:31 — Maya taps beside the bird character and nods warmly as she models the full naming sentence."
+    },
+    "L08_s17_i0": {
+      "id": "L08_s17_i0",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "Lily and a little house for kids. <short pause> Lily and a little house for kids.",
+      "displayText": "Lily and a little house for kids. Lily and a little house for kids.",
+      "style": "Delighted, gentle storytelling rhythm.",
+      "actingNotes": "05:44 — The toddler with a pink bow peeks out of a wooden playhouse doorway."
+    },
+    "L08_s17_i1": {
+      "id": "L08_s17_i1",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "Hello!",
+      "displayText": "Hello!",
+      "style": "Sweet, high, playful greeting imitating a waving toddler.",
+      "actingNotes": "05:54 — The little girl leans out of the playhouse door and waves cheerfully."
+    },
+    "L08_s17_i2": {
+      "id": "L08_s17_i2",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "Lily and a small dog. <short pause> Lily and a small dog.",
+      "displayText": "Lily and a small dog. Lily and a small dog.",
+      "style": "Soft, smiling tone matching a gentle petting scene.",
+      "actingNotes": "05:58 — The toddler in a star hoodie crouches down to pet a small fluffy golden puppy."
+    },
+    "L08_s17_i3": {
+      "id": "L08_s17_i3",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "Lily and two big dogs. <short pause> Lily and two big dogs.",
+      "displayText": "Lily and two big dogs. Lily and two big dogs.",
+      "style": "Clear, slightly wider emphasis on 'two big dogs'.",
+      "actingNotes": "06:06 — Sitting in sand, the toddler gestures toward two large dogs lounging beside her."
+    },
+    "L08_s17_i4": {
+      "id": "L08_s17_i4",
+      "role": "intro_item",
+      "slideIdx": 17,
+      "spoken": "Lily has a little cup. <short pause> Lily has a little cup.",
+      "displayText": "Lily has a little cup. Lily has a little cup.",
+      "style": "Warm, tender tone with a light touch on 'little cup'.",
+      "actingNotes": "06:16 — Walking in a grassy field at sunset, the toddler holds up a tiny silver measuring cup."
+    },
+    "L08_s18_i0": {
+      "id": "L08_s18_i0",
+      "role": "contrast_item",
+      "slideIdx": 18,
+      "spoken": "Old",
+      "displayText": "Old",
+      "style": "Slow, slightly lowered, weathered tone stretching the vowel gently.",
+      "actingNotes": "06:31 — Left screen zooms gently onto a weathered, worn wooden house."
+    },
+    "L08_s18_i1": {
+      "id": "L08_s18_i1",
+      "role": "contrast_item",
+      "slideIdx": 18,
+      "spoken": "and new. <short pause> Old and new.",
+      "displayText": "and new. Old and new.",
+      "style": "Bright, crisp lift on 'new', followed by a clean paired contrast.",
+      "actingNotes": "06:32 — Right screen shows a freshly built modern home beside the old one."
+    },
+    "L08_s19_i0": {
+      "id": "L08_s19_i0",
+      "role": "contrast_item",
+      "slideIdx": 19,
+      "spoken": "Old,",
+      "displayText": "Old,",
+      "style": "Measured, slightly serious, slower vowel.",
+      "actingNotes": "06:39 — Maya glances toward antique skeleton keys floating above her right hand."
+    },
+    "L08_s19_i1": {
+      "id": "L08_s19_i1",
+      "role": "contrast_item",
+      "slideIdx": 19,
+      "spoken": "new.",
+      "displayText": "new.",
+      "style": "Fresh, crisp, upward brightness.",
+      "actingNotes": "06:41 — Maya opens her left palm beneath shiny silver modern keys."
+    },
+    "L08_s19_i2": {
+      "id": "L08_s19_i2",
+      "role": "contrast_item",
+      "slideIdx": 19,
+      "spoken": "Old,",
+      "displayText": "Old,",
+      "style": "Expressive, slightly wrinkled-nose amusement on 'old'.",
+      "actingNotes": "06:43 — Maya looks at muddy, tattered brown shoes above her right palm."
+    },
+    "L08_s19_i3": {
+      "id": "L08_s19_i3",
+      "role": "contrast_item",
+      "slideIdx": 19,
+      "spoken": "new.",
+      "displayText": "new.",
+      "style": "Clean, energetic bounce.",
+      "actingNotes": "06:46 — Maya gestures brightly under crisp new black running shoes."
+    },
+    "L08_s20_i0": {
+      "id": "L08_s20_i0",
+      "role": "contrast_item",
+      "slideIdx": 20,
+      "spoken": "This is an old book. <short pause> An old book. <short pause> This is an old book.",
+      "displayText": "This is an old book. An old book. This is an old book.",
+      "style": "Gentle, curious, slightly lowered tone showing reverence for the worn pages.",
+      "actingNotes": "06:48 — Maya holds up a tattered red vintage book and carefully flips through its yellowed pages."
+    },
+    "L08_s20_i1": {
+      "id": "L08_s20_i1",
+      "role": "contrast_item",
+      "slideIdx": 20,
+      "spoken": "This is a new book. <short pause> A new book. <short pause> An old book, <short pause> a new book.",
+      "displayText": "This is a new book. A new book. An old book, a new book.",
+      "style": "Fresh, crisp, upbeat contrast lifting on 'new', then balancing both books rhythmically.",
+      "actingNotes": "06:58 — Maya holds up a clean modern paperback in her left hand and alternates lifting both books at 07:03."
+    },
+    "L08_s21_i0": {
+      "id": "L08_s21_i0",
+      "role": "contrast_item",
+      "slideIdx": 21,
+      "spoken": "An old bicycle,",
+      "displayText": "An old bicycle,",
+      "style": "Clear, steady cadence leaning gently on 'old'.",
+      "actingNotes": "07:08 — Maya presents a classic vintage basket bicycle above her right hand."
+    },
+    "L08_s21_i1": {
+      "id": "L08_s21_i1",
+      "role": "contrast_item",
+      "slideIdx": 21,
+      "spoken": "a new bicycle.",
+      "displayText": "a new bicycle.",
+      "style": "Bright, lively finish on 'new'.",
+      "actingNotes": "07:11 — Maya raises her left palm beneath a sleek modern mountain bike."
+    },
+    "L08_s21_i2": {
+      "id": "L08_s21_i2",
+      "role": "contrast_item",
+      "slideIdx": 21,
+      "spoken": "An old car,",
+      "displayText": "An old car,",
+      "style": "Warm, unhurried, slightly low pitch.",
+      "actingNotes": "07:14 — Maya gestures under a vintage light-blue Citroen."
+    },
+    "L08_s21_i3": {
+      "id": "L08_s21_i3",
+      "role": "contrast_item",
+      "slideIdx": 21,
+      "spoken": "a new car.",
+      "displayText": "a new car.",
+      "style": "Crisp, sleek, upbeat tone.",
+      "actingNotes": "07:17 — Maya extends her left hand under a shiny white luxury SUV."
+    },
+    "L08_s22_i0": {
+      "id": "L08_s22_i0",
+      "role": "contrast_item",
+      "slideIdx": 22,
+      "spoken": "An old boat,",
+      "displayText": "An old boat,",
+      "style": "Slow, slightly gravelly warmth on 'old'.",
+      "actingNotes": "07:19 — Maya looks up at a weathered, peeling wooden rowboat."
+    },
+    "L08_s22_i1": {
+      "id": "L08_s22_i1",
+      "role": "contrast_item",
+      "slideIdx": 22,
+      "spoken": "a new boat.",
+      "displayText": "a new boat.",
+      "style": "Clean, energetic rise on 'new'.",
+      "actingNotes": "07:22 — Maya raises her left hand beneath a glossy modern speedboat."
+    },
+    "L08_s22_i2": {
+      "id": "L08_s22_i2",
+      "role": "contrast_item",
+      "slideIdx": 22,
+      "spoken": "Old phone,",
+      "displayText": "Old phone,",
+      "style": "Playful vintage cadence.",
+      "actingNotes": "07:26 — Maya gestures beneath a pastel green rotary telephone."
+    },
+    "L08_s22_i3": {
+      "id": "L08_s22_i3",
+      "role": "contrast_item",
+      "slideIdx": 22,
+      "spoken": "new phone.",
+      "displayText": "new phone.",
+      "style": "Quick, modern, upbeat delivery.",
+      "actingNotes": "07:28 — Maya presents a sleek black smartphone above her left palm."
+    },
+    "L08_s23_i0": {
+      "id": "L08_s23_i0",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "Old photo, <short pause> new photo.",
+      "displayText": "Old photo, new photo.",
+      "style": "Crisp two-part contrast moving from serious sepia to cheerful warmth.",
+      "actingNotes": "07:32 — Maya holds out a black-and-white vintage portrait on the right and a bright modern family photo on the left."
+    },
+    "L08_s23_i1": {
+      "id": "L08_s23_i1",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "An old house. <short pause> An old house.",
+      "displayText": "An old house. An old house.",
+      "style": "Calm, quiet, slightly nostalgic cadence.",
+      "actingNotes": "07:38 — Footage of a rustic traditional house interior with timber beams and woven rugs."
+    },
+    "L08_s23_i2": {
+      "id": "L08_s23_i2",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "A new house. <short pause> A new house.",
+      "displayText": "A new house. A new house.",
+      "style": "Bright, airy, excited tone matching moving into a fresh home.",
+      "actingNotes": "07:44 — A young couple walks happily through the doorway of an empty sunlit modern room."
+    },
+    "L08_s23_i3": {
+      "id": "L08_s23_i3",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "A new baby.",
+      "displayText": "A new baby.",
+      "style": "Soft, tender, adoring voice.",
+      "actingNotes": "07:51 — Close-up of a swaddled newborn baby looking up calmly."
+    },
+    "L08_s23_i4": {
+      "id": "L08_s23_i4",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "Old clothes.",
+      "displayText": "Old clothes.",
+      "style": "Slightly lower, matter-of-fact tone.",
+      "actingNotes": "07:56 — Hands mend a torn sweater beside ragged shredded garments."
+    },
+    "L08_s23_i5": {
+      "id": "L08_s23_i5",
+      "role": "intro_item",
+      "slideIdx": 23,
+      "spoken": "New clothes.",
+      "displayText": "New clothes.",
+      "style": "Neat, bright, crisp cadence.",
+      "actingNotes": "08:00 — Rows of neatly folded and hanging brand-new shirts in a store."
+    },
+    "L08_s24_i0": {
+      "id": "L08_s24_i0",
+      "role": "intro_item",
+      "slideIdx": 24,
+      "spoken": "An old computer.",
+      "displayText": "An old computer.",
+      "style": "Clear, slightly amused retro tone.",
+      "actingNotes": "08:04 — Still shot of a chunky beige 1980s desktop computer with floppy drives."
+    },
+    "L08_s24_i1": {
+      "id": "L08_s24_i1",
+      "role": "intro_item",
+      "slideIdx": 24,
+      "spoken": "An old car.",
+      "displayText": "An old car.",
+      "style": "Unhurried, descriptive delivery.",
+      "actingNotes": "08:08 — A boxy red vintage sedan rolls slowly down a cobblestone street."
+    },
+    "L08_s24_i2": {
+      "id": "L08_s24_i2",
+      "role": "intro_item",
+      "slideIdx": 24,
+      "spoken": "A new car.",
+      "displayText": "A new car.",
+      "style": "Sleek, lively, upbeat finish.",
+      "actingNotes": "08:14 — A silver luxury sports car sits on an airfield runway."
+    },
+    "L08_s25_f0": {
+      "id": "L08_s25_f0",
+      "role": "form_step",
+      "slideIdx": 25,
+      "spoken": "A cup, <short pause> a bed, <short pause> a plane, <short pause> a dollar.",
+      "displayText": "A cup, a bed, a plane, a dollar.",
+      "style": "Rhythmic, clear list intonation with clean initial consonant pops on cup, bed, plane, dollar.",
+      "actingNotes": "08:19 — Maya looks warmly toward each item appearing in a column beside her."
+    },
+    "L08_s25_f1": {
+      "id": "L08_s25_f1",
+      "role": "form_step",
+      "slideIdx": 25,
+      "spoken": "A egg? <short pause> No. <short pause> AN egg. <short pause> An egg. <short pause> An egg.",
+      "displayText": "A egg? No. An egg. An egg. An egg.",
+      "style": "Puzzled rising doubt on 'A egg?', firm playful correction on 'No', then smooth linking on 'an egg'.",
+      "actingNotes": "08:30 — Maya touches her chin thoughtfully on 'A egg?', wags her index finger on 'No', and nods brightly as 'n' slides onto 'egg'."
+    },
+    "L08_s25_f2": {
+      "id": "L08_s25_f2",
+      "role": "form_step",
+      "slideIdx": 25,
+      "spoken": "A animal? <short pause> No, <short pause> AN animal. <short pause> An egg, <short pause> an animal.",
+      "displayText": "A animal? No, an animal. An egg, an animal.",
+      "style": "Curious raised eyebrow in the question, brisk gentle correction, and clean flowing liaison.",
+      "actingNotes": "08:41 — Maya shakes her head lightly and smiles as the purple 'n' appears before 'animal'."
+    },
+    "L08_s25_f3": {
+      "id": "L08_s25_f3",
+      "role": "form_step",
+      "slideIdx": 25,
+      "spoken": "A airplane? <short pause> No, <short pause> AN airplane.",
+      "displayText": "A airplane? No, an airplane.",
+      "style": "Quick, engaging call-and-response rhythm with crisp 'n' emphasis.",
+      "actingNotes": "08:52 — Maya shrugs playfully on 'A airplane?', then points her finger firmly on 'No' before modeling 'an airplane'."
+    },
+    "L08_s25_f4": {
+      "id": "L08_s25_f4",
+      "role": "form_step",
+      "slideIdx": 25,
+      "spoken": "A old photo? <short pause> No. <short pause> AN old photo. <short pause> An egg, <short pause> an animal, <short pause> an airplane, <short pause> an old photo.",
+      "displayText": "A old photo? No. An old photo. An egg, an animal, an airplane, an old photo.",
+      "style": "Playful mock-confusion then confident, rhythmic four-item recap.",
+      "actingNotes": "09:00 — Maya tilts her head quizzically, corrects herself with a wagging finger, and sweeps her hand down the list at 09:09."
+    },
+    "L08_s25_f5": {
+      "id": "L08_s25_f5",
+      "role": "form_step",
+      "slideIdx": 25,
+      "spoken": "A before a consonant, <short pause> an before a vowel.",
+      "displayText": "A before a consonant, an before a vowel.",
+      "style": "Clear, calm, reassuring summary rule with gentle emphasis on 'consonant' and 'vowel'.",
+      "actingNotes": "09:17 — Maya points directly to the red arrow at 'consonant', then to the blue arrow at 'vowel' at 09:24."
+    },
+    "L08_s26_i0": {
+      "id": "L08_s26_i0",
+      "role": "intro_item",
+      "slideIdx": 26,
+      "spoken": "An old bed.",
+      "displayText": "An old bed.",
+      "style": "Quiet, slightly creaky-feeling lower tone.",
+      "actingNotes": "09:29 — Footage pans across a torn, abandoned mattress inside a weathered room."
+    },
+    "L08_s26_i1": {
+      "id": "L08_s26_i1",
+      "role": "intro_item",
+      "slideIdx": 26,
+      "spoken": "A new bed.",
+      "displayText": "A new bed.",
+      "style": "Bouncy, cheerful, bright intonation.",
+      "actingNotes": "09:33 — A man flops joyfully back onto a plush, brand-new upholstered bed."
+    },
+    "L08_s26_i2": {
+      "id": "L08_s26_i2",
+      "role": "intro_item",
+      "slideIdx": 26,
+      "spoken": "An old phone. <short pause> An old telephone.",
+      "displayText": "An old phone. An old telephone.",
+      "style": "Warm, clear instructional pairing introducing the full word 'telephone'.",
+      "actingNotes": "09:38 — A hand lifts the receiver and spins the rotary dial on a vintage cream telephone."
+    },
+    "L08_s26_i3": {
+      "id": "L08_s26_i3",
+      "role": "intro_item",
+      "slideIdx": 26,
+      "spoken": "These are old things. <short pause> Old things.",
+      "displayText": "These are old things. Old things.",
+      "style": "Steady, intrigued tone highlighting the collection of antiques.",
+      "actingNotes": "09:45 — Camera glides past hanging antique tools, scales, and ironware."
+    },
+    "L08_s26_i4": {
+      "id": "L08_s26_i4",
+      "role": "intro_item",
+      "slideIdx": 26,
+      "spoken": "Old photos. <short pause> Old photos.",
+      "displayText": "Old photos. Old photos.",
+      "style": "Gentle, reflective cadence.",
+      "actingNotes": "09:51 — Three sepia-toned vintage family photographs fan out across dark wood."
+    },
+    "L08_s26_i5": {
+      "id": "L08_s26_i5",
+      "role": "intro_item",
+      "slideIdx": 26,
+      "spoken": "Old books.",
+      "displayText": "Old books.",
+      "style": "Soft, grounded delivery.",
+      "actingNotes": "09:58 — Three thick, worn leather-bound books drop one by one into a stack."
+    },
+    "L08_s26_i6": {
+      "id": "L08_s26_i6",
+      "role": "intro_item",
+      "slideIdx": 26,
+      "spoken": "An old movie. <short pause> An old movie.",
+      "displayText": "An old movie. An old movie.",
+      "style": "Classic, slightly hushed theater tone.",
+      "actingNotes": "10:04 — A vintage reel-to-reel projector flickers a black-and-white film onto a wall."
+    },
+    "L08_s27_i0": {
+      "id": "L08_s27_i0",
+      "role": "intro_item",
+      "slideIdx": 27,
+      "spoken": "A big new house. <short pause> A big new house.",
+      "displayText": "A big new house. A big new house.",
+      "style": "Open, admiring, bright intonation.",
+      "actingNotes": "10:13 — Drone shot glides toward a grand modern gray-and-white home with three garages."
+    },
+    "L08_s27_i1": {
+      "id": "L08_s27_i1",
+      "role": "intro_item",
+      "slideIdx": 27,
+      "spoken": "A big old house. <short pause> A big old house.",
+      "displayText": "A big old house. A big old house.",
+      "style": "Warm, wide, slightly classic tone.",
+      "actingNotes": "10:22 — Wide shot of a large stone-and-stucco European farmhouse covered in vines."
+    },
+    "L08_s27_i2": {
+      "id": "L08_s27_i2",
+      "role": "intro_item",
+      "slideIdx": 27,
+      "spoken": "A little old house. <short pause> A little old house.",
+      "displayText": "A little old house. A little old house.",
+      "style": "Compact, delicate, slightly hushed cadence.",
+      "actingNotes": "10:30 — A tiny weathered shack made of rusted tin and timber sits in snowy mountains."
+    },
+    "L08_s28_i0": {
+      "id": "L08_s28_i0",
+      "role": "intro_item",
+      "slideIdx": 28,
+      "spoken": "Red.",
+      "displayText": "Red.",
+      "style": "Crisp, bold, vivid vocal color.",
+      "actingNotes": "10:37 — The word 'red' appears over a rippling bright red silk stripe."
+    },
+    "L08_s28_i1": {
+      "id": "L08_s28_i1",
+      "role": "intro_item",
+      "slideIdx": 28,
+      "spoken": "Blue.",
+      "displayText": "Blue.",
+      "style": "Smooth, clear, resonant tone.",
+      "actingNotes": "10:38 — The word 'blue' appears over a vibrant royal blue band."
+    },
+    "L08_s28_i2": {
+      "id": "L08_s28_i2",
+      "role": "intro_item",
+      "slideIdx": 28,
+      "spoken": "Black. <short pause> Red, <short pause> blue, <short pause> black. <short pause> Red, <short pause> blue, <short pause> black.",
+      "displayText": "Black. Red, blue, black. Red, blue, black.",
+      "style": "Firm, clean anchor on 'black', followed by Maya's rhythmic three-color chant with distinct pauses.",
+      "actingNotes": "10:40 — Over the black stripe, then Maya holds up her hand and points to red, blue, and black circles at 10:45–10:58."
+    },
+    "L08_s29_f0": {
+      "id": "L08_s29_f0",
+      "role": "form_step",
+      "slideIdx": 29,
+      "spoken": "This turtle is red, <short pause> and this turtle is blue.",
+      "displayText": "This turtle is red, and this turtle is blue.",
+      "style": "Cheerful, animated show-and-tell energy.",
+      "actingNotes": "11:02 — Maya winds up and holds a red toy turtle in her right hand, then lifts a blue toy turtle in her left at 11:06."
+    },
+    "L08_s29_f1": {
+      "id": "L08_s29_f1",
+      "role": "form_step",
+      "slideIdx": 29,
+      "spoken": "A red turtle, <short pause> a blue turtle.",
+      "displayText": "A red turtle, a blue turtle.",
+      "style": "Crisp, parallel phrasing tilting slightly upward on each noun phrase.",
+      "actingNotes": "11:11 — Maya gives each toy turtle a gentle shake as she names it."
+    },
+    "L08_s29_f2": {
+      "id": "L08_s29_f2",
+      "role": "form_step",
+      "slideIdx": 29,
+      "spoken": "This turtle is small and red. <short pause> This turtle is small and red.",
+      "displayText": "This turtle is small and red. This turtle is small and red.",
+      "style": "Delighted, delicate tone pinching lightly on 'small'.",
+      "actingNotes": "11:16 — Maya holds a tiny red miniature turtle on her open palm and pinches her thumb and forefinger beside it."
+    },
+    "L08_s30_f0": {
+      "id": "L08_s30_f0",
+      "role": "form_step",
+      "slideIdx": 30,
+      "spoken": "This car is blue. <short pause> This car is blue.",
+      "displayText": "This car is blue. This car is blue.",
+      "style": "Clear, singular focus with crisp stress on 'this' and 'blue'.",
+      "actingNotes": "11:28 — Maya zooms a single tiny blue convertible toy car into frame and points right at it."
+    },
+    "L08_s30_f1": {
+      "id": "L08_s30_f1",
+      "role": "form_step",
+      "slideIdx": 30,
+      "spoken": "These cars are blue. <short pause> These cars are blue.",
+      "displayText": "These cars are blue. These cars are blue.",
+      "style": "Bright, plural emphasis lifting slightly on 'these' and 'are'.",
+      "actingNotes": "11:36 — Maya brings a second blue toy car into her other hand and holds both up side by side."
+    },
+    "L08_s30_f2": {
+      "id": "L08_s30_f2",
+      "role": "form_step",
+      "slideIdx": 30,
+      "spoken": "These are small and blue. <short pause> These are little blue cars. <short pause> Little blue cars.",
+      "displayText": "These are small and blue. These are little blue cars. Little blue cars.",
+      "style": "Playful, rhythmic wrap-up with sweet affection on 'little blue cars'.",
+      "actingNotes": "11:42 — Maya tilts both miniature blue cars gently toward her cheeks with a big smile."
+    },
+    "L08_s31_i0": {
+      "id": "L08_s31_i0",
+      "role": "intro_item",
+      "slideIdx": 31,
+      "spoken": "This book is red, <short pause> and this book is blue, <short pause> and this book is black. <short pause> Red, <short pause> blue, <short pause> black.",
+      "displayText": "This book is red, and this book is blue, and this book is black. Red, blue, black.",
+      "style": "Vibrant, sequential storytelling pace building smoothly from one book to three.",
+      "actingNotes": "11:53 — Maya holds up a red book, adds a blue book, adds a black book, then raises each one at 12:06 as she chants the colors."
+    },
+    "L08_s31_i1": {
+      "id": "L08_s31_i1",
+      "role": "intro_item",
+      "slideIdx": 31,
+      "spoken": "A blue bird <short pause> and a red bird. <short pause> A blue bird <short pause> and a red bird.",
+      "displayText": "A blue bird and a red bird. A blue bird and a red bird.",
+      "style": "Cheerful, lively duet energy.",
+      "actingNotes": "12:12 — Maya holds a plush blue jay in one hand and a plush red cardinal in the other, bouncing them slightly."
+    },
+    "L08_s31_i2": {
+      "id": "L08_s31_i2",
+      "role": "intro_item",
+      "slideIdx": 31,
+      "spoken": "A small blue bird <short pause> and a big blue bird. <short pause> A small blue bird <short pause> and a big blue bird.",
+      "displayText": "A small blue bird and a big blue bird. A small blue bird and a big blue bird.",
+      "style": "Playful size contrast using a tiny light pitch for the small bird and an open, fuller tone for the big bird.",
+      "actingNotes": "12:21 — Maya holds the miniature blue bird in her right hand and the larger blue bird in her left."
+    },
+    "L08_s31_i3": {
+      "id": "L08_s31_i3",
+      "role": "intro_item",
+      "slideIdx": 31,
+      "spoken": "A little blue book <short pause> and a large blue book. <short pause> A little blue book, or a small blue book, <short pause> and a large blue book, or a big blue book.",
+      "displayText": "A little blue book and a large blue book. A little blue book, or a small blue book, and a large blue book, or a big blue book.",
+      "style": "Helpful, clear review cadence weaving size synonyms together with color.",
+      "actingNotes": "12:31 — Maya compares a small blue notebook in her right hand against the massive blue hardcover in her left."
+    },
+    "L08_s32_i0": {
+      "id": "L08_s32_i0",
+      "role": "intro_item",
+      "slideIdx": 32,
+      "spoken": "This is a blue glass. <short pause> A blue glass. <short pause> A blue glass.",
+      "displayText": "This is a blue glass. A blue glass. A blue glass.",
+      "style": "Bright, curious, slightly musical tone echoing the clinking glass.",
+      "actingNotes": "12:48 — Maya taps a cobalt-blue drinking glass lightly with her fingernail to make it ring."
+    },
+    "L08_s32_i1": {
+      "id": "L08_s32_i1",
+      "role": "intro_item",
+      "slideIdx": 32,
+      "spoken": "These are blue cups, <short pause> and these are red cups. <short pause> Blue cups <short pause> and red cups.",
+      "displayText": "These are blue cups, and these are red cups. Blue cups and red cups.",
+      "style": "Upbeat, balanced contrast highlighting plural 'cups'.",
+      "actingNotes": "12:57 — Maya holds two blue plastic cups in her right hand and two red plastic cups in her left."
+    },
+    "L08_s32_i2": {
+      "id": "L08_s32_i2",
+      "role": "intro_item",
+      "slideIdx": 32,
+      "spoken": "This is a small blue cup. <short pause> A little blue cup.",
+      "displayText": "This is a small blue cup. A little blue cup.",
+      "style": "Sweet, gentle, pinched-in lightness.",
+      "actingNotes": "13:07 — Maya holds a tiny turquoise shot-sized cup and pinches her fingers at 13:12."
+    },
+    "L08_s32_i3": {
+      "id": "L08_s32_i3",
+      "role": "intro_item",
+      "slideIdx": 32,
+      "spoken": "This is an old blue book. <short pause> An old blue book.",
+      "displayText": "This is an old blue book. An old blue book.",
+      "style": "Warm, thoughtful tone with natural liaison on 'an old'.",
+      "actingNotes": "13:15 — Maya flips the yellowed pages of a worn blue vintage hardcover."
+    },
+    "L08_s32_i4": {
+      "id": "L08_s32_i4",
+      "role": "intro_item",
+      "slideIdx": 32,
+      "spoken": "This is a big red book. <short pause> A big red book.",
+      "displayText": "This is a big red book. A big red book.",
+      "style": "Bold, bright, wide emphasis on 'big red'.",
+      "actingNotes": "13:24 — Maya displays an oversized bright red Children's World Atlas."
+    },
+    "L08_s33_i0": {
+      "id": "L08_s33_i0",
+      "role": "intro_item",
+      "slideIdx": 33,
+      "spoken": "Black things. <short pause> Black things.",
+      "displayText": "Black things. Black things.",
+      "style": "Clean, understated, crisp tone.",
+      "actingNotes": "13:32 — Flat-lay overhead shot of black dress shoes, watch, wallet, phone, and tie."
+    },
+    "L08_s33_i1": {
+      "id": "L08_s33_i1",
+      "role": "intro_item",
+      "slideIdx": 33,
+      "spoken": "Black clothes.",
+      "displayText": "Black clothes.",
+      "style": "Clear, even categorization tone.",
+      "actingNotes": "13:37 — Collage of black shirts, trousers, skirt, dress, jacket, and socks."
+    },
+    "L08_s33_i2": {
+      "id": "L08_s33_i2",
+      "role": "intro_item",
+      "slideIdx": 33,
+      "spoken": "Blue clothes.",
+      "displayText": "Blue clothes.",
+      "style": "Bright, steady delivery.",
+      "actingNotes": "13:41 — Collage of blue jeans, shorts, sweaters, shirts, and socks."
+    },
+    "L08_s33_i3": {
+      "id": "L08_s33_i3",
+      "role": "intro_item",
+      "slideIdx": 33,
+      "spoken": "Red clothes.",
+      "displayText": "Red clothes.",
+      "style": "Lively, crisp inflection.",
+      "actingNotes": "13:45 — Collage of red dresses, skirts, hoodies, shorts, tie, and socks."
+    },
+    "L08_s33_i4": {
+      "id": "L08_s33_i4",
+      "role": "intro_item",
+      "slideIdx": 33,
+      "spoken": "Red things.",
+      "displayText": "Red things.",
+      "style": "Sharp, cheerful finish.",
+      "actingNotes": "13:48 — Flat-lay of red scissors, notebook, pen, glasses, and phone case."
+    },
+    "L08_s34_i0": {
+      "id": "L08_s34_i0",
+      "role": "intro_item",
+      "slideIdx": 34,
+      "spoken": "A black computer.",
+      "displayText": "A black computer.",
+      "style": "Sleek, clear narrator tone.",
+      "actingNotes": "13:53 — A matte-black laptop floats open against a light gray background."
+    },
+    "L08_s34_i1": {
+      "id": "L08_s34_i1",
+      "role": "intro_item",
+      "slideIdx": 34,
+      "spoken": "A red bird.",
+      "displayText": "A red bird.",
+      "style": "Bright, cheerful phrasing.",
+      "actingNotes": "13:59 — Close-up of a bright red cardinal eating seeds."
+    },
+    "L08_s34_i2": {
+      "id": "L08_s34_i2",
+      "role": "intro_item",
+      "slideIdx": 34,
+      "spoken": "A blue houseboat.",
+      "displayText": "A blue houseboat.",
+      "style": "Smooth, calm delivery.",
+      "actingNotes": "14:05 — A two-story bright blue houseboat floats on calm lake water."
+    },
+    "L08_s34_i3": {
+      "id": "L08_s34_i3",
+      "role": "intro_item",
+      "slideIdx": 34,
+      "spoken": "A red boathouse <short pause> and blue water.",
+      "displayText": "A red boathouse and blue water.",
+      "style": "Relaxed, scenic inflection balancing the two color phrases.",
+      "actingNotes": "14:12 — A red boathouse stands over glassy blue lake water."
+    },
+    "L08_s34_i4": {
+      "id": "L08_s34_i4",
+      "role": "intro_item",
+      "slideIdx": 34,
+      "spoken": "This girl has a black horse. <short pause> This girl has a black horse.",
+      "displayText": "This girl has a black horse. This girl has a black horse.",
+      "style": "Warm, admiring cadence.",
+      "actingNotes": "14:18 — A girl rides a glossy black horse through golden tall grass at sunset."
+    },
+    "L08_s34_i5": {
+      "id": "L08_s34_i5",
+      "role": "intro_item",
+      "slideIdx": 34,
+      "spoken": "A big black dog. <short pause> A big black dog.",
+      "displayText": "A big black dog. A big black dog.",
+      "style": "Friendly, grounded, warm voice.",
+      "actingNotes": "14:26 — A large black dog pants happily while lying on a path."
+    },
+    "L08_s35_i0": {
+      "id": "L08_s35_i0",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "An old red car.",
+      "displayText": "An old red car.",
+      "style": "Clear, smooth linking on 'an old'.",
+      "actingNotes": "14:33 — A weathered red hatchback parks beside a chipped blue fence."
+    },
+    "L08_s35_i1": {
+      "id": "L08_s35_i1",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "A little red birdhouse.",
+      "displayText": "A little red birdhouse.",
+      "style": "Sweet, gentle lightness.",
+      "actingNotes": "14:39 — A small red wooden birdhouse hangs from a green tree branch."
+    },
+    "L08_s35_i2": {
+      "id": "L08_s35_i2",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "A black cat.",
+      "displayText": "A black cat.",
+      "style": "Soft, intrigued whisper-warmth.",
+      "actingNotes": "14:44 — Close-up of a fluffy black cat with bright green eyes."
+    },
+    "L08_s35_i3": {
+      "id": "L08_s35_i3",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "A new blue bike.",
+      "displayText": "A new blue bike.",
+      "style": "Fresh, energetic pop.",
+      "actingNotes": "14:49 — Still image of a bright light-blue kids bicycle."
+    },
+    "L08_s35_i4": {
+      "id": "L08_s35_i4",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "A black book.",
+      "displayText": "A black book.",
+      "style": "Simple, crisp, clean.",
+      "actingNotes": "14:54 — Someone holds an open black hardcover book."
+    },
+    "L08_s35_i5": {
+      "id": "L08_s35_i5",
+      "role": "intro_item",
+      "slideIdx": 35,
+      "spoken": "This boy has lots of blue balls. <short pause> This boy has lots of little blue balls.",
+      "displayText": "This boy has lots of blue balls. This boy has lots of little blue balls.",
+      "style": "Playful, amused warmth emphasizing 'lots of'.",
+      "actingNotes": "14:58 — A young boy lies grinning inside a ball pit filled with dozens of small blue balls."
+    },
+    "L08_s36_f0": {
+      "id": "L08_s36_f0",
+      "role": "form_step",
+      "slideIdx": 36,
+      "spoken": "A little, <short pause> old, <short pause> red, <short pause> airplane. <short pause> A little old red airplane.",
+      "displayText": "A little, old, red, airplane. A little old red airplane.",
+      "style": "Measured word-by-word stacking first, then a smooth, proud connected phrase.",
+      "actingNotes": "15:08 — A bright red vintage biplane taxis with its propeller spinning on an airstrip."
+    },
+    "L08_s36_f1": {
+      "id": "L08_s36_f1",
+      "role": "form_step",
+      "slideIdx": 36,
+      "spoken": "A big new house, <short pause> a big black dog, <short pause> a new blue bike.",
+      "displayText": "A big new house, a big black dog, a new blue bike.",
+      "style": "Clear, rhythmic three-phrase adjective stacking practice with natural pauses.",
+      "actingNotes": "15:10 — Continuing the adjective-order focus, modeling three multi-adjective combinations clearly."
+    },
+    "L08_s37_i0": {
+      "id": "L08_s37_i0",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "This boy has a blue plane.",
+      "displayText": "This boy has a blue plane.",
+      "style": "Bright, breezy tone.",
+      "actingNotes": "15:17 — A boy in a gray shirt glides a blue foam toy plane through the air."
+    },
+    "L08_s37_i1": {
+      "id": "L08_s37_i1",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "This girl has a red plane.",
+      "displayText": "This girl has a red plane.",
+      "style": "Cheerful, lively cadence matching the running child.",
+      "actingNotes": "15:23 — A little girl runs across grass holding a bright red toy glider."
+    },
+    "L08_s37_i2": {
+      "id": "L08_s37_i2",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "A new black car.",
+      "displayText": "A new black car.",
+      "style": "Smooth, confident, upbeat.",
+      "actingNotes": "15:29 — A glossy black luxury sedan cruises down a tree-lined road."
+    },
+    "L08_s37_i3": {
+      "id": "L08_s37_i3",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "A red starfish.",
+      "displayText": "A red starfish.",
+      "style": "Bright, sunny curiosity.",
+      "actingNotes": "15:35 — A vibrant red starfish rests on beach sand with palms behind it."
+    },
+    "L08_s37_i4": {
+      "id": "L08_s37_i4",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "This kid has big blue glasses.",
+      "displayText": "This kid has big blue glasses.",
+      "style": "Playful, smiling voice appreciating the silly oversized costume.",
+      "actingNotes": "15:40 — A laughing child in a rainbow clown wig wears huge blue sunglasses."
+    },
+    "L08_s37_i5": {
+      "id": "L08_s37_i5",
+      "role": "intro_item",
+      "slideIdx": 37,
+      "spoken": "A big kid <short pause> and a little red bike.",
+      "displayText": "A big kid and a little red bike.",
+      "style": "Animated contrast stressing 'big' and 'little red'.",
+      "actingNotes": "15:46 — A young man performs tricks on a small red BMX bike amid colorful smoke."
+    },
+    "L08_s38_i0": {
+      "id": "L08_s38_i0",
+      "role": "intro_item",
+      "slideIdx": 38,
+      "spoken": "These eggs are red, <short pause> and these eggs are blue.",
+      "displayText": "These eggs are red, and these eggs are blue.",
+      "style": "Clear, informative contrast lifting cleanly on each color.",
+      "actingNotes": "15:57 — Red arrows point first to three red dyed eggs in a bowl, then to blue dyed eggs at 16:00."
+    },
+    "L08_s38_i1": {
+      "id": "L08_s38_i1",
+      "role": "intro_item",
+      "slideIdx": 38,
+      "spoken": "One red egg.",
+      "displayText": "One red egg.",
+      "style": "Simple, crisp, gentle.",
+      "actingNotes": "16:04 — A single bright red egg sits nestled in a straw basket."
+    },
+    "L08_s38_i2": {
+      "id": "L08_s38_i2",
+      "role": "intro_item",
+      "slideIdx": 38,
+      "spoken": "These are blue eggs. <short pause> How many blue eggs? <short pause> One, two, three, four, five, six. <short pause> Six blue eggs.",
+      "displayText": "These are blue eggs. How many blue eggs? One, two, three, four, five, six. Six blue eggs.",
+      "style": "Inquisitive question followed by upbeat rhythmic counting and a crisp final tally.",
+      "actingNotes": "16:09 — Six robin-blue eggs sit in a twig nest as numbers 1 through 6 flash over each egg at 16:15."
+    },
+    "L08_s38_i3": {
+      "id": "L08_s38_i3",
+      "role": "intro_item",
+      "slideIdx": 38,
+      "spoken": "This bird has four blue eggs. <short pause> Four blue eggs.",
+      "displayText": "This bird has four blue eggs. Four blue eggs.",
+      "style": "Soft, pleased tone repeating the count gently.",
+      "actingNotes": "16:23 — A robin perches on the edge of its nest looking down at four blue eggs."
+    },
+    "L08_s39_i0": {
+      "id": "L08_s39_i0",
+      "role": "intro_item",
+      "slideIdx": 39,
+      "spoken": "These are fish eggs. <short pause> Fish eggs. <short pause> These are red fish eggs.",
+      "displayText": "These are fish eggs. Fish eggs. These are red fish eggs.",
+      "style": "Curious, clear explanation introducing a slightly surprising food item.",
+      "actingNotes": "16:31 — A gold fork scoops glistening red salmon roe from a small glass bowl."
+    },
+    "L08_s39_i1": {
+      "id": "L08_s39_i1",
+      "role": "intro_item",
+      "slideIdx": 39,
+      "spoken": "And these are black fish eggs.",
+      "displayText": "And these are black fish eggs.",
+      "style": "Smooth, contrasting follow-up.",
+      "actingNotes": "16:43 — A chef holds a small jar of black caviar and dips a spoon into it."
+    },
+    "L08_s39_i2": {
+      "id": "L08_s39_i2",
+      "role": "intro_item",
+      "slideIdx": 39,
+      "spoken": "Are fish eggs food? <long pause> Yes! <short pause> Fish eggs are food!",
+      "displayText": "Are fish eggs food? Yes! Fish eggs are food!",
+      "style": "Intrigued rising question, brief expectant pause, then enthusiastic cheerful confirmation.",
+      "actingNotes": "16:47 — The spoon lifts a scoop of black caviar as the question appears, then turns to an affirmative exclamation at 16:50."
+    },
+    "L08_s40_i0": {
+      "id": "L08_s40_i0",
+      "role": "contrast_item",
+      "slideIdx": 40,
+      "spoken": "Big, <short pause> large. <short pause> These are big animals. <short pause> Big animals, <short pause> or large animals.",
+      "displayText": "Big, large. These are big animals. Big animals, or large animals.",
+      "style": "Expansive, energetic recap using open vowels.",
+      "actingNotes": "16:55 — Maya spreads both arms wide beside a collage of a bison, elephant, bear, hippo, and rhino."
+    },
+    "L08_s40_i1": {
+      "id": "L08_s40_i1",
+      "role": "contrast_item",
+      "slideIdx": 40,
+      "spoken": "Small, <short pause> little. <short pause> And these are small animals. <short pause> Small animals, <short pause> or little animals.",
+      "displayText": "Small, little. And these are small animals. Small animals, or little animals.",
+      "style": "Light, playful pinch-voice contrasting with the big animals.",
+      "actingNotes": "17:04 — Maya pinches her fingers and brings her palms close together beside mice, a frog, beetle, and kitten."
+    },
+    "L08_s41_i0": {
+      "id": "L08_s41_i0",
+      "role": "contrast_item",
+      "slideIdx": 41,
+      "spoken": "These are old things,",
+      "displayText": "These are old things,",
+      "style": "Unhurried, classic, slightly warm tone.",
+      "actingNotes": "17:14 — Maya gestures under a collage of vintage items like a gramophone, lantern, and old sandals."
+    },
+    "L08_s41_i1": {
+      "id": "L08_s41_i1",
+      "role": "contrast_item",
+      "slideIdx": 41,
+      "spoken": "and these are new things.",
+      "displayText": "and these are new things.",
+      "style": "Fresh, bright, crisp upward inflection.",
+      "actingNotes": "17:19 — Maya extends her palm beneath wireless earbuds, a laptop, drone, and gift box."
+    },
+    "L08_s42_i0": {
+      "id": "L08_s42_i0",
+      "role": "intro_item",
+      "slideIdx": 42,
+      "spoken": "These are red animals,",
+      "displayText": "These are red animals,",
+      "style": "Bright, clear category phrasing.",
+      "actingNotes": "17:24 — Maya points to a red frog, ladybug, caterpillar, ibis, and parrot."
+    },
+    "L08_s42_i1": {
+      "id": "L08_s42_i1",
+      "role": "intro_item",
+      "slideIdx": 42,
+      "spoken": "and these are blue animals,",
+      "displayText": "and these are blue animals,",
+      "style": "Smooth, flowing continuation.",
+      "actingNotes": "17:28 — Maya presents a blue butterfly, starfish, fish, jay, lobster, and frog."
+    },
+    "L08_s42_i2": {
+      "id": "L08_s42_i2",
+      "role": "intro_item",
+      "slideIdx": 42,
+      "spoken": "and these are black animals.",
+      "displayText": "and these are black animals.",
+      "style": "Clean, grounded close to the animal trio.",
+      "actingNotes": "17:33 — Maya smiles beside a crow, black horse, bear, bunny, panther, puppy, and kitten."
+    },
+    "L08_s42_i3": {
+      "id": "L08_s42_i3",
+      "role": "intro_item",
+      "slideIdx": 42,
+      "spoken": "These are red things,",
+      "displayText": "These are red things,",
+      "style": "Crisp, rhythmic pacing.",
+      "actingNotes": "17:38 — Maya points with her index finger toward red shoes, chilies, purse, boxing gloves, and tomatoes."
+    },
+    "L08_s42_i4": {
+      "id": "L08_s42_i4",
+      "role": "intro_item",
+      "slideIdx": 42,
+      "spoken": "and these are blue things,",
+      "displayText": "and these are blue things,",
+      "style": "Clear, steady rising link.",
+      "actingNotes": "17:41 — Maya points to a blue bow, backpack, bottle, gloves, credit card, and shoe."
+    },
+    "L08_s42_i5": {
+      "id": "L08_s42_i5",
+      "role": "intro_item",
+      "slideIdx": 42,
+      "spoken": "and these are black things.",
+      "displayText": "and these are black things.",
+      "style": "Even, satisfied landing.",
+      "actingNotes": "17:46 — Maya points to a black handbag, kettlebell, notebook, bow, pen, plate, and dress shoes."
+    },
+    "L08_s43_i0": {
+      "id": "L08_s43_i0",
+      "role": "intro_item",
+      "slideIdx": 43,
+      "spoken": "These are large things,",
+      "displayText": "These are large things,",
+      "style": "Wide, expressive emphasis on 'large'.",
+      "actingNotes": "17:54 — Maya opens both hands wide beside a jumbo jet, cruise ship, dump truck, and mansion."
+    },
+    "L08_s43_i1": {
+      "id": "L08_s43_i1",
+      "role": "intro_item",
+      "slideIdx": 43,
+      "spoken": "and these are small things.",
+      "displayText": "and these are small things.",
+      "style": "Light, delicate tone matching tiny objects.",
+      "actingNotes": "17:58 — Maya pinches two fingers tightly beside pushpins, paperclips, beans, earrings, and candies."
+    },
+    "L08_s43_i2": {
+      "id": "L08_s43_i2",
+      "role": "intro_item",
+      "slideIdx": 43,
+      "spoken": "Black food.",
+      "displayText": "Black food.",
+      "style": "Clear, intrigued, steady.",
+      "actingNotes": "18:05 — Overhead collage of blackberries, olives, black beans, raisins, and dark cookies."
+    },
+    "L08_s43_i3": {
+      "id": "L08_s43_i3",
+      "role": "intro_item",
+      "slideIdx": 43,
+      "spoken": "Blue food.",
+      "displayText": "Blue food.",
+      "style": "Bright, cheerful, slightly playful.",
+      "actingNotes": "18:10 — Collage of blueberries, plums, blue slushy drink, cake, and frosted cookies."
+    },
+    "L08_s43_i4": {
+      "id": "L08_s43_i4",
+      "role": "intro_item",
+      "slideIdx": 43,
+      "spoken": "Red food.",
+      "displayText": "Red food.",
+      "style": "Vivid, crisp, upbeat.",
+      "actingNotes": "18:15 — Collage of cherries, chilies, grapes, raspberries, red potatoes, bell pepper, and a popsicle."
+    },
+    "L08_s44_i0": {
+      "id": "L08_s44_i0",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "This woman has red clothes. <short pause> This woman has red clothes.",
+      "displayText": "This woman has red clothes. This woman has red clothes.",
+      "style": "Warm, observant tone.",
+      "actingNotes": "18:19 — A woman in a traditional bright red folk dress and headscarf laces her shoes on grass."
+    },
+    "L08_s44_i1": {
+      "id": "L08_s44_i1",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "This girl has red and black clothes.",
+      "displayText": "This girl has red and black clothes.",
+      "style": "Confident, crisp, modern cadence.",
+      "actingNotes": "18:27 — A smiling young woman in a red blazer and black dress walks down an office hallway."
+    },
+    "L08_s44_i2": {
+      "id": "L08_s44_i2",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "I have a blue boat. <short pause> I have a blue boat.",
+      "displayText": "I have a blue boat. I have a blue boat.",
+      "style": "Relaxed, carefree, happy vacation tone.",
+      "actingNotes": "18:33 — First-person view of bare feet resting on the bow of a bright blue boat cruising toward cliffs."
+    },
+    "L08_s44_i3": {
+      "id": "L08_s44_i3",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "Hmm. <short pause> I have an old blue car. <short pause> I have an old blue car.",
+      "displayText": "Hmm. I have an old blue car. I have an old blue car.",
+      "style": "Humorous, slightly exasperated 'hmm' followed by wry acceptance.",
+      "actingNotes": "18:42 — A man stands beside the raised hood of a broken-down dark blue sedan, scratching his head."
+    },
+    "L08_s44_i4": {
+      "id": "L08_s44_i4",
+      "role": "intro_item",
+      "slideIdx": 44,
+      "spoken": "A red cup of coffee.",
+      "displayText": "A red cup of coffee.",
+      "style": "Smooth, cozy, grounded delivery.",
+      "actingNotes": "18:50 — Overhead shot of dark black coffee in a bright red cup and saucer on black wood."
+    },
+    "L08_s45_i0": {
+      "id": "L08_s45_i0",
+      "role": "intro_item",
+      "slideIdx": 45,
+      "spoken": "Two small red fish. <short pause> We're small <short pause> and red.",
+      "displayText": "Two small red fish. We're small and red.",
+      "style": "Clear narration first, then shifting into a cute, bubbly high-pitched character voice for the fish.",
+      "actingNotes": "18:55 — Two little orange-red goldfish swim together; the speech bubble splits playfully across 18:59–19:03."
+    },
+    "L08_s45_i1": {
+      "id": "L08_s45_i1",
+      "role": "intro_item",
+      "slideIdx": 45,
+      "spoken": "One blue star.",
+      "displayText": "One blue star.",
+      "style": "Soft, sparkly, gentle wonder.",
+      "actingNotes": "19:07 — A glowing little blue star floats across a dark night screen."
+    },
+    "L08_s45_i2": {
+      "id": "L08_s45_i2",
+      "role": "intro_item",
+      "slideIdx": 45,
+      "spoken": "I have red glasses! <short pause> I have red glasses! <short pause> I have red glasses, Mom! <giggle>",
+      "displayText": "I have red glasses! I have red glasses! I have red glasses, Mom!",
+      "style": "Proud, joyful, adorable little-kid excitement bursting into a sweet giggle at the end.",
+      "actingNotes": "19:20 — A young boy in a knit sweater beams proudly wearing bright red glasses and laughs joyfully at 19:27."
+    },
+    "L08_s45_i3": {
+      "id": "L08_s45_i3",
+      "role": "intro_item",
+      "slideIdx": 45,
+      "spoken": "Lily has two cups. <short pause> One is small, <short pause> and one is big and blue.",
+      "displayText": "Lily has two cups. One is small, and one is big and blue.",
+      "style": "Warm, cheerful storytelling voice.",
+      "actingNotes": "19:29 — The toddler marches across a field holding a tiny metal cup in one hand and a big blue sippy cup in the other."
+    },
+    "L08_s45_i4": {
+      "id": "L08_s45_i4",
+      "role": "intro_item",
+      "slideIdx": 45,
+      "spoken": "Lily has lots of big red cups. <short pause> Lily has lots of big red cups.",
+      "displayText": "Lily has lots of big red cups. Lily has lots of big red cups.",
+      "style": "Playful, amused delight matching the knocking over of the cup tower.",
+      "actingNotes": "19:48 — The toddler gleefully knocks down stacks of red plastic party cups on a tiled patio."
+    },
+    "L08_s45_i5": {
+      "id": "L08_s45_i5",
+      "role": "intro_item",
+      "slideIdx": 45,
+      "spoken": "Two planes. <short pause> This one is red, <short pause> and this one is blue.",
+      "displayText": "Two planes. This one is red, and this one is blue.",
+      "style": "Clear, soaring contrast pointing from one plane to the other.",
+      "actingNotes": "20:02 — Two small planes fly side by side in cloudy sky; arrows highlight the red one then the blue one."
+    },
+    "L08_s46_i0": {
+      "id": "L08_s46_i0",
+      "role": "intro_item",
+      "slideIdx": 46,
+      "spoken": "I'm a black cat.",
+      "displayText": "I'm a black cat.",
+      "style": "Friendly, slightly purring, animated cartoon cat voice.",
+      "actingNotes": "20:13 — An animated black cat blinks and smiles beside a round yellow door."
+    },
+    "L08_s46_i1": {
+      "id": "L08_s46_i1",
+      "role": "intro_item",
+      "slideIdx": 46,
+      "spoken": "I'm a blue fish. <short pause> Hi! <short pause> I'm a blue fish.",
+      "displayText": "I'm a blue fish. Hi! I'm a blue fish.",
+      "style": "Breezy, bubbly underwater character voice, brightening even more on 'Hi!'.",
+      "actingNotes": "20:18 — First an animated light-blue fish blows bubbles underwater, then at 20:25 a big-eyed blue fish greets the viewer."
+    },
+    "L08_s46_i2": {
+      "id": "L08_s46_i2",
+      "role": "intro_item",
+      "slideIdx": 46,
+      "spoken": "Hi! <short pause> I'm a red fish.",
+      "displayText": "Hi! I'm a red fish.",
+      "style": "Cheerful, bouncy, cute fish character voice.",
+      "actingNotes": "20:32 — A bright red animated fish wiggles its fins cheerfully against white."
+    },
+    "L08_s46_i3": {
+      "id": "L08_s46_i3",
+      "role": "intro_item",
+      "slideIdx": 46,
+      "spoken": "Hello! <short pause> I'm a red bird!",
+      "displayText": "Hello! I'm a red bird!",
+      "style": "Crisp, chirpy, enthusiastic greeting.",
+      "actingNotes": "20:41 — An animated red cardinal chirps from a green twig."
+    },
+    "L08_s46_i4": {
+      "id": "L08_s46_i4",
+      "role": "intro_item",
+      "slideIdx": 46,
+      "spoken": "Hi! <short pause> I'm a little black cat.",
+      "displayText": "Hi! I'm a little black cat.",
+      "style": "Sweet, tiny, high-pitched kitten voice.",
+      "actingNotes": "20:48 — A small animated black kitten sits looking up with a soft meow."
+    },
+    "L08_s47_i0": {
+      "id": "L08_s47_i0",
+      "role": "intro_item",
+      "slideIdx": 47,
+      "spoken": "I'm blue!",
+      "displayText": "I'm blue!",
+      "style": "Goofy, round, slightly sleepy monster voice.",
+      "actingNotes": "20:55 — A round fuzzy blue cartoon monster yawns and announces its color."
+    },
+    "L08_s47_i1": {
+      "id": "L08_s47_i1",
+      "role": "intro_item",
+      "slideIdx": 47,
+      "spoken": "I'm red!",
+      "displayText": "I'm red!",
+      "style": "Gruff, silly, playful monster voice.",
+      "actingNotes": "21:00 — A spiky-eared red cartoon monster grins showing sharp teeth."
+    },
+    "L08_s47_i2": {
+      "id": "L08_s47_i2",
+      "role": "intro_item",
+      "slideIdx": 47,
+      "spoken": "I'm a blue, <short pause> red <short pause> and black bird.",
+      "displayText": "I'm a blue, red and black bird.",
+      "style": "Quirky, proud, slightly comical turkey character voice.",
+      "actingNotes": "21:06 — An animated turkey with a blue face, red neck, and black feathers gobbles cheerfully."
+    },
+    "L08_s47_i3": {
+      "id": "L08_s47_i3",
+      "role": "intro_item",
+      "slideIdx": 47,
+      "spoken": "<sigh> I'm old! <short pause> I'm old!",
+      "displayText": "I'm old! I'm old!",
+      "style": "Dramatic, wistful sigh, touching the face with gentle comic sadness.",
+      "actingNotes": "21:13 — An older woman inspects lines around her eyes in a small round mirror."
+    },
+    "L08_s47_i4": {
+      "id": "L08_s47_i4",
+      "role": "intro_item",
+      "slideIdx": 47,
+      "spoken": "I'm NOT old! <short pause> I'm not old! <giggle>",
+      "displayText": "I'm not old! I'm not old!",
+      "style": "High, joyful, triumphant baby-voice contrast bursting into delight on 'not'.",
+      "actingNotes": "21:19 — A smiling baby gazes at its own reflection in a tablet mirror."
+    },
+    "L08_s48_i0": {
+      "id": "L08_s48_i0",
+      "role": "intro_item",
+      "slideIdx": 48,
+      "spoken": "This book is called Little Women, <short pause> by Louisa May Alcott. <short pause> This book is called Little Women.",
+      "displayText": "This book is called Little Women, by Louisa May Alcott. This book is called Little Women.",
+      "style": "Warm, literary enthusiasm stressing the book title clearly.",
+      "actingNotes": "21:26 — Maya points warmly at the green classic cover of Little Women."
+    },
+    "L08_s48_i1": {
+      "id": "L08_s48_i1",
+      "role": "intro_item",
+      "slideIdx": 48,
+      "spoken": "This book is called Little Men, <short pause> by Louisa May Alcott. <short pause> Little Men. <short pause> This book is called Little Men.",
+      "displayText": "This book is called Little Men, by Louisa May Alcott. Little Men. This book is called Little Men.",
+      "style": "Matching bright enthusiasm highlighting the companion title 'Little Men'.",
+      "actingNotes": "21:42 — Maya gestures toward the vintage navy cover of Little Men beside her."
+    },
+    "L08_s48_i2": {
+      "id": "L08_s48_i2",
+      "role": "intro_item",
+      "slideIdx": 48,
+      "spoken": "This is an old movie, <short pause> and this is a new movie.",
+      "displayText": "This is an old movie, and this is a new movie.",
+      "style": "Clear, engaging cinema contrast across the classic and remake posters.",
+      "actingNotes": "21:56 — Movie theater background displays the 1994 Little Women poster followed by the 2019 poster, then 1933/2005 King Kong and 1989/2023 Little Mermaid."
+    },
+    "L08_s49_i0": {
+      "id": "L08_s49_i0",
+      "role": "intro_item",
+      "slideIdx": 49,
+      "spoken": "This book is called Animal Babies. <short pause> This book is for little kids. <short pause> Animal babies.",
+      "displayText": "This book is called Animal Babies. This book is for little kids. Animal babies.",
+      "style": "Playful, cheerful picture-book energy.",
+      "actingNotes": "22:48 — Maya holds up a sound-button Animal Babies board book and presses the elephant button at 23:01."
+    },
+    "L08_s49_i1": {
+      "id": "L08_s49_i1",
+      "role": "intro_item",
+      "slideIdx": 49,
+      "spoken": "These are fish eggs,",
+      "displayText": "These are fish eggs,",
+      "style": "Gentle, curious pointing tone.",
+      "actingNotes": "23:22 — Maya points to tiny dots of fish eggs on the illustrated pop-up wheel."
+    },
+    "L08_s49_i2": {
+      "id": "L08_s49_i2",
+      "role": "intro_item",
+      "slideIdx": 49,
+      "spoken": "and these are baby fish.",
+      "displayText": "and these are baby fish.",
+      "style": "Warm, tender wonder as she points to the tiny swimming fry.",
+      "actingNotes": "23:25 — Maya traces her finger around the cluster of tiny baby koi."
+    },
+    "L08_s49_i3": {
+      "id": "L08_s49_i3",
+      "role": "intro_item",
+      "slideIdx": 49,
+      "spoken": "And these are big fish. <short pause> Big fish, <short pause> baby fish.",
+      "displayText": "And these are big fish. Big fish, baby fish.",
+      "style": "Delighted surprise as the wheel turns to reveal giant adult koi, followed by a crisp size comparison.",
+      "actingNotes": "23:29 — Maya spins the cardboard tab so large colorful koi appear, then turns it back to the tiny baby fish at 23:35."
+    },
+    "L08_s50_q0": {
+      "id": "L08_s50_q0",
+      "role": "quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where's the red bird?",
+      "displayText": "Where's the red bird?",
+      "style": "Warm, inquisitive rising inflection inviting the learner to search and point.",
+      "actingNotes": "23:40 — Styled after Maya's playful searching prompts when asking learners to spot an item on the grid."
+    },
+    "L08_s50_ok0": {
+      "id": "L08_s50_ok0",
+      "role": "quiz_hit",
+      "slideIdx": 50,
+      "spoken": "HERE'S the red bird! <short pause> Good job!",
+      "displayText": "Here's the red bird! Good job!",
+      "style": "Bright, encouraging celebration with warm praise.",
+      "actingNotes": "23:40 — Delivered with Maya's warm, approving smile and quick celebratory nod."
+    },
+    "L08_s50_tap0": {
+      "id": "L08_s50_tap0",
+      "role": "quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's the red bird.",
+      "displayText": "That's the red bird.",
+      "style": "Calm, gentle, matter-of-fact confirmation.",
+      "actingNotes": "23:40 — Clear, friendly feedback naming the tapped picture cleanly."
+    },
+    "L08_s50_i0": {
+      "id": "L08_s50_i0",
+      "role": "intro_item",
+      "slideIdx": 50,
+      "spoken": "red bird",
+      "displayText": "red bird",
+      "style": "Crisp, clear label pronunciation.",
+      "actingNotes": "13:59 — Mirrors Maya's clean vocabulary naming rhythm."
+    },
+    "L08_s50_q1": {
+      "id": "L08_s50_q1",
+      "role": "quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where's the blue bird?",
+      "displayText": "Where's the blue bird?",
+      "style": "Curious, encouraging rising inflection.",
+      "actingNotes": "23:40 — Playful search prompt inviting the learner to tap the blue bird."
+    },
+    "L08_s50_ok1": {
+      "id": "L08_s50_ok1",
+      "role": "quiz_hit",
+      "slideIdx": 50,
+      "spoken": "HERE'S the blue bird! <short pause> Good job!",
+      "displayText": "Here's the blue bird! Good job!",
+      "style": "Cheerful, affirming praise with upward warmth.",
+      "actingNotes": "23:40 — Bright celebratory response matching Maya's upbeat classroom reinforcement."
+    },
+    "L08_s50_tap1": {
+      "id": "L08_s50_tap1",
+      "role": "quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's the blue bird.",
+      "displayText": "That's the blue bird.",
+      "style": "Gentle, steady naming tone.",
+      "actingNotes": "23:40 — Calm clarification naming the selected tile."
+    },
+    "L08_s50_i1": {
+      "id": "L08_s50_i1",
+      "role": "intro_item",
+      "slideIdx": 50,
+      "spoken": "blue bird",
+      "displayText": "blue bird",
+      "style": "Clean, bright two-word label.",
+      "actingNotes": "12:12 — Crisp articulation like Maya's blue-bird demonstration."
+    },
+    "L08_s50_q2": {
+      "id": "L08_s50_q2",
+      "role": "quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where's the black cat?",
+      "displayText": "Where's the black cat?",
+      "style": "Playful, slightly mysterious rising question.",
+      "actingNotes": "23:40 — Engaging search prompt nudging the learner to look across the grid."
+    },
+    "L08_s50_ok2": {
+      "id": "L08_s50_ok2",
+      "role": "quiz_hit",
+      "slideIdx": 50,
+      "spoken": "HERE'S the black cat! <short pause> Good job!",
+      "displayText": "Here's the black cat! Good job!",
+      "style": "Warm, enthusiastic reward tone.",
+      "actingNotes": "23:40 — Joyful confirmation with a bright smile in the voice."
+    },
+    "L08_s50_tap2": {
+      "id": "L08_s50_tap2",
+      "role": "quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's the black cat.",
+      "displayText": "That's the black cat.",
+      "style": "Clear, reassuring label voice.",
+      "actingNotes": "23:40 — Friendly corrective tap cue."
+    },
+    "L08_s50_i2": {
+      "id": "L08_s50_i2",
+      "role": "intro_item",
+      "slideIdx": 50,
+      "spoken": "black cat",
+      "displayText": "black cat",
+      "style": "Crisp, gentle vocabulary model.",
+      "actingNotes": "14:44 — Matches the calm tone used for the green-eyed black cat."
+    },
+    "L08_s50_q3": {
+      "id": "L08_s50_q3",
+      "role": "quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where's the old car?",
+      "displayText": "Where's the old car?",
+      "style": "Curious, upbeat rising prompt.",
+      "actingNotes": "23:40 — Inviting question focusing attention on 'old'."
+    },
+    "L08_s50_ok3": {
+      "id": "L08_s50_ok3",
+      "role": "quiz_hit",
+      "slideIdx": 50,
+      "spoken": "HERE'S the old car! <short pause> Good job!",
+      "displayText": "Here's the old car! Good job!",
+      "style": "Encouraging, pleased confirmation.",
+      "actingNotes": "23:40 — Bright praise reinforcing the age contrast."
+    },
+    "L08_s50_tap3": {
+      "id": "L08_s50_tap3",
+      "role": "quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's the old car.",
+      "displayText": "That's the old car.",
+      "style": "Even, calm identifier.",
+      "actingNotes": "23:40 — Gentle, clear naming of the tapped tile."
+    },
+    "L08_s50_i3": {
+      "id": "L08_s50_i3",
+      "role": "intro_item",
+      "slideIdx": 50,
+      "spoken": "old car",
+      "displayText": "old car",
+      "style": "Clear, measured vocabulary label.",
+      "actingNotes": "08:08 — Steady pronunciation matching the cobblestone vintage car clip."
+    },
+    "L08_s50_q4": {
+      "id": "L08_s50_q4",
+      "role": "quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where's the new car?",
+      "displayText": "Where's the new car?",
+      "style": "Bright, brisk rising question.",
+      "actingNotes": "23:40 — Crisp search prompt contrasting with the old car."
+    },
+    "L08_s50_ok4": {
+      "id": "L08_s50_ok4",
+      "role": "quiz_hit",
+      "slideIdx": 50,
+      "spoken": "HERE'S the new car! <short pause> Good job!",
+      "displayText": "Here's the new car! Good job!",
+      "style": "Lively, upbeat praise.",
+      "actingNotes": "23:40 — Enthusiastic confirmation celebrating the right tap."
+    },
+    "L08_s50_tap4": {
+      "id": "L08_s50_tap4",
+      "role": "quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's the new car.",
+      "displayText": "That's the new car.",
+      "style": "Smooth, clear naming tone.",
+      "actingNotes": "23:40 — Calm feedback identifying the new car."
+    },
+    "L08_s50_i4": {
+      "id": "L08_s50_i4",
+      "role": "intro_item",
+      "slideIdx": 50,
+      "spoken": "new car",
+      "displayText": "new car",
+      "style": "Fresh, snappy label.",
+      "actingNotes": "08:14 — Sleek, upbeat pronunciation."
+    },
+    "L08_s50_q5": {
+      "id": "L08_s50_q5",
+      "role": "quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where's the big animal?",
+      "displayText": "Where's the big animal?",
+      "style": "Open, slightly expansive rising question.",
+      "actingNotes": "23:40 — Prompt encouraging learners to spot size contrast."
+    },
+    "L08_s50_ok5": {
+      "id": "L08_s50_ok5",
+      "role": "quiz_hit",
+      "slideIdx": 50,
+      "spoken": "HERE'S the big animal! <short pause> Good job!",
+      "displayText": "Here's the big animal! Good job!",
+      "style": "Warm, happy reinforcement.",
+      "actingNotes": "23:40 — Celebratory response with generous warmth."
+    },
+    "L08_s50_tap5": {
+      "id": "L08_s50_tap5",
+      "role": "quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's the big animal.",
+      "displayText": "That's the big animal.",
+      "style": "Steady, grounded confirmation.",
+      "actingNotes": "23:40 — Clear identification when tapped."
+    },
+    "L08_s50_i5": {
+      "id": "L08_s50_i5",
+      "role": "intro_item",
+      "slideIdx": 50,
+      "spoken": "big animal",
+      "displayText": "big animal",
+      "style": "Full, clear pronunciation.",
+      "actingNotes": "16:55 — Matches Maya's wide-arm 'big animals' energy."
+    },
+    "L08_s50_q6": {
+      "id": "L08_s50_q6",
+      "role": "quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where's the small animal?",
+      "displayText": "Where's the small animal?",
+      "style": "Light, curious rising question.",
+      "actingNotes": "23:40 — Playful prompt focusing on 'small'."
+    },
+    "L08_s50_ok6": {
+      "id": "L08_s50_ok6",
+      "role": "quiz_hit",
+      "slideIdx": 50,
+      "spoken": "HERE'S the small animal! <short pause> Good job!",
+      "displayText": "Here's the small animal! Good job!",
+      "style": "Bright, pleased affirmation.",
+      "actingNotes": "23:40 — Upbeat praise celebrating accuracy."
+    },
+    "L08_s50_tap6": {
+      "id": "L08_s50_tap6",
+      "role": "quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's the small animal.",
+      "displayText": "That's the small animal.",
+      "style": "Light, clear naming tone.",
+      "actingNotes": "23:40 — Gentle feedback naming the small animal."
+    },
+    "L08_s50_i6": {
+      "id": "L08_s50_i6",
+      "role": "intro_item",
+      "slideIdx": 50,
+      "spoken": "small animal",
+      "displayText": "small animal",
+      "style": "Neat, delicate pronunciation.",
+      "actingNotes": "17:04 — Matches Maya's finger-pinch gesture."
+    },
+    "L08_s50_q7": {
+      "id": "L08_s50_q7",
+      "role": "quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where's the little old red airplane?",
+      "displayText": "Where's the little old red airplane?",
+      "style": "Playful, clearly paced rising question giving room to process all three adjectives.",
+      "actingNotes": "23:40 — Crisp, smiling inquiry highlighting the multi-adjective phrase."
+    },
+    "L08_s50_ok7": {
+      "id": "L08_s50_ok7",
+      "role": "quiz_hit",
+      "slideIdx": 50,
+      "spoken": "HERE'S the little old red airplane! <short pause> Good job!",
+      "displayText": "Here's the little old red airplane! Good job!",
+      "style": "Proud, joyful celebration for matching the longest phrase.",
+      "actingNotes": "23:40 — Warm, extra-pleased praise."
+    },
+    "L08_s50_tap7": {
+      "id": "L08_s50_tap7",
+      "role": "quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's the little old red airplane.",
+      "displayText": "That's the little old red airplane.",
+      "style": "Smooth, clear, unhurried confirmation.",
+      "actingNotes": "23:40 — Friendly identification of the airplane tile."
+    },
+    "L08_s50_i7": {
+      "id": "L08_s50_i7",
+      "role": "intro_item",
+      "slideIdx": 50,
+      "spoken": "little old red airplane",
+      "displayText": "little old red airplane",
+      "style": "Clean, rhythmic four-word model.",
+      "actingNotes": "15:08 — Echoes the stacked adjective pacing from the biplane scene."
+    },
+    "L08_s50_q8": {
+      "id": "L08_s50_q8",
+      "role": "quiz_prompt",
+      "slideIdx": 50,
+      "spoken": "Where's the blue houseboat?",
+      "displayText": "Where's the blue houseboat?",
+      "style": "Inquisitive, bright rising question.",
+      "actingNotes": "23:40 — Inviting prompt checking comprehension of the compound noun."
+    },
+    "L08_s50_ok8": {
+      "id": "L08_s50_ok8",
+      "role": "quiz_hit",
+      "slideIdx": 50,
+      "spoken": "HERE'S the blue houseboat! <short pause> Good job!",
+      "displayText": "Here's the blue houseboat! Good job!",
+      "style": "Cheerful, warm approval.",
+      "actingNotes": "23:40 — Bright confirmation matching Maya's supportive style."
+    },
+    "L08_s50_tap8": {
+      "id": "L08_s50_tap8",
+      "role": "quiz_tap",
+      "slideIdx": 50,
+      "spoken": "That's the blue houseboat.",
+      "displayText": "That's the blue houseboat.",
+      "style": "Clear, calm identification.",
+      "actingNotes": "23:40 — Even, helpful naming cue."
+    },
+    "L08_s50_i8": {
+      "id": "L08_s50_i8",
+      "role": "intro_item",
+      "slideIdx": 50,
+      "spoken": "blue houseboat",
+      "displayText": "blue houseboat",
+      "style": "Smooth, bright two-word label.",
+      "actingNotes": "14:05 — Matches the calm lake houseboat tone."
+    },
+    "L08_s51_intro": {
+      "id": "L08_s51_intro",
+      "role": "review_intro",
+      "slideIdx": 51,
+      "spoken": "Eight. <short pause> Big, large. <short pause> Small, little. <short pause> Old. <short pause> New. <short pause> An egg. <short pause> Red, blue, black. <short pause> A little old red airplane. <short pause> This car is blue. <short pause> These cars are blue. <short pause> Bye-bye!",
+      "displayText": "Eight. Big, large. Small, little. Old. New. An egg. Red, blue, black. A little old red airplane. This car is blue. These cars are blue. Bye-bye!",
+      "style": "Upbeat, proud summary rhythm stepping cleanly through every lesson milestone before a warm, smiling farewell wave.",
+      "actingNotes": "25:50 — Maya beams toward the camera, summarizes the lesson's key contrasts brightly, and waves goodbye with a cheerful 'Bye-bye!' at 25:51."
+    },
+    "L08_s51_i0": {
+      "id": "L08_s51_i0",
+      "role": "review_item",
+      "slideIdx": 51,
+      "spoken": "eight",
+      "displayText": "eight",
+      "style": "Crisp, clear single-word review.",
+      "actingNotes": "00:15 — Matches Maya's bright final 'eight' while holding eight fingers up."
+    },
+    "L08_s51_q0": {
+      "id": "L08_s51_q0",
       "role": "review_quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Find: SMALL!",
-      "displayText": "Find: small!",
-      "style": "Playful, inviting prompt.",
-      "actingNotes": "17:06 — Maya gestures to the screen."
+      "slideIdx": 51,
+      "spoken": "Where's the eight?",
+      "displayText": "Where's the eight?",
+      "style": "Light, brisk rising question.",
+      "actingNotes": "25:50 — Quick, playful review prompt."
     },
-    "L08_s6_ok1": {
-      "id": "L08_s6_ok1",
+    "L08_s51_ok0": {
+      "id": "L08_s51_ok0",
       "role": "review_quiz_hit",
-      "slideIdx": 6,
-      "spoken": "HERE! <short pause> SMALL! <short pause> Good job!",
-      "displayText": "HERE! Small! Good job!",
-      "style": "Warm, encouraging praise.",
-      "actingNotes": "17:07 — Maya beams approval."
+      "slideIdx": 51,
+      "spoken": "HERE'S the eight! <short pause> Good job!",
+      "displayText": "Here's the eight! Good job!",
+      "style": "Bright, encouraging praise.",
+      "actingNotes": "25:50 — Warm celebratory tap response."
     },
-    "L08_s6_tap1": {
-      "id": "L08_s6_tap1",
+    "L08_s51_tap0": {
+      "id": "L08_s51_tap0",
       "role": "review_quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That is SMALL.",
-      "displayText": "That is small.",
-      "style": "Clear instructional statement.",
-      "actingNotes": "17:08 — Maya touches the tile."
+      "slideIdx": 51,
+      "spoken": "That's the eight.",
+      "displayText": "That's the eight.",
+      "style": "Clear, calm confirmation.",
+      "actingNotes": "25:50 — Friendly identification."
     },
-    "L08_s6_i2": {
-      "id": "L08_s6_i2",
+    "L08_s51_i1": {
+      "id": "L08_s51_i1",
       "role": "review_item",
-      "slideIdx": 6,
+      "slideIdx": 51,
+      "spoken": "big or large",
+      "displayText": "big or large",
+      "style": "Open, expressive synonym pair.",
+      "actingNotes": "00:32 — Mirrors Maya's wide-arm tree gesture."
+    },
+    "L08_s51_q1": {
+      "id": "L08_s51_q1",
+      "role": "review_quiz_prompt",
+      "slideIdx": 51,
+      "spoken": "Find big!",
+      "displayText": "Find big!",
+      "style": "Snappy, motivating game prompt.",
+      "actingNotes": "25:50 — Energetic cue encouraging quick recognition."
+    },
+    "L08_s51_ok1": {
+      "id": "L08_s51_ok1",
+      "role": "review_quiz_hit",
+      "slideIdx": 51,
+      "spoken": "YES! <short pause> Big! <short pause> Good job!",
+      "displayText": "Yes! Big! Good job!",
+      "style": "Excited, affirming burst of praise.",
+      "actingNotes": "25:50 — Upbeat reward cue."
+    },
+    "L08_s51_tap1": {
+      "id": "L08_s51_tap1",
+      "role": "review_quiz_tap",
+      "slideIdx": 51,
+      "spoken": "Not that one.",
+      "displayText": "Not that one.",
+      "style": "Gentle, playful, encouraging redirect without any harshness.",
+      "actingNotes": "25:50 — Soft, smiling redirect inviting another try."
+    },
+    "L08_s51_i2": {
+      "id": "L08_s51_i2",
+      "role": "review_item",
+      "slideIdx": 51,
+      "spoken": "small or little",
+      "displayText": "small or little",
+      "style": "Light, crisp synonym pair.",
+      "actingNotes": "00:42 — Mirrors Maya's pinched-finger gesture."
+    },
+    "L08_s51_q2": {
+      "id": "L08_s51_q2",
+      "role": "review_quiz_prompt",
+      "slideIdx": 51,
+      "spoken": "Find small!",
+      "displayText": "Find small!",
+      "style": "Lively, playful prompt.",
+      "actingNotes": "25:50 — Crisp game challenge."
+    },
+    "L08_s51_ok2": {
+      "id": "L08_s51_ok2",
+      "role": "review_quiz_hit",
+      "slideIdx": 51,
+      "spoken": "YES! <short pause> Small! <short pause> Good job!",
+      "displayText": "Yes! Small! Good job!",
+      "style": "Cheerful, buoyant praise.",
+      "actingNotes": "25:50 — Bright affirmative chime in the voice."
+    },
+    "L08_s51_tap2": {
+      "id": "L08_s51_tap2",
+      "role": "review_quiz_tap",
+      "slideIdx": 51,
+      "spoken": "Not that one.",
+      "displayText": "Not that one.",
+      "style": "Kind, warm, lightly amused redirect.",
+      "actingNotes": "25:50 — Gentle nudge to keep looking."
+    },
+    "L08_s51_i3": {
+      "id": "L08_s51_i3",
+      "role": "review_item",
+      "slideIdx": 51,
       "spoken": "old",
       "displayText": "old",
-      "style": "Thoughtful, measured tone.",
-      "actingNotes": "17:15 — Maya gestures sideways."
+      "style": "Clear, slightly deeper vowel.",
+      "actingNotes": "06:39 — Mirrors Maya's slower 'old' delivery."
     },
-    "L08_s6_q2": {
-      "id": "L08_s6_q2",
+    "L08_s51_q3": {
+      "id": "L08_s51_q3",
       "role": "review_quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Find: OLD!",
-      "displayText": "Find: old!",
-      "style": "Curious query voice.",
-      "actingNotes": "17:16 — Maya tilts head toward option."
+      "slideIdx": 51,
+      "spoken": "Find old!",
+      "displayText": "Find old!",
+      "style": "Brisk, inviting challenge.",
+      "actingNotes": "25:50 — Quick review prompt."
     },
-    "L08_s6_ok2": {
-      "id": "L08_s6_ok2",
+    "L08_s51_ok3": {
+      "id": "L08_s51_ok3",
       "role": "review_quiz_hit",
-      "slideIdx": 6,
-      "spoken": "HERE! <short pause> OLD! <short pause> Good job!",
-      "displayText": "HERE! Old! Good job!",
-      "style": "Enthusiastic confirmation.",
-      "actingNotes": "17:17 — Maya claps lightly."
+      "slideIdx": 51,
+      "spoken": "YES! <short pause> Old! <short pause> Good job!",
+      "displayText": "Yes! Old! Good job!",
+      "style": "Warm, enthusiastic praise.",
+      "actingNotes": "25:50 — Pleased, affirming confirmation."
     },
-    "L08_s6_tap2": {
-      "id": "L08_s6_tap2",
+    "L08_s51_tap3": {
+      "id": "L08_s51_tap3",
       "role": "review_quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That is OLD.",
-      "displayText": "That is old.",
-      "style": "Clear, affirming statement.",
-      "actingNotes": "17:18 — Maya points to selection."
+      "slideIdx": 51,
+      "spoken": "Not that one.",
+      "displayText": "Not that one.",
+      "style": "Soft, patient, smiling redirect.",
+      "actingNotes": "25:50 — Encouraging gentle correction."
     },
-    "L08_s6_i3": {
-      "id": "L08_s6_i3",
+    "L08_s51_i4": {
+      "id": "L08_s51_i4",
       "role": "review_item",
-      "slideIdx": 6,
+      "slideIdx": 51,
       "spoken": "new",
       "displayText": "new",
-      "style": "Bright and snappy.",
-      "actingNotes": "17:20 — Maya smiles brightly."
+      "style": "Crisp, bright, fresh upward tone.",
+      "actingNotes": "06:41 — Matches Maya's bright 'new' contrast."
     },
-    "L08_s6_q3": {
-      "id": "L08_s6_q3",
+    "L08_s51_q4": {
+      "id": "L08_s51_q4",
       "role": "review_quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Find: NEW!",
-      "displayText": "Find: new!",
-      "style": "Energetic prompt tone.",
-      "actingNotes": "17:21 — Maya gestures briskly."
+      "slideIdx": 51,
+      "spoken": "Find new!",
+      "displayText": "Find new!",
+      "style": "Upbeat, energetic prompt.",
+      "actingNotes": "25:50 — Crisp game prompt."
     },
-    "L08_s6_ok3": {
-      "id": "L08_s6_ok3",
+    "L08_s51_ok4": {
+      "id": "L08_s51_ok4",
       "role": "review_quiz_hit",
-      "slideIdx": 6,
-      "spoken": "HERE! <short pause> NEW! <short pause> Good job!",
-      "displayText": "HERE! New! Good job!",
-      "style": "Joyful praise.",
-      "actingNotes": "17:22 — Maya gives a thumbs-up."
+      "slideIdx": 51,
+      "spoken": "YES! <short pause> New! <short pause> Good job!",
+      "displayText": "Yes! New! Good job!",
+      "style": "Bright, joyful praise.",
+      "actingNotes": "25:50 — Enthusiastic positive reinforcement."
     },
-    "L08_s6_tap3": {
-      "id": "L08_s6_tap3",
+    "L08_s51_tap4": {
+      "id": "L08_s51_tap4",
       "role": "review_quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That is NEW.",
-      "displayText": "That is new.",
-      "style": "Clear affirmation.",
-      "actingNotes": "17:23 — Maya nods."
+      "slideIdx": 51,
+      "spoken": "Not that one.",
+      "displayText": "Not that one.",
+      "style": "Light, friendly redirect.",
+      "actingNotes": "25:50 — Calm, supportive nudge."
     },
-    "L08_s6_i4": {
-      "id": "L08_s6_i4",
+    "L08_s51_i5": {
+      "id": "L08_s51_i5",
       "role": "review_item",
-      "slideIdx": 6,
+      "slideIdx": 51,
+      "spoken": "an egg",
+      "displayText": "an egg",
+      "style": "Smooth liaison linking 'n' onto 'egg'.",
+      "actingNotes": "08:34 — Mirrors Maya's emphatic 'an egg' model."
+    },
+    "L08_s51_q5": {
+      "id": "L08_s51_q5",
+      "role": "review_quiz_prompt",
+      "slideIdx": 51,
+      "spoken": "Where's the egg?",
+      "displayText": "Where's the egg?",
+      "style": "Curious, bright rising question.",
+      "actingNotes": "25:50 — Clean, natural search prompt."
+    },
+    "L08_s51_ok5": {
+      "id": "L08_s51_ok5",
+      "role": "review_quiz_hit",
+      "slideIdx": 51,
+      "spoken": "HERE'S the egg! <short pause> Good job!",
+      "displayText": "Here's the egg! Good job!",
+      "style": "Happy, affirming praise.",
+      "actingNotes": "25:50 — Cheerful reward cue."
+    },
+    "L08_s51_tap5": {
+      "id": "L08_s51_tap5",
+      "role": "review_quiz_tap",
+      "slideIdx": 51,
+      "spoken": "That's an egg.",
+      "displayText": "That's an egg.",
+      "style": "Clear, natural confirmation reinforcing 'an'.",
+      "actingNotes": "25:50 — Smooth identification modeling the vowel article."
+    },
+    "L08_s51_i6": {
+      "id": "L08_s51_i6",
+      "role": "review_item",
+      "slideIdx": 51,
       "spoken": "red",
       "displayText": "red",
-      "style": "Vibrant and clear.",
-      "actingNotes": "17:25 — Maya displays an open palm."
+      "style": "Vivid, crisp, clear.",
+      "actingNotes": "10:45 — Matches Maya's bright red circle prompt."
     },
-    "L08_s6_q4": {
-      "id": "L08_s6_q4",
+    "L08_s51_q6": {
+      "id": "L08_s51_q6",
       "role": "review_quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Where is the RED?",
-      "displayText": "Where is the red?",
-      "style": "Inquisitive prompt.",
-      "actingNotes": "17:26 — Maya tilts head inquiringly."
+      "slideIdx": 51,
+      "spoken": "Where's the red?",
+      "displayText": "Where's the red?",
+      "style": "Inquisitive, upbeat rising prompt.",
+      "actingNotes": "25:50 — Simple color search cue."
     },
-    "L08_s6_ok4": {
-      "id": "L08_s6_ok4",
+    "L08_s51_ok6": {
+      "id": "L08_s51_ok6",
       "role": "review_quiz_hit",
-      "slideIdx": 6,
-      "spoken": "HERE! <short pause> RED! <short pause> Good job!",
-      "displayText": "HERE! Red! Good job!",
-      "style": "Enthusiastic confirmation.",
-      "actingNotes": "17:27 — Maya smiles broadly."
+      "slideIdx": 51,
+      "spoken": "HERE'S the red! <short pause> Good job!",
+      "displayText": "Here's the red! Good job!",
+      "style": "Bright, warm praise.",
+      "actingNotes": "25:50 — Celebratory confirmation."
     },
-    "L08_s6_tap4": {
-      "id": "L08_s6_tap4",
+    "L08_s51_tap6": {
+      "id": "L08_s51_tap6",
       "role": "review_quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That is RED.",
-      "displayText": "That is red.",
-      "style": "Clear instruction.",
-      "actingNotes": "17:28 — Maya points to the red tile."
+      "slideIdx": 51,
+      "spoken": "That's the red.",
+      "displayText": "That's the red.",
+      "style": "Calm, clear identification.",
+      "actingNotes": "25:50 — Gentle naming cue."
     },
-    "L08_s6_i5": {
-      "id": "L08_s6_i5",
+    "L08_s51_i7": {
+      "id": "L08_s51_i7",
       "role": "review_item",
-      "slideIdx": 6,
+      "slideIdx": 51,
       "spoken": "blue",
       "displayText": "blue",
-      "style": "Smooth, gentle voice.",
-      "actingNotes": "17:30 — Maya gestures outward."
+      "style": "Smooth, clear, bright.",
+      "actingNotes": "10:47 — Matches Maya's blue circle presentation."
     },
-    "L08_s6_q5": {
-      "id": "L08_s6_q5",
+    "L08_s51_q7": {
+      "id": "L08_s51_q7",
       "role": "review_quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Where is the BLUE?",
-      "displayText": "Where is the blue?",
-      "style": "Curious inquiry.",
-      "actingNotes": "17:31 — Maya looks toward screen."
+      "slideIdx": 51,
+      "spoken": "Where's the blue?",
+      "displayText": "Where's the blue?",
+      "style": "Curious, friendly rising question.",
+      "actingNotes": "25:50 — Clear color prompt."
     },
-    "L08_s6_ok5": {
-      "id": "L08_s6_ok5",
+    "L08_s51_ok7": {
+      "id": "L08_s51_ok7",
       "role": "review_quiz_hit",
-      "slideIdx": 6,
-      "spoken": "HERE! <short pause> BLUE! <short pause> Good job!",
-      "displayText": "HERE! Blue! Good job!",
-      "style": "Cheerful praise.",
-      "actingNotes": "17:32 — Maya claps once."
+      "slideIdx": 51,
+      "spoken": "HERE'S the blue! <short pause> Good job!",
+      "displayText": "Here's the blue! Good job!",
+      "style": "Upbeat, warm praise.",
+      "actingNotes": "25:50 — Joyful tap affirmation."
     },
-    "L08_s6_tap5": {
-      "id": "L08_s6_tap5",
+    "L08_s51_tap7": {
+      "id": "L08_s51_tap7",
       "role": "review_quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That is BLUE.",
-      "displayText": "That is blue.",
-      "style": "Clear affirmation.",
-      "actingNotes": "17:33 — Maya nods affirmatively."
+      "slideIdx": 51,
+      "spoken": "That's the blue.",
+      "displayText": "That's the blue.",
+      "style": "Steady, friendly naming tone.",
+      "actingNotes": "25:50 — Calm color identifier."
     },
-    "L08_s6_i6": {
-      "id": "L08_s6_i6",
+    "L08_s51_i8": {
+      "id": "L08_s51_i8",
       "role": "review_item",
-      "slideIdx": 6,
+      "slideIdx": 51,
       "spoken": "black",
       "displayText": "black",
-      "style": "Firm, clear pronunciation.",
-      "actingNotes": "17:35 — Maya maintains a confident posture."
+      "style": "Crisp, firm, clear.",
+      "actingNotes": "10:50 — Matches Maya's black circle model."
     },
-    "L08_s6_q6": {
-      "id": "L08_s6_q6",
+    "L08_s51_q8": {
+      "id": "L08_s51_q8",
       "role": "review_quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Where is the BLACK?",
-      "displayText": "Where is the black?",
-      "style": "Inquisitive prompt.",
-      "actingNotes": "17:36 — Maya gestures to the black items."
+      "slideIdx": 51,
+      "spoken": "Where's the black?",
+      "displayText": "Where's the black?",
+      "style": "Clear, inviting rising question.",
+      "actingNotes": "25:50 — Direct color prompt."
     },
-    "L08_s6_ok6": {
-      "id": "L08_s6_ok6",
+    "L08_s51_ok8": {
+      "id": "L08_s51_ok8",
       "role": "review_quiz_hit",
-      "slideIdx": 6,
-      "spoken": "HERE! <short pause> BLACK! <short pause> Good job!",
-      "displayText": "HERE! Black! Good job!",
-      "style": "Enthusiastic confirmation.",
-      "actingNotes": "17:37 — Maya smiles warmly."
+      "slideIdx": 51,
+      "spoken": "HERE'S the black! <short pause> Good job!",
+      "displayText": "Here's the black! Good job!",
+      "style": "Warm, cheerful confirmation.",
+      "actingNotes": "25:50 — Encouraging praise."
     },
-    "L08_s6_tap6": {
-      "id": "L08_s6_tap6",
+    "L08_s51_tap8": {
+      "id": "L08_s51_tap8",
       "role": "review_quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That is BLACK.",
-      "displayText": "That is black.",
-      "style": "Clear instruction.",
-      "actingNotes": "17:38 — Maya points to the screen."
+      "slideIdx": 51,
+      "spoken": "That's the black.",
+      "displayText": "That's the black.",
+      "style": "Clean, simple naming cue.",
+      "actingNotes": "25:50 — Clear identification."
     },
-    "L08_s6_i7": {
-      "id": "L08_s6_i7",
+    "L08_s51_i9": {
+      "id": "L08_s51_i9",
       "role": "review_item",
-      "slideIdx": 6,
-      "spoken": "is called, mermaid",
-      "displayText": "is called, mermaid",
-      "style": "Friendly, instructional tone.",
-      "actingNotes": "22:20 — Maya cups hands gently near mouth."
+      "slideIdx": 51,
+      "spoken": "a little old red airplane",
+      "displayText": "a little old red airplane",
+      "style": "Smooth, clear, proud multi-adjective phrase.",
+      "actingNotes": "15:08 — Mirrors the clear cadence over the red vintage biplane."
     },
-    "L08_s6_q7": {
-      "id": "L08_s6_q7",
+    "L08_s51_q9": {
+      "id": "L08_s51_q9",
       "role": "review_quiz_prompt",
-      "slideIdx": 6,
-      "spoken": "Where is the mermaid?",
-      "displayText": "Where is the mermaid?",
-      "style": "Playful prompt.",
-      "actingNotes": "22:21 — Maya gestures inquiringly."
+      "slideIdx": 51,
+      "spoken": "Where's the little old red airplane?",
+      "displayText": "Where's the little old red airplane?",
+      "style": "Playful, clearly articulated rising question.",
+      "actingNotes": "25:50 — Final review prompt giving learners a fun wrap-up target."
     },
-    "L08_s6_ok7": {
-      "id": "L08_s6_ok7",
+    "L08_s51_ok9": {
+      "id": "L08_s51_ok9",
       "role": "review_quiz_hit",
-      "slideIdx": 6,
-      "spoken": "HERE! <short pause> Mermaid! <short pause> Good job!",
-      "displayText": "HERE! Mermaid! Good job!",
-      "style": "Delighted confirmation.",
-      "actingNotes": "22:22 — Maya gives a bright smile and nod."
+      "slideIdx": 51,
+      "spoken": "HERE'S the little old red airplane! <short pause> Good job!",
+      "displayText": "Here's the little old red airplane! Good job!",
+      "style": "Bright, proud finale celebration.",
+      "actingNotes": "25:50 — Warm, celebratory finish to the review."
     },
-    "L08_s6_tap7": {
-      "id": "L08_s6_tap7",
+    "L08_s51_tap9": {
+      "id": "L08_s51_tap9",
       "role": "review_quiz_tap",
-      "slideIdx": 6,
-      "spoken": "That is the mermaid.",
-      "displayText": "That is the mermaid.",
-      "style": "Clear affirmation.",
-      "actingNotes": "22:23 — Maya points directly at the target."
+      "slideIdx": 51,
+      "spoken": "That's the little old red airplane.",
+      "displayText": "That's the little old red airplane.",
+      "style": "Clear, friendly final confirmation.",
+      "actingNotes": "25:50 — Calm identification of the airplane tile."
     }
   }
 }
