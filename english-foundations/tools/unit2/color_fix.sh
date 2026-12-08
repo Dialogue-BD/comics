@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# Lesson 10 colour fix (Dec 8): 15 photos whose colour didn't match the word (brown hen and egg for
+# Lesson 10 colour fix (Dec 8): 16 photos whose colour didn't match the word (brown hen and egg for
 # "white", red sneakers for "white shoes", a brown horse for "black horse", ...). 4 try free Wikimedia
-# photos first (white hen, white duck, black horse, bananas); the rest are Gemini Lite.
-# Estimate $0.55 to $0.75; hard stop MAX_USD (default $0.95).
+# photos first (white hen, white duck, black horse, bananas, an old black-and-white movie still); the rest are Gemini Lite.
+# Estimate $0.55 to $0.80; hard stop MAX_USD (default $1.00).
 #   bash english-foundations/tools/unit2/color_fix.sh
 set -uo pipefail
 cd "$(dirname "$0")/../.."
-MAX_USD="${MAX_USD:-0.95}"
+MAX_USD="${MAX_USD:-1.00}"
 V=/tmp/efz-venv
 [ -x "$V/bin/python" ] || { python3 -m venv "$V" && "$V/bin/pip" install -q -U google-genai pillow; } || exit 1
 KEY="$(/usr/bin/security find-generic-password -s gemini-api-key -w 2>/dev/null | tr -d '[:space:]')"
@@ -15,7 +15,7 @@ export GEMINI_API_KEY="$KEY"
 unset GOOGLE_API_KEY
 export GEMINI_RUN_ID="unit2_color_$(date +%Y%m%d_%H%M%S)"
 
-"$V/bin/python" tools/make_unit2_photos.py --only white_hen,white_duck,white_egg,white_shoes,bw_shoes,white_house_plain,black_horse,red_house_yellow_trees,lots_yellow_chairs,lots_white_chairs,old_yellow_chair,white_coffee_table,red_chair,white_cup,yellow_bananas --max-usd "$MAX_USD" || true
+"$V/bin/python" tools/make_unit2_photos.py --only white_hen,white_duck,white_egg,white_shoes,bw_shoes,white_house_plain,black_horse,red_house_yellow_trees,lots_yellow_chairs,lots_white_chairs,old_yellow_chair,white_coffee_table,red_chair,white_cup,yellow_bananas,old_bw_movie --max-usd "$MAX_USD" || true
 "$V/bin/python" tools/gemini_usage.py --since "$GEMINI_RUN_ID"
 node tools/build_standalone.mjs || echo "rebuild failed"
 node tools/validate_curriculum.mjs | tail -1

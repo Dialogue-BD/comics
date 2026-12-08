@@ -2726,7 +2726,7 @@
       beat: 'An old black-and-white photograph',
       items: [
         { art: 'old_photo', label: 'This is an old black-and-white photograph. An old black-and-white photograph.' },
-        { art: 'old_photo', label: 'And this is an old black-and-white movie. An old black-and-white movie.' }
+        { art: 'old_bw_movie', label: 'And this is an old black-and-white movie. An old black-and-white movie.' }
       ],
       script: '"This is an old black-and-white photograph. And this is an old black-and-white movie." Then: "Black people, white people: all people!"',
       tpr: 'Hold up an old photo.',

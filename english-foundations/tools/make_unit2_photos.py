@@ -148,6 +148,7 @@ PLAIN = {
   'white_coffee_table': ('A white coffee table', G, 'a low white coffee table in front of a grey sofa in a bright living room, the white coffee table is the focus', '50% 60%'),
   'red_chair': ('A red chair', G, 'a single plain bright red chair against a plain light wall', '50% 50%'),
   'white_cup': ('A white cup', G, 'a plain white cup on a matching white saucer on a light table, no pattern', '50% 50%'),
+  'old_bw_movie': ('An old black-and-white movie', 'stock', 'an old black-and-white silent movie scene projected on a cinema screen, a man in a hat and a woman in a long dress, grainy black-and-white film, dark theater', '50% 50%', 'silent film still public domain'),
   'yellow_bananas': ('Yellow bananas', 'stock', 'a bunch of ripe yellow bananas on a plain light table', '50% 50%', 'bunch of yellow bananas'),
   'old_dress': ('An old dress', 'stock', 'an old faded vintage cotton dress with a worn hem on a hanger against an old wooden wall', '50% 50%', 'old worn cotton dress'),  # Dec 8: Commons' first 'blue dress' hit was a worn green dress; it is this photo now
 }

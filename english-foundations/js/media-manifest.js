@@ -538,6 +538,7 @@
     white_coffee_table: { src: 'media/photos/white_coffee_table.webp', alt: 'A white coffee table', pos: '50% 60%' },
     red_chair: { src: 'media/photos/red_chair.webp', alt: 'A red chair', pos: '50% 50%' },
     white_cup: { src: 'media/photos/white_cup.webp', alt: 'A white cup', pos: '50% 50%' },
+    old_bw_movie: { src: 'media/photos/old_bw_movie.webp', alt: 'An old black-and-white movie', pos: '50% 50%' },
     yellow_bananas: { src: 'media/photos/yellow_bananas.webp', alt: 'Yellow bananas', pos: '50% 50%' },
     drink: { src: 'media/photos/drink.webp', alt: 'A girl drinking a glass of water', pos: '50% 40%' },
     dress: { src: 'media/photos/dress.webp', alt: 'A blue dress', pos: '50% 50%' },
