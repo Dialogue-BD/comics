@@ -229,11 +229,11 @@
       title: 'Lots of Turtles',
       originalTitle: 'Lots of Turtles - Easy English Lesson 6',
       duration: '20 min',
-      focus: 'Number 6 & quantifiers (a few, a lot, lots, many, a little) + turtles, planes & beds',
+      focus: 'Six; a few vs a lot of / lots of / many; a little (money, food, water); How many?; turtles, planes & beds',
       props: ['1–6 pens or coins on the table', 'Water bottle (a little vs a lot of water)'],
       newWords: [
-        'turtle', 'airplane', 'plane', 'bed', 'six',
-        'a few', 'a lot', 'lots', 'many', 'a little'
+        'turtle', 'airplane', 'plane', 'bed', 'six', 'pilot',
+        'a few', 'a lot', 'lots', 'many', 'a little', 'how many'
       ]
     },
     {
@@ -244,10 +244,10 @@
       title: 'A Cup of Coffee',
       originalTitle: 'A Cup of Coffee - Easy English Lesson 7',
       duration: '16 min',
-      focus: 'Drinks, containers, category words (animal, thing, movie) & playful mermaid',
+      focus: 'Seven; I drink / I don\u2019t drink / he doesn\u2019t; a cup of; people, animals & things; It\u2019s not a ___; What am I?',
       props: ['A cup or water bottle (for drink)'],
       newWords: [
-        'cup', 'coffee', 'cup of coffee', 'drink', 'animal', 'thing', 'movie', 'mermaid'
+        'seven', 'cup', 'coffee', 'cup of coffee', 'drink', 'people', 'animal', 'thing', 'movie', 'mermaid', 'mercat'
       ]
     },
     {
@@ -258,10 +258,10 @@
       title: 'First Adjectives',
       originalTitle: 'First Adjectives - Easy English Lesson 8',
       duration: '26 min',
-      focus: 'Size, age & first colors (big, large, small, old, new, red, blue, black) + "is called"',
+      focus: 'Eight; big/large vs small/little; old vs new; a vs an; red, blue, black; This car is blue / These cars are blue',
       props: ['Something big vs small in the room (chair vs pen)', 'Red/blue/black objects or clothes in class'],
       newWords: [
-        'big', 'large', 'small', 'old', 'new', 'red', 'blue', 'black', 'is called', 'mermaid'
+        'eight', 'big', 'large', 'small', 'little', 'old', 'new', 'red', 'blue', 'black', 'is called', 'an'
       ]
     },
     {
@@ -272,10 +272,10 @@
       title: 'You Need Socks & Shoes',
       originalTitle: 'You Need Socks & Shoes - Easy English Lesson 9',
       duration: '20 min',
-      focus: 'you / you’re, need, too, milk, shoe, sock & black coffee',
+      focus: 'Nine; you / you’re; Do you have …? Yes, I do; need / needs; too & me too; milk, shoes, socks & black coffee',
       props: ['Point to your shoes & socks', 'Point to students (you / you’re)'],
       newWords: [
-        'you', "you're", 'need', 'too', 'milk', 'shoe', 'sock', 'black coffee'
+        'nine', 'you', "you're", 'need', 'too', 'me too', 'milk', 'shoe', 'sock', 'black coffee'
       ]
     },
     {
@@ -289,7 +289,7 @@
       focus: 'Prepositions in & on, white/yellow/black & white, furniture, trees, flowers & compounds',
       props: ['Classroom table & chair (put book ON table, hand IN bag)', 'Something white in class'],
       newWords: [
-        'lady', 'guy', 'white', 'yellow', 'black & white',
+        'ten', 'lady', 'guy', 'white', 'yellow', 'black-and-white',
         'dress', 'tree', 'flower', 'table', 'chair', 'seat', 'treehouse', 'car seat', 'coffee table',
         'in', 'on'
       ]
