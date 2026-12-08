@@ -363,6 +363,10 @@ def resolve_voice(cli_voice: str | None) -> str:
     return "Sulafat"
 
 
+def _norm(t: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", (t or "").lower())
+
+
 def load_directed_clips(base_clips: list[dict]) -> list[dict]:
     directions_cache = {}
     out = []
@@ -375,6 +379,10 @@ def load_directed_clips(base_clips: list[dict]) -> list[dict]:
             else:
                 directions_cache[lid] = {}
         d = directions_cache[lid].get(base["id"], {})
+        if d and d.get("displayText") and _norm(d["displayText"]) != _norm(base["displayText"]):
+            # The slide text changed after this direction was written (or clip ids shifted):
+            # the old direction belongs to a different line, so don't use its words or style.
+            d = {}
         spoken = (d.get("spoken") or base["defaultText"]).strip()
         if base["role"] == "story_line":
             # Name labels ("Sam:", "Maya:") stay on screen but are not read aloud.

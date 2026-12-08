@@ -9961,6 +9961,7 @@ window.EFZ.COACH_MANIFEST = {"v":"1796698991","voice":"voice_5g1u7g744vkm","mode
       type: 'scene',
       beat: 'I’m a man',
       art: 'sam',
+      voice: 'sam',
       label: "Sam: I'm a man. I'm a man.",
       script: 'Point to Sam, then use a man\'s voice and both thumbs to the chest: "I\'m a man. I\'m a man."',
       tpr: 'Both thumbs to your chest for "I’m a man".',
@@ -10182,10 +10183,15 @@ window.EFZ.COACH_MANIFEST = {"v":"1796698991","voice":"voice_5g1u7g744vkm","mode
       check: 'Say "Good!" or "Right!" after every point, as Beth does.'
     },
     {
-      type: 'scene',
+      type: 'storybook',
       beat: 'I’m the man!',
       art: 'sam',
-      label: "Where's the man? I'm the man!",
+      bookTitle: 'Where’s the man?',
+      lines: [
+        "Maya: Where's the man?",
+        "Sam: I'm the man!",
+        'Maya: Right! Sam is a man.'
+      ],
       script: 'Ask Sam: "Where\'s the man?" Then in Sam\'s voice, both thumbs to the chest: "I\'m the man!" Laugh: "Right! Sam is a man."',
       tpr: 'Both thumbs to your chest for "I’m the man!".',
       check: 'Ask a male student "Where’s the man?" He can point to himself.'
@@ -10386,10 +10392,10 @@ window.EFZ.COACH_MANIFEST = {"v":"1796698991","voice":"voice_5g1u7g744vkm","mode
       type: 'intro',
       beat: 'I’m not a cat!',
       items: [
-        { art: 'sam', label: "I'm a man." },
-        { art: { key: 'cat', crossed: true }, label: "I'm not a cat." },
-        { art: { key: 'dog', crossed: true }, label: "I'm not a dog." },
-        { art: { key: 'computer', crossed: true }, label: "I'm not a computer. I'm a man." }
+        { art: 'sam', label: "I'm a man.", voice: 'sam' },
+        { art: { key: 'cat', crossed: true }, label: "I'm not a cat.", voice: 'sam' },
+        { art: { key: 'dog', crossed: true }, label: "I'm not a dog.", voice: 'sam' },
+        { art: { key: 'computer', crossed: true }, label: "I'm not a computer. I'm a man.", voice: 'sam' }
       ],
       script: 'Be Sam: thumb to chest, "I\'m a man." Then wag a finger at each crossed picture: "I\'m not a cat. I\'m not a dog. I\'m not a computer. I\'m a man."',
       tpr: 'Thumb to chest for "I’m"; wag a finger for "not".',
@@ -11391,8 +11397,8 @@ window.EFZ.COACH_MANIFEST = {"v":"1796698991","voice":"voice_5g1u7g744vkm","mode
         { art: 'water', label: 'water' },
         { art: 'glass', label: 'glass' },
         { art: 'zebra', label: 'zebra' },
-        { art: { key: 'dog', count: 2, pointer: 'this' }, label: 'these' },
-        { art: { key: 'house', count: 2, pointer: 'that' }, label: 'those' }
+        { art: { key: 'dog', count: 2, pointer: 'this' }, label: 'dogs' },
+        { art: { key: 'house', count: 2, pointer: 'that' }, label: 'houses' }
       ],
       script: 'Tap through every tile: "Men, women, person, people, kid, kids, book, water, glass, zebra. These are dogs. Those are houses. Bye!"',
       tpr: 'Wave goodbye.',
@@ -12024,7 +12030,7 @@ window.EFZ.COACH_MANIFEST = {"v":"1796698991","voice":"voice_5g1u7g744vkm","mode
       type: 'review',
       beat: 'Lesson 4 Review',
       items: [
-        { art: 'hand_3', label: 'one, two, three' },
+        { art: { key: 'ball', count: 3 }, label: 'three balls' },
         { art: 'dollar_1', label: 'dollar' },
         { art: 'money', label: 'money' },
         { art: 'food', label: 'food' },
@@ -12224,7 +12230,7 @@ window.EFZ.COACH_MANIFEST = {"v":"1796698991","voice":"voice_5g1u7g744vkm","mode
       items: [
         { art: { key: 'mashup', items: ['boy', 'fish'] }, label: 'I have a fish! I have a fish.' },
         { art: { key: 'mashup', items: ['woman', 'dogs_2'] }, label: 'I have two dogs. I have two dogs.' },
-        { art: { key: 'mashup', items: ['man', 'boat'] }, label: 'I have a boat! I have a boat.' },
+        { art: { key: 'mashup', items: ['sam', 'boat'] }, label: 'I have a boat! I have a boat.', voice: 'sam' },
         { art: { key: 'mashup', items: ['lily', 'bike'] }, label: 'I have a bike! I have a bike.' },
         { art: { key: 'mashup', items: ['maya', 'girl', 'lily'] }, label: 'I have two girls. I have two girls.' }
       ],
@@ -12459,7 +12465,9 @@ window.EFZ.COACH_MANIFEST = {"v":"1796698991","voice":"voice_5g1u7g744vkm","mode
       beat: 'We',
       items: [
         { art: 'friends', label: 'We. We.' },
-        { art: 'parents', label: "I'm a person. And I'm a person. We are people. We." }
+        { art: 'maya', label: "I'm a person." },
+        { art: 'sam', label: "And I'm a person.", voice: 'sam' },
+        { art: 'parents', label: 'We are people. We.' }
       ],
       script: 'Point to yourself: "I." Point to yourself and a student together: "We. We." Then with a partner: "I\'m a person." "And I\'m a person." Together: "We are people. We."',
       tpr: 'Thumb to chest for I; circle yourself and a partner for we.',
@@ -12556,7 +12564,8 @@ window.EFZ.COACH_MANIFEST = {"v":"1796698991","voice":"voice_5g1u7g744vkm","mode
       beat: 'Now I have glasses!',
       items: [
         { art: 'maya', label: "This woman has glasses. I don't have glasses." },
-        { art: 'maya_glasses', label: 'Here are some glasses! Oh, thank you! Now I have glasses! Thank you for the glasses!' }
+        { art: { key: 'mashup', items: ['sam', 'glasses'] }, label: 'Here are some glasses!', voice: 'sam' },
+        { art: 'maya_glasses', label: 'Oh, thank you! Now I have glasses! Thank you for the glasses!' }
       ],
       script: 'Point to a photo: "This woman has glasses. I don\'t have glasses." A student hands you glasses: "Here are some glasses!" "Oh, thank you! Now I have glasses! Thank you for the glasses!"',
       tpr: 'Take the glasses with two hands; smile.',
@@ -12567,7 +12576,8 @@ window.EFZ.COACH_MANIFEST = {"v":"1796698991","voice":"voice_5g1u7g744vkm","mode
       beat: 'Now I have some water!',
       items: [
         { art: 'empty_glass', label: "I don't have any water. I have a glass, but no water. I don't have any water." },
-        { art: 'glass', label: 'Here, have some water! Oh, thank you! Now I have some water! Thank you for the water!' }
+        { art: { key: 'mashup', items: ['sam', 'glass'] }, label: 'Here, have some water!', voice: 'sam' },
+        { art: 'glass', label: 'Oh, thank you! Now I have some water! Thank you for the water!' }
       ],
       script: 'Hold an empty glass, sad: "I don\'t have any water. I have a glass, but no water." A student pours: "Here, have some water!" "Oh, thank you! Now I have some water! Mmm. Thank you for the water!"',
       tpr: 'Hold out an empty glass; then drink.',
@@ -12578,7 +12588,8 @@ window.EFZ.COACH_MANIFEST = {"v":"1796698991","voice":"voice_5g1u7g744vkm","mode
       beat: 'Now I have food!',
       items: [
         { art: 'empty_plate', label: "I don't have any food. No food. I don't have any food." },
-        { art: 'food', label: 'Here is some food! Oh, thank you! Now I have food. Thank you for the food! Mmm.' }
+        { art: { key: 'mashup', items: ['sam', 'food'] }, label: 'Here is some food!', voice: 'sam' },
+        { art: 'food', label: 'Oh, thank you! Now I have food. Thank you for the food! Mmm.' }
       ],
       script: 'Hold an empty plate: "I don\'t have any food. No food." A student gives food: "Here is some food!" "Oh, thank you! Now I have food. Thank you for the food! Mmm."',
       tpr: 'Hold out an empty plate; then eat.',
@@ -12589,7 +12600,8 @@ window.EFZ.COACH_MANIFEST = {"v":"1796698991","voice":"voice_5g1u7g744vkm","mode
       beat: 'Now I have money!',
       items: [
         { art: 'empty_wallet', label: "I don't have any money. I have no money. I don't have any money." },
-        { art: { key: 'dollar_1', count: 4 }, label: 'Here, have some money! Oh, thank you! Now I have money. One, two, three, four. Four dollars. I have four dollars. Thank you for the money!' }
+        { art: { key: 'mashup', items: ['sam', 'dollar_1'] }, label: 'Here, have some money!', voice: 'sam' },
+        { art: { key: 'dollar_1', count: 4 }, label: 'Oh, thank you! Now I have money. One, two, three, four. Four dollars. I have four dollars. Thank you for the money!' }
       ],
       script: 'Open an empty wallet: "I don\'t have any money. I have no money." A student hands you notes: "Here, have some money!" Count them: "One, two, three, four. Four dollars. I have four dollars. I have some money now. Thank you for the money!"',
       tpr: 'Open an empty wallet; count the notes.',
@@ -12644,20 +12656,20 @@ window.EFZ.COACH_MANIFEST = {"v":"1796698991","voice":"voice_5g1u7g744vkm","mode
       type: 'review',
       beat: 'Lesson 5 Review',
       items: [
-        { art: 'hand_5', label: 'four, five' },
+        { art: { key: 'egg', count: 5 }, label: 'five eggs' },
         { art: 'bike', label: 'bike' },
         { art: 'boat', label: 'boat' },
         { art: 'glasses', label: 'glasses' },
         { art: 'boathouse', label: 'boathouse' },
         { art: 'houseboat', label: 'houseboat' },
-        { art: { key: 'mashup', items: ['maya', 'egg'] }, label: 'I have' },
-        { art: { key: 'mashup', items: ['sam', 'ball'] }, label: 'Sam has' },
-        { art: 'parents', label: 'we' },
-        { art: { key: 'bike', crossed: true }, label: "don't have" },
-        { art: 'empty_wallet', label: 'no money' },
-        { art: 'friends', label: 'thank you' }
+        { art: 'people', label: 'people' },
+        { art: 'kids', label: 'kids' },
+        { art: 'empty_wallet', label: 'wallet' },
+        { art: 'empty_fridge', label: 'fridge' },
+        { art: 'water', label: 'water' },
+        { art: 'food', label: 'food' }
       ],
-      script: 'Tap through every tile: "Four, five. Bike, boat, glasses, boathouse, houseboat. I have. Sam has. We. I don\'t have a bike. I don\'t have any money. Thank you!" Wave: "Bye-bye!"',
+      script: 'Tap through every tile: "Five eggs. Bike, boat, glasses, boathouse, houseboat. People, kids, wallet, fridge, water, food." Then ask: "Do I have a bike? No, I don\'t have a bike. Does Sam have a boat? No, he doesn\'t." Point to Maya and Sam: "We have two kids." Wave: "Bye-bye!"',
       tpr: 'Wave goodbye.',
       check: 'Grammar check: Do I have…? I don’t have… A person doesn’t…'
     }

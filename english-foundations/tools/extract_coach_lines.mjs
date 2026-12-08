@@ -506,7 +506,7 @@ for (const L of EFZ.LESSONS) {
     const fullText = phrases.length
       ? sanitizeSpeechSymbols(phrases.join(' '))
       : normalizeForSpeech(interp(slide.action || slide.say || slide.label || ''));
-    if (fullText) addClip('main', type, fullText, fullText);
+    if (fullText) addClip('main', type, fullText, fullText, slide.voice);
   });
 }
 
