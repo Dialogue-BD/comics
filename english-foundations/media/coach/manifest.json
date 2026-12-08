@@ -1,5 +1,5 @@
 {
-  "v": "1796673879",
+  "v": "1796698991",
   "voice": "voice_5g1u7g744vkm",
   "model": "gemini-3.8-flash-tts",
   "clips": {
@@ -72,8 +72,8 @@
     "L01_s2_i1": {
       "path": "media/coach/L01/L01_s2_i1.mp3",
       "text": "Hello! Hello. I'm Sam.",
-      "dur": 4.24,
-      "hash": "4a5d7d56e7755925"
+      "dur": 3.12,
+      "hash": "db875c4ba177b85b"
     },
     "L01_s2_i0": {
       "path": "media/coach/L01/L01_s2_i0.mp3",
@@ -20334,158 +20334,158 @@
     "L03_s30_ln0": {
       "path": "media/coach/L03/L03_s30_ln0.mp3",
       "text": "Maya: Sam, what are these?",
-      "dur": 2.32,
-      "hash": "909e2fa81e6b4f38"
+      "dur": 2.28,
+      "hash": "064520742d88df34"
     },
     "L03_s30_ln1": {
       "path": "media/coach/L03/L03_s30_ln1.mp3",
       "text": "Sam: Those are people.",
-      "dur": 1.89,
-      "hash": "c3d80ae20cd70f17"
+      "dur": 0.83,
+      "hash": "d53260297422d480"
     },
     "L03_s30_ln2": {
       "path": "media/coach/L03/L03_s30_ln2.mp3",
       "text": "Maya: What are those?",
-      "dur": 2.1,
-      "hash": "a51201efe6c1ed4f"
+      "dur": 1.07,
+      "hash": "a2fe4bd8ead5019b"
     },
     "L03_s30_ln3": {
       "path": "media/coach/L03/L03_s30_ln3.mp3",
       "text": "Sam: These are houses.",
-      "dur": 2.58,
-      "hash": "af9e3653db508a6c"
+      "dur": 1.08,
+      "hash": "57a4584a2d536991"
     },
     "L03_s30_ln4": {
       "path": "media/coach/L03/L03_s30_ln4.mp3",
       "text": "Maya: What's this?",
-      "dur": 1.74,
-      "hash": "ba6270e1e4a9294a"
+      "dur": 0.77,
+      "hash": "897333bfc3e99729"
     },
     "L03_s30_ln5": {
       "path": "media/coach/L03/L03_s30_ln5.mp3",
       "text": "Sam: That's a baby.",
-      "dur": 2.23,
-      "hash": "1f303efd0fc79c22"
+      "dur": 0.79,
+      "hash": "619a486f6df0ee04"
     },
     "L03_s30_ln6": {
       "path": "media/coach/L03/L03_s30_ln6.mp3",
       "text": "Maya: And what's that?",
-      "dur": 2.34,
-      "hash": "f13f4b8214265464"
+      "dur": 0.9,
+      "hash": "5c5ba7a2494cf728"
     },
     "L03_s30_ln7": {
       "path": "media/coach/L03/L03_s30_ln7.mp3",
       "text": "Sam: This is a glass.",
-      "dur": 2.37,
-      "hash": "d01dc5edc5088c61"
+      "dur": 1.46,
+      "hash": "c0ae14ba62917840"
     },
     "L03_s30_ln8": {
       "path": "media/coach/L03/L03_s30_ln8.mp3",
       "text": "Maya: What are these?",
-      "dur": 1.98,
-      "hash": "16fd0ed966b6d48e"
+      "dur": 0.79,
+      "hash": "a42a93a69b05d0e2"
     },
     "L03_s30_ln9": {
       "path": "media/coach/L03/L03_s30_ln9.mp3",
       "text": "Sam: Those are men.",
-      "dur": 1.36,
-      "hash": "03680ed1222efc1f"
+      "dur": 0.92,
+      "hash": "c68e5b00ef38aedb"
     },
     "L03_s30_ln11": {
       "path": "media/coach/L03/L03_s30_ln11.mp3",
       "text": "Sam: These are women.",
-      "dur": 1.91,
-      "hash": "6e8e81d91a72ea38"
+      "dur": 0.83,
+      "hash": "a4e86e576bed45b1"
     },
     "L03_s30_ln10": {
       "path": "media/coach/L03/L03_s30_ln10.mp3",
       "text": "Maya: What are those?",
-      "dur": 2.49,
-      "hash": "e15544ea0ab1d999"
+      "dur": 1.07,
+      "hash": "334ae1e9c1a9a9e6"
     },
     "L03_s31_ln0": {
       "path": "media/coach/L03/L03_s31_ln0.mp3",
       "text": "Sam: Maya, what are these?",
-      "dur": 1.37,
-      "hash": "e3644091ac9dc103"
+      "dur": 2.33,
+      "hash": "322bf96b7a3e42de"
     },
     "L03_s31_ln1": {
       "path": "media/coach/L03/L03_s31_ln1.mp3",
       "text": "Maya: Those are kids.",
-      "dur": 1.59,
-      "hash": "0049bfa5413c9230"
+      "dur": 1.25,
+      "hash": "c1dbe688dd102ace"
     },
     "L03_s31_ln4": {
       "path": "media/coach/L03/L03_s31_ln4.mp3",
       "text": "Sam: What are these?",
-      "dur": 1.69,
-      "hash": "2fac0464818612a1"
+      "dur": 0.78,
+      "hash": "a175d9e19556a5e3"
     },
     "L03_s31_ln5": {
       "path": "media/coach/L03/L03_s31_ln5.mp3",
       "text": "Maya: Those are books.",
-      "dur": 2.01,
-      "hash": "8731fd4b6bd1e5c4"
+      "dur": 0.87,
+      "hash": "ac90f849732a53d4"
     },
     "L03_s31_ln3": {
       "path": "media/coach/L03/L03_s31_ln3.mp3",
       "text": "Maya: These are fish.",
-      "dur": 2.93,
-      "hash": "86f89dad565f732f"
+      "dur": 1.63,
+      "hash": "f45ed2cf4d6fbec9"
     },
     "L03_s31_ln2": {
       "path": "media/coach/L03/L03_s31_ln2.mp3",
       "text": "Sam: What are those?",
-      "dur": 2.41,
-      "hash": "3968924cd964bddf"
+      "dur": 1.64,
+      "hash": "083b8758b3b5e670"
     },
     "L03_s31_ln6": {
       "path": "media/coach/L03/L03_s31_ln6.mp3",
       "text": "Sam: What's that?",
-      "dur": 1.64,
-      "hash": "ec6035713b67fb75"
+      "dur": 0.73,
+      "hash": "9680c39273ad04c1"
     },
     "L03_s31_ln7": {
       "path": "media/coach/L03/L03_s31_ln7.mp3",
       "text": "Maya: This is a glass of water.",
-      "dur": 3.75,
-      "hash": "15f1781d874f2640"
+      "dur": 3.76,
+      "hash": "a9983beabd12363f"
     },
     "L03_s31_ln12": {
       "path": "media/coach/L03/L03_s31_ln12.mp3",
       "text": "Sam: And those?",
-      "dur": 1.12,
-      "hash": "20b8a2e725ed1406"
+      "dur": 0.83,
+      "hash": "24d25aabe9211298"
     },
     "L03_s31_ln8": {
       "path": "media/coach/L03/L03_s31_ln8.mp3",
       "text": "Sam: Maya, what are these?",
-      "dur": 1.92,
-      "hash": "667ba764f3064891"
+      "dur": 2.16,
+      "hash": "67c76be415e73c8e"
     },
     "L03_s31_ln9": {
       "path": "media/coach/L03/L03_s31_ln9.mp3",
       "text": "Maya: Those are horses.",
-      "dur": 2.19,
-      "hash": "7b135525a331c631"
+      "dur": 0.97,
+      "hash": "7f3a7a6c460702dd"
     },
     "L03_s31_ln10": {
       "path": "media/coach/L03/L03_s31_ln10.mp3",
       "text": "Sam: What are those?",
-      "dur": 1.87,
-      "hash": "19ccab6469d0bc57"
+      "dur": 1.03,
+      "hash": "f808c4f5e993f771"
     },
     "L03_s31_ln11": {
       "path": "media/coach/L03/L03_s31_ln11.mp3",
       "text": "Maya: These are glasses of water.",
-      "dur": 3.01,
-      "hash": "00f4f0a826770962"
+      "dur": 1.73,
+      "hash": "888d54760bc9c38e"
     },
     "L03_s31_ln13": {
       "path": "media/coach/L03/L03_s31_ln13.mp3",
       "text": "Maya: These are birds.",
-      "dur": 2.74,
-      "hash": "43d8f323af263495"
+      "dur": 1.44,
+      "hash": "816765e5e74ff864"
     },
     "L03_s32_i1": {
       "path": "media/coach/L03/L03_s32_i1.mp3",
@@ -22512,50 +22512,50 @@
     "L05_s15_ln0": {
       "path": "media/coach/L05/L05_s15_ln0.mp3",
       "text": "Maya: I have an egg. Sam has clothes.",
-      "dur": 3.86,
-      "hash": "a512c4163daa95af"
+      "dur": 3.65,
+      "hash": "515d5691ec214650"
     },
     "L05_s15_ln2": {
       "path": "media/coach/L05/L05_s15_ln2.mp3",
       "text": "Maya: I have a glass of water. Sam has a rock.",
-      "dur": 4.24,
-      "hash": "0e17b55bf59509af"
+      "dur": 3.67,
+      "hash": "25a67445d8d2ac19"
     },
     "L05_s15_ln1": {
       "path": "media/coach/L05/L05_s15_ln1.mp3",
       "text": "Sam: I have clothes. Maya has an egg.",
-      "dur": 4.13,
-      "hash": "ed595fec8d63f106"
+      "dur": 2.7,
+      "hash": "6774b35fbff5425c"
     },
     "L05_s15_ln3": {
       "path": "media/coach/L05/L05_s15_ln3.mp3",
       "text": "Sam: I have a rock. Maya has a glass of water.",
-      "dur": 3.77,
-      "hash": "21867b004e911b1c"
+      "dur": 3.49,
+      "hash": "eaf0fc5c3e3c2821"
     },
     "L05_s15_ln4": {
       "path": "media/coach/L05/L05_s15_ln4.mp3",
       "text": "Maya: I have baby food. Sam has a phone.",
-      "dur": 4.18,
-      "hash": "e4ed5f144691f6d8"
+      "dur": 4.51,
+      "hash": "ff47d62d2eac6481"
     },
     "L05_s15_ln5": {
       "path": "media/coach/L05/L05_s15_ln5.mp3",
       "text": "Sam: I have a phone. Maya has baby food.",
-      "dur": 3.77,
-      "hash": "af05c6b32ebe5d20"
+      "dur": 2.94,
+      "hash": "52bbd94e0ff999a5"
     },
     "L05_s15_ln6": {
       "path": "media/coach/L05/L05_s15_ln6.mp3",
       "text": "Maya: I have a ball. Sam has money.",
-      "dur": 5.41,
-      "hash": "bf276d658f26011d"
+      "dur": 4.47,
+      "hash": "8919556c6538ff64"
     },
     "L05_s15_ln7": {
       "path": "media/coach/L05/L05_s15_ln7.mp3",
       "text": "Sam: I have money. Maya has a ball.",
-      "dur": 5.08,
-      "hash": "75e3ace92df37e64"
+      "dur": 4.06,
+      "hash": "c4040595585c13cb"
     },
     "L05_s16_f2": {
       "path": "media/coach/L05/L05_s16_f2.mp3",
@@ -22830,8 +22830,8 @@
     "L05_s27_ln0": {
       "path": "media/coach/L05/L05_s27_ln0.mp3",
       "text": "Maya: I have a fish, and Sam doesn't.",
-      "dur": 3.14,
-      "hash": "5a7ad60253daf8f0"
+      "dur": 3.32,
+      "hash": "6852c6f15542e1d4"
     },
     "L05_s26_f3": {
       "path": "media/coach/L05/L05_s26_f3.mp3",
@@ -22842,32 +22842,32 @@
     "L05_s27_ln2": {
       "path": "media/coach/L05/L05_s27_ln2.mp3",
       "text": "Sam: Maya, a bird!",
-      "dur": 2.1,
-      "hash": "b38e374d574895a6"
+      "dur": 1.31,
+      "hash": "f4f9a679c926ed7c"
     },
     "L05_s27_ln1": {
       "path": "media/coach/L05/L05_s27_ln1.mp3",
       "text": "Maya: I have a fish, and Sam doesn't.",
-      "dur": 5.03,
-      "hash": "cb2bde8180b1907b"
+      "dur": 4.84,
+      "hash": "3e74f99b09eafdc9"
     },
     "L05_s27_ln3": {
       "path": "media/coach/L05/L05_s27_ln3.mp3",
       "text": "Maya: Where? Where's the bird?",
-      "dur": 2.8,
-      "hash": "ba631431985e138f"
+      "dur": 2.98,
+      "hash": "516929f4510b1765"
     },
     "L05_s27_ln4": {
       "path": "media/coach/L05/L05_s27_ln4.mp3",
       "text": "Sam: I have a fish, and Maya doesn't!",
-      "dur": 3.81,
-      "hash": "87583ba026e31fa2"
+      "dur": 3.84,
+      "hash": "3bc1e5547237d17c"
     },
     "L05_s27_ln5": {
       "path": "media/coach/L05/L05_s27_ln5.mp3",
       "text": "Maya: Hey!",
-      "dur": 1.02,
-      "hash": "a291e1cdd08a7680"
+      "dur": 1.27,
+      "hash": "56f081f3aefd0446"
     },
     "L05_s28_i0": {
       "path": "media/coach/L05/L05_s28_i0.mp3",
@@ -22878,8 +22878,8 @@
     "L05_s27_ln6": {
       "path": "media/coach/L05/L05_s27_ln6.mp3",
       "text": "Sam: I have a fish, and Maya doesn't.",
-      "dur": 4.09,
-      "hash": "42b2236408d3d14d"
+      "dur": 4.22,
+      "hash": "df2fee884aedfae4"
     },
     "L05_s28_i1": {
       "path": "media/coach/L05/L05_s28_i1.mp3",
