@@ -89,7 +89,7 @@ _stop_flag = threading.Event()
 
 
 def load_api_key() -> str:
-    key = (os.environ.get("GOOGLE_API_KEY") or "").strip() or (os.environ.get("GEMINI_API_KEY") or "").strip()
+    key = (os.environ.get("GEMINI_API_KEY") or "").strip() or (os.environ.get("GOOGLE_API_KEY") or "").strip()
     if not key:
         p = Path.home() / ".gemini_key"
         if p.exists():

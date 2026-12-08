@@ -11,21 +11,22 @@ echo "── Setting up Python"
 [ -x "$V/bin/python" ] || python3 -m venv "$V" || exit 1
 "$V/bin/pip" install -q -U google-genai pillow || exit 1
 
-# Finds the key the Gemini MCP server already uses (or one saved in the
-# Keychain). Asks only if none works, then saves it to the Keychain.
-KEY="$(bash tools/find_gemini_key.sh "$V/bin/python")"
+# Uses $GEMINI_API_KEY if set, else ~/.gemini_key (what the earlier runs
+# used), else the key saved in your Keychain (item "gemini-api-key"). Asks only the first time, then saves it there.
+# No format check: any key Google AI Studio issues is accepted as is.
+KEY="${GEMINI_API_KEY:-}"
+[ -z "$KEY" ] && [ -s "$HOME/.gemini_key" ] && KEY="$(tr -d '[:space:]' < "$HOME/.gemini_key")"
+[ -z "$KEY" ] && KEY="$(security find-generic-password -s gemini-api-key -w 2>/dev/null)"
 if [ -z "$KEY" ]; then
-  until [ -n "$KEY" ] && K="$KEY" "$V/bin/python" -c 'import os
-from google import genai
-next(iter(genai.Client(api_key=os.environ["K"]).models.list()))' >/dev/null 2>&1; do
-    [ -n "$KEY" ] && echo "   Google didn't accept that key. It should start with AIza."
+  while [ -z "$KEY" ]; do
     read -rsp "Paste your Gemini API key (asked once, then kept in your Keychain): " KEY < /dev/tty; echo
     KEY="$(printf %s "$KEY" | tr -d '[:space:]')"
   done
   security add-generic-password -U -a "$USER" -s gemini-api-key -w "$KEY" 2>/dev/null && echo "   saved to your Keychain"
 fi
-export GEMINI_API_KEY="$KEY" GOOGLE_API_KEY="$KEY"
-echo "   key works"
+export GEMINI_API_KEY="$KEY"
+unset GOOGLE_API_KEY
+echo "   key loaded"
 
 echo "── 1/4 Gesture photos"
 "$V/bin/python" tools/make_unit1_photos.py --only gesture_no_headshake,gesture_no_finger,gesture_no_crossed_arms,gesture_no_thumbs_down,gesture_yes_nod,gesture_yes_thumbs_up,gesture_yes_ok,gesture_yes_fist \
