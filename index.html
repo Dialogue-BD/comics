@@ -983,6 +983,13 @@
       color: var(--ink-soft);
     }
 
+    .act-credit {
+      margin-top: -2px;
+      font: italic 400 11.5px/1.4 var(--font-main);
+      color: var(--ink-soft);
+      opacity: .8;
+    }
+
     /* Ticket stub: perforated divider with notches, QR on the left. */
     .act-stub {
       position: relative;
@@ -1512,7 +1519,8 @@
         title: "Picture This!",
         desc: "Illustrated conversation cards — describe the scene, tell the story, or discuss the topic.",
         badge: "Speaking · Cards",
-        category: "Speaking"
+        category: "Speaking",
+        credit: "Some cards and layout adapted from Activate (American English, U.S. Dept. of State)."
       },
       {
         href: "/local-problems/",
@@ -2025,6 +2033,7 @@
             '</div>' +
             '<h3 class="act-title">' + esc(act.title) + '</h3>' +
             '<p class="act-desc">' + esc(act.desc) + '</p>' +
+            (act.credit ? '<p class="act-credit">' + esc(act.credit) + '</p>' : '') +
             cardSkills(act) +
           '</div>' +
           '<div class="act-stub">' +

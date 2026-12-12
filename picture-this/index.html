@@ -326,7 +326,18 @@
     .action:focus-visible { outline: 3px solid hsl(var(--accent)); outline-offset: 3px; }
     .action svg { width: 19px; height: 19px; }
     .action span { font-size: .82rem; font-weight: 760; }
-    .fullscreen { justify-self: end; width: 48px; padding: 0; }
+    .fullscreen { width: 48px; padding: 0; }
+    .footer-right { justify-self: end; display: flex; align-items: center; gap: 8px; }
+    .credits-btn { width: 36px; min-height: 36px; height: 36px; padding: 0; opacity: .78; }
+    .credits-btn:hover, .credits-btn:focus-visible { opacity: 1; }
+    .credits-btn svg { width: 18px; height: 18px; }
+    .game-picker.credits-dialog { z-index: 2147483000; place-items: center; }
+    .credits-card { width: min(560px, 100%); }
+    .credits-card h2 { font-size: clamp(1.8rem, 6vw, 2.6rem); }
+    .credits-card > p { margin: 14px 0 0; }
+    .credits-card a { color: #dbb96e; text-decoration: underline; text-underline-offset: 3px; }
+    .credits-card cite { font-style: italic; }
+    .credits-card .credits-note { color: #c9d6c4; font-size: .85rem; }
 
     .topbar-right {
       display: flex;
@@ -1154,6 +1165,7 @@
 
     @media (max-width: 700px) {
       .game-picker { place-items: start center; }
+      .game-picker.credits-dialog { place-items: center; }
       .stage {
         padding-bottom: max(116px, calc(env(safe-area-inset-bottom) + 104px));
       }
@@ -1183,6 +1195,15 @@
       .fullscreen {
         flex: 0 0 48px;
       }
+
+      .footer-right { flex: 0 0 auto; position: relative; }
+      /* Phones: the ⓘ floats just above fullscreen so the nav row keeps its room. */
+      .footer-right .credits-btn {
+        position: absolute;
+        right: 6px;
+        bottom: calc(100% + 10px);
+      }
+      .footer-right:has(#fullscreen[hidden]) .credits-btn { position: static; }
 
       .instructions {
         position: absolute;
@@ -1856,6 +1877,12 @@
         <span id="instructions-text" aria-hidden="true">Swipe or tap to flip</span>
       </div>
 
+      <div class="footer-right">
+      <button class="action credits-btn" id="credits-btn" type="button" aria-label="About this deck: credits" title="Credits" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9.5"></circle><path d="M12 11v6"></path><path d="M12 7.5h.01"></path>
+        </svg>
+      </button>
       <button class="action fullscreen" id="fullscreen" type="button" aria-label="Enter fullscreen">
         <svg class="enter-fullscreen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"></path>
@@ -1864,7 +1891,17 @@
           <path d="M8 3v3a2 2 0 0 1-2 2H3M16 3v3a2 2 0 0 0 2 2h3M8 21v-3a2 2 0 0 0-2-2H3M16 21v-3a2 2 0 0 1 2-2h3"></path>
         </svg>
       </button>
+      </div>
     </footer>
+
+    <div class="game-picker credits-dialog" id="credits-dialog" hidden role="dialog" aria-modal="true" aria-labelledby="credits-title">
+      <div class="game-picker-card credits-card">
+        <button class="game-picker-close" id="credits-close" type="button" aria-label="Close credits">×</button>
+        <h2 id="credits-title">Credits</h2>
+        <p>Some cards and the card layout are adapted from <a href="https://www.americanenglish.org/resource/activate-games-learning-american-english-part-2" target="_blank" rel="noopener"><cite>Activate: Games for Learning American English, Part 2</cite></a> by Jennifer Hodgson &amp; Kevin McCaughey (American English, U.S. Department of State, Office of English Language Programs).</p>
+        <p class="credits-note">Used for non-commercial education by Dialogue.</p>
+      </div>
+    </div>
 
     <aside class="game-panel" id="game-panel" hidden aria-labelledby="game-panel-title">
       <button type="button" class="drawer-handle" id="game-panel-handle" aria-label="Collapse game panel"><span class="drawer-handle-bar" aria-hidden="true"></span></button>
@@ -3075,6 +3112,9 @@
     const dualFrontImage = document.querySelector("#dual-front-image");
     const dualBackImage = document.querySelector("#dual-back-image");
     const fullscreenButton = document.querySelector("#fullscreen");
+    const creditsButton = document.querySelector("#credits-btn");
+    const creditsDialog = document.querySelector("#credits-dialog");
+    const creditsClose = document.querySelector("#credits-close");
     const enterFullscreenIcon = fullscreenButton.querySelector(".enter-fullscreen");
     const exitFullscreenIcon = fullscreenButton.querySelector(".exit-fullscreen");
     const gameData = window.PICTURE_THIS_GAME_DATA || {};
@@ -5751,6 +5791,21 @@
     nextCardButton.addEventListener("click", nextCard);
     shuffleButton.addEventListener("click", newRandomCard);
     fullscreenButton.addEventListener("click", toggleFullscreen);
+    function openCredits() {
+      creditsDialog.hidden = false;
+      creditsClose.focus();
+    }
+    function closeCredits() {
+      creditsDialog.hidden = true;
+      creditsButton.focus();
+    }
+    creditsButton.addEventListener("click", openCredits);
+    creditsClose.addEventListener("click", closeCredits);
+    creditsDialog.addEventListener("click", event => { if (event.target === creditsDialog) closeCredits(); });
+    creditsDialog.addEventListener("keydown", event => {
+      event.stopPropagation();
+      if (event.key === "Escape") { event.preventDefault(); closeCredits(); }
+    });
     document.addEventListener("fullscreenchange", updateFullscreenButton);
     document.addEventListener("webkitfullscreenchange", updateFullscreenButton);
 
