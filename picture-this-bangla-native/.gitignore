@@ -1,0 +1,14 @@
+# Pulled upstream web repo (managed by scripts/sync-web.sh)
+upstream/picture-this-bangla/
+
+# Synced generated assets & launcher icons (recreated by scripts/sync-web.sh)
+android/app/src/main/assets/kotha/
+
+# Android / Gradle build outputs & local config
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/.idea/
+android/*.iml
+.DS_Store
